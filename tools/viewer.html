@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>行政区划 · 蒙汉名称对照</title>
+<style>
+  @font-face {
+    font-family: DimingMongol;
+    src: url(data:font/ttf;base64,@@FONT@@) format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+  }
+  :root {
+    --ink: #173e3c;
+    --muted: #506963;
+    --accent: #106857;
+    --line: #d8e2dc;
+    --mint: #f2f9f5;
+    --mongolian: DimingMongol, "Noto Sans Mongolian", "Mongolian Baiti", "Mongolian White", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body {
+    margin: 0;
+    background: #f3f5f1;
+    color: var(--ink);
+    font: 14px/1.55 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  header, nav, main, footer { width: min(96%, 1540px); margin: auto; }
+  header, nav, .bar, .row, .line, .caption, footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 9px;
+  }
+  header { padding: 20px 0 16px; }
+  h1, h2, p { margin: 0; }
+  h1 { font: 600 clamp(20px, 2.2vw, 28px)/1.4 "Songti SC", "STSong", serif; letter-spacing: .04em; text-wrap: balance; }
+  header p, small, footer { font-size: 12px; color: var(--muted); }
+  header p { margin-top: 4px; }
+  #metadata, #stats, #downloads, #credits { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  #stats, #downloads { justify-content: flex-end; font-size: 13px; }
+  #downloads { margin-bottom: 6px; }
+  #downloads a { font-weight: 600; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  nav { padding-bottom: 14px; flex-wrap: wrap; }
+  input, select, button {
+    font: inherit;
+    color: inherit;
+    border: 1px solid #cddad3;
+    border-radius: 6px;
+    background: white;
+    padding: 7px 11px;
+    min-width: 0;
+    cursor: pointer;
+  }
+  input { flex: 1 0 195px; cursor: text; }
+  button:hover, select:hover { background: #e9f4ef; }
+  button:disabled { opacity: .45; cursor: default; }
+  :focus-visible { outline: 2px solid #438a76; outline-offset: 2px; }
+  #confirmed { background: #14594d; color: white; border-color: #14594d; }
+  #confirmed:hover { background: #103e35; }
+
+  /* Keep the list and the selected entry independently scrollable on wide screens. */
+  main {
+    display: grid;
+    grid-template-columns: clamp(292px, 26%, 364px) minmax(0, 1fr);
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    height: max(574px, calc(100dvh - 215px));
+    overflow: hidden;
+  }
+  aside { display: flex; flex-direction: column; overflow: hidden; background: #fbfcfa; border-right: 1px solid var(--line); }
+  .bar { padding: 11px 16px; font-size: 12px; letter-spacing: .04em; background: #f0f5f2; }
+  #list { overflow: auto; flex: 1; position: relative; }
+  .row {
+    width: 100%;
+    border: 0;
+    border-radius: 0;
+    border-bottom: 1px solid #e4ebe6;
+    text-align: left;
+    padding: 12px 15px;
+    line-height: 1.45;
+    background: transparent;
+  }
+  .row small { display: block; font-variant-numeric: tabular-nums; font-size: 11px; margin-top: 2px; }
+  .row[aria-current=true] { background: #e3f2ec; box-shadow: inset 4px 0 #137b69; }
+  .row:hover { background: #eef5f1; }
+  .row:focus-visible { outline-offset: -3px; }
+  .tag { font-size: 12px; padding: 3px 8px; border-radius: 5px; white-space: nowrap; background: #e7edf1; color: #344f61; }
+  .tag[data-status="名录及门户"], .tag[data-status="人工确认"] { background: #d9f2e6; color: #0d624e; }
+  .tag[data-status="政务用例"] { background: #e5f2f9; color: #265c86; }
+  section { overflow: auto; padding: 23px clamp(14px, 2vw, 32px); }
+  #path { font-size: 13px; color: var(--muted); }
+  .line { flex-wrap: wrap; }
+  .line button { padding: 5px 11px; font-size: 13px; }
+  h2 { font-size: 26px; margin: 9px 0 12px; }
+  #reason { color: var(--muted); margin-bottom: 14px; }
+  #reason:empty { display: none; }
+  #sources, #others > div { display: grid; gap: 12px; }
+  #sources { grid-template-columns: minmax(210px, 1fr) minmax(0, 2fr); }
+  article {
+    border-radius: 6px;
+    background: #fafbf8;
+    border: 1px solid var(--line);
+    padding: 12px 11px;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  #sources article { background: var(--mint); border-color: #81b8a4; }
+  article.out { background: #faf6f3; border-color: #eaded3; }
+  .caption { font-size: 12px; flex-wrap: wrap; }
+  .caption b { font-size: 14px; }
+  .caption button { padding: 2px 7px; background: transparent; color: #355f54; }
+  article a, article .label { font-size: 12px; font-weight: 500; }
+  article small { display: block; margin-top: 5px; }
+  .chip { font-size: 11px; font-weight: 600; color: var(--accent); }
+  .out .chip { color: #ac411d; }
+  .readback { padding: 10px; line-height: 1.7; overflow-wrap: anywhere; }
+  .readback h3 { font-size: 16px; margin: 0 0 8px; }
+  .readback p, .readback div { margin: 0 0 10px; }
+  .readback small { display: block; margin-bottom: 2px; }
+
+  /* Shape the full string together. Never split Mongolian into per-letter spans. */
+  .mong {
+    writing-mode: vertical-lr;
+    text-orientation: mixed;
+    font: 28px/1.45 var(--mongolian);
+    margin: 14px auto;
+    min-height: 260px;
+    height: clamp(266px, 37dvh, 465px);
+    max-width: 100%;
+    padding-block: .21em;
+    overflow: auto;
+    white-space: normal;
+    text-wrap: balance;
+    text-align: start;
+    word-spacing: .08em;
+    letter-spacing: normal;
+    word-break: normal;
+    overflow-wrap: normal;
+    hyphens: none;
+  }
+  #others { margin: 15px 0 0; }
+  #others > div { grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); padding-top: 10px; }
+  #others .mong { font-size: 23px; height: 245px; white-space: pre-wrap; text-wrap: balance; }
+  .diff { border-top: 1px solid var(--line); padding-top: 6px; line-height: 1.7; color: #76501c; }
+  .diff em { font: 21px var(--mongolian); color: #994118; writing-mode: vertical-lr; vertical-align: middle; }
+  #notice { margin: 18px 0 2px; border-top: 1px solid var(--line); padding-top: 12px; }
+  #notice pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.5 system-ui; }
+  summary { cursor: pointer; }
+  details { font-size: 13px; color: var(--muted); }
+  details p, details details { margin-top: 8px; }
+  footer { padding: 12px 0 16px; flex-wrap: wrap; }
+
+  @media (max-width: 650px), (min-width: 801px) and (max-width: 900px) {
+    #sources { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 800px) {
+    header { align-items: flex-start; flex-direction: column; }
+    #stats, #downloads { justify-content: flex-start; }
+    main { height: auto; display: block; }
+    aside { max-height: 220px; border-bottom: 1px solid var(--line); }
+    #list { flex: 0 1 auto; }
+    section { padding: 15px; }
+    nav > * { flex-grow: 1; }
+    .mong { font-size: 25px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="title">行政区划 · 蒙汉名称对照</h1>
+    <p id="metadata"></p>
+  </div>
+  <div>
+    <div id="downloads" data-root="@@RAW@@">
+      <a href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
+      <span>下载</span>
+    </div>
+    <div id="stats"></div>
+  </div>
+</header>
+<nav aria-label="地名检索与筛选">
+  <input type="search" id="q" aria-label="搜索中文、蒙古文或区划代码" placeholder="中文、蒙古文或区划代码">
+  <select id="area" aria-label="所属盟市"><option value="">全部盟市</option></select>
+  <select id="level" aria-label="行政层级"><option value="">全部层级</option></select>
+  <select id="status" aria-label="核对状态"><option value="">全部状态</option></select>
+  <select id="type" aria-label="资料来源"><option value="">全部出处</option></select>
+  <button id="reset">全部</button>
+  <button id="confirmed" hidden>人工确认</button>
+</nav>
+<main>
+  <aside>
+    <div class="bar"><b id="count" aria-live="polite"></b><span>名称与所属区划</span></div>
+    <div id="list" aria-label="匹配的区划名称"></div>
+  </aside>
+  <section aria-labelledby="name">
+    <div class="line">
+      <div id="path"></div>
+      <div><button id="prev">上一条</button> <button id="next">下一条</button></div>
+    </div>
+    <h2 id="name" aria-live="polite"></h2>
+    <p id="reason"></p>
+    <div id="sources"></div>
+    <details id="others"><summary></summary><div></div></details>
+    <details id="notice">
+      <summary>蒙古文间隔、出处与异写</summary>
+      <p id="spacing-note">选用稿用一个普通空格分隔独立词。分写的属格后缀和词尾元音前保留蒙古文分隔符 U+180E，随词干换列。复制时保留原字符。</p>
+      <p>“名录及门户”和“政务用例”表示政府网页中出现了对应全称。“整理选用”包括参考公开资料、旧字库转写、校订拼写和补全通名。“人工确认”表示经人工核对后选定。项目选用结果不代表官方审定。</p>
+      <p>展开“核对各来源原文”可查看原始写法、链接和差异。来源保留摘录时的用字和间隔，部分地名已去掉句中的附加成分。“项目审阅”来自未公开的项目内部校对资料。</p>
+      <p>页面内含蒙古文字体和名录，可离线检索与复制。下载数据或打开来源链接需联网。</p>
+      <details><summary>Noto Sans Mongolian 字体许可</summary><pre lang="en">@@OFL@@</pre></details>
+    </details>
+  </section>
+</main>
+<footer id="foot"><div id="credits"></div><a href="#title">回到顶部 ↑</a></footer>
+<noscript>请启用浏览器的 JavaScript 以查看名录。</noscript>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+
+const el = id => document.getElementById(id);
+const { source, records } = JSON.parse(el('data').textContent);
+const confirmed = '人工确认';
+const adjusted = new Set(source.spacing?.adjustedCodes ?? []);
+const controls = [...document.querySelectorAll('nav input, nav select')];
+
+function add(parent, tag, text = '', className = '') {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.textContent = text;
+  parent.append(node);
+  return node;
+}
+
+function link(parent, label, url) {
+  if (!url || !/^https?:\/\//i.test(url)) return null;
+  const node = add(parent, 'a', label);
+  node.href = url;
+  node.target = '_blank';
+  node.rel = 'noopener noreferrer';
+  return node;
+}
+
+function badge(parent, record) {
+  add(parent, 'span', record.status, 'tag').dataset.status = record.status;
+}
+
+function hierarchy(record) {
+  return [record.prefecture, record.county].filter(Boolean).join(' · ');
+}
+
+function formatDate(value) {
+  return value.replace(/^(\d{4})-0?(\d+)-0?(\d+)$/, '$1 年 $2 月 $3 日');
+}
+
+function renderHeader() {
+  const province = records.find(r => r.level === '省级');
+  document.title = (province?.name ?? '') + '行政区划 · 蒙汉名称对照';
+  el('title').textContent = document.title;
+  if (source.asOf) add(el('metadata'), 'span', '区划截至 ' + formatDate(source.asOf));
+  if (source.reviewDate) add(el('metadata'), 'span', '校订于 ' + formatDate(source.reviewDate));
+  if (source.version) add(el('metadata'), 'span', '版本 ' + source.version);
+
+  const downloads = el('downloads');
+  const root = downloads.dataset.root.replace(/\/+$/, '');
+  for (const [file, label] of [['names.json', '名录 JSON'], ['names.csv', '名录 CSV'], ['full.json', '含出处 JSON']]) {
+    const a = link(downloads, label, root + '/data/' + file);
+    if (a) a.download = file;
+  }
+
+  link(el('credits'), '自治区民政厅区划表', source.url);
+  link(el('credits'), '自治区政府蒙古文区划页', source.mongolianSource);
+  link(el('credits'), '维基数据（CC0）', 'https://www.wikidata.org/wiki/Wikidata:Introduction/zh');
+  link(el('credits'), '© OpenStreetMap contributors（ODbL）', 'https://www.openstreetmap.org/copyright');
+  if (source.spacing?.reference) {
+    el('spacing-note').append(' ');
+    link(el('spacing-note'), 'Unicode 蒙古文说明 ↗', source.spacing.reference);
+  }
+}
+
+// Discover options from this release. Preferred order applies only to known values.
+function values(field, preferred = []) {
+  const available = new Set(records.map(r => r[field]).filter(Boolean));
+  return [...new Set([...preferred, ...available])].filter(v => available.has(v));
+}
+
+const levels = values('level', ['省级', '地级', '县级', '乡级']);
+records.sort((a, b) => levels.indexOf(a.level) - levels.indexOf(b.level) || a.code.localeCompare(b.code));
+
+function renderFilters() {
+  const regions = [...records.filter(r => r.level === '地级').map(r => r.name), ...values('prefecture')];
+  for (const area of new Set(regions)) el('area').add(new Option(area, area));
+  for (const level of levels) el('level').add(new Option(level, level));
+  for (const basis of values('basis')) el('type').add(new Option(basis, basis));
+
+  add(el('stats'), 'span', '共 ' + records.length.toLocaleString('en-US') + ' 条');
+  for (const status of values('status', ['名录及门户', '政务用例', '整理选用', confirmed])) {
+    const count = records.filter(r => r.status === status).length;
+    el('status').add(new Option(status + ' · ' + count, status));
+    add(el('stats'), 'span', status + ' ' + count);
+    if (status === confirmed) {
+      el('confirmed').hidden = false;
+      el('confirmed').textContent = '已确认 ' + count + ' 条';
+    }
+  }
+  if (adjusted.size) el('status').add(new Option('间隔已调整 · ' + adjusted.size, 'spacing'));
+}
+
+// Search ignores spacing and variant selectors. Display and copy use untouched text.
+function letters(text) {
+  return text.replace(/[\s\u180b-\u180f\u200b-\u200d]/g, '');
+}
+const searchable = records.map(r => letters([
+  r.code, r.name, r.county, r.prefecture, r.mn, r.mnCyrillic,
+  ...r.sources.map(s => s.mn)
+].join('/')).toLowerCase());
+
+async function copyText(button, value) {
+  let copied = false;
+  try {
+    await navigator.clipboard.writeText(value);
+    copied = true;
+  } catch {
+    // Older browsers may not expose Clipboard on file URLs.
+    const temp = add(document.body, 'textarea', value);
+    temp.style.position = 'fixed';
+    temp.style.top = '0';
+    temp.select();
+    try { copied = Boolean(document.execCommand?.('copy')); }
+    catch { copied = false; }
+    finally { temp.remove(); button.focus({ preventScroll: true }); }
+  }
+  button.textContent = copied ? '已复制' : '请手动复制';
+  setTimeout(() => { button.textContent = '复制'; }, 1300);
+}
+
+function difference(parent, selected, original) {
+  const note = add(parent, 'small', '', 'diff');
+  if (selected === original) {
+    note.textContent = '与选用稿完全相同';
+    return;
+  }
+  const a = letters(selected);
+  const b = letters(original);
+  if (a === b) {
+    const stripSpaces = text => text.replace(/[\s\u180e]/g, '');
+    note.textContent = stripSpaces(selected) === stripSpaces(original)
+      ? '与选用稿仅间隔不同' : '与选用稿字母相同，变体符或间隔有别';
+    return;
+  }
+
+  let index = 0;
+  const limit = Math.min(a.length, b.length);
+  while (index < limit && a[index] === b[index]) index++;
+  if (index === limit) {
+    note.textContent = '比选用稿' + (a.length > b.length ? '少' : '多') +
+      '末尾 ' + Math.abs(a.length - b.length) + ' 个字母';
+    return;
+  }
+  note.textContent = '与选用稿首处差异在第 ' + (index + 1) + ' 个字母。';
+  for (const ch of [a[index], b[index]]) {
+    if (ch === b[index]) note.append(' → ');
+    const letter = add(note, 'em', ch);
+    letter.lang = 'mn-Mong';
+    letter.title = 'U+' + ch.codePointAt(0).toString(16).toUpperCase();
+  }
+}
+
+function renderCard(parent, record, index, primary = false) {
+  const ref = record.sources[index];
+  const text = primary ? record.mn : ref.mn;
+  const card = add(parent, 'article', '', !primary && ref.excluded ? 'out' : '');
+  const caption = add(card, 'div', '', 'caption');
+  const heading = primary ? '选用写法' : ref.kind;
+  add(caption, 'b', heading);
+  const button = add(caption, 'button', '复制');
+  button.setAttribute('aria-label', '复制' + heading + '蒙古文');
+  button.onclick = () => copyText(button, text);
+
+  const role = ref.excluded ? '已排除' : index === record.sourceIndex ? '主要依据' : '对照';
+  const detail = primary
+    ? record.status + ' · Unicode' + (adjusted.has(record.code) ? ' · 间隔已调整' : '')
+    : role + ' · ' + ref.encoding;
+  add(card, 'div', detail, 'chip');
+  add(card, 'div', text, 'mong').lang = 'mn-Mong';
+  if (!primary) difference(card, record.mn, text);
+  if (!link(card, ref.title + ' ↗', ref.url)) add(card, 'span', ref.title, 'label');
+  if (primary) {
+    const label = record.edited ? '已根据来源校订，原文见下方。'
+      : ref.kind + (ref.encoding === '蒙科立转写' ? ' · 旧字库转写' : '');
+    add(card, 'small', label);
+  } else if (ref.note) {
+    add(card, 'small', ref.note);
+  }
+}
+
+function renderNotes(parent, record) {
+  const notes = add(parent, 'div', '', 'readback');
+  if (record.mnCyrillic) {
+    add(notes, 'small', '西里尔蒙古文');
+    add(notes, 'p', record.mnCyrillic).lang = 'mn-Cyrl';
+  }
+  add(notes, 'h3', '取舍依据');
+  add(notes, 'p', record.reviewReason);
+  if (record.confirmedOn) add(notes, 'small', '人工确认于 ' + formatDate(record.confirmedOn));
+
+  const indices = new Set([record.sourceIndex, record.governmentMatchIndex, record.governmentIndex, ...record.sources.keys()]);
+  const links = new Map();
+  for (const i of indices) {
+    const ref = record.sources[i];
+    if (ref?.url && !ref.excluded) links.set(ref.url, ref.title);
+    if (links.size >= 3) break;
+  }
+  for (const ref of record.background ?? []) links.set(ref.url, ref.title);
+  if (links.size) {
+    add(notes, 'h3', '查阅原文');
+    for (const [url, title] of links) link(add(notes, 'div'), title + ' ↗', url);
+  } else {
+    add(notes, 'p', '本条依据项目内部校对资料整理，暂无可查阅的公开全称。');
+  }
+  add(notes, 'small', '下方可展开各来源的写法、链接和校订说明。');
+}
+
+let matches = [];
+let position = -1;
+
+function show(index) {
+  const list = el('list');
+  const record = matches[index];
+  list.children[position]?.removeAttribute('aria-current');
+  position = index;
+  el('prev').disabled = index <= 0;
+  el('next').disabled = index >= matches.length - 1;
+  el('path').replaceChildren();
+  el('name').replaceChildren();
+  el('reason').replaceChildren();
+  el('sources').replaceChildren();
+  el('others').hidden = !record;
+  el('others').open = false;
+  const originals = el('others').querySelector('div');
+  originals.replaceChildren();
+  document.querySelector('section').scrollTop = 0;
+
+  if (!record) {
+    el('name').textContent = '没有匹配的地名';
+    el('reason').textContent = '请尝试其他关键词或重置筛选条件。';
+    return;
+  }
+  const current = list.children[index];
+  current.setAttribute('aria-current', 'true');
+  if (current.offsetTop < list.scrollTop ||
+      current.offsetTop + current.offsetHeight > list.scrollTop + list.clientHeight) {
+    list.scrollTop = current.offsetTop;
+  }
+
+  el('path').textContent = [hierarchy(record), record.level, record.type, record.code].filter(Boolean).join('　');
+  el('name').append(record.name + ' ');
+  badge(el('name'), record);
+  renderCard(el('sources'), record, record.sourceIndex, true);
+  renderNotes(el('sources'), record);
+  el('others').querySelector('summary').textContent = '核对各来源原文（' + record.sources.length + ' 条记录）';
+  for (const i of record.sources.keys()) renderCard(originals, record, i);
+}
+
+function filterRecords() {
+  const query = letters(el('q').value).toLowerCase();
+  const area = el('area').value;
+  const level = el('level').value;
+  const status = el('status').value;
+  const basis = el('type').value;
+  matches = records.filter((record, index) => {
+    if (query && !searchable[index].includes(query)) return false;
+    if (area && record.prefecture !== area && !(record.level === '地级' && record.name === area)) return false;
+    if (level && record.level !== level) return false;
+    if (basis && record.basis !== basis) return false;
+    if (status === 'spacing') return adjusted.has(record.code);
+    return !status || record.status === status;
+  });
+
+  const fragment = document.createDocumentFragment();
+  for (const [index, record] of matches.entries()) {
+    const row = add(fragment, 'button', '', 'row');
+    const text = add(row, 'span');
+    add(text, 'b', record.name);
+    add(text, 'small', [record.code, hierarchy(record)].filter(Boolean).join('　'));
+    badge(row, record);
+    row.onclick = () => show(index);
+  }
+  el('count').textContent = matches.length + ' 条';
+  el('list').replaceChildren(fragment);
+  el('list').scrollTop = 0;
+  position = -1;
+  show(0);
+}
+
+function reset(status = '') {
+  for (const control of controls) control.value = '';
+  el('status').value = status;
+  filterRecords();
+}
+
+function openFilter() {
+  if (location.hash === '#spacing') reset('spacing');
+  else if (location.hash === '#confirmed') reset(confirmed);
+  else if (!location.hash) reset();
+}
+
+renderHeader();
+renderFilters();
+for (const control of controls) control.addEventListener('input', filterRecords);
+el('reset').onclick = () => reset();
+el('confirmed').onclick = () => reset(confirmed);
+el('prev').onclick = () => show(position - 1);
+el('next').onclick = () => show(position + 1);
+window.addEventListener('hashchange', openFilter);
+if (['#spacing', '#confirmed'].includes(location.hash)) openFilter();
+else filterRecords();
+</script>
+</body>
+</html>

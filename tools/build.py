@@ -1,0 +1,184 @@
+"""Build and verify the public exports. Requires Python 3.10+, no dependencies."""
+import argparse
+import base64
+import csv
+import hashlib
+import html
+import io
+import json
+import re
+from collections import Counter
+from datetime import date
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
+LEVELS = ('省级', '地级', '县级', '乡级')
+TYPES = (
+    ('自治区',), ('地级市', '盟'), ('市辖区', '县级市', '旗', '自治旗', '县'),
+    ('街道', '镇', '乡', '民族乡', '苏木', '民族苏木')
+)
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def read(path):
+    return (ROOT / path).read_text(encoding='utf-8')
+
+
+def url_host(url):
+    parts = urlsplit(url)
+    require(parts.scheme in ('https', 'http') and parts.hostname and not parts.username
+            and not parts.password and not re.search(r'[\s<>"]', url), f'非法链接 {url}')
+    return parts.hostname
+
+
+def normalized(text):
+    """Only for comparing historical sources. Never rewrite an adopted spelling."""
+    text = re.sub('[\u200b-\u200d]', '', text)
+    text = re.sub('[ \u00a0]*[\u180e\u202f][ \u00a0]*', '\u180e', text)
+    return re.sub(' +', ' ', text.strip())
+
+
+def validate_record(r, meta):
+    code = r['code']
+    level = LEVELS.index(r['level'])
+    require(re.fullmatch(r'15[0-9]{4}(?:[0-9]{3})?', code), f'{code} 区划代码格式')
+    if code == '150000':
+        parent, depth = None, 0
+    elif len(code) == 9:
+        parent, depth = code[:6], 3
+    elif code.endswith('00'):
+        parent, depth = '150000', 1
+    else:
+        parent, depth = code[:4] + '00', 2
+    require((parent, depth) == (r['parentCode'], level) and r['type'] in TYPES[level],
+            f'{code} 上级、层级或类型不符')
+    require(r['name'].strip() == r['name'] and r['name'] and r['reviewReason'].strip(), f'{code} 缺名称或依据')
+    require(r['status'] in meta['labels'] and r['basis'] in ('政府名录', '政务用例', '公开资料', '仅内部参考'),
+            f'{code} 选用类别有误')
+    if r['status'] == '人工确认':
+        require(date.fromisoformat(r['confirmedOn']) <= date.fromisoformat(meta['reviewDate']), f'{code} 复核日期')
+    # Each separator belongs between Mongolian letters. FVS immediately follows its letter.
+    part = r'(?:[\u1820-\u1842][\u180b-\u180d\u180f]?)+'
+    require(re.fullmatch(part + '(?:[ \u180e]' + part + ')*', r['mn']), f'{code} 蒙古文或间隔无效')
+    refs = r['sources']
+    require(refs, f'{code} 没有来源')
+    matches = []
+    for i, s in enumerate(refs):
+        require(all(s[k].strip() for k in ('title', 'kind', 'mn', 'note')), f'{code} 来源 {i} 不完整')
+        require(s['encoding'] in ('Unicode', '蒙科立转写'), f'{code} 来源 {i} 编码')
+        require((s['url'] is None) == (s['kind'] == '项目审阅'), f'{code} 来源 {i} 链接')
+        if s['url'] is not None:
+            gov = url_host(s['url']).endswith('.gov.cn')
+            if gov and not s.get('excluded') and s['encoding'] == 'Unicode' and normalized(s['mn']) == r['mn']:
+                matches.append(i)
+    for key in ('sourceIndex', 'governmentIndex', 'governmentMatchIndex'):
+        i = r[key]
+        if key != 'sourceIndex' and i is None:
+            continue
+        require(type(i) is int and 0 <= i < len(refs) and not refs[i].get('excluded'), f'{code} {key} 索引有误')
+        if key != 'sourceIndex':
+            require(refs[i]['url'] and url_host(refs[i]['url']).endswith('.gov.cn'), f'{code} 非政府链接')
+    require(r['governmentMatchIndex'] in (matches or [None]), f'{code} 政府原文匹配不符')
+    require(r['edited'] is (normalized(refs[r['sourceIndex']]['mn']) != r['mn']), f'{code} edited 不符')
+    for ref in r.get('background', []):
+        require(ref['title'].strip() and url_host(ref['url']), f'{code} 沿革链接')
+    for k in ('name', 'type', 'level', 'reviewReason', 'basis', 'status'):
+        require(not r[k].lstrip().startswith(('=', '+', '-', '@')), f'{code} 不安全的 CSV 字段 {k}')
+
+
+def load():
+    meta = json.loads(read('source/meta.json'))
+    require(re.fullmatch(r'\d+\.\d+\.\d+', meta['version']), '数据版本号')
+    require(re.fullmatch(r'[\w.-]+/[\w.-]+', meta['repository']), '仓库名')
+    require(date.fromisoformat(meta['asOf']) <= date.fromisoformat(meta['published'])
+            <= date.fromisoformat(meta['reviewDate']), '请核对元数据中的三个日期')
+    for key in ('url', 'mongolianSource', 'chineseSeats'):
+        url_host(meta[key])
+    rows = {}
+    for file in sorted((ROOT / 'source').glob('*.json')):
+        if file.name == 'meta.json':
+            continue
+        bucket = json.loads(read(file))
+        require(bucket and bucket[0]['code'] == file.stem, f'{file.name} 缺少首条记录')
+        for r in bucket:
+            c = r['code']
+            require(c[:4] + '00' == file.stem and c not in rows, f'{c} 文件不符或代码重复')
+            validate_record(r, meta)
+            rows[c] = r
+    require(Counter(r['level'] for r in rows.values()) == meta['levels'], '各层级计数与 meta.json 不同')
+    require(set(meta['spacing']['adjustedCodes']) <= rows.keys(), '间隔复查含失效代码')
+    for c, r in rows.items():
+        p = r['parentCode']
+        require(p is None or p in rows, f'{c} 缺少上级 {p}')
+        r['prefecture'] = rows[c[:4]+'00']['name'] if r['level'] in LEVELS[2:] else ''
+        r['county'] = rows[c[:6]]['name'] if r['level'] == '乡级' else ''
+    return meta, [rows[c] for c in sorted(rows)]
+
+
+def encode(obj):
+    return (json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '\n').encode()
+
+
+def render(doc):
+    template = read('tools/viewer.html')
+    repo = doc['source']['repository']
+    entries = {
+        'REPO': 'https://github.com/' + repo,
+        'RAW': 'https://raw.githubusercontent.com/' + repo + '/main',
+        'FONT': base64.b64encode((ROOT / 'assets/NotoSansMongolian-Regular.ttf').read_bytes()).decode(),
+        'OFL': html.escape(read('assets/OFL.txt')),
+        'DATA': encode(doc).decode().strip().replace('<', r'\u003c'),
+    }
+    for key in entries:
+        require(template.count(f'@@{key}@@') == 1, f'网页占位符异常 {key}')
+    return re.sub(r'@@([A-Z]+)@@', lambda m: entries[m[1]], template).encode()
+
+
+def products():
+    meta, rows = load()
+    doc = dict(source=meta, records=rows)
+    simple = [{k: r[k] for k in FIELDS} for r in rows]
+    buf = io.StringIO(newline='')
+    writer = csv.writer(buf, lineterminator='\r\n')
+    writer.writerow([*FIELDS, 'basis', 'sourceKind', 'sourceUrl', 'reviewReason'])
+    for r in rows:
+        s = r['sources'][r['sourceIndex']]
+        writer.writerow([*(r[k] for k in FIELDS), r['basis'], s['kind'], s['url'], r['reviewReason']])
+    files = {
+        'data/names.json': encode(simple),
+        'data/names.csv': buf.getvalue().encode('utf-8-sig'),
+        'data/full.json': encode(doc),
+        'docs/index.html': render(doc),
+    }
+    refs = [s for r in rows for s in r['sources']]
+    files['data/manifest.json'] = encode({
+        **{k: meta[k] for k in ('schemaVersion', 'version', 'asOf', 'published', 'reviewDate', 'levels', 'credit')},
+        'count': len(rows), 'sources': len(refs), 'urls': len({s['url'] for s in refs if s['url']}),
+        'status': dict(Counter(r['status'] for r in rows)),
+        'sha256': {path: hashlib.sha256(body).hexdigest() for path, body in files.items()},
+    })
+    return files
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='只核对导出物，不写文件')
+    args = parser.parse_args()
+    for path, body in products().items():
+        dest = ROOT / path
+        if args.check:
+            require(dest.exists() and dest.read_bytes() == body, f'{path} 与源数据不一致，请运行 python3 tools/build.py')
+        else:
+            dest.parent.mkdir(exist_ok=True)
+            dest.write_bytes(body)
+        print(path, len(body))
+
+
+if __name__ == '__main__':
+    main()
