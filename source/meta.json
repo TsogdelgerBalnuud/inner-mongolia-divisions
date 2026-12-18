@@ -1,0 +1,54 @@
+{
+  "title": "2026年6月内蒙古自治区乡级以上行政区划名称及代码",
+  "agency": "内蒙古自治区民政厅区划处",
+  "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html",
+  "published": "2026-07-17",
+  "asOf": "2026-06-30",
+  "reviewDate": "2026-12-19",
+  "mongolianSource": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+  "chineseSeats": "https://www.nmg.gov.cn/asnmg/yxnmg/xzqh/",
+  "spacing": {
+    "words": "独立词之间留一个普通空格 U+0020。专名沿用有据的连写或分写，同名同拼写的音译统一分词。",
+    "suffix": "分写的属格后缀前使用 U+180E，词内分写的末元音保留 U+180E。与词干一同排版，不加普通空格。",
+    "preserve": "保留全部蒙古文字母和变体选择符。sources 中的来源写法保留原有间隔。",
+    "reference": "https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-13/",
+    "adjustedCodes": [
+      "150403002",
+      "150425103",
+      "150502011",
+      "150525206",
+      "150621111",
+      "150622003",
+      "150702007",
+      "150721105",
+      "150723113",
+      "150784203",
+      "150821108",
+      "152201004",
+      "152223101",
+      "152224104",
+      "152224201"
+    ]
+  },
+  "version": "1.0.0",
+  "schemaVersion": 1,
+  "databaseLicense": "ODbL-1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "repository": "TsogdelgerBalnuud/inner-mongolia-divisions",
+  "referencePageSHA256": "8305105e4ecb691509447e6bd7ec808df8c00e364bf0520e2762f2629e141711",
+  "levels": {
+    "省级": 1,
+    "地级": 12,
+    "县级": 103,
+    "乡级": 1033
+  },
+  "note": "中文名称及代码来自自治区民政厅。蒙古文名称由项目整理，非官方审定。basis 记录查到的材料类别，sourceIndex 从 0 起算，指向本条 sources 中的主要依据。来源及取舍规则见 SOURCES.md。",
+  "localReference": "2026-10-13 项目内部地名审阅表。仅列出相关名称的传统蒙古文转写，无公开链接。",
+  "labels": {
+    "名录及门户": "政府名录、区划页或政府门户有对应写法。",
+    "政务用例": "政府报道或通知中可见对应全称，个别间隔经过整理。",
+    "整理选用": "根据公开资料、项目审阅表、转写校订或补全通名选用。",
+    "人工确认": "有不同候选写法，经项目人工复核确定。"
+  },
+  "credit": "Wikidata (CC0) https://www.wikidata.org/wiki/Wikidata:Licensing · © OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright · https://opendatacommons.org/licenses/odbl/1-0/"
+}

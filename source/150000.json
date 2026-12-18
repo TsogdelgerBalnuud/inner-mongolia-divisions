@@ -1,0 +1,54 @@
+[
+  {
+    "code": "150000",
+    "name": "内蒙古自治区",
+    "mn": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠣᠯ᠎ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠤ ᠣᠷᠣᠨ",
+    "level": "省级",
+    "type": "自治区",
+    "parentCode": null,
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按自治区政府门户及区划页末尾的来源署名选用 ᠮᠣᠩᠭᠣᠯ，两个元音都用 ᠣ。",
+    "mnCyrillic": "Өвөр Монголын Өөртөө Засах Орон",
+    "sources": [
+      {
+        "kind": "自治区政府",
+        "mn": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠣᠯ᠎ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠤ ᠣᠷᠣᠨ",
+        "title": "自治区政府门户",
+        "url": "https://mgl.nmg.gov.cn/U_index.html",
+        "note": "采用自治区政府蒙古文门户多处使用的全称。与区划页末尾的来源署名相符。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "自治区区划",
+        "mn": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠤᠯ᠎ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠤ ᠣᠷᠣᠨ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "页面首句把蒙古的第二个元音录作 ᠤ，末尾的来源署名用 ᠣ。本表采用后者。",
+        "encoding": "Unicode",
+        "excluded": true
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠣᠯ ᠤᠨ ᠥᠪᠡᠷᠲᠡᠭᠡᠨ ᠵᠠᠰᠠᠬᠤ ᠣᠷᠣᠨ",
+        "title": "维基数据 Q41079",
+        "url": "https://www.wikidata.org/wiki/Q41079",
+        "note": "基本字母一致。属格后缀前使用旧分隔符 U+202F，本表用 U+180E。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠥᠪᠥᠷ ᠮᠣᠩᠭᠣᠯ ᠤᠨᠥᠪᠡᠷᠲᠡᠭᠨ ᠵᠠᠰᠠᠬᠤ ᠣᠷᠣᠨ",
+        "title": "OpenStreetMap node 244081449",
+        "url": "https://www.openstreetmap.org/node/244081449",
+        "note": "属格词尾与后一个词相连，且 ᠥᠪᠡᠷᠲᠡᠭᠡᠨ 的末尾缺一个 ᠡ。",
+        "encoding": "Unicode",
+        "excluded": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,3597 @@
+[
+  {
+    "code": "150100",
+    "name": "呼和浩特市",
+    "mn": "ᠬᠥᠬᠡᠬᠣᠲᠠ",
+    "level": "地级",
+    "type": "地级市",
+    "parentCode": "150000",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 5,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 1,
+    "edited": false,
+    "reviewReason": "自治区导航与首府介绍均将呼和浩特连写，浩特用 ᠬᠣᠲᠠ。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠬᠥᠬᠡᠬᠤᠲᠠ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划分组标题",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "官网对照",
+        "mn": "ᠬᠥᠬᠡᠬᠣᠲᠠ",
+        "title": "自治区政府门户",
+        "url": "https://mgl.nmg.gov.cn/U_index.html",
+        "note": "政府网站链接栏目，去掉机构称谓和属格后缀",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠥᠬᠡᠬᠣᠲᠠ",
+        "title": "维基数据 Q535534",
+        "url": "https://www.wikidata.org/wiki/Q535534",
+        "note": "P1448 蒙文名称。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠬᠥᠬᠡᠬᠣᠲᠠ",
+        "title": "OpenStreetMap relation 2752851",
+        "url": "https://www.openstreetmap.org/relation/2752851",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠥᠬᠡᠬᠣᠲᠠ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "属地政府",
+        "title": "呼和浩特市蒙古文政务网",
+        "url": "http://mgl.huhhot.gov.cn/",
+        "note": "该门户可查到本表所选的完整地名。",
+        "mn": "ᠬᠥᠬᠡᠬᠣᠲᠠ",
+        "encoding": "Unicode"
+      }
+    ]
+  },
+  {
+    "code": "150102",
+    "name": "新城区",
+    "mn": "ᠰᠢᠨ᠎ᠡ ᠬᠣᠲᠠ ᠲᠣᠭᠤᠷᠢᠭ",
+    "level": "县级",
+    "type": "市辖区",
+    "parentCode": "150100",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 1,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 1,
+    "edited": false,
+    "reviewReason": "取自治区区划页中首府驻地的写法，新城两词分写。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠬᠤᠲᠠ ᠲᠣᠭᠤᠷᠢᠭ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "官网对照",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠬᠣᠲᠠ ᠲᠣᠭᠤᠷᠢᠭ",
+        "title": "自治区政府区划页",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "同页另处的地名写法",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "属地政府",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠬᠤᠲᠠ ᠲᠣᠭᠤᠷᠢᠭ",
+        "title": "新城区政府蒙古文网站",
+        "url": "http://mgl.xinchengqu.gov.cn/",
+        "note": "当地政府蒙古文门户所用名称。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠬᠣᠲᠠ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "维基数据 Q1345174",
+        "url": "https://www.wikidata.org/wiki/Q1345174",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠬᠣᠲᠠ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "OpenStreetMap relation 2752849",
+        "url": "https://www.openstreetmap.org/relation/2752849",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠬᠣᠲᠠ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102001",
+    "name": "海拉尔东路街道",
+    "mn": "ᠬᠠᠢᠯᠠᠷ ᠵᠡᠭᠦᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按新城区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠠᠢᠯᠠᠷ ᠵᠡᠭᠦᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q11150799",
+        "url": "https://www.wikidata.org/wiki/Q11150799",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠠᠢᠯᠠᠷ ᠵᠡᠬᠦᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102002",
+    "name": "锡林郭勒北路街道",
+    "mn": "ᠰᠢᠯᠢ᠎ᠶᠢᠨ ᠭᠣᠣᠯ ᠬᠣᠢᠲᠤ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "整理选用",
+    "basis": "仅内部参考",
+    "sourceIndex": 1,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": true,
+    "reviewReason": "保留项目审阅表中完整的“锡林郭勒北路”，参照同区北路街道的结构补齐通名。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠢᠯᠢᠨ ᠬᠣᠢᠲᠤ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14197929",
+        "url": "https://www.wikidata.org/wiki/Q14197929",
+        "note": "蒙文标签。上级与中文名相符，代码相符。蒙文对应“锡林北路”，缺“郭勒”，勿作现名",
+        "encoding": "Unicode",
+        "excluded": true
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠢᠯᠢ ᠶᠢᠨ ᠭᠣᠣᠯ ᠬᠣᠢᠲᠤ ᠵᠠᠮ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102004",
+    "name": "东街街道",
+    "mn": "ᠵᠡᠭᠦᠨ ᠵᠡᠭᠡᠯᠢ᠎ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按新城区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠵᠡᠭᠦᠨ ᠵᠡᠭᠡᠯᠢ ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10870939",
+        "url": "https://www.wikidata.org/wiki/Q10870939",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠵᠡᠬᠦᠨ ᠵᠡᠬᠡᠯᠢ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102005",
+    "name": "西街街道",
+    "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠵᠡᠭᠡᠯᠢ᠎ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按新城区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14197984",
+        "url": "https://www.wikidata.org/wiki/Q14197984",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102006",
+    "name": "东风路街道",
+    "mn": "ᠳ᠋ᠦᠩ ᠹᠧᠩ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "属地政府用例与公开地名基本字母相同，按政府用例分词。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠳ᠋ᠦᠩ ᠹᠧᠩ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区人民政府",
+        "url": "http://mgl.xinchengqu.gov.cn//1211/12112/2026/12/8/d06d93645c14fe009fb6f88fbcb6be1f.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠳ᠋ᠦᠩ ᠹᠧᠩ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10871214",
+        "url": "https://www.wikidata.org/wiki/Q10871214",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠳ᠋ᠦᠩᠹᠧᠩ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102007",
+    "name": "迎新路街道",
+    "mn": "ᠶᠢᠩ ᠰᠢᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按新城区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠶᠢᠩ ᠰᠢᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198017",
+        "url": "https://www.wikidata.org/wiki/Q14198017",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠢᠩ ᠰᠢᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102008",
+    "name": "大青山街街道",
+    "mn": "ᠳᠠᠯᠠᠨ ᠬᠠᠷ᠎ᠠ ᠠᠭᠤᠯᠠ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "新城区政府使用大青山的蒙古语地名，沿用原文中的一个街道通名，排除旧名成吉思汗大街。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠳᠠᠯᠠᠨ ᠬᠠᠷ᠎ᠠ ᠠᠭᠤᠯᠠ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区人民政府蒙古文网（2026-11-16）",
+        "url": "http://mgl.xinchengqu.gov.cn//1211/12112/2026/11/16/af2ecb0cc12d734d1d4fd7cd591d1952.html",
+        "note": "官网标题及正文写作大青山街道，原文保留一个街道通名。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠢᠩᠭᠢᠰ ᠬᠠᠭᠠᠨ ᠶᠡᠬᠡ ᠵᠡᠭᠡᠯᠢ ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q11074505",
+        "url": "https://www.wikidata.org/wiki/Q11074505",
+        "note": "蒙文标签。上级与中文名相符，代码相符。蒙文对应“成吉思汗大街”，勿作现名",
+        "encoding": "Unicode",
+        "excluded": true
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠳᠠᠯᠠᠨ ᠬᠠᠷ᠎ᠠ ᠵᠡᠭᠡᠯᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102009",
+    "name": "呼伦贝尔北路街道",
+    "mn": "ᠬᠥᠯᠥᠨ ᠪᠣᠢ᠌ᠷ ᠬᠣᠢ᠌ᠲᠤ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "整理选用",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": true,
+    "reviewReason": "采用区政府标题中的全称，呼伦贝尔两条路的专名按盟市名统一，排除中山东路。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠥᠯᠥᠨ ᠪᠤᠢ᠌ᠷ ᠬᠣᠢ᠌ᠲᠤ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区人民政府蒙古文网（2026-3-26）",
+        "url": "http://mgl.xinchengqu.gov.cn/1211/12112/2026/3/26/746f67f03c98b52604ab5245aaec2560.html",
+        "note": "新城区政府报道标题完整写明呼伦贝尔北路街道。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠵᠦᠩ ᠱᠠᠨ ᠵᠡᠭᠦᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10875200",
+        "url": "https://www.wikidata.org/wiki/Q10875200",
+        "note": "蒙文标签。上级与中文名相符，代码相符。蒙文对应“中山东路”，勿作现名",
+        "encoding": "Unicode",
+        "excluded": true
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠥᠯᠥᠨ ᠪᠢᠣᠷ ᠬᠣᠢᠲᠤ ᠵᠠᠮ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102010",
+    "name": "丁香北路街道",
+    "mn": "ᠳ᠋ᠢᠩ ᠰᠢᠶᠠᠩ ᠬᠤᠶ᠋ᠢᠲᠤ᠌ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "采用新城区政府网页中的完整名称，保留现行街道的通名。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠳ᠋ᠢᠩ ᠰᠢᠶᠠᠩ ᠬᠤᠶ᠋ᠢᠲᠤ᠌ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区人民政府蒙古文网（2026-12-15）",
+        "url": "http://mgl.xinchengqu.gov.cn//1211/12112/2026/12/15/f033339b8f109c9f34d8a9b472f5d103.html",
+        "note": "区政府报道标题中出现完整街道名。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠳ᠋ᠢᠩ ᠰᠢᠶᠠᠩ ᠬᠣᠢᠲᠤ ᠵᠠᠮ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102011",
+    "name": "东河街道",
+    "mn": "ᠳ᠋ᠦᠩ ᠾᠧ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "采用新城区政府网页中的完整名称，保留现行街道的通名。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠳ᠋ᠦᠩ ᠾᠧ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区人民政府蒙古文网（2026-3-13）",
+        "url": "http://mgl.xinchengqu.gov.cn/1211/12112/2026/3/13/043757c3c3abb9f68bedb5bbcf046a13.html",
+        "note": "新城区政府报道正文以音译写东河街道。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠵᠡᠬᠦᠨ ᠭᠣᠣᠯ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102012",
+    "name": "万通路街道",
+    "mn": "ᠸᠠᠨ ᠲᠦᠩ ᠵᠠᠮ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150102",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "采用新城区政府网页中的完整名称，保留现行街道的通名。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠸᠠᠨ ᠲᠦᠩ ᠵᠠᠮ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区人民政府蒙古文网（2026-11-20）",
+        "url": "http://mgl.xinchengqu.gov.cn//1211/12111/2026/11/20/de02d26245d4a088c5e3b1f7d5224bb3.html",
+        "note": "新城区政府报道正文写万通路街道。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠸᠠᠨ ᠲᠦ᠋ᠩᠯᠢᠶᠣᠣ ᠵᠠᠮ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150102101",
+    "name": "保合少镇",
+    "mn": "ᠪᠣᠷᠤᠬᠤᠰᠢᠭᠤ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150102",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按新城区政府的连写形式，保留保合少的蒙古语专名。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠣᠷᠤᠬᠤᠰᠢᠭᠤ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "呼和浩特市新城区人民政府",
+        "url": "http://mgl.xinchengqu.gov.cn//1211/12112/2026/12/8/4622a9e556b7e029f1d49c24eee19b2b.html",
+        "note": "在所属旗县市区政府网站正文中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠤᠷᠤᠬᠤᠰᠢᠭᠤ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "呼和浩特市新城区人民政府",
+        "url": "http://mgl.xinchengqu.gov.cn//1211/12112/2026/12/8/4622a9e556b7e029f1d49c24eee19b2b.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠣᠷᠣ ᠬᠣᠰᠢᠭᠤ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10887549",
+        "url": "https://www.wikidata.org/wiki/Q10887549",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠣᠣ ᠾᠸ ᠱᠣᠣ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103",
+    "name": "回民区",
+    "mn": "ᠬᠣᠲᠣᠩ ᠠᠷᠠᠳ᠎ᠤᠨ ᠲᠣᠭᠤᠷᠢᠭ",
+    "level": "县级",
+    "type": "市辖区",
+    "parentCode": "150100",
+    "status": "整理选用",
+    "basis": "政府名录",
+    "sourceIndex": 2,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": true,
+    "reviewReason": "回民按公开对照取 ᠬᠣᠲᠣᠩ，属格和区字依区政府原文。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠬᠤᠲᠤᠩ ᠠᠷᠠᠳ᠎ᠤᠨ ᠲᠣᠭᠤᠷᠢᠭ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "属地政府",
+        "mn": "ᠬᠤᠲᠤᠩ ᠠᠷᠠᠳ᠎ᠤᠨ ᠲᠣᠭᠤᠷᠢᠭ",
+        "title": "回民区政府蒙古文网站",
+        "url": "http://mgl.huiminqu.gov.cn/U_index.html",
+        "note": "当地政府蒙古文门户所用名称。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠣᠲᠣᠩ ᠠᠷᠠᠳ ᠤᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "维基数据 Q1345024",
+        "url": "https://www.wikidata.org/wiki/Q1345024",
+        "note": "蒙文标签。上级与中文名相符，代码相符。同条目有多种写法",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "公开异写",
+        "mn": "ᠬᠣᠳᠣᠩ ᠠᠷᠠᠳ ᠤᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "维基数据 Q1345024",
+        "url": "https://www.wikidata.org/wiki/Q1345024",
+        "note": "同条目的另一种写法。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠬᠣᠲᠣᠩ ᠠᠷᠠᠳ ᠤᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "OpenStreetMap relation 2752844",
+        "url": "https://www.openstreetmap.org/relation/2752844",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠣᠲᠣᠩ ᠠᠷᠠᠳ ᠤᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103001",
+    "name": "新华西路街道",
+    "mn": "ᠰᠢᠨᠬᠤᠸᠠ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150103",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按回民区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠢᠨᠬᠤᠸᠠ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q11081634",
+        "url": "https://www.wikidata.org/wiki/Q11081634",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠢᠩᠬᠣᠸᠠ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103002",
+    "name": "中山西路街道",
+    "mn": "ᠵᠦᠩᠱᠠᠨ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150103",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按回民区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠵᠦᠩᠱᠠᠨ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10875335",
+        "url": "https://www.wikidata.org/wiki/Q10875335",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠵᠦᠩᠱᠠᠨ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103003",
+    "name": "光明路街道",
+    "mn": "ᠭᠤᠸᠠᠩ ᠮᠢᠩ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150103",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按回民区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠭᠤᠸᠠᠩ ᠮᠢᠩ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10890413",
+        "url": "https://www.wikidata.org/wiki/Q10890413",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠠᠷᠠᠭᠤᠯ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103004",
+    "name": "海拉尔西路街道",
+    "mn": "ᠬᠠᠢᠯᠠᠷ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150103",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按回民区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠠᠢᠯᠠᠷ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q11150809",
+        "url": "https://www.wikidata.org/wiki/Q11150809",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠠᠢᠯᠠᠷ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103005",
+    "name": "环河街街道",
+    "mn": "ᠬᠤᠸᠠᠨ ᠾᠧ ᠵᠡᠭᠡᠯᠢ᠎ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150103",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按回民区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠤᠸᠠᠨ ᠾᠧ ᠵᠡᠭᠡᠯᠢ ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198175",
+        "url": "https://www.wikidata.org/wiki/Q14198175",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠭᠣᠣᠯ ᠲᠣᠭᠣᠷᠢᠭᠰᠠᠨ ᠵᠡᠬᠡᠯᠢ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103006",
+    "name": "通道街街道",
+    "mn": "ᠲᠦᠩ ᠳ᠋ᠣᠤ ᠵᠡᠭᠡᠯᠢ᠎ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150103",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按回民区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠲᠦᠩ ᠳ᠋ᠣᠤ ᠵᠡᠭᠡᠯᠢ ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198191",
+        "url": "https://www.wikidata.org/wiki/Q14198191",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠲᠦᠩ ᠳ᠋ᠣᠣ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103007",
+    "name": "钢铁路街道",
+    "mn": "ᠪᠣᠯᠣᠳ ᠲᠡᠮᠦᠷ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150103",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "驻地表及公开条目都把钢铁写作 ᠪᠣᠯᠣᠳ ᠲᠡᠮᠦᠷ，采用这组专名和完整街道通名。",
+    "sources": [
+      {
+        "kind": "驻地对照",
+        "mn": "ᠪᠣᠯᠣᠳ ᠲᠡᠮᠦᠷ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "回民区行政区划条目括注，与汉文版驻地名和民政厅所属代码一致",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠣᠯᠣᠳ ᠲᠡᠮᠦᠷ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198203",
+        "url": "https://www.wikidata.org/wiki/Q14198203",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠭᠠᠩ ᠲᠡᠮᠦᠷ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103008",
+    "name": "阿拉善北路街道",
+    "mn": "ᠠᠯᠠᠱᠠ ᠬᠣᠢᠲᠤ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150103",
+    "status": "整理选用",
+    "basis": "仅内部参考",
+    "sourceIndex": 1,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": true,
+    "reviewReason": "用回民区政府可查到的路名和项目审阅表，参照北路街道的结构整理全称。",
+    "sources": [
+      {
+        "kind": "政府路名",
+        "mn": "ᠠᠯᠠᠱᠠ ᠬᠤᠶ᠋ᠢᠲᠤ᠌ ᠵᠠᠮ",
+        "title": "呼和浩特市回民区人民政府蒙古文网",
+        "url": "http://mgl.huiminqu.gov.cn/A01A22A01/12215/2026/8/26/71a21920d171b911f3395ff9a3ff02a7.html",
+        "note": "仅在社区卫生服务中心名称中出现阿拉善北路。",
+        "encoding": "Unicode",
+        "excluded": true
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠠᠯᠠᠱᠠ ᠬᠣᠢᠳᠣ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150103100",
+    "name": "攸攸板镇",
+    "mn": "ᠶᠦᠮ᠎ᠦᠨ ᠪᠠᠢᠰᠢᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150103",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠶᠦᠮ ᠦᠨ ᠪᠠᠢᠰᠢᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q11078867",
+        "url": "https://www.wikidata.org/wiki/Q11078867",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠦᠮ ᠦᠨ ᠪᠠᠢᠰᠢᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104",
+    "name": "玉泉区",
+    "mn": "ᠢᠦᠢ ᠴᠢᠤᠸᠠᠨ ᠲᠣᠭᠤᠷᠢᠭ",
+    "level": "县级",
+    "type": "市辖区",
+    "parentCode": "150100",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "自治区和玉泉区政府同用分写的玉泉音译。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠢᠦᠢ ᠴᠢᠤᠸᠠᠨ ᠲᠣᠭᠤᠷᠢᠭ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "属地政府",
+        "mn": "ᠢᠦᠢ ᠴᠢᠤᠸᠠᠨ ᠲᠣᠭᠤᠷᠢᠭ",
+        "title": "玉泉区政府蒙古文网站",
+        "url": "http://mgl.yuquan.gov.cn/",
+        "note": "当地政府蒙古文门户所用名称。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠢᠦᠢ ᠴᠢᠤᠸᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "维基数据 Q1345005",
+        "url": "https://www.wikidata.org/wiki/Q1345005",
+        "note": "蒙文标签。上级与中文名相符，代码相符。同条目有多种写法",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "公开异写",
+        "mn": "ᠢᠤᠢ ᠴᠢᠤᠸᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "维基数据 Q1345005",
+        "url": "https://www.wikidata.org/wiki/Q1345005",
+        "note": "同条目的另一种写法。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠢᠤᠢ ᠴᠢᠤᠸᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "OpenStreetMap relation 2752850",
+        "url": "https://www.openstreetmap.org/relation/2752850",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠦᠢ ᠴᠢᠦᠸᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104001",
+    "name": "大南街街道",
+    "mn": "ᠶᠡᠬᠡ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠭᠡᠯᠢ᠎ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按玉泉区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠶᠡᠬᠡ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠭᠡᠯᠢ ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10933814",
+        "url": "https://www.wikidata.org/wiki/Q10933814",
+        "note": "蒙文标签。上级与中文名相符，来源代码150104005与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠡᠬᠡ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠬᠡᠯᠢ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104002",
+    "name": "小召前街街道",
+    "mn": "ᠪᠠᠭ᠎ᠠ ᠵᠤᠤ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠭᠡᠯᠢ᠎ᠶ᠋ᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按玉泉区政府用例保留小召的蒙古语名称和前街的方位。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠭ᠎ᠠ ᠵᠤᠤ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠭᠡᠯᠢ᠎ᠶ᠋ᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "玉泉区人民政府蒙古文网站",
+        "url": "http://mgl.yuquan.gov.cn//A01A23A01/12316/2026/10/9/46616dee0b650e151abf4a33b28d2b31.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠠᠭ᠎ᠠ ᠵᠣᠣ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠭᠡᠯᠢ ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10958038",
+        "url": "https://www.wikidata.org/wiki/Q10958038",
+        "note": "蒙文标签。上级与中文名相符，来源代码150104001与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠠᠭ᠎ᠠ ᠵᠤᠤ ᠶᠢᠨ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠬᠡᠯᠢ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104003",
+    "name": "鄂尔多斯路街道",
+    "mn": "ᠣᠷᠳᠣᠰ ᠵᠠᠮ ᠳ᠋ᠡᠬᠢ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按玉泉区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠣᠷᠳᠣᠰ ᠵᠠᠮ ᠳ᠋ᠡᠬᠢ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198329",
+        "url": "https://www.wikidata.org/wiki/Q14198329",
+        "note": "蒙文标签。上级与中文名相符，来源代码150104006与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠣᠷᠳᠣᠰ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104004",
+    "name": "兴隆巷街道",
+    "mn": "ᠰᠢᠩ ᠯᠦᠩ ᠭᠤᠳᠤᠮᠵᠢ᠎ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按玉泉区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠢᠩ ᠯᠦᠩ ᠭᠤᠳᠤᠮᠵᠢ ᠶᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10894385",
+        "url": "https://www.wikidata.org/wiki/Q10894385",
+        "note": "蒙文标签。上级与中文名相符，来源代码150104002与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠢᠩ ᠯᠦ᠋ᠩ ᠭᠤᠳᠤᠮᠵᠢ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104006",
+    "name": "石东路街道",
+    "mn": "ᠱ᠌ᠢ ᠳ᠋ᠦᠩ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "属地政府用例与公开地名基本字母相同，按政府用例分词。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠱ᠌ᠢ ᠳ᠋ᠦᠩ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "玉泉区人民政府蒙古文网站",
+        "url": "http://mgl.yuquan.gov.cn//A01A23A01/12316/2026/12/14/d70c5f31c2a686f3add56394552324b0.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠱᠢ ᠳ᠋ᠦᠩ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198305",
+        "url": "https://www.wikidata.org/wiki/Q14198305",
+        "note": "蒙文标签。上级与中文名相符，来源代码150104004与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠱᠢ ᠳ᠋ᠦ᠋ᠩ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104007",
+    "name": "西菜园街道",
+    "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠨᠣᠭᠤᠭ᠎ᠠ᠎ᠶ᠋ᠢᠨ ᠬᠠᠱᠢᠶ᠎ᠠ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "区政府已使用“西菜园”的蒙古语意译，按属地用例选用。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠨᠣᠭᠤᠭ᠎ᠠ᠎ᠶ᠋ᠢᠨ ᠬᠠᠱᠢᠶ᠎ᠠ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市玉泉区人民政府蒙古文网（2026-9-21）",
+        "url": "http://mgl.yuquan.gov.cn//A01A23A01/12316/2026/9/21/c8024c42c0a69b4fd1ea77af789d89fc.html",
+        "note": "区政府报道标题及正文均为该写法。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠢ ᠼᠠᠢ ᠶᠤᠸᠠᠨ ᠤ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198343",
+        "url": "https://www.wikidata.org/wiki/Q14198343",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠨᠣᠭᠣᠭ᠎ᠠ ᠶᠢᠨ ᠬᠦᠷᠢᠶᠡᠯᠡᠩ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104009",
+    "name": "昭君路街道",
+    "mn": "ᠵᠣᠤ ᠵᠢᠶᠦ᠋ᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按自治区蒙汉两版区划表中的政府驻地及所属旗县对应。",
+    "sources": [
+      {
+        "kind": "驻地对照",
+        "mn": "ᠵᠣᠤ ᠵᠢᠶᠦ᠋ᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "玉泉区行政区划条目括注，与汉文版驻地名和民政厅所属代码一致",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠵᠣᠤ ᠵᠢᠶᠦ᠋ᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q11088921",
+        "url": "https://www.wikidata.org/wiki/Q11088921",
+        "note": "蒙文标签。上级与中文名相符，来源代码150104008与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠵᠤᠤ ᠵᠢᠶᠦ᠋ᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104010",
+    "name": "云中路街道",
+    "mn": "ᠶᠦᠨ ᠵᠥᠩ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "取玉泉区政府标题中云中路的全称，排除旧名长和廊。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠶᠦᠨ ᠵᠥᠩ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市玉泉区人民政府蒙古文网（2026-6-29）",
+        "url": "http://mgl.yuquan.gov.cn/A01A23A01/12316/2026/6/29/5ab1b07b08634c7747c2f3b1e523d205.html",
+        "note": "采用区政府报道标题。正文将中另写作ᠵᠦᠩ，需核定。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠠᠩ ᠾᠧ ᠯᠠᠩ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198294",
+        "url": "https://www.wikidata.org/wiki/Q14198294",
+        "note": "蒙文标签。上级与中文名相符，来源代码150104003与现用码不同。蒙文对应“长和廊”，勿作现名",
+        "encoding": "Unicode",
+        "excluded": true
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠦᠨ ᠵᠦ᠋ᠩ ᠵᠠᠮ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104011",
+    "name": "银河南街街道",
+    "mn": "ᠶᠢᠨ ᠾᠧ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠭᠡᠯᠢ᠎ᠶ᠋ᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150104",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "采用玉泉区政府网页中的完整名称，保留现行街道的通名。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠶᠢᠨ ᠾᠧ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠭᠡᠯᠢ᠎ᠶ᠋ᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市玉泉区人民政府蒙古文网（2026-4-7）",
+        "url": "http://mgl.yuquan.gov.cn/A01A23A01/12316/2026/4/7/9e754251411925f928f2b02eb760555e.html",
+        "note": "区政府报道标题及正文均为该写法。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠢᠨ ᠾᠸ ᠡᠮᠦᠨᠡᠲᠦ ᠵᠡᠭᠡᠯᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150104100",
+    "name": "小黑河镇",
+    "mn": "ᠪᠠᠭ᠎ᠠ ᠾᠧᠢ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150104",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按玉泉区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠠᠭ᠎ᠠ ᠾᠧᠢ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q11035828",
+        "url": "https://www.wikidata.org/wiki/Q11035828",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠠᠭ᠎ᠠ ᠲᠦ᠋ᠷᠬᠡᠨ ᠭᠣᠣᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105",
+    "name": "赛罕区",
+    "mn": "ᠰᠠᠢᠬᠠᠨ ᠲᠣᠭᠤᠷᠢᠭ",
+    "level": "县级",
+    "type": "市辖区",
+    "parentCode": "150100",
+    "status": "整理选用",
+    "basis": "政府名录",
+    "sourceIndex": 2,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": true,
+    "reviewReason": "赛罕按区政府和项目审阅表取 ᠰᠠᠢᠬᠠᠨ，区字依自治区名录。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠰᠠᠶ᠋ᠢᠬᠠᠨ ᠲᠣᠭᠤᠷᠢᠭ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "属地政府",
+        "mn": "ᠰᠠᠢ᠌ᠬᠠᠨ ᠲᠤᠭᠤᠷᠢᠭ",
+        "title": "赛罕区政府蒙古文网站",
+        "url": "http://mgl.saihan.gov.cn/U_index.html",
+        "note": "当地政府蒙古文门户所用名称。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠠᠢᠬᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "维基数据 Q1345148",
+        "url": "https://www.wikidata.org/wiki/Q1345148",
+        "note": "蒙文标签。上级与中文名相符，代码相符。同条目有多种写法",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "公开异写",
+        "mn": "ᠰᠠᠶᠢᠬᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "维基数据 Q1345148",
+        "url": "https://www.wikidata.org/wiki/Q1345148",
+        "note": "同条目的另一种写法。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠰᠠᠶᠢᠬᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "OpenStreetMap relation 2752846",
+        "url": "https://www.openstreetmap.org/relation/2752846",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠠᠢᠬᠠᠨ ᠲᠣᠭᠣᠷᠢᠭ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105001",
+    "name": "人民路街道",
+    "mn": "ᠠᠷᠠᠳ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按赛罕区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠠᠷᠠᠳ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10883592",
+        "url": "https://www.wikidata.org/wiki/Q10883592",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠠᠷᠠᠳ ᠤᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105002",
+    "name": "大学西路街道",
+    "mn": "ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ᠎ᠶᠢᠨ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按赛罕区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ ᠶᠢᠨ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10934804",
+        "url": "https://www.wikidata.org/wiki/Q10934804",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ ᠶᠢᠨ ᠪᠠᠷᠠᠭᠤᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105003",
+    "name": "乌兰察布东路街道",
+    "mn": "ᠤᠯᠠᠭᠠᠨᠴᠠᠪ ᠵᠡᠭᠦᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按赛罕区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠤᠯᠠᠭᠠᠨᠴᠠᠪ ᠵᠡᠭᠦᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10877903",
+        "url": "https://www.wikidata.org/wiki/Q10877903",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠤᠯᠠᠭᠠᠨᠴᠠᠪ ᠵᠡᠬᠦᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105004",
+    "name": "大学东路街道",
+    "mn": "ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ᠎ᠶᠢᠨ ᠵᠡᠭᠦᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": true,
+    "reviewReason": "按同区大学西路与项目审阅表的语序将“东”移至“路”前，补上“大学”的属格。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠦᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10934793",
+        "url": "https://www.wikidata.org/wiki/Q10934793",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠡᠬᠡ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ ᠶᠢᠨ ᠵᠡᠬᠦᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105005",
+    "name": "中专路街道",
+    "mn": "ᠵᠦᠩ ᠵᠤᠸᠠᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按赛罕区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠵᠦᠩ ᠵᠤᠸᠠᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q10871648",
+        "url": "https://www.wikidata.org/wiki/Q10871648",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠲᠣᠮᠳᠠ ᠲᠤᠰᠬᠠᠢ ᠮᠡᠷᠬᠡᠵᠢᠯ ᠦᠨ ᠰᠤᠷᠭᠠᠭᠤᠯᠢ ᠶᠢᠨ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105006",
+    "name": "昭乌达南路街道",
+    "mn": "ᠵᠤᠤ ᠤᠳᠠ᠎ᠶᠢᠨ ᠡᠮᠦᠨ᠎ᠡ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "取属地政府网页的全称，由旧编码转成 Unicode。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠵᠤᠤ ᠤᠳᠠ ᠶᠢᠨ ᠡᠮᠦᠨ᠎ᠡ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市赛罕区人民政府蒙古文网（2026-12-18）",
+        "url": "http://mgl.saihan.gov.cn//1241/12415/2026/12/18/16d4a03c2271eb7aa14e2dd55ae05535.html",
+        "note": "区政府报道正文两处一致，原页为旧字库转写，需校字。",
+        "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠵᠤᠤ ᠤᠳᠠ ᠡᠮᠦᠨ᠎ᠡ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105007",
+    "name": "巴彦街道",
+    "mn": "ᠪᠠᠶᠠᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠠᠶᠠᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q11059073",
+        "url": "https://www.wikidata.org/wiki/Q11059073",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠠᠶᠠᠨ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105008",
+    "name": "敕勒川路街道",
+    "mn": "ᠴᠡᠯᠭᠡᠷ ᠲᠠᠯ᠎ᠠ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按赛罕区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠡᠯᠭᠡᠷ ᠲᠠᠯ᠎ᠠ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "维基数据 Q14198882",
+        "url": "https://www.wikidata.org/wiki/Q14198882",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠴᠡᠯᠡᠬᠡᠷ ᠲᠠᠯ᠎ᠠ ᠵᠠᠮ ᠵᠡᠬᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105009",
+    "name": "科尔沁路街道",
+    "mn": "ᠬᠣᠷᠴᠢᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "取属地政府网页的全称，由旧编码转成 Unicode。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠣᠷᠴᠢᠨ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市赛罕区人民政府蒙古文网（2026-9-11）",
+        "url": "http://mgl.saihan.gov.cn/1241/12416/2026/9/11/3ace1176fd380711d654c4696026c122.html",
+        "note": "赛罕区政府报道正文完整写出街道名，原页由旧字库转写，需校字。",
+        "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠣᠷᠴᠢᠨ ᠵᠠᠮ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105010",
+    "name": "呼伦贝尔南路街道",
+    "mn": "ᠬᠥᠯᠥᠨ ᠪᠣᠢ᠌ᠷ ᠡᠮᠦᠨ᠎ᠡ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": true,
+    "reviewReason": "按赛罕区政府的南路全称整理，呼伦贝尔按本表市名统一。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠥᠯᠥᠨ ᠪᠤᠶᠢᠷ ᠡᠮᠦᠨ᠎ᠡ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市赛罕区人民政府蒙古文网（2026-12-9）",
+        "url": "http://mgl.saihan.gov.cn//1241/12415/2026/12/9/59ed7ebd3d51abbd401f6b1fa730ef78.html",
+        "note": "区政府报道正文首见，原页由旧字库转写，下文贝尔拼写另有异文。",
+        "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠥᠯᠥᠨ ᠪᠣᠢᠷ ᠡᠮᠦᠨᠡᠲᠦ ᠵᠠᠮ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105011",
+    "name": "兴安南路街道",
+    "mn": "ᠬᠢᠩᠭᠠᠨ ᠡᠮᠦᠨ᠎ᠡ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+    "level": "乡级",
+    "type": "街道",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "取属地政府网页的全称，由旧编码转成 Unicode。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠢᠩᠭᠠᠨ ᠡᠮᠦᠨ᠎ᠡ ᠵᠠᠮ ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市赛罕区人民政府蒙古文网（2026-12-17）",
+        "url": "http://mgl.saihan.gov.cn//1241/12416/2026/12/17/e04cdf26ece9c1b578fef544249cb886.html",
+        "note": "区政府报道正文，原页为旧字库转写，需校字。",
+        "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠢᠩᠭᠠᠨ ᠡᠮᠦᠨᠡᠲᠦ ᠵᠠᠮ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105101",
+    "name": "榆林镇",
+    "mn": "ᠢᠦᠢ ᠯᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠢᠦᠢ ᠯᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q31850439",
+        "url": "https://www.wikidata.org/wiki/Q31850439",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠢᠦᠢ ᠯᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105103",
+    "name": "黄合少镇",
+    "mn": "ᠬᠤᠸᠠᠬᠤᠰᠢᠭᠤ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按赛罕区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠤᠸᠠᠬᠤᠰᠢᠭᠤ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q11177142",
+        "url": "https://www.wikidata.org/wiki/Q11177142",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠤᠸᠠ ᠬᠣᠰᠵᠠᠭᠣ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150105104",
+    "name": "金河镇",
+    "mn": "ᠵᠢᠨ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150105",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按赛罕区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠵᠢᠨ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q14198803",
+        "url": "https://www.wikidata.org/wiki/Q14198803",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠢᠨ ᠾᠸ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121",
+    "name": "土默特左旗",
+    "mn": "ᠲᠦᠮᠡᠳ ᠵᠡᠭᠦᠨ ᠬᠣᠰᠢᠭᠤ",
+    "level": "县级",
+    "type": "旗",
+    "parentCode": "150100",
+    "status": "整理选用",
+    "basis": "政府名录",
+    "sourceIndex": 2,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "专名和“左”同旗政府，旗字与土默特右旗统一。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠲᠦᠮᠡᠳ ᠵᠡᠭᠦᠨ ᠬᠤᠰᠢᠭᠤ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "属地政府",
+        "mn": "ᠲᠦᠮᠡᠳ ᠵᠡᠭᠦᠨ ᠬᠤᠰᠢᠭᠤ",
+        "title": "土默特左旗政府蒙古文网站",
+        "url": "http://mgl.tmtzq.gov.cn/U_index.html",
+        "note": "当地政府蒙古文门户所用名称。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠲᠦᠮᠡᠳ ᠵᠡᠭᠦᠨ ᠬᠣᠰᠢᠭᠤ",
+        "title": "维基数据 Q1354654",
+        "url": "https://www.wikidata.org/wiki/Q1354654",
+        "note": "P1448 蒙文名称。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠲᠦᠮᠡᠳ ᠵᠡᠭᠦᠨ ᠬᠣᠰᠢᠭᠤ",
+        "title": "OpenStreetMap relation 2752847",
+        "url": "https://www.openstreetmap.org/relation/2752847",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠲᠦᠮᠡᠳ ᠵᠡᠭᠦᠨ ᠬᠣᠰᠢᠭᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121100",
+    "name": "察素齐镇",
+    "mn": "ᠴᠠᠭᠠᠰᠤᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150121",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按自治区蒙汉两版区划表中的政府驻地及所属旗县对应。",
+    "sources": [
+      {
+        "kind": "驻地对照",
+        "mn": "ᠴᠠᠭᠠᠰᠤᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "土默特左旗行政区划条目括注，与汉文版驻地名和民政厅所属代码一致",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠴᠠᠭᠠᠰᠤᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "土默特左旗人民政府官方网站",
+        "url": "http://mgl.tmtzq.gov.cn//1151/11515/2026/12/11/3f3046398bd84ae216676800569c3ab9.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠠᠭᠠᠰᠤᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10955226",
+        "url": "https://www.wikidata.org/wiki/Q10955226",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠴᠠᠭᠠᠰᠤᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121101",
+    "name": "毕克齐镇",
+    "mn": "ᠪᠢᠴᠢᠭᠡᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150121",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "属地政府用例与公开地名基本字母相同，按政府用例分词。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠢᠴᠢᠭᠡᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "土默特左旗人民政府官方网站",
+        "url": "http://mgl.tmtzq.gov.cn//1151/11515/2026/11/27/3cffca34b9bf526b6dfdc6562d83ca05.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠢᠴᠢᠭᠡᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q11126198",
+        "url": "https://www.wikidata.org/wiki/Q11126198",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠢᠴᠢᠬᠡᠴᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121102",
+    "name": "善岱镇",
+    "mn": "ᠱᠠᠩᠳᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150121",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠱᠠᠩᠳᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10923451",
+        "url": "https://www.wikidata.org/wiki/Q10923451",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠱᠠᠩᠳᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121103",
+    "name": "白庙子镇",
+    "mn": "ᠪᠠᠢ ᠮᠢᠶᠣᠤ ᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150121",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠠᠢ ᠮᠢᠶᠣᠤ ᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q14199266",
+        "url": "https://www.wikidata.org/wiki/Q14199266",
+        "note": "蒙文标签。上级与中文名相符，来源代码150121104与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠠᠢ ᠮᠢᠶᠣᠤ ᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121104",
+    "name": "台阁牧镇",
+    "mn": "ᠲᠠᠢᠭ᠎ᠠ ᠮᠣᠳᠤ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150121",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按土默特左旗政府原文保留台阁牧的分词。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠠᠢᠭ᠎ᠠ ᠮᠣᠳᠤ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "土默特左旗人民政府官方网站",
+        "url": "http://mgl.tmtzq.gov.cn//1151/11515/2026/11/19/c0617ca75435d7ddd2bf5c86e02ba5a5.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠲᠠᠢᠭ᠎ᠠ ᠮᠣᠳᠣ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10915965",
+        "url": "https://www.wikidata.org/wiki/Q10915965",
+        "note": "蒙文标签。上级与中文名相符，来源代码150121103与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠲᠠᠢᠭ᠎ᠠ ᠮᠣᠳᠣ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121105",
+    "name": "沙尔沁镇",
+    "mn": "ᠰᠠᠭᠠᠯᠢᠴᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150121",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按土默特左旗及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠠᠭᠠᠯᠢᠴᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q11139922",
+        "url": "https://www.wikidata.org/wiki/Q11139922",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠠᠷᠠᠴᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121106",
+    "name": "敕勒川镇",
+    "mn": "ᠴᠡᠯᠡᠭᠡᠷ ᠲᠠᠯ᠎ᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150121",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "属地政府用例与公开地名基本字母相同，按政府用例分词。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠴᠡᠯᠡᠭᠡᠷ ᠲᠠᠯ᠎ᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "土默特左旗人民政府官方网站",
+        "url": "http://mgl.tmtzq.gov.cn/1151/11515/2026/3/27/d190293a9f8eb4f97be06edf38f9d846.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠡᠯᠡᠭᠡᠷ ᠲᠠᠯ᠎ᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q11182041",
+        "url": "https://www.wikidata.org/wiki/Q11182041",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠴᠡᠯᠡᠬᠡᠷ ᠲᠠᠯ᠎ᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121207",
+    "name": "北什轴乡",
+    "mn": "ᠪᠧᠢ ᠱᠢ ᠵᠧᠦ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150121",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按土默特左旗及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠧᠢ ᠱᠢ ᠵᠧᠦ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q10902482",
+        "url": "https://www.wikidata.org/wiki/Q10902482",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠠᠢᠰᠢᠩ ᠵᠤᠤ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150121208",
+    "name": "塔布赛乡",
+    "mn": "ᠲᠠᠪᠤᠨ ᠰᠠᠢᠨ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150121",
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "取旗政府用例中的分写形式，保留两个词的词尾。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠠᠪᠤᠨ ᠰᠠᠢᠨ ᠰᠢᠶᠠᠩ",
+        "title": "土默特左旗人民政府官方网站",
+        "url": "http://mgl.tmtzq.gov.cn//1151/11515/2026/12/11/35ff7c408322f85e87b1c1ee554a101b.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠠᠪᠤᠨ ᠰᠠᠶ᠋ᠢᠨ ᠰᠢᠶᠠᠩ",
+        "title": "土默特左旗人民政府官方网站",
+        "url": "http://mgl.tmtzq.gov.cn//1151/11515/2026/12/11/35ff7c408322f85e87b1c1ee554a101b.html",
+        "note": "在所属旗县市区政府网站正文中按专名和通名检出。已截取地名部分。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠲᠠᠪᠠᠨᠰᠠᠢᠨ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q10930816",
+        "url": "https://www.wikidata.org/wiki/Q10930816",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠲᠠᠪᠤᠨ ᠰᠠᠢᠨ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150122",
+    "name": "托克托县",
+    "mn": "ᠲᠣᠭᠲᠠᠬᠤ ᠰᠢᠶᠠᠨ",
+    "level": "县级",
+    "type": "县",
+    "parentCode": "150100",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "托克托县政府与自治区名录对专名末尾的 ᠬᠤ 写法一致。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠲᠣᠭᠲᠠᠬᠤ ᠰᠢᠶᠠᠨ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "属地政府",
+        "mn": "ᠲᠣᠭᠲᠠᠬᠤ ᠰᠢᠶᠠᠨ",
+        "title": "托克托县政府蒙古文网站",
+        "url": "http://mgl.tuoxian.gov.cn/A01A16A01/11614/a0c5314c518633fd9a0f63c0a829ebaa1.html",
+        "note": "当地政府蒙古文门户所用名称。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠲᠣᠭᠲᠠᠬᠤ ᠰᠢᠶᠠᠨ",
+        "title": "维基数据 Q661113",
+        "url": "https://www.wikidata.org/wiki/Q661113",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠲᠣᠭᠲᠠᠬᠤ ᠰᠢᠶᠠᠨ",
+        "title": "OpenStreetMap relation 2127262",
+        "url": "https://www.openstreetmap.org/relation/2127262",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠲᠣᠭᠲᠠᠬᠤ ᠰᠢᠶᠠᠨ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150122100",
+    "name": "双河镇",
+    "mn": "ᠱᠤᠸᠠᠩ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150122",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按自治区蒙汉两版区划表中的政府驻地及所属旗县对应。",
+    "sources": [
+      {
+        "kind": "驻地对照",
+        "mn": "ᠱᠤᠸᠠᠩ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "托克托县行政区划条目括注，与汉文版驻地名和民政厅所属代码一致",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠱᠤᠸᠠᠩ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10912229",
+        "url": "https://www.wikidata.org/wiki/Q10912229",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠱᠣᠸᠠᠩ ᠾᠸ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150122101",
+    "name": "新营子镇",
+    "mn": "ᠰᠢᠨ᠎ᠡ ᠶᠢᠩᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150122",
+    "status": "整理选用",
+    "basis": "政务用例",
+    "sourceIndex": 1,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "政府网页旧字库转写和公开资料基本字母一致，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠶᠢᠩᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "托克托县人民政府网",
+        "url": "http://mgl.tuoxian.gov.cn//A01A16A01/11615/2026/11/12/85d0438d41f1774fac86d0ad7481d9af.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。据旧字库转写，仍需对照原字形。",
+        "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠶᠢᠩᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q11084258",
+        "url": "https://www.wikidata.org/wiki/Q11084258",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠢᠨ᠎ᠡ ᠠᠢᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150122102",
+    "name": "五申镇",
+    "mn": "ᠦᠦᠰᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150122",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠦᠦᠰᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10882000",
+        "url": "https://www.wikidata.org/wiki/Q10882000",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠦᠦᠰᠢᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150122103",
+    "name": "古城镇",
+    "mn": "ᠭᠦ᠋ ᠴᠧᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150122",
+    "status": "整理选用",
+    "basis": "政务用例",
+    "sourceIndex": 1,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "政府网页旧字库转写和公开资料基本字母一致，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "官网用例",
+        "mn": "ᠭᠦ᠋ ᠴᠧᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "托克托县人民政府网",
+        "url": "http://mgl.tuoxian.gov.cn//A01A16A01/11615/2026/11/25/0f9faf404fd35ec58053f2a6f4a47a52.html",
+        "note": "在所属旗县市区政府网站标题中按专名和通名检出。据旧字库转写，仍需对照原字形。",
+        "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠭᠦ᠋ ᠴᠧᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10913204",
+        "url": "https://www.wikidata.org/wiki/Q10913204",
+        "note": "蒙文标签。上级与中文名相符，来源代码150122104与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠠᠭᠤᠴᠢᠨ ᠬᠤᠳᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150122104",
+    "name": "伍什家镇",
+    "mn": "ᠡᠦ ᠱᠢ ᠵᠢᠶᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150122",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按托克托县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠡᠦ ᠱᠢ ᠵᠢᠶᠠ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10885181",
+        "url": "https://www.wikidata.org/wiki/Q10885181",
+        "note": "蒙文标签。上级与中文名相符，来源代码150122103与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠦᠦᠱᠢᠨ ᠠᠢᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123",
+    "name": "和林格尔县",
+    "mn": "ᠬᠣᠷᠢᠨᠭᠡᠷ ᠰᠢᠶᠠᠨ",
+    "level": "县级",
+    "type": "县",
+    "parentCode": "150100",
+    "status": "整理选用",
+    "basis": "政府名录",
+    "sourceIndex": 2,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按“二十家”的蒙古语地名保留连写，词首按 ᠬᠣᠷᠢᠨ 整理。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠬᠤᠷᠢᠨᠭᠡᠷ ᠰᠢᠶᠠᠨ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "属地政府",
+        "mn": "ᠬᠤᠷᠢᠨᠭᠡᠷ ᠰᠢᠶᠠᠨ",
+        "title": "和林格尔县政府蒙古文网站",
+        "url": "http://mgl.helin.gov.cn/U_index.html",
+        "note": "当地政府蒙古文门户所用名称。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠣᠷᠢᠨᠭᠡᠷ ᠰᠢᠶᠠᠨ",
+        "title": "维基数据 Q1354720",
+        "url": "https://www.wikidata.org/wiki/Q1354720",
+        "note": "P1448 蒙文名称。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠬᠣᠷᠢᠨᠭᠡᠷ ᠰᠢᠶᠠᠨ",
+        "title": "OpenStreetMap relation 2127235",
+        "url": "https://www.openstreetmap.org/relation/2127235",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠣᠷᠢᠨᠭᠡᠷ ᠰᠢᠶᠠᠨ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123100",
+    "name": "城关镇",
+    "mn": "ᠴᠧᠩ ᠭᠤᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150123",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按自治区蒙汉两版区划表中的政府驻地及所属旗县对应。",
+    "sources": [
+      {
+        "kind": "驻地对照",
+        "mn": "ᠴᠧᠩ ᠭᠤᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "和林格尔县行政区划条目括注，与汉文版驻地名和民政厅所属代码一致",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠧᠩ ᠭᠤᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10929391",
+        "url": "https://www.wikidata.org/wiki/Q10929391",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠴᠧᠩ ᠭᠣᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123101",
+    "name": "盛乐镇",
+    "mn": "ᠱᠧᠩ ᠯᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150123",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按和林格尔县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠱᠧᠩ ᠯᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q14200123",
+        "url": "https://www.wikidata.org/wiki/Q14200123",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠱᠧᠩ ᠯᠸ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123102",
+    "name": "新店子镇",
+    "mn": "ᠰᠢᠨ ᠳ᠋ᠢᠶᠠᠨ ᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150123",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠰᠢᠨ ᠳ᠋ᠢᠶᠠᠨ ᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q11082646",
+        "url": "https://www.wikidata.org/wiki/Q11082646",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠢᠨ ᠳ᠋ᠢᠶᠠᠨ ᠽᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123103",
+    "name": "巧什营镇",
+    "mn": "ᠴᠣᠷᠵᠢ᠎ᠶᠢᠨ ᠠᠢᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150123",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按和林格尔县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠣᠷᠵᠢ ᠶᠢᠨ ᠠᠢᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q52808290",
+        "url": "https://www.wikidata.org/wiki/Q52808290",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠴᠢᠶᠣᠣ ᠱᠧᠨ ᠶᠢᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123203",
+    "name": "舍必崖乡",
+    "mn": "ᠰᠢᠪᠠᠷᠨᠠᠭᠤᠷ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150123",
+    "status": "整理选用",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": null,
+    "edited": true,
+    "reviewReason": "取民政厅明确对照的专名 ᠰᠢᠪᠠᠷᠨᠠᠭᠤᠷ，将乡的误写 ᠰᠢᠶᠠᠡᠭ 校为 ᠰᠢᠶᠠᠩ。",
+    "sources": [
+      {
+        "kind": "民政厅对照",
+        "mn": "ᠰᠢᠪᠠᠷᠨᠠᠭᠤᠷ ᠰᠢᠶᠠᠡᠭ",
+        "title": "内蒙古自治区民政厅《我区部分地名（一）》2025-03-26",
+        "url": "https://mgl.nmg.gov.cn/mzt/1B364/1B3643/2025/3/26/82833ff42b0d05bf3d9b8e52e6912d72.html",
+        "note": "民政厅蒙汉对照。网页原文。官网写法与项目审阅表的词根不同，乡的字母组合也需核对。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠱᠠᠪᠠᠬᠠᠢ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q14200263",
+        "url": "https://www.wikidata.org/wiki/Q14200263",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠰᠢᠪᠪᠢ ᠬᠠᠳᠠ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123205",
+    "name": "大红城乡",
+    "mn": "ᠳ᠋ᠠ ᠬᠤᠩ ᠴᠧᠩ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150123",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠳ᠋ᠠ ᠬᠤᠩ ᠴᠧᠩ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q10937279",
+        "url": "https://www.wikidata.org/wiki/Q10937279",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠳ᠋ᠠ ᠬᠣᠩ ᠴᠧᠩ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123206",
+    "name": "羊群沟乡",
+    "mn": "ᠶᠠᠩ ᠴᠢᠶᠦ᠋ᠨ ᠭᠧᠦ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150123",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按和林格尔县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠶᠠᠩ ᠴᠢᠶᠦ᠋ᠨ ᠭᠧᠦ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q14200361",
+        "url": "https://www.wikidata.org/wiki/Q14200361",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠠᠩ ᠴᠦ᠋ᠨ ᠭᠦ᠋ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150123207",
+    "name": "黑老夭乡",
+    "mn": "ᠾᠧᠢ ᠯᠣᠤ ᠶᠣᠤ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150123",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按和林格尔县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠾᠧᠢ ᠯᠣᠤ ᠶᠣᠤ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q11179453",
+        "url": "https://www.wikidata.org/wiki/Q11179453",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠾᠸᠢ ᠯᠤᠤ ᠶᠣᠣ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124",
+    "name": "清水河县",
+    "mn": "ᠴᠢᠩ ᠱᠦᠢ ᠾᠧ ᠰᠢᠶᠠᠨ",
+    "level": "县级",
+    "type": "县",
+    "parentCode": "150100",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "清、水、河按自治区名录分写，与公开对照相符。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠴᠢᠩ ᠱᠦᠢ ᠾᠧ ᠰᠢᠶᠠᠨ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠢᠩ ᠱᠦᠢ ᠾᠧ ᠰᠢᠶᠠᠨ",
+        "title": "维基数据 Q1354680",
+        "url": "https://www.wikidata.org/wiki/Q1354680",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠴᠢᠩ ᠱᠦᠢ ᠾᠧ ᠰᠢᠶᠠᠨ",
+        "title": "OpenStreetMap relation 2752845",
+        "url": "https://www.openstreetmap.org/relation/2752845",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠴᠢᠩ ᠱᠦ᠋ᠢ ᠾᠸ ᠰᠢᠶᠠᠨ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124100",
+    "name": "喇嘛湾镇",
+    "mn": "ᠯᠠᠮᠠ᠎ᠶᠢᠨ ᠲᠣᠬᠣᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150124",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 1,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "项目审阅表的“喇嘛”保留了词尾元音 ᠠ，与后面的 ᠶᠢᠨ 衔接。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠯᠠᠮ ᠶᠢᠨ ᠲᠣᠬᠣᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10923501",
+        "url": "https://www.wikidata.org/wiki/Q10923501",
+        "note": "蒙文标签。上级与中文名相符，来源代码150124102与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠯᠠᠮᠠ ᠶᠢᠨ ᠲᠣᠬᠣᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124101",
+    "name": "城关镇",
+    "mn": "ᠴᠧᠩ ᠭᠤᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150124",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "按自治区蒙汉两版区划表中的政府驻地及所属旗县对应。",
+    "sources": [
+      {
+        "kind": "驻地对照",
+        "mn": "ᠴᠧᠩ ᠭᠤᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "清水河县行政区划条目括注，与汉文版驻地名和民政厅所属代码一致",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠴᠧᠩ ᠭᠤᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10929489",
+        "url": "https://www.wikidata.org/wiki/Q10929489",
+        "note": "蒙文标签。上级与中文名相符，来源代码150124100与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠴᠧᠩ ᠭᠣᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124102",
+    "name": "宏河镇",
+    "mn": "ᠬᠤᠩ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150124",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按清水河县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠤᠩ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10948016",
+        "url": "https://www.wikidata.org/wiki/Q10948016",
+        "note": "蒙文标签。上级与中文名相符，来源代码150124101与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠣᠩ ᠾᠸ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124103",
+    "name": "老牛湾镇",
+    "mn": "ᠯᠣᠣ ᠨᠢᠦ ᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150124",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠯᠣᠣ ᠨᠢᠦ ᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q52807750",
+        "url": "https://www.wikidata.org/wiki/Q52807750",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠯᠤᠤ ᠨᠢᠦ ᠸᠠᠨ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124201",
+    "name": "窑沟乡",
+    "mn": "ᠶᠣᠣ ᠭᠧᠦ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150124",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按清水河县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠶᠣᠣ ᠭᠧᠦ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q14200542",
+        "url": "https://www.wikidata.org/wiki/Q14200542",
+        "note": "蒙文标签。上级与中文名相符，来源代码150124200与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠶᠣᠣ ᠭᠸᠦ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124203",
+    "name": "北堡乡",
+    "mn": "ᠪᠧᠢ ᠪᠣᠣ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150124",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按清水河县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠧᠢ ᠪᠣᠣ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q10902685",
+        "url": "https://www.wikidata.org/wiki/Q10902685",
+        "note": "蒙文标签。上级与中文名相符，来源代码150124201与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠸᠢ ᠪᠣᠣ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124208",
+    "name": "韭菜庄乡",
+    "mn": "ᠵᠢᠦ ᠼᠠᠢ ᠵᠤᠸᠠᠩ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150124",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按清水河县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠵᠢᠦ ᠼᠠᠢ ᠵᠤᠸᠠᠩ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q14200633",
+        "url": "https://www.wikidata.org/wiki/Q14200633",
+        "note": "蒙文标签。上级与中文名相符，来源代码150124202与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠵᠢᠦ ᠼᠠᠢ ᠵᠤᠸᠠᠩ ᠰᠢᠶᠡᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150124209",
+    "name": "五良太乡",
+    "mn": "ᠤᠯᠢᠶᠠᠰᠤᠲᠠᠢ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150124",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠤᠯᠢᠶᠠᠰᠤᠲᠠᠢ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q52807466",
+        "url": "https://www.wikidata.org/wiki/Q52807466",
+        "note": "蒙文标签。上级与中文名相符，来源代码150124203与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠣᠯᠢᠶᠠᠰᠣᠳᠠᠢ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125",
+    "name": "武川县",
+    "mn": "ᠦᠴᠤᠸᠠᠨ ᠰᠢᠶᠠᠨ",
+    "level": "县级",
+    "type": "县",
+    "parentCode": "150100",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "取自治区名录的“川”音译，县字用与其他县一致的 ᠰᠢᠶᠠᠨ。",
+    "sources": [
+      {
+        "kind": "自治区区划",
+        "mn": "ᠦᠴᠤᠸᠠᠨ ᠰᠢᠶᠠᠨ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "行政区划县级条目，括号外为行政区名称",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "属地政府",
+        "mn": "ᠦᠴᠤᠸᠠᠨ ᠱᠢᠶᠠᠨ",
+        "title": "武川县政府蒙古文网站",
+        "url": "https://mgl.wuchuan.gov.cn/U_index.html",
+        "note": "当地政府蒙古文门户所用名称。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠦᠴᠤᠸᠠᠨ ᠰᠢᠶᠠᠨ",
+        "title": "维基数据 Q1354643",
+        "url": "https://www.wikidata.org/wiki/Q1354643",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "开放地图",
+        "mn": "ᠦᠴᠤᠸᠠᠨ ᠰᠢᠶᠠᠨ",
+        "title": "OpenStreetMap relation 2752848",
+        "url": "https://www.openstreetmap.org/relation/2752848",
+        "note": "name:mn-Mong。中文名与区划代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠦᠴᠦᠸᠠᠨ ᠰᠢᠶᠠᠨ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125100",
+    "name": "可可以力更镇",
+    "mn": "ᠬᠥᠬᠡ ᠡᠷᠭᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150125",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "驻地表、公开条目和项目审阅表均用 ᠬᠥᠬᠡ ᠡᠷᠭᠢ，采用三者一致的词形。",
+    "sources": [
+      {
+        "kind": "驻地对照",
+        "mn": "ᠬᠥᠬᠡ ᠡᠷᠭᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "内蒙古自治区人民政府蒙古文网《行政区划》（2026年6月26日）",
+        "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+        "note": "武川县行政区划条目括注，与汉文版驻地名和民政厅所属代码一致",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "民政厅对照",
+        "mn": "ᠬᠦᠬᠡ ᠡᠷᠬᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "内蒙古自治区民政厅《地名翻译》2024-01-25",
+        "url": "https://mgl.nmg.gov.cn/mzt/1B364/1B3643/2024/1/25/c1693a53ae0db280b47dea415bb3e649.html",
+        "note": "民政厅蒙汉对照。网页原文。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠥᠬᠡ ᠡᠷᠭᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10913759",
+        "url": "https://www.wikidata.org/wiki/Q10913759",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠥᠬᠡ ᠡᠷᠭᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125101",
+    "name": "哈乐镇",
+    "mn": "ᠬᠠᠷᠠᠭᠤᠯ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150125",
+    "status": "名录及门户",
+    "basis": "政府名录",
+    "sourceIndex": 0,
+    "governmentIndex": 0,
+    "governmentMatchIndex": 0,
+    "edited": false,
+    "reviewReason": "采用民政厅地名栏目明确列出的蒙汉对照。",
+    "sources": [
+      {
+        "kind": "民政厅对照",
+        "mn": "ᠬᠠᠷᠠᠭᠤᠯ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "内蒙古自治区民政厅《武川县的两个地名》2022-08-05",
+        "url": "https://mgl.nmg.gov.cn/mzt/1B364/1B3643/2022/12/6/cf584b883c43b0f114ead79dc4eb682b.html",
+        "note": "民政厅蒙汉对照。网页原文。",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠠᠷᠠᠭᠤᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q10921883",
+        "url": "https://www.wikidata.org/wiki/Q10921883",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠠᠷᠠᠭᠤᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125102",
+    "name": "西乌兰不浪镇",
+    "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠤᠯᠠᠭᠠᠨᠪᠤᠯᠠᠭ ᠪᠠᠯᠭᠠᠰᠤ",
+    "level": "乡级",
+    "type": "镇",
+    "parentCode": "150125",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠤᠯᠠᠭᠠᠨᠪᠤᠯᠠᠭ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "维基数据 Q14200747",
+        "url": "https://www.wikidata.org/wiki/Q14200747",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠤᠯᠠᠭᠠᠨ ᠪᠤᠯᠠᠭ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125200",
+    "name": "大青山乡",
+    "mn": "ᠳ᠋ᠠ ᠴᠢᠩ ᠱᠠᠨ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150125",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按武川县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠳ᠋ᠠ ᠴᠢᠩ ᠱᠠᠨ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q10938483",
+        "url": "https://www.wikidata.org/wiki/Q10938483",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠲᠠᠯᠠᠨ ᠬᠠᠷ᠎ᠠ ᠠᠭᠤᠯᠠ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125204",
+    "name": "得胜沟乡",
+    "mn": "ᠳ᠋ᠧ ᠱᠧᠩ ᠭᠧᠦ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150125",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按武川县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠳ᠋ᠧ ᠱᠧᠩ ᠭᠧᠦ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q11071811",
+        "url": "https://www.wikidata.org/wiki/Q11071811",
+        "note": "蒙文标签。上级与中文名相符，来源代码150125207与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠳ᠋ᠸ ᠱᠣᠸᠠᠩ ᠭᠸᠦ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125205",
+    "name": "上秃亥乡",
+    "mn": "ᠳᠡᠭᠡᠷ᠎ᠡ ᠲᠣᠬᠣᠢ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150125",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠳᠡᠭᠡᠷ᠎ᠡ ᠲᠣᠬᠣᠢ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q10868198",
+        "url": "https://www.wikidata.org/wiki/Q10868198",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠲᠡᠭᠡᠷ᠎ᠡ ᠲᠣᠬᠣᠢ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125213",
+    "name": "哈拉合少乡",
+    "mn": "ᠬᠠᠷᠠᠬᠤᠰᠢᠭᠤ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150125",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠠᠷᠠᠬᠤᠰᠢᠭᠤ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q10922065",
+        "url": "https://www.wikidata.org/wiki/Q10922065",
+        "note": "蒙文标签。上级与中文名相符，代码相符",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠠᠷ᠎ᠠ ᠬᠣᠰᠢᠭᠤ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125214",
+    "name": "二份子乡",
+    "mn": "ᠡᠯ ᠹᠧᠨ ᠽᠢ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150125",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠡᠯ ᠹᠧᠨ ᠽᠢ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q10880035",
+        "url": "https://www.wikidata.org/wiki/Q10880035",
+        "note": "蒙文标签。上级与中文名相符，来源代码150125211与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠡᠯ ᠹᠧᠨ ᠽᠢ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  },
+  {
+    "code": "150125215",
+    "name": "耗赖山乡",
+    "mn": "ᠬᠣᠭᠣᠯᠠᠢ ᠠᠭᠤᠯᠠ ᠰᠢᠶᠠᠩ",
+    "level": "乡级",
+    "type": "乡",
+    "parentCode": "150125",
+    "status": "整理选用",
+    "basis": "公开资料",
+    "sourceIndex": 0,
+    "governmentIndex": null,
+    "governmentMatchIndex": null,
+    "edited": false,
+    "reviewReason": "按武川县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "sources": [
+      {
+        "kind": "维基数据",
+        "mn": "ᠬᠣᠭᠣᠯᠠᠢ ᠠᠭᠤᠯᠠ ᠰᠢᠶᠠᠩ",
+        "title": "维基数据 Q52807969",
+        "url": "https://www.wikidata.org/wiki/Q52807969",
+        "note": "蒙文标签。上级与中文名相符，来源代码150125214与现用码不同",
+        "encoding": "Unicode"
+      },
+      {
+        "kind": "项目审阅",
+        "mn": "ᠬᠣᠶᠠᠷ ᠠᠭᠤᠯᠨ ᠰᠢᠶᠠᠩ",
+        "title": "项目地名审阅表（2026-10-13）",
+        "url": null,
+        "note": "项目审阅表的旧字库转写，无公开链接。",
+        "encoding": "蒙科立转写"
+      }
+    ]
+  }
+]
