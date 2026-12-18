@@ -13,11 +13,26 @@
 | 150421105 | 绍根镇 | ᠱᠤᠤ ᠪᠠᠯᠭᠠᠰᠤ | 赤峰市阿鲁科尔沁旗 |
 | 150923101 | 十八顷镇 | ᠠᠷᠪᠠᠨ ᠨᠠᠢ᠍ᠮᠠᠨ ᠴᠢᠩ ᠪᠠᠯᠭᠠᠰᠤ | 乌兰察布市商都县 |
 
-## 从哪里来
+## 上游地址与更新时间
 
-中文名称、代码和归属依据[自治区民政厅乡级以上区划名录](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html)。蒙古文参考[自治区政府蒙古文区划页](https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html)、各地政务网站、Wikidata、OpenStreetMap 和项目审阅表。
+**本版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布**。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
+
+| 资料 | 上游地址 | 本版对应时间 |
+| --- | --- | --- |
+| 中文名、代码及隶属关系 | 自治区民政厅[本版原表](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html) · [新版名录栏目](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/) · [变更公告](https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/) | 区划截至 **2026-06-30**，原表发布于 2026-07-17 15:33 |
+| 蒙古文区划及驻地 | 自治区政府[蒙古文区划页](https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html) · [蒙古文门户](https://mgl.nmg.gov.cn/U_index.html) · [汉文驻地对照](https://www.nmg.gov.cn/asnmg/yxnmg/xzqh/) | 蒙古文区划页发布于 2026-06-26。各地政务资料分别注明出处 |
+| 其他蒙古文用例 | [各地政府原文与选用依据](SOURCES.md) · [Wikidata](https://query.wikidata.org/) · [OpenStreetMap 区域数据](https://download.openstreetmap.fr/extracts/asia/china/) | 维基查询结果保存于 2026-12-18，地图数据同步至 2026-12-17 08:38:08 |
+| 项目校订 | [逐条来源及取舍](data/full.json) · [更新记录](CHANGELOG.md) | 内部审阅表日期为 2026-10-13，蒙古文校订于 **2026-12-19** |
+
+2026-12-19 01:50 复查民政厅栏目，最新完整表仍为上述六月版，1,149 组中文名和代码均一致。**按上游公告和纠错线索人工核实后更新，无固定周期。** GitHub 自动检查提交的文件，不会定时抓取上游或覆盖校订稿。
 
 **蒙古文是项目选用稿，不代表官方审定。** 601 条有政府出处可查，其中 326 条能在统一历史分隔符后与政府 Unicode 原文逐字对应。7 条尚未找到可直接采用的公开蒙古文全称。查阅[来源、选择标准与例外](SOURCES.md)，或在网页展开“核对各来源原文”。
+
+### 如何跟进更新
+
+- **跟随稳定版**　查看[最新发布](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)，或读取[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)的 `tag_name` 和 `published_at`（UTC）。从同一版本下载[校验清单](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest/download/manifest.json)与数据，按 SHA-256 验证。
+- **固定本版**　下载 [v1.0.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
+- **核对上游**　打开[上游地址与时间清单](upstream.json)或[直接读取 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/upstream.json)。`manifest.json` 中的 `asOf` 是区划截止日，`published` 是民政厅发布日期，`reviewDate` 是蒙古文校订日。
 
 ## 选择数据
 
@@ -61,7 +76,7 @@ print(row['mn'], row['reviewReason'])
 print(row['sources'][row['sourceIndex']]['url'])
 ```
 
-`main` 跟随后续维护。生产环境可固定到 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0)，避免更新时新旧名称混用。请勿清除蒙古文变体符或把 `U+180E` 批量替换成普通空格。
+请勿清除蒙古文变体符或把 `U+180E` 批量替换成普通空格。
 
 ## 参与维护
 

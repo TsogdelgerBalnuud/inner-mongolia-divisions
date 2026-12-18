@@ -4,6 +4,21 @@
 
 [完整数据](data/full.json) 的 `source` 记录版本和总体来源，`records` 按行政区划单位列出中文名 `name`、选用的传统蒙古文全称 `mn`、逐项出处 `sources` 和选用理由 `reviewReason`。蒙古文列为项目选用稿。政府网站用例、项目校订和人工确认均不代表行政机关审定。
 
+## 上游地址、资料时间与复查范围
+
+项目把行政区划截止日、资料发布日期、核对时间和正式发版时间分别记录。下表采用北京时间（UTC+8）。[上游清单](upstream.json)保留了带时区的时间戳、上游原始文件摘要和对应的 Git 提交。以 `Z` 结尾的时间为 UTC。
+
+| 核对对象 | 上游入口 | 本版时间和可复查内容 |
+| --- | --- | --- |
+| 中文名录 | [民政厅区划地名栏目](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/) · [六月原表](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html) · [变更公告](https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/) | 原表正文截至 2026-06-30，页面标注发布于 2026-07-17 15:33。2026-12-19 01:50 复查栏目和原表，最新完整表仍为六月版，网页摘要及 1,149 组代码和中文名一致 |
+| 政府蒙古文 | [自治区蒙古文《行政区划》](https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html) · [门户](https://mgl.nmg.gov.cn/U_index.html) · [驻地对照](https://www.nmg.gov.cn/asnmg/yxnmg/xzqh/) | 区划页标注 2026-06-26，2026-12-19 01:50 复查时可找到全部 116 项“自治区区划”摘录，包括异写。该发布日期仅指这张区划页 |
+| Wikidata | [查询界面](https://query.wikidata.org/) · [SPARQL 接口](https://query.wikidata.org/sparql) · [条目示例](https://www.wikidata.org/wiki/Q41079) | 2026-12-18 保存查询结果。按实体编号和蒙古文核对了 1,187 项摘录，涉及 1,131 个实体。未保存各实体修订号，后续复查可查看条目历史 |
+| OpenStreetMap | OpenStreetMap France [内蒙古 PBF](https://download.openstreetmap.fr/extracts/asia/china/inner_mongolia.osm.pbf) · [同步状态](https://download.openstreetmap.fr/extracts/asia/china/inner_mongolia.state.txt) · [校验值](https://download.openstreetmap.fr/extracts/asia/china/inner_mongolia.osm.pbf.md5) | 本版数据同步至 2026-12-17 08:38:08，序列号 `7418320`。上游文件会更新，复查时用 `extractSha256` 确认是否同一份文件 |
+| 内部审阅及选用 | [完整数据](data/full.json)中的 `sources` 与 `reviewReason` | 审阅表日期为 2026-10-13，无公开网址。项目蒙古文校订日为 2026-12-19 |
+| 项目正式版 | [v1.0.0 下载](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) · [GitHub 版本元数据](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v1.0.0) | `published_at` 为 2026-12-18 17:46:22 UTC，即北京时间 **2026-12-19 01:46:22**。其后补充的来源说明未改动首版附件 |
+
+**逐条回查**　按 `code` 在 [v1.0.0 完整数据](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/full.json)中找到对应记录，读取 `sources[].url`。政府资料有 552 个不同网址，另有 1,131 个 Wikidata 条目和 351 个地图对象。本版未统一保存每个网页的抓取时间和最后修订时间。新闻以原文标注为准，无法核实的时间留空，不用网址中的数字或项目校订日推算。12 月的复查没有把行政区划截止日顺延。
+
 ## 怎样判断一条名称的依据
 
 查找时先用字符串形式的 `code` 定位，在该条记录内读取以下字段。所有索引都从 **0** 开始，指向本条的 `sources` 数组。索引为 `0` 表示第一项，`null` 表示没有相应出处。

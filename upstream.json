@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "Asia/Shanghai",
+  "release": {
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-18T17:46:22Z",
+    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0",
+    "commit": "1b737e779d3029bfe68d60814208d66f09fad9d5",
+    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/manifest.json",
+    "manifestSha256": "80ab8c6122124e440c7168c0fa88cbaf189c9cbd45f1b4c148bd8adce2490beb",
+    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/full.json",
+    "mongolianReviewDate": "2026-12-19"
+  },
+  "updates": {
+    "repository": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions",
+    "latestReleaseUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest",
+    "latestReleaseApi": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest",
+    "mainManifestUrl": "https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/manifest.json",
+    "mode": "manual-review",
+    "schedule": null,
+    "note": "按公告和纠错线索复核，发布前执行校验。没有自动同步或固定发版周期。"
+  },
+  "chineseRoster": {
+    "agency": "内蒙古自治区民政厅区划处",
+    "title": "2026年6月内蒙古自治区乡级以上行政区划名称及代码",
+    "asOf": "2026-06-30",
+    "publishedAt": "2026-07-17T15:33+08:00",
+    "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html",
+    "indexUrl": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/",
+    "announcementsUrl": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/",
+    "checkedAt": "2026-12-19T01:50:24+08:00",
+    "pageSha256": "8305105e4ecb691509447e6bd7ec808df8c00e364bf0520e2762f2629e141711",
+    "matchedNamesAndCodes": 1149,
+    "note": "核对时栏目所列最新乡级以上完整名录。变更公告单独查阅。"
+  },
+  "mongolianSources": {
+    "government": {
+      "regionalPageUrl": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+      "regionalPagePublished": "2026-06-26",
+      "regionalPageCheckedAt": "2026-12-19T01:50:22+08:00",
+      "portalUrl": "https://mgl.nmg.gov.cn/U_index.html",
+      "seatReferenceUrl": "https://www.nmg.gov.cn/asnmg/yxnmg/xzqh/",
+      "entries": 823,
+      "distinctUrls": 552,
+      "note": "上述发布日期、复查时间仅适用于自治区蒙古文区划页。其余页面各自标注，逐条链接见 full.json。"
+    },
+    "wikidata": {
+      "url": "https://query.wikidata.org/",
+      "queryEndpoint": "https://query.wikidata.org/sparql",
+      "resultsSavedOn": "2026-12-18",
+      "entries": 1187,
+      "distinctUrls": 1131,
+      "revisionIds": null,
+      "note": "按本版查询结果保存日记录，未固定各实体的修订版本。"
+    },
+    "openStreetMap": {
+      "provider": "OpenStreetMap France",
+      "indexUrl": "https://download.openstreetmap.fr/extracts/asia/china/",
+      "extractUrl": "https://download.openstreetmap.fr/extracts/asia/china/inner_mongolia.osm.pbf",
+      "stateUrl": "https://download.openstreetmap.fr/extracts/asia/china/inner_mongolia.state.txt",
+      "checksumUrl": "https://download.openstreetmap.fr/extracts/asia/china/inner_mongolia.osm.pbf.md5",
+      "replicationTimestamp": "2026-12-17T00:38:08Z",
+      "sequenceNumber": 7418320,
+      "extractSha256": "df98667b052fc88bda286bc4b16062da986c3184c6e8bf4960218b1371097b65",
+      "entries": 351,
+      "distinctUrls": 351,
+      "note": "下载地址随上游更新。时间与摘要对应本版使用的 PBF 文件。"
+    },
+    "projectReview": {
+      "url": null,
+      "documentDate": "2026-10-13",
+      "entries": 1148,
+      "distinctUrls": 0,
+      "note": "内部审阅表，无公开下载地址。仅列地名转写及选用依据。"
+    }
+  },
+  "evidence": {
+    "entries": 3509,
+    "distinctUrls": 2034,
+    "urlPath": "records[].sources[].url",
+    "individualRetrievalTimes": null,
+    "note": "按 code 查记录。sourceIndex 指向主要依据，reviewReason 解释取舍。未统一记录各条目的抓取和修订时间。"
+  }
+}

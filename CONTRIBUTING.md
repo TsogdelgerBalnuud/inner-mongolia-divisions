@@ -23,7 +23,7 @@ node tools/test.js
 
 ## 跟进新版区划
 
-先到[自治区民政厅区划地名栏目](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/)找新公布的乡级以上完整表。工具默认复核本版链接。要比对新表，在 `--url` 后填新表的 HTTPS 地址，也可在 `--html` 后指定保存的 UTF-8 网页。
+项目按公告和纠错线索人工维护，没有固定更新周期。先到[自治区民政厅区划地名栏目](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/)找新公布的乡级以上完整表，再看[行政区划变更公告](https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/)。工具默认复核本版链接，不会自行发现新版。要比对新表，在 `--url` 后填新表的 HTTPS 地址，也可在 `--html` 后指定保存的 UTF-8 网页。
 
 ```sh
 python3 tools/check_official.py
@@ -36,6 +36,13 @@ python3 tools/check_official.py --html new-roster.html
 - 核查改码、辖区调整、更名和撤并公告。同名或同码不能单独证明沿革关系。保留旧版本标签，变更记录注明前后代码和出处。
 - 补充新条目的蒙古文原文与依据。完整核对以后，更新 `source/meta.json` 的链接、标题、日期、各层数量、原网页摘要和来源说明。`asOf` 表示区划时点，`published` 表示民政厅发布日期，`reviewDate` 表示蒙古文校订日期。
 - 运行构建和测试，检查音节、同名区划和旧字库转写。用新的 `v主版本.次版本.修订号` 标签发布。数据结构不兼容时升主版本，区划快照更新时升次版本，校字和出处补充时升修订号。
+
+## 每次更新记录哪些时间
+
+1. 核对上游时记录实际查看日期、页面链接、原文标注的发布日期及资料截止日期。门户或动态条目缺少修订时间时留空。尽量保存 Wikidata 修订号、地图同步状态、原始文件摘要。仅复查无变化时，只更新复查说明，保留区划截止日和校订日。
+2. 发布前同步核对 `source/meta.json`、首页、[来源说明](SOURCES.md)和[变更记录](CHANGELOG.md)。GitHub Actions 在推送、合并请求和手动运行时检查生成文件和查询接口。外部资料的更新及蒙古文取舍仍需人工复核。
+3. 正式发布后，从[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)读取 `tag_name` 和 `published_at`，按 UTC+8 转换首页展示时间。更新主分支的 [upstream.json](upstream.json)，核对标签对应的提交、清单摘要、来源数量和各类时间。清单中的 `release.tag` 表示它描述的版本，下载前请与目标版本对照。
+4. 抽查同一版本的附件。可从 [Releases](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases)选择具体版本，或让程序从该版本的 `assets[].browser_download_url` 取回 `manifest.json` 和数据。校验清单的键保留仓库路径，例如下载的 `names.json` 对应 `sha256["data/names.json"]`。校验成功后再替换本地副本。
 
 ## 项目结构
 
