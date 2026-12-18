@@ -1,0 +1,25 @@
+内蒙古行政区划蒙汉地名数据库 / Inner Mongolia administrative divisions
+
+任何人都可以下载、使用、修改和参与维护。项目整理者对公开地名、区划
+代码及第三方原文不主张独占权。不同内容适用以下条款。
+
+数据库
+本项目可授权的数据库编排和汇编权益按 Open Database License 1.0
+(ODbL-1.0) 提供。公开使用时请注明出处。公开分享衍生数据库时请遵守
+ODbL 的相同方式共享及提供数据等条件。许可不改变单条第三方资料的权利。
+
+This database is made available under the Open Database License v1.0.
+The license applies to database rights and does not relicense third-party
+individual contents. See https://opendatacommons.org/licenses/odbl/1-0/
+
+建议署名
+内蒙古行政区划蒙汉对照，https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions
+中文名录来自内蒙古自治区民政厅。蒙古文来源见 SOURCES.md 和 data/full.json。
+© OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright
+Wikidata (CC0), https://www.wikidata.org/wiki/Wikidata:Licensing
+
+代码与其他材料
+项目代码采用 MIT 许可，见 LICENSE-MIT。Noto Sans Mongolian 字体采用
+SIL Open Font License 1.1，见 assets/OFL.txt。来源页面、机构标识及
+第三方原文保留各自的权利和使用条件。所列链接用于核对，不代表相关
+机构对本项目的认可或背书。
