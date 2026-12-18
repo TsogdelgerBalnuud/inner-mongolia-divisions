@@ -1,0 +1,14 @@
+name: Verify divisions
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/build.py --check
+      - run: python3 -m unittest discover -s tools
+      - run: node tools/test.js
