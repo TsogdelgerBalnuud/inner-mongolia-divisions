@@ -655,12 +655,12 @@
     "type": "镇",
     "parentCode": "150921",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿基本字母一致，分词或间隔有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -677,6 +677,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠶᠠᠨᠰᠢᠯᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "乌兰察布市卓资县政府门户网站（2024-10-17）",
+        "url": "https://mgl.zhuozi.gov.cn//1B082/1B0825/2024/10/17/1027504da41ef8a87ea0e27f1fb443b5.html",
+        "note": "卓资县政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2024-10-17",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1329,12 +1339,12 @@
     "type": "镇",
     "parentCode": "150923",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按商都县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按商都县及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1351,6 +1361,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠦᠨ ᠺᠧᠨ ᠳ᠋ᠦᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "乌兰察布市商都县政府门户网站（2025-05-13）",
+        "url": "https://mgl.shangdu.gov.cn/1B102/1B1022/2025/5/23/5497702e3c75f5a00a6ddafaf9257ff2.html",
+        "note": "商都县政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-05-13",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1362,12 +1382,12 @@
     "type": "镇",
     "parentCode": "150923",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按商都县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按商都县及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1384,6 +1404,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠶᠣᠤ ᠬᠠᠢ ᠽᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "乌兰察布市商都县政府门户网站（2025-06-07）",
+        "url": "https://mgl.shangdu.gov.cn/1B101/1B1017/2025/7/15/986723e8d630d2c1e3caebd8806432ae.html",
+        "note": "商都县政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2025-06-07",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2890,12 +2920,12 @@
     "type": "镇",
     "parentCode": "150927",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2912,6 +2942,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠡᠰᠭᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "乌兰察布市察哈尔右翼中旗政府门户网站（2026-08-13）",
+        "url": "https://mgl.cyzq.gov.cn//1611/16116/2026/8/13/a6b4aa70a2c348eed6656dab5e692dbd.html",
+        "note": "察哈尔右翼中旗政府蒙古文正文用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-08-13",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3119,13 +3159,13 @@
     "level": "乡级",
     "type": "乡",
     "parentCode": "150927",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
+    "governmentMatchIndex": 2,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "察哈尔右翼中旗政府蒙古文页面有完整名称，按项目间隔规则比较，与选用稿一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3142,6 +3182,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠳ᠋ᠠ ᠲᠠᠨ ᠰᠢᠶᠠᠩ",
+        "title": "乌兰察布市察哈尔右翼中旗政府门户网站（2024-10-12）",
+        "url": "https://mgl.cyzq.gov.cn/1613/16133/2025/1/2/36dc417a1ebc3b56023c6d1bd2ef254b.html",
+        "note": "察哈尔右翼中旗政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2024-10-12",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3152,13 +3202,13 @@
     "level": "乡级",
     "type": "苏木",
     "parentCode": "150927",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
+    "governmentMatchIndex": 2,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "察哈尔右翼中旗政府蒙古文页面有完整名称，按项目间隔规则比较，与选用稿一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3175,6 +3225,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠤᠯᠠᠭᠠᠨᠬᠠᠶᠠᠭ᠎ᠠ ᠰᠤᠮᠤ",
+        "title": "乌兰察布市察哈尔右翼中旗政府门户网站（2026-06-30）",
+        "url": "https://mgl.cyzq.gov.cn//1611/16118/2026/6/30/bbadb334b20f9402ef488d2441be30ff.html",
+        "note": "察哈尔右翼中旗政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-06-30",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -4577,12 +4637,12 @@
     "type": "镇",
     "parentCode": "150981",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按丰镇市及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按丰镇市及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿基本字母一致，分词或间隔有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4599,6 +4659,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠾᠧᠢ᠎ᠲᠤ᠎ᠲᠠᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "丰镇市人民政府蒙古文网（2026-11-03）",
+        "url": "https://mgl.fengzhen.gov.cn//1561/156111/2026/11/3/9a3ad25a44acb467f7e78902eaf099c1.html",
+        "note": "丰镇市政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-11-03",
+        "checkedOn": "2026-12-19"
       }
     ]
   },

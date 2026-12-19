@@ -40,8 +40,8 @@
       "regionalPageCheckedAt": "2026-12-19T01:50:22+08:00",
       "portalUrl": "https://mgl.nmg.gov.cn/U_index.html",
       "seatReferenceUrl": "https://www.nmg.gov.cn/asnmg/yxnmg/xzqh/",
-      "entries": 823,
-      "distinctUrls": 552,
+      "entries": 904,
+      "distinctUrls": 629,
       "note": "上述发布日期、复查时间仅适用于自治区蒙古文区划页。其余页面各自标注，逐条链接见 full.json。"
     },
     "wikidata": {
@@ -72,13 +72,23 @@
       "entries": 1148,
       "distinctUrls": 0,
       "note": "内部审阅表，无公开下载地址。仅列地名转写及选用依据。"
+    },
+    "onon": {
+      "url": "https://map.onon.cn/home/index",
+      "helpUrl": "https://help.onon.cn/map",
+      "checkedOn": "2026-12-19",
+      "entries": 1,
+      "distinctUrls": 1,
+      "keyword": "锡林郭勒北路街道",
+      "note": "动态搜索，按属地核对。只作对照。"
     }
   },
   "evidence": {
-    "entries": 3509,
-    "distinctUrls": 2034,
+    "entries": 3591,
+    "distinctUrls": 2112,
     "urlPath": "records[].sources[].url",
     "individualRetrievalTimes": null,
-    "note": "按 code 查记录。sourceIndex 指向主要依据，reviewReason 解释取舍。未统一记录各条目的抓取和修订时间。"
-  }
+    "note": "按 code 查记录。sourceIndex 指向主要依据，reviewReason 解释取舍。新增来源提供 checkedOn，能核到发布日期时另附 published。"
+  },
+  "snapshotVersion": "1.1.0"
 }

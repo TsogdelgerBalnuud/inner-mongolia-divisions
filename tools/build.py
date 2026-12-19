@@ -73,6 +73,10 @@ def validate_record(r, meta):
         require(all(s[k].strip() for k in ('title', 'kind', 'mn', 'note')), f'{code} 来源 {i} 不完整')
         require(s['encoding'] in ('Unicode', '蒙科立转写'), f'{code} 来源 {i} 编码')
         require((s['url'] is None) == (s['kind'] == '项目审阅'), f'{code} 来源 {i} 链接')
+        if 'checkedOn' in s:
+            checked = date.fromisoformat(s['checkedOn'])
+            if s.get('published'):
+                require(date.fromisoformat(s['published']) <= checked, f'{code} 来源日期顺序异常')
         if s['url'] is not None:
             gov = url_host(s['url']).endswith('.gov.cn')
             if gov and not s.get('excluded') and s['encoding'] == 'Unicode' and normalized(s['mn']) == r['mn']:
@@ -155,8 +159,35 @@ def homonyms(rows):
     return report
 
 
+def review_flags(rows, homonyms):
+    conflicts = {c for group in homonyms['name'] if group['differentSpelling'] for c in group['codes']}
+    for r in rows:
+        refs = [s for s in r['sources'] if not s.get('excluded') and s['url']]
+        governments = [s for s in refs if url_host(s['url']).endswith('.gov.cn')]
+        spellings = {re.sub(r'[\s\u180b-\u180f\u200b-\u200d]', '', s['mn']) for s in governments}
+        flags = []
+        if r.get('needsReview'):
+            flags.append('优先核对专名')
+        if not refs:
+            flags.append('缺公开全称')
+        if len(spellings) > 1:
+            flags.append('政府出处异写')
+        if r['code'] in conflicts:
+            flags.append('中文重名异写')
+        if len(refs) == 1 and refs[0]['kind'] == '维基数据':
+            flags.append('仅一项维基数据')
+        if r['sources'][r['sourceIndex']]['kind'] == '项目审阅' and refs:
+            flags.append('主要依据为内部审阅')
+        r['reviewFlags'] = flags
+
+
 def products():
     meta, rows = load()
+    groups = homonyms(rows)
+    review_flags(rows, groups)
+    queue = [{k: r[k] for k in ('code', 'name', 'mn', 'prefecture', 'county', 'reviewFlags', 'reviewReason')}
+             for r in rows if r['reviewFlags']]
+    queue.sort(key=lambda r: ('优先核对专名' not in r['reviewFlags'], '缺公开全称' not in r['reviewFlags'], '政府出处异写' not in r['reviewFlags'], r['code']))
     doc = dict(source=meta, records=rows)
     simple = [{k: r[k] for k in FIELDS} for r in rows]
     buf = io.StringIO(newline='')
@@ -167,7 +198,8 @@ def products():
         writer.writerow([*(r[k] for k in FIELDS), r['basis'], s['kind'], s['url'], r['reviewReason']])
     files = {
         'data/names.json': encode(simple),
-        'data/homonyms.json': encode(homonyms(rows)),
+        'data/homonyms.json': encode(groups),
+        'data/review.json': encode(queue),
         'data/names.csv': buf.getvalue().encode('utf-8-sig'),
         'data/full.json': encode(doc),
         'docs/index.html': render(doc),

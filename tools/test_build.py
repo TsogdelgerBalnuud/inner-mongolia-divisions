@@ -44,6 +44,22 @@ class BuildTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build.validate_record(r, self.meta)
 
+    def test_review_and_namesakes(self):
+        queue = json.loads(self.files['data/review.json'])
+        self.assertEqual({r['code'] for r in queue}, {c for c, r in self.rows.items() if r['reviewFlags']})
+        for r in self.rows.values():
+            urls = [s['url'] for s in r['sources'] if s['url'] and not s.get('excluded')]
+            self.assertEqual('缺公开全称' in r['reviewFlags'], not urls)
+        pairs = json.loads(self.files['data/homonyms.json'])
+        self.assertTrue(any(g['sameParent'] and '150502108' in g['codes'] for g in pairs['mn']))
+
+    def test_new_evidence(self):
+        self.assertEqual(self.rows['150403102']['mn'], 'ᠮᠤᠬᠤᠷ ᠭᠣᠣᠯ ᠪᠠᠯᠭᠠᠰᠤ')
+        r = self.rows['150102002']
+        self.assertNotIn('缺公开全称', r['reviewFlags'])
+        self.assertEqual(r['sources'][r['governmentIndex']]['published'], '2026-07-02')
+        self.assertTrue(any(s['kind'] == 'ONON 地图' for s in r['sources']))
+
     def test_evidence(self):
         self.assertEqual(self.rows['150104009']['governmentMatchIndex'], 0)
         self.assertIsNone(self.rows['150621111']['governmentMatchIndex'])

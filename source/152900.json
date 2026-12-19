@@ -423,12 +423,12 @@
     "type": "镇",
     "parentCode": "152921",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应阿拉善左旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应阿拉善左旗的条目。属地政府用例与选用稿基本字母一致，分词或间隔有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -453,6 +453,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠵᠡᠭᠦᠨ ᠪᠡᠯ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "阿拉善左旗人民政府门户网站（2025-11-27）",
+        "url": "http://mgl.alszq.gov.cn/1271/12715/2026/1/4/d79967d3ba73f027d0c613508e614651.html",
+        "note": "阿拉善左旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-11-27",
+        "checkedOn": "2026-12-19"
       }
     ]
   },

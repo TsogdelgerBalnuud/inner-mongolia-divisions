@@ -1379,12 +1379,12 @@
     "type": "镇",
     "parentCode": "150521",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应科尔沁左翼中旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应科尔沁左翼中旗的条目。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1409,6 +1409,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠪᠡᠭᠡᠬᠣᠸᠠ  ᠪᠠᠯᠭ᠋ᠠᠰᠣ",
+        "title": "通辽市科尔沁左翼中旗政府门户网站（2026-12-17）",
+        "url": "http://mgl.kzzq.gov.cn//1292/12922/2026/12/17/a1e7bce465f216842d1db4440e607aa9.html",
+        "note": "科尔沁左翼中旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-12-17",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2769,12 +2779,12 @@
     "type": "镇",
     "parentCode": "150523",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2791,6 +2801,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠮᠠᠶ᠋ᠢᠰᠢᠨ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "通辽市开鲁县政府门户网站（2025-08-07）",
+        "url": "http://mgl.kailu.gov.cn//1341/134111/2025/11/5/16ff456a0d66492b7b3e85a76ca9116e.html",
+        "note": "开鲁县政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2025-08-07",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3555,12 +3575,12 @@
     "type": "镇",
     "parentCode": "150525",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应奈曼旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应奈曼旗的条目。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3585,6 +3605,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠶ᠋ᠢᠰᠢᠩᠲᠤ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "通辽市奈曼旗政府门户网站（2026-06-05）",
+        "url": "http://mgl.naimanqi.gov.cn/1401/14016/2026/6/5/dc1b012413722dc0b66a68f834071c91.html",
+        "note": "奈曼旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-06-05",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3889,13 +3919,13 @@
     "level": "乡级",
     "type": "苏木",
     "parentCode": "150525",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 3,
+    "governmentIndex": 3,
+    "governmentMatchIndex": 3,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应奈曼旗的条目。",
+    "reviewReason": "奈曼旗政府蒙古文页面有完整名称，按项目间隔规则比较，与选用稿一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3920,6 +3950,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠣᠩᠬᠣᠷᠲᠠᠯ᠎ᠠ ᠰᠤᠮᠤ",
+        "title": "通辽市奈曼旗政府门户网站（2026-07-24）",
+        "url": "http://mgl.naimanqi.gov.cn/1401/14016/2026/7/24/5f2929df95affdf4015598fa600491a2.html",
+        "note": "奈曼旗政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-07-24",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -5174,12 +5214,12 @@
     "type": "苏木",
     "parentCode": "150581",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -5196,6 +5236,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠳᠠᠯᠠᠶ᠋ᠢᠬᠤᠰᠢᠭᠤ ᠰᠤᠮᠤ",
+        "title": "霍林郭勒市政府门户网站（2026-05-21）",
+        "url": "http://mgl.hlgls.gov.cn//1311/13117/2026/11/20/4d2aa282d8fb18573205742884cc1a12.html",
+        "note": "霍林郭勒市政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-05-21",
+        "checkedOn": "2026-12-19"
       }
     ]
   }

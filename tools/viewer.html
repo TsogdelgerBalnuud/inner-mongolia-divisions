@@ -103,6 +103,10 @@
   h2 { font-size: 26px; margin: 9px 0 12px; }
   #reason { color: var(--muted); margin-bottom: 14px; }
   #reason:empty { display: none; }
+  #reason:not(:empty) { border-left: 3px solid #b27d32; background: #fcf6e9; color: #634617; padding: 7px 12px; font-size: 13px; }
+  #extras { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; margin-top: 12px; font-size: 13px; }
+  #extras button { padding: 3px 8px; font-size: 13px; }
+  nav select { max-width: 100%; }
   #sources, #others > div { display: grid; gap: 12px; }
   #sources { grid-template-columns: minmax(210px, 1fr) minmax(0, 2fr); }
   article {
@@ -193,6 +197,7 @@
 <nav aria-label="地名检索与筛选">
   <input type="search" id="q" aria-label="搜索中文、蒙古文或区划代码" placeholder="中文、蒙古文或区划代码">
   <select id="area" aria-label="所属盟市"><option value="">全部盟市</option></select>
+  <select id="county" aria-label="所属旗县"><option value="">全部旗县</option></select>
   <select id="level" aria-label="行政层级"><option value="">全部层级</option></select>
   <select id="status" aria-label="核对状态"><option value="">全部状态</option></select>
   <select id="type" aria-label="资料来源"><option value="">全部出处</option></select>
@@ -213,6 +218,7 @@
     <h2 id="name" aria-live="polite"></h2>
     <p id="reason"></p>
     <div id="sources"></div>
+    <div id="extras"></div>
     <details id="others"><summary></summary><div></div></details>
     <details id="notice">
       <summary>蒙古文间隔、出处与异写</summary>
@@ -300,7 +306,19 @@ function values(field, preferred = []) {
 const levels = values('level', ['省级', '地级', '县级', '乡级']);
 records.sort((a, b) => levels.indexOf(a.level) - levels.indexOf(b.level) || a.code.localeCompare(b.code));
 
+function renderCounties() {
+  const area = el('area').value;
+  const county = el('county');
+  county.replaceChildren(new Option('全部旗县',''));
+  for (const r of records) {
+    if (r.level !== '县级' || (area && r.prefecture !== area)) continue;
+    county.add(new Option(r.name, r.code));
+  }
+}
+
 function renderFilters() {
+  renderCounties();
+  el('area').addEventListener('input', renderCounties);
   const regions = [...records.filter(r => r.level === '地级').map(r => r.name), ...values('prefecture')];
   for (const area of new Set(regions)) el('area').add(new Option(area, area));
   for (const level of levels) el('level').add(new Option(level, level));
@@ -315,6 +333,11 @@ function renderFilters() {
       el('confirmed').hidden = false;
       el('confirmed').textContent = '已确认 ' + count + ' 条';
     }
+  }
+  const flagged = records.filter(r => r.reviewFlags.length);
+  el('status').add(new Option('待核对 · ' + flagged.length, 'review'));
+  for (const key of new Set(flagged.flatMap(r => r.reviewFlags))) {
+    el('status').add(new Option(key + ' · ' + flagged.filter(r => r.reviewFlags.includes(key)).length, 'flag:' + key));
   }
   if (adjusted.size) el('status').add(new Option('间隔已调整 · ' + adjusted.size, 'spacing'));
 }
@@ -333,7 +356,7 @@ for (const r of records) {
 }
 let matchReasons = new Map();
 
-async function copyText(button, value) {
+async function copyText(button, value, label = '复制') {
   let copied = false;
   try {
     await navigator.clipboard.writeText(value);
@@ -349,7 +372,7 @@ async function copyText(button, value) {
     finally { temp.remove(); button.focus({ preventScroll: true }); }
   }
   button.textContent = copied ? '已复制' : '请手动复制';
-  setTimeout(() => { button.textContent = '复制'; }, 1300);
+  setTimeout(() => { button.textContent = label; }, 1300);
 }
 
 function difference(parent, selected, original) {
@@ -401,7 +424,11 @@ function renderCard(parent, record, index, primary = false) {
     : role + ' · ' + ref.encoding;
   add(card, 'div', detail, 'chip');
   add(card, 'div', text, 'mong').lang = 'mn-Mong';
-  if (!primary) difference(card, record.mn, text);
+  if (!primary) {
+    difference(card, record.mn, text);
+    if (ref.published) add(card, 'small', '原文日期 ' + ref.published);
+    if (ref.checkedOn) add(card, 'small', '查阅日期 ' + ref.checkedOn);
+  }
   if (!link(card, ref.title + ' ↗', ref.url)) add(card, 'span', ref.title, 'label');
   if (primary) {
     const label = record.edited ? '已根据来源校订，原文见下方。'
@@ -451,6 +478,7 @@ function show(index) {
   el('next').disabled = index >= matches.length - 1;
   el('path').replaceChildren();
   el('name').replaceChildren();
+  el('extras').replaceChildren();
   el('reason').replaceChildren();
   el('sources').replaceChildren();
   el('others').hidden = !record;
@@ -480,7 +508,19 @@ function show(index) {
     const group = peers.get(record[field]);
     if (group.length > 1) flags.push(label + '同名 ' + group.length + ' 条，请核对上级和代码。');
   }
+  if (record.reviewFlags.length) flags.push('核对提示 · ' + record.reviewFlags.join('、'));
   el('reason').textContent = flags.join(' ');
+  const repo = el('downloads').querySelector('a').href.replace(/\/$/, '');
+  const url = 'https://' + source.repository.split('/')[0].toLowerCase() + '.github.io/' +
+    source.repository.split('/')[1] + '/#code=' + record.code;
+  const copy = add(el('extras'), 'button', '复制链接');
+  copy.onclick = () => copyText(copy, url, '复制链接');
+  const body = [hierarchy(record) + ' ' + record.name + ' ' + record.code, url,
+    '当前选用名 ' + record.mn, '建议写法 ', '来源链接、日期及原文 ', '取舍理由 '].join('\n\n');
+  link(el('extras'), '提交纠错 ↗', repo + '/issues/new?title=' +
+    encodeURIComponent('[地名] ' + record.name + ' ' + record.code) + '&body=' + encodeURIComponent(body));
+  link(el('extras'), 'ONON 地图核对 ↗', 'https://map.onon.cn/home/index');
+  link(el('extras'), '上游与更新 ↗', repo + '/blob/main/SOURCES.md');
   renderCard(el('sources'), record, record.sourceIndex, true);
   renderNotes(el('sources'), record);
   el('others').querySelector('summary').textContent = '核对各来源原文（' + record.sources.length + ' 条记录）';
@@ -497,8 +537,12 @@ function filterRecords() {
   matches = records.filter((record, index) => {
     if (query && !matchReasons.has(record.code)) return false;
     if (area && record.prefecture !== area && !(record.level === '地级' && record.name === area)) return false;
+    const county = el('county').value;
+    if (county && record.code !== county && record.parentCode !== county) return false;
     if (level && record.level !== level) return false;
     if (basis && record.basis !== basis) return false;
+    if (status === 'review') return record.reviewFlags.length > 0;
+    if (status.startsWith('flag:')) return record.reviewFlags.includes(status.slice(5));
     if (status === 'spacing') return adjusted.has(record.code);
     return !status || record.status === status;
   });
@@ -525,12 +569,19 @@ function reset(status = '') {
     if (control.type === 'checkbox') control.checked = false;
     else control.value = '';
   }
+  renderCounties();
   el('status').value = status;
   filterRecords();
 }
 
 function openFilter() {
-  if (location.hash === '#spacing') reset('spacing');
+  const code = location.hash.match(/^#code=(15[0-9]{4}(?:[0-9]{3})?)$/);
+  if (code) {
+    reset();
+    el('q').value = code[1];
+    filterRecords();
+  } else if (location.hash === '#review') reset('review');
+  else if (location.hash === '#spacing') reset('spacing');
   else if (location.hash === '#confirmed') reset(confirmed);
   else if (!location.hash) reset();
 }
@@ -538,12 +589,13 @@ function openFilter() {
 renderHeader();
 renderFilters();
 for (const control of controls) control.addEventListener('input', filterRecords);
-el('reset').onclick = () => reset();
+el('reset').onclick = () => { reset(); if (location.hash) history.replaceState(null, '', location.href.split('#')[0]); };
 el('confirmed').onclick = () => reset(confirmed);
 el('prev').onclick = () => show(position - 1);
 el('next').onclick = () => show(position + 1);
 window.addEventListener('hashchange', openFilter);
-if (['#spacing', '#confirmed'].includes(location.hash)) openFilter();
+if (location.hash === '#title') filterRecords();
+else if (/^#(?:spacing|confirmed|review|code=)/.test(location.hash)) openFilter();
 else filterRecords();
 </script>
 </body>

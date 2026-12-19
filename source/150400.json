@@ -359,12 +359,12 @@
     "type": "街道",
     "parentCode": "150402",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按红山区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "红山区政府用例以 ᠲᠢᠶᠸ ᠨᠠᠨ 音译铁南，原选用稿写作 ᠲᠢᠶᠧ ᠨᠠᠨ。保留原稿，不套用临河区同名街道的意译。",
     "sources": [
       {
         "kind": "维基数据",
@@ -381,6 +381,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠢᠶᠸ ᠨᠠᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "红山区人民政府蒙古文网（2020-04-27）",
+        "url": "https://mgl.hongshanqu.gov.cn/1B422/1B4222/2020/4/27/5e67a8057e215de88ab4f041607482e8.html",
+        "note": "红山区政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2020-04-27",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -499,12 +509,12 @@
     "type": "街道",
     "parentCode": "150402",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按红山区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按红山区及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -521,6 +531,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠴᠢᠶᠤᠤ ᠪᠸᠢ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "红山区人民政府蒙古文网（2022-01-14）",
+        "url": "https://mgl.hongshanqu.gov.cn/1B422/1B4222/2022/1/14/9e199d50b84633cb29d8fab2d9186297.html",
+        "note": "红山区政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2022-01-14",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -532,12 +552,12 @@
     "type": "镇",
     "parentCode": "150402",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -554,6 +574,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠤᠩ ᠮᠢᠶᠤᠤᠽᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "红山区人民政府蒙古文网（2020-01-15）",
+        "url": "https://mgl.hongshanqu.gov.cn/1B422/1B4222/2020/1/15/2f07cffefc7d38a14d54ba14aa4f39f8.html",
+        "note": "红山区政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2020-01-15",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -869,12 +899,12 @@
     "type": "镇",
     "parentCode": "150403",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按元宝山区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按元宝山区及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -891,6 +921,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠹᠧᠩ ᠱᠦᠢ ᠭᠸᠦ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "元宝山区人民政府蒙古文网（2026-01-22）",
+        "url": "http://mgl.ybs.gov.cn//1B452/1B4522/2026/1/22/60bd8b8c3dc5cd9323752fc365a83d96.html",
+        "note": "元宝山区政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-01-22",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -930,25 +970,26 @@
   {
     "code": "150403102",
     "name": "美丽河镇",
-    "mn": "ᠮᠡᠢᠷᠡᠨ ᠭᠣᠣᠯ ᠪᠠᠯᠭᠠᠰᠤ",
+    "mn": "ᠮᠤᠬᠤᠷ ᠭᠣᠣᠯ ᠪᠠᠯᠭᠠᠰᠤ",
     "level": "乡级",
     "type": "镇",
     "parentCode": "150403",
     "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
-    "edited": false,
-    "reviewReason": "按元宝山区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "edited": true,
+    "reviewReason": "元宝山区政府蒙古文标题和正文的专名 ᠮᠤᠬᠤᠷ 与项目审阅表一致。《地名由来》记载“毛呼热音高勒”，意为半截河。改正维基数据稿的 ᠮᠡᠢᠷᠡᠨ。河、镇的拼写沿用审阅表 ᠭᠣᠣᠯ ᠪᠠᠯᠭᠠᠰᠤ，保留政府原文供比对。",
     "sources": [
       {
         "kind": "维基数据",
         "mn": "ᠮᠡᠢᠷᠡᠨ ᠭᠣᠣᠯ ᠪᠠᠯᠭᠠᠰᠤ",
         "title": "维基数据 Q14207621",
         "url": "https://www.wikidata.org/wiki/Q14207621",
-        "note": "蒙文标签。上级与中文名相符，代码相符",
-        "encoding": "Unicode"
+        "note": "代码及上级相符，专名与当地蒙汉两种政府资料和审阅表均不符，排除。",
+        "encoding": "Unicode",
+        "excluded": true
       },
       {
         "kind": "项目审阅",
@@ -957,6 +998,24 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠮᠤᠬᠤᠷ ᠭᠤᠤᠯ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "元宝山区人民政府蒙古文网（2026-10-14）",
+        "url": "http://mgl.ybs.gov.cn//1B452/1B4522/2026/10/22/03dc094235af959cf8af23b31710f1b4.html",
+        "note": "元宝山区政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-10-14",
+        "checkedOn": "2026-12-19"
+      }
+    ],
+    "background": [
+      {
+        "title": "元宝山区人民政府《地名由来》美丽河镇条（2026-01-12）",
+        "url": "https://www.ybs.gov.cn/zjybs/lswh/202203/t20220330_1752182.html",
+        "published": "2026-01-12",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -968,12 +1027,12 @@
     "type": "镇",
     "parentCode": "150403",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -990,6 +1049,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠫᠢᠩᠵᠤᠸᠠᠩ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "元宝山区人民政府蒙古文网（2026-06-05）",
+        "url": "http://mgl.ybs.gov.cn//1B452/1B4522/2026/6/5/7ae2fc75d3d7adc5e3f228c19095956a.html",
+        "note": "元宝山区政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-06-05",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1305,12 +1374,12 @@
     "type": "镇",
     "parentCode": "150404",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按松山区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按松山区及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1327,6 +1396,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠴᠢᠳᠬᠤᠯᠠᠩ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "松山区人民政府蒙古文网（2024-10-25）",
+        "url": "http://mgl.ssq.gov.cn//1B442/1B4422/2024/10/25/12bce1c708665e2b9103c97ada05960f.html",
+        "note": "松山区政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2024-10-25",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1338,12 +1417,12 @@
     "type": "镇",
     "parentCode": "150404",
     "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 1,
-    "governmentIndex": null,
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
-    "edited": false,
-    "reviewReason": "“大庙”两稿一致，独立列名的“镇”取项目审阅表 ᠪᠠᠯᠭᠠᠰᠤ。",
+    "edited": true,
+    "reviewReason": "松山区政府报道有完整镇名，音译元音及变体选择符与原稿不同。保留原选用稿的 ᠮᠢᠶᠣᠤ 和镇通名 ᠪᠠᠯᠭᠠᠰᠤ。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1360,6 +1439,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠳ᠋ᠠ ᠮᠢᠶᠤᠤ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "松山区人民政府蒙古文网（2024-10-25）",
+        "url": "http://mgl.ssq.gov.cn//1B442/1B4422/2024/10/25/12bce1c708665e2b9103c97ada05960f.html",
+        "note": "松山区政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2024-10-25",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1437,12 +1526,12 @@
     "type": "镇",
     "parentCode": "150404",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1459,6 +1548,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠠᠷᠠᠲᠣᠬᠤᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "松山区人民政府蒙古文网（2025-02-08）",
+        "url": "http://mgl.ssq.gov.cn//1B442/1B4422/2025/2/8/62ec7b1bb7272719a5b302a12ef79c1d.html",
+        "note": "松山区政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-02-08",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2560,12 +2659,12 @@
     "type": "镇",
     "parentCode": "150422",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2590,6 +2689,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠯᠦᠩᠴᠠᠩ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "巴林左旗人民政府蒙古文网（2023-10-11）",
+        "url": "http://mgl.blzq.gov.cn//1732/17322/2023/10/11/d6125a5454a5ffd0dffc547fac0c17c4.html",
+        "note": "巴林左旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2023-10-11",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2601,12 +2710,12 @@
     "type": "镇",
     "parentCode": "150422",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2631,6 +2740,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠠᠷᠪᠠᠨ ᠭᠤᠷᠪᠠᠨ ᠣᠪᠣᠭ᠎ᠠ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "巴林左旗人民政府蒙古文网（2022-08-19）",
+        "url": "http://mgl.blzq.gov.cn//1732/17322/2022/8/19/f80f5c5c6a6a9b56f3bde0f78be58f83.html",
+        "note": "巴林左旗政府蒙古文正文用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2022-08-19",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2642,12 +2761,12 @@
     "type": "镇",
     "parentCode": "150422",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2672,6 +2791,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠢᠯᠡᠭᠦᠳᠠᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "巴林左旗人民政府蒙古文网（2022-11-29）",
+        "url": "http://mgl.blzq.gov.cn//1732/17322/2022/11/29/b8d6f9a3c609221bfaac07134579c597.html",
+        "note": "巴林左旗政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2022-11-29",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2683,12 +2812,12 @@
     "type": "镇",
     "parentCode": "150422",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2713,6 +2842,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠹᠦ᠋ ᠾᠧ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "巴林左旗人民政府蒙古文网（2022-11-29）",
+        "url": "http://mgl.blzq.gov.cn//1732/17322/2022/11/29/b8d6f9a3c609221bfaac07134579c597.html",
+        "note": "巴林左旗政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2022-11-29",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2724,12 +2863,12 @@
     "type": "镇",
     "parentCode": "150422",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2754,6 +2893,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠶᠠᠨ᠋ᠠᠭᠤᠯᠠ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "巴林左旗人民政府蒙古文网（2022-11-23）",
+        "url": "http://mgl.blzq.gov.cn//1732/17322/2022/11/23/0b87eada14b5f81ff93ab9f6b30f6294.html",
+        "note": "巴林左旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2022-11-23",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2765,12 +2914,12 @@
     "type": "镇",
     "parentCode": "150422",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林左旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2795,6 +2944,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠠᠷᠠᠬᠠᠳᠠ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "巴林左旗人民政府蒙古文网（2022-11-29）",
+        "url": "http://mgl.blzq.gov.cn//1732/17322/2022/11/29/b8d6f9a3c609221bfaac07134579c597.html",
+        "note": "巴林左旗政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2022-11-29",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3231,12 +3390,12 @@
     "type": "镇",
     "parentCode": "150423",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林右旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应巴林右旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3261,6 +3420,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠶᠠᠨᠬᠤᠰᠢᠭᠤ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "巴林右旗蒙文网（2026-03-30）",
+        "url": "http://mgl.blyq.gov.cn/1742/17423/2026/3/30/19a0354fbfda4983de6af15c47969b8e.html",
+        "note": "巴林右旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-03-30",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3566,12 +3735,12 @@
     "type": "镇",
     "parentCode": "150424",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3588,6 +3757,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠨ ᠴᠧᠩᠽᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "林西县人民政府蒙古文网（2021-07-12）",
+        "url": "http://mgl.linxixian.gov.cn/1B372/1B3722/2021/7/12/23edf2d6d2467781a80420961c9a6fb1.html",
+        "note": "林西县政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2021-07-12",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3599,12 +3778,12 @@
     "type": "镇",
     "parentCode": "150424",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3621,6 +3800,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠨ ᠯᠢᠨ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "林西县人民政府蒙古文网（2021-04-30）",
+        "url": "http://mgl.linxixian.gov.cn/1B372/1B3722/2021/4/30/ce3d8c70c1ccb48c7fa3b462498a888c.html",
+        "note": "林西县政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2021-04-30",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3992,12 +4181,12 @@
     "type": "镇",
     "parentCode": "150425",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按克什克腾旗及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按克什克腾旗及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4014,6 +4203,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠢᠦᠢ ᠵᠧᠦ ᠳ᠋ᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "内蒙古赤峰市克什克腾旗政府门户网站（2025-04-24）",
+        "url": "http://mgl.kskt.gov.cn/1692/16923/2025/4/24/dfce08155ab1bdcf5cf9481cb5734061.html",
+        "note": "克什克腾旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-04-24",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -4058,12 +4257,12 @@
     "type": "镇",
     "parentCode": "150425",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4080,6 +4279,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠳᠠᠯᠠᠢ᠌ᠨᠠᠭᠤᠷ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "内蒙古赤峰市克什克腾旗政府门户网站（2025-04-24）",
+        "url": "http://mgl.kskt.gov.cn/1692/16923/2025/4/24/80f3076ce0dfcb5c8d19ddaee35d7352.html",
+        "note": "克什克腾旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-04-24",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -4091,12 +4300,12 @@
     "type": "镇",
     "parentCode": "150425",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4113,6 +4322,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠥᠩ ᠰᠢᠩ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "内蒙古赤峰市克什克腾旗政府门户网站（2025-04-24）",
+        "url": "http://mgl.kskt.gov.cn/1692/16923/2025/4/24/b19d3f612176a4efec293230d0627ca7.html",
+        "note": "克什克腾旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-04-24",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -4574,12 +4793,12 @@
     "type": "镇",
     "parentCode": "150426",
     "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 2,
-    "governmentIndex": null,
+    "basis": "政务用例",
+    "sourceIndex": 3,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
-    "edited": false,
-    "reviewReason": "“套海”采用项目审阅表 ᠲᠣᠬᠣᠢ，与同旗白音套海苏木写法一致。",
+    "edited": true,
+    "reviewReason": "翁牛特旗政府用例中的专名连写，字母亦有差异。原稿“套海”保留项目审阅表的 ᠲᠣᠬᠣᠢ，与同旗白音套海苏木一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4604,6 +4823,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠤᠳᠠᠨᠳᠤᠬᠤᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "翁牛特旗人民政府蒙古文网（2025-04-08）",
+        "url": "http://mgl.wnt.gov.cn/1752/17522/2025/4/8/08f40f8f0e6e2318c7d97f211fd20c5f.html",
+        "note": "翁牛特旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2025-04-08",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -5361,12 +5590,12 @@
     "type": "镇",
     "parentCode": "150428",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -5383,6 +5612,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠨᠠᠷᠢᠨ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "喀喇沁旗人民政府蒙古文网（2024-10-29）",
+        "url": "http://mgl.klq.gov.cn//1B032/1B0322/2024/12/17/fc1e22393218293777cd331892ed1dd3.html",
+        "note": "喀喇沁旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2024-10-29",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -6465,12 +6704,12 @@
     "type": "镇",
     "parentCode": "150430",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -6487,6 +6726,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠩ ᠯᠦᠩ ᠸᠠ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "敖汉旗人民政府蒙古文网（2025-04-21）",
+        "url": "http://mgl.ahq.gov.cn/1B192/1B1925/2025/4/21/b5ee7eac518a86a16fe12ac05881d362.html",
+        "note": "敖汉旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2025-04-21",
+        "checkedOn": "2026-12-19"
       }
     ]
   },

@@ -457,12 +457,12 @@
     "type": "镇",
     "parentCode": "150702",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按海拉尔区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按海拉尔区及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿基本字母一致，分词或间隔有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -479,6 +479,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠠᠭᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "海拉尔区人民政府蒙古文政务网站（2026-04-17）",
+        "url": "http://mgl.hailar.gov.cn//1286/12863/2026/4/17/31b6c305c38a6b69bd5e051d2d5a5cc0.html",
+        "note": "海拉尔区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-04-17",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1384,12 +1394,12 @@
     "type": "镇",
     "parentCode": "150722",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1406,6 +1416,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠣᠩ ᠶᠠᠨ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "莫力达瓦达斡尔族自治旗人民政府蒙古文网（2021-04-20）",
+        "url": "http://mgl.mldw.gov.cn//1491/14919/2021/4/20/95d2d4e24de590509621fa067f16f9f0.html",
+        "note": "莫力达瓦达斡尔族自治旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2021-04-20",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1606,12 +1626,12 @@
     "type": "镇",
     "parentCode": "150722",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1628,6 +1648,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠠᠪᠤᠨ ᠣᠪᠣᠭ᠎ᠠ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "莫力达瓦达斡尔族自治旗人民政府蒙古文网（2025-10-15）",
+        "url": "http://mgl.mldw.gov.cn//1491/14915/2025/10/15/14e9b4db2d62248b2b0d24cd8ef2a157.html",
+        "note": "莫力达瓦达斡尔族自治旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-10-15",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3518,12 +3548,12 @@
     "type": "镇",
     "parentCode": "150727",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3540,6 +3570,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠦᠯᠦᠨ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "新巴尔虎右旗人民政府蒙古文网（2023-10-17）",
+        "url": "http://mgl.xbehyq.gov.cn//1452/14525/2023/10/17/503c30020596ad2cf64fd30bba5b6eb7.html",
+        "note": "新巴尔虎右旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2023-10-17",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3699,12 +3739,12 @@
     "type": "苏木",
     "parentCode": "150727",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3721,6 +3761,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠣᠭ᠍ᠳᠠᠠᠭᠤᠯᠠ ᠰᠤᠮᠤ",
+        "title": "新巴尔虎右旗人民政府蒙古文网（2026-11-10）",
+        "url": "http://mgl.xbehyq.gov.cn/1451/14515/2026/11/12/ab43523a1ff097de2d66b6ba0dc70389.html",
+        "note": "新巴尔虎右旗政府蒙古文正文用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-11-10",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -4298,12 +4348,12 @@
     "type": "镇",
     "parentCode": "150782",
     "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 1,
-    "governmentIndex": null,
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
-    "edited": false,
-    "reviewReason": "项目审阅表保留“免渡”所对应的 ᠮᠡᠨᠳᠦ 和河名通称，公开稿按汉字逐音转写。",
+    "edited": true,
+    "reviewReason": "牙克石市政府用例与原稿都保留 ᠮᠡᠨᠳᠦ 和河名通称。原稿仍用 ᠭᠣᠣᠯ，政府原文写作 ᠭᠤᠤᠯ。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4320,6 +4370,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠮᠡᠨᠳᠦ ᠭᠤᠤᠯ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "牙克石市人民政府蒙古文政务网站（2025-05-07）",
+        "url": "https://mgl.yks.gov.cn//1326/13264/2025/5/7/41ec3c48001a5ca4f4bf957540e97893.html",
+        "note": "牙克石市政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-05-07",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -4364,12 +4424,12 @@
     "type": "镇",
     "parentCode": "150782",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按牙克石市及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按牙克石市及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4386,6 +4446,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠴᠤᠤ ᠾᠧ ᠶᠤᠸᠠᠨ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "牙克石市人民政府蒙古文政务网站（2025-05-07）",
+        "url": "https://mgl.yks.gov.cn//1326/13264/2025/5/7/417dd6c668d76f559aa0b642e00eb775.html",
+        "note": "牙克石市政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-05-07",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -4562,12 +4632,12 @@
     "type": "镇",
     "parentCode": "150782",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按牙克石市及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "牙克石市政府用例有 ᠶᠡᠬᠡ，区别于同市图里河镇。中间一词写作 ᠲᠤᠯᠢ，原选用稿为 ᠲᠣᠣᠯᠢ，暂保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4584,6 +4654,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠶᠡᠬᠡ ᠲᠤᠯᠢ ᠭᠣᠣᠯ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "牙克石市人民政府蒙古文政务网站（2025-11-27）",
+        "url": "https://mgl.yks.gov.cn//1326/13264/2025/11/27/28f409ec66baba7ffc869bc78dd016dc.html",
+        "note": "牙克石市政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-11-27",
+        "checkedOn": "2026-12-19"
       }
     ]
   },

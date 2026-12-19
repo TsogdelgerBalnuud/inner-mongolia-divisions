@@ -24,3 +24,9 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 ## 同名核对
 
 [homonyms.json](homonyms.json) 的 `name`、`mn` 分别按中文、蒙古文选用全称逐字符分组，列出重名的 `codes`。其中 `sameParent` 表示至少两条同属一个上级，`differentSpelling` 表示忽略间隔与变体选择符后仍存在蒙古文字母差异。同名地点须靠区划代码区分。
+
+## 核对提示和日期
+
+[review.json](review.json) 只列出带核对提示的记录。完整记录的 `reviewFlags` 可有多项。政府出处异写、同名异写、主要依据为内部审阅或仅一项维基数据仅表示值得复查。缺公开全称表示排除不适用的对象后没有公开链接。尚无政府逐字匹配与完全没有公开材料应分别统计。
+
+有日期的出处分别用 `published` 表示材料标注的发布日期，`checkedOn` 表示项目实际查阅日。未记录的时间保持缺省。更多实例见[同名异写](../HOMONYMS.md)与[查证入口](../REFERENCES.md)。

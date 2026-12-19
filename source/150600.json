@@ -2362,12 +2362,12 @@
     "type": "镇",
     "parentCode": "150624",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2384,6 +2384,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠮᠧᠩ ᠰᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "鄂托克旗人民政府蒙古文网站（2026-12-07）",
+        "url": "http://mgl.eq.gov.cn/1631/16312/2026/12/11/fca3b6eccf598f00e5a09edbe16f30b9.html",
+        "note": "鄂托克旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-12-07",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2436,12 +2446,12 @@
     "type": "镇",
     "parentCode": "150624",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按鄂托克旗及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按鄂托克旗及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2458,6 +2468,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠴᠢ ᠫᠠᠨ ᠵᠢᠩ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "鄂托克旗人民政府蒙古文网站（2026-12-07）",
+        "url": "http://mgl.eq.gov.cn/1631/16312/2026/12/11/16f4c9b70152c0c5bdb70375c00bf838.html",
+        "note": "鄂托克旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-12-07",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2690,12 +2710,12 @@
     "type": "镇",
     "parentCode": "150625",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2712,6 +2732,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠯᠭᠤᠨ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "杭锦旗人民政府蒙古文网站（2024-09-13）",
+        "url": "http://mgl.hjq.gov.cn/1591/15913/2024/9/13/7781f4d1a5ca95c2965dbcb53db2d413.html",
+        "note": "杭锦旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2024-09-13",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2756,12 +2786,12 @@
     "type": "镇",
     "parentCode": "150625",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2778,6 +2808,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠥᠬᠡᠮᠣᠳᠤ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "杭锦旗人民政府蒙古文网站（2024-10-31）",
+        "url": "http://mgl.hjq.gov.cn/1591/15913/2024/10/31/00dd039f1a8d8b5ce05f6d2aaffa1b57.html",
+        "note": "杭锦旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2024-10-31",
+        "checkedOn": "2026-12-19"
       }
     ]
   },

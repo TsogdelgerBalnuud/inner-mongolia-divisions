@@ -50,6 +50,18 @@ try {
   assert.equal(await page.locator('#sources .mong').count(),1);
   await shot('all');
 
+  await page.goto(target+'#code=150421105');
+  await count(1);
+  assert.match(await page.locator('#path').innerText(), /150421105/);
+  await page.click('#extras button');
+  assert.ok((await page.evaluate(()=>window.copied)).endsWith('#code=150421105'));
+  await page.goto(target+'#review');
+  await count(records.filter(r=>r.reviewFlags.length).length);
+  await reset();
+  await page.selectOption('#area','赤峰市');
+  await page.selectOption('#county','150424');
+  await count(records.filter(r=>r.parentCode==='150424'||r.code==='150424').length);
+  await reset();
   await page.fill('#q','林西县新林镇');
   await count(1);
   assert.match(await page.locator('#path').innerText(), /150424102/);

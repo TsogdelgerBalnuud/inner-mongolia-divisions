@@ -360,12 +360,12 @@
     "type": "街道",
     "parentCode": "150202",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按东河区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "东河区政府两篇标题分别采用音译 ᠲᠢᠶᠠᠨ ᠵᠢᠶᠣᠣ 和意译 ᠲᠡᠭᠷᠢᠯᠢᠭ ᠬᠦᠪᠡᠬᠦᠨ。原选用稿的音译末字母与前者有别，暂保留并列待核。",
     "sources": [
       {
         "kind": "维基数据",
@@ -382,6 +382,26 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠢᠶᠠᠨ ᠵᠢᠶᠣᠣ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "包头市东河区政府门户网站（2026-10-13）",
+        "url": "http://mgl.donghe.gov.cn/1841/18416/2026/10/13/3118c266817e0c9070f1ae56298b8a2b.html",
+        "note": "东河区政府蒙古文标题用例。按原文截取地名部分。此篇使用音译。",
+        "encoding": "Unicode",
+        "published": "2026-10-13",
+        "checkedOn": "2026-12-19"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠡᠭᠷᠢᠯᠢᠭ ᠬᠦᠪᠡᠬᠦᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "包头市东河区政府门户网站（2026-06-30）",
+        "url": "http://mgl.donghe.gov.cn/1841/18416/2026/7/1/8c219ec0fe08db2b3504cdc9e6f3200d.html",
+        "note": "东河区政府蒙古文标题用例。按原文截取地名部分。此篇使用意译。",
+        "encoding": "Unicode",
+        "published": "2026-06-30",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -433,13 +453,13 @@
     "level": "乡级",
     "type": "街道",
     "parentCode": "150202",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
+    "governmentMatchIndex": 2,
     "edited": false,
-    "reviewReason": "按东河区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "东河区政府正文使用铁西音译和完整街道通名，与选用稿一致。乌兰浩特市同名街道另据当地资料处理。",
     "sources": [
       {
         "kind": "维基数据",
@@ -456,6 +476,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠢᠶᠧ ᠰᠢ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "包头市东河区政府门户网站（2024-10-23）",
+        "url": "http://mgl.donghe.gov.cn/1843/18434/2024/10/23/8b3a588e9a2cca4ad27e3055403f1b52.html",
+        "note": "东河区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2024-10-23",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -507,13 +537,13 @@
     "level": "乡级",
     "type": "街道",
     "parentCode": "150202",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
+    "governmentMatchIndex": 2,
     "edited": false,
-    "reviewReason": "按东河区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "东河区政府蒙古文页面有完整名称，按项目间隔规则比较，与选用稿一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -530,6 +560,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠶᠠᠩ ᠭᠧ ᠯᠧᠩ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "包头市东河区政府门户网站（2026-09-18）",
+        "url": "http://mgl.donghe.gov.cn/1841/18416/2026/9/18/822ce98a215828ecfc99e72e428707bb.html",
+        "note": "东河区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-09-18",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -540,13 +580,13 @@
     "level": "乡级",
     "type": "镇",
     "parentCode": "150202",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
+    "governmentMatchIndex": 2,
     "edited": false,
-    "reviewReason": "按东河区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "东河区政府蒙古文页面有完整名称，按项目间隔规则比较，与选用稿一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -563,6 +603,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠾᠧ ᠳ᠋ᠦᠩ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "包头市东河区政府门户网站（2026-08-18）",
+        "url": "http://mgl.donghe.gov.cn/1841/18417/2026/8/18/c2ef85f75ccf9225dcabfe4b8aa89b9f.html",
+        "note": "东河区政府蒙古文正文用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-08-18",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1593,12 +1643,12 @@
     "type": "镇",
     "parentCode": "150204",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1615,6 +1665,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠩ ᠱᠧᠩ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "包头市青山区政府门户网站（2026-01-20）",
+        "url": "http://mgl.qsq.gov.cn//1802/18025/2026/3/2/64143efdfeb418c3e63c2bcca9ccdfa4.html",
+        "note": "青山区政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-01-20",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2198,12 +2258,12 @@
     "type": "街道",
     "parentCode": "150207",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。",
+    "reviewReason": "公开条目与项目审阅表所指地名相同，采用公开条目的字母和分词。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2220,6 +2280,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠠᠶ᠋ᠢᠬᠠᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "包头市九原区政府门户网站（2026-12-09）",
+        "url": "https://mgl.jiuyuanqu.gov.cn//1911/19115/2026/12/9/901270bd8d88e32d5d37cbce02d0467b.html",
+        "note": "九原区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-12-09",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2352,13 +2422,13 @@
     "level": "乡级",
     "type": "镇",
     "parentCode": "150207",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
+    "governmentMatchIndex": 2,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "九原区政府蒙古文页面有完整名称，按项目间隔规则比较，与选用稿一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2375,6 +2445,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠮᠠ ᡂᠢ ᠪᠠᠯᠭᠠᠰᠤ",
+        "title": "包头市九原区政府门户网站（2025-09-05）",
+        "url": "https://mgl.jiuyuanqu.gov.cn//1911/19117/2025/10/13/214fdc5ab58708142296a14ec4b5e434.html",
+        "note": "九原区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-09-05",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2435,12 +2515,12 @@
     "type": "镇",
     "parentCode": "150207",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应九原区的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应九原区的条目。属地政府用例与选用稿基本字母一致，分词或间隔有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2465,6 +2545,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠣᠷᠢᠨᠭᠡᠷ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "包头市九原区政府门户网站（2026-12-02）",
+        "url": "https://mgl.jiuyuanqu.gov.cn/1911/19116/2026/12/2/4450025dc645b4f1186209b2e5e93c4a.html",
+        "note": "九原区政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-12-02",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2548,12 +2638,12 @@
     "type": "苏木",
     "parentCode": "150207",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应九原区的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应九原区的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2578,6 +2668,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠠᠭ᠋ᠠᠷᠤᠲᠠᠢ ᠰᠤᠮᠤ",
+        "title": "包头市九原区政府门户网站（2024-09-09）",
+        "url": "https://mgl.jiuyuanqu.gov.cn//1912/19121/2024/11/15/3035f33d54276758915706d9741d768d.html",
+        "note": "九原区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2024-09-09",
+        "checkedOn": "2026-12-19"
       }
     ]
   },

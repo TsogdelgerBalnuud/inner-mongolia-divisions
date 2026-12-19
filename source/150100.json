@@ -170,12 +170,12 @@
     "type": "街道",
     "parentCode": "150102",
     "status": "整理选用",
-    "basis": "仅内部参考",
-    "sourceIndex": 1,
-    "governmentIndex": null,
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": true,
-    "reviewReason": "保留项目审阅表中完整的“锡林郭勒北路”，参照同区北路街道的结构补齐通名。",
+    "reviewReason": "新城区政府两篇报道均有“锡林郭勒北路街道”全称。“郭勒”分别写作 ᠭᠤᠤᠯ 和 ᠭᠣᠣᠯ。沿用原选用稿的 ᠭᠣᠣᠯ、属格及“北”的写法。省去“郭勒”的维基数据仍排除。ONON 标注省去“路”后的属格，仅作对照。",
     "sources": [
       {
         "kind": "维基数据",
@@ -193,6 +193,35 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠯᠢ᠎ᠶ᠋ᠢᠨ ᠭᠤᠤᠯ ᠬᠤᠶ᠋ᠢᠲᠤ᠌ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区政府门户网站（2026-07-02）",
+        "url": "http://mgl.xinchengqu.gov.cn/1211/12112/2026/7/2/f5ed8df4459ff7afac9b72f4583aa852.html",
+        "note": "新城区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-07-02",
+        "checkedOn": "2026-12-19"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠯᠢ ᠵᠢᠨ ᠭᠣᠣᠯ ᠬᠣᠢ᠌ᠲᠤ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区政府门户网站（2025-12-04）",
+        "url": "http://mgl.xinchengqu.gov.cn/1211/12112/2025/12/4/a92c75c136dbf525666030630f2390b2.html",
+        "note": "新城区政府蒙古文标题用例。按原文截取地名部分。同篇正文另见 ᠭᠤᠤᠯ。",
+        "encoding": "Unicode",
+        "published": "2025-12-04",
+        "checkedOn": "2026-12-19"
+      },
+      {
+        "kind": "ONON 地图",
+        "mn": "ᠰᠢᠯᠢ ᠶᠢᠨ ᠭᠤᠣᠯ ᠬᠤᠢᠲᠤ ᠵᠠᠮ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "ONON 地图 · 搜“锡林郭勒北路街道”",
+        "url": "https://map.onon.cn/home/index",
+        "checkedOn": "2026-12-19",
+        "note": "本次首项显示呼和浩特市新城区。动态检索，无固定单项链接。只用作专名和通名对照。",
+        "encoding": "Unicode"
       }
     ]
   },
@@ -237,12 +266,12 @@
     "type": "街道",
     "parentCode": "150102",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按新城区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "新城区政府用例在两处 ᠵᠡᠭᠡᠯᠢ 之间未写属格。保留公开条目的属格，原文间隔仅在来源项中保留。",
     "sources": [
       {
         "kind": "维基数据",
@@ -259,6 +288,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠵᠡᠭᠡᠯᠢ  ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区政府门户网站（2026-03-04）",
+        "url": "http://mgl.xinchengqu.gov.cn/1211/12112/2026/3/4/6ef3ae67fdc7a9f1b11b9709a05c53bb.html",
+        "note": "新城区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-03-04",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -310,13 +349,13 @@
     "level": "乡级",
     "type": "街道",
     "parentCode": "150102",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
+    "governmentMatchIndex": 2,
     "edited": false,
-    "reviewReason": "按新城区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "新城区政府蒙古文页面有完整名称，按项目间隔规则比较，与选用稿一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -333,6 +372,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠶᠢᠩ ᠰᠢᠨ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市新城区政府门户网站（2026-06-01）",
+        "url": "http://mgl.xinchengqu.gov.cn/1211/12112/2026/6/1/9d77d6aac8368f387d848db575880165.html",
+        "note": "新城区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-06-01",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -706,13 +755,13 @@
     "level": "乡级",
     "type": "街道",
     "parentCode": "150103",
-    "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 0,
-    "governmentIndex": null,
-    "governmentMatchIndex": null,
+    "status": "政务用例",
+    "basis": "政务用例",
+    "sourceIndex": 2,
+    "governmentIndex": 2,
+    "governmentMatchIndex": 2,
     "edited": false,
-    "reviewReason": "按回民区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "回民区政府蒙古文页面有完整名称，按项目间隔规则比较，与选用稿一致。",
     "sources": [
       {
         "kind": "维基数据",
@@ -729,6 +778,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠭᠤᠸᠠᠩ ᠮᠢᠩ ᠵᠠᠮ᠎ᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市回民区人民政府（2024-11-19）",
+        "url": "http://mgl.huiminqu.gov.cn/1222/12221/2024/11/19/0ccfd4bb122e279f5bc88e9f47a43748.html",
+        "note": "回民区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2024-11-19",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -806,12 +865,12 @@
     "type": "街道",
     "parentCode": "150103",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按回民区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "回民区政府用例提到通道街街道三顺店社区，地名仅列一组 ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ。沿用公开条目中区分“通道街”与“街道”的完整写法。",
     "sources": [
       {
         "kind": "维基数据",
@@ -828,6 +887,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠲᠦᠩ ᠳ᠋ᠣᠣ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "呼和浩特市回民区人民政府（2026-03-10）",
+        "url": "http://mgl.huiminqu.gov.cn/1221/12211/2026/3/16/e7da7de3edd0331c7c54c3677b3c2437.html",
+        "note": "回民区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-03-10",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1012,12 +1081,12 @@
     "type": "街道",
     "parentCode": "150104",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按玉泉区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按玉泉区及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1034,6 +1103,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠶᠡᠭᠡ ᠡᠮᠦᠨ᠎ᠡ ᠵᠡᠭᠡᠯᠢ᠎ᠶ᠋ᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "玉泉区人民政府蒙古文网站（2026-11-19）",
+        "url": "http://mgl.yuquan.gov.cn//A01A23A01/12315/2026/11/19/37c36fdd1e64bb0802bdda47f0d8fa09.html",
+        "note": "玉泉区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-11-19",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -1119,12 +1198,12 @@
     "type": "街道",
     "parentCode": "150104",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按玉泉区及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按玉泉区及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -1141,6 +1220,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠩ ᠯᠦᠩ ᠭᠤᠲᠤᠮᠵᠢ᠎ᠶ᠋ᠢᠨ ᠵᠡᠭᠡᠯᠢ ᠭᠤᠳᠤᠮᠵᠢ",
+        "title": "玉泉区人民政府蒙古文网站（2026-09-21）",
+        "url": "http://mgl.yuquan.gov.cn/A01A23A01/12316/2026/9/21/8c3474d3ea533108e4289329cdc89e48.html",
+        "note": "玉泉区政府蒙古文正文用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-09-21",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2057,12 +2146,12 @@
     "type": "镇",
     "parentCode": "150121",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2079,6 +2168,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠱᠠᠩᠳᠠ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "土默特左旗人民政府官方网站（2024-09-25）",
+        "url": "http://mgl.tmtzq.gov.cn//1154/11545/2024/10/9/e1d603f3b0efb045018df06ce97b09b6.html",
+        "note": "土默特左旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2024-09-25",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2090,12 +2189,12 @@
     "type": "镇",
     "parentCode": "150121",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。",
+    "reviewReason": "公开地名和项目审阅表基本字母相同，采用公开的 Unicode 文本。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2112,6 +2211,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠪᠠᠢ ᠮᠢᠶᠣᠣ ᠽᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "土默特左旗人民政府官方网站（2024-10-31）",
+        "url": "http://mgl.tmtzq.gov.cn//1154/11545/2024/11/14/226fcb90ab47f2af9ea86c304f0e7c47.html",
+        "note": "土默特左旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2024-10-31",
+        "checkedOn": "2026-12-19"
       }
     ]
   },

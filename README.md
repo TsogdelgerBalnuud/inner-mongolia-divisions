@@ -15,6 +15,8 @@
 
 **检索说明**　默认只检索选用名、代码和地名路径。勾选“查异写”可查未排除的对照文字。核对[同名地名](data/homonyms.json)时请同时看辖区与代码。
 
+可按盟市、旗县和核对条件筛选，分享[单条地名](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/#code=150102002)，或查阅[待核对清单](data/review.json)、[同名异写案例](HOMONYMS.md)和[查证入口及 ONON 地图核对记录](REFERENCES.md)。
+
 ## 上游地址与更新时间
 
 **首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布**。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
@@ -28,7 +30,7 @@
 
 2026-12-19 01:50 复查民政厅栏目，最新完整表仍为上述六月版，1,149 组中文名和代码均一致。**按上游公告和纠错线索人工核实后更新，无固定周期。** GitHub 自动检查提交的文件，不会定时抓取上游或覆盖校订稿。
 
-**蒙古文是项目选用稿，不代表官方审定。** 601 条有政府出处可查，其中 326 条能在统一历史分隔符后与政府 Unicode 原文逐字对应。7 条尚未找到可直接采用的公开蒙古文全称。查阅[来源、选择标准与例外](SOURCES.md)，或在网页展开“核对各来源原文”。
+**蒙古文是项目选用稿，不代表官方审定。** 680 条有政府出处可查，其中 336 条能在统一历史分隔符后与政府 Unicode 原文逐字对应。6 条尚未找到可直接采用的公开蒙古文全称。查阅[来源、选择标准与例外](SOURCES.md)，或在网页展开“核对各来源原文”。
 
 ### 如何跟进更新
 
@@ -42,7 +44,7 @@
 | --- | --- |
 | [names.json](data/names.json) | 小程序、网站、地图和地址选择器。UTF-8 数组，每条一个选用名 |
 | [names.csv](data/names.csv) | Excel、WPS 等。UTF-8 带 BOM，含主要出处、链接和选用理由 |
-| [full.json](data/full.json) | 核查全部 3,509 条出处记录、不同写法、排除项和校订说明 |
+| [full.json](data/full.json) | 核查全部 3,591 条出处记录、不同写法、排除项和校订说明 |
 | [manifest.json](data/manifest.json) | 检查数据日期、版本、数量及各文件 SHA-256 |
 | [docs/index.html](docs/index.html) | 离线查阅。表格软件若把词间距显示得不一致，可在这里检查竖排效果 |
 
@@ -53,7 +55,7 @@
 直接将 `data/names.json` 放入项目即可。需要查询函数时，也可以从 GitHub 安装指定版本，附 TypeScript 类型，无运行时依赖。
 
 ```sh
-npm install https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/archive/refs/tags/v1.0.0.tar.gz
+npm install https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/archive/refs/tags/v1.1.0.tar.gz
 ```
 
 ```js

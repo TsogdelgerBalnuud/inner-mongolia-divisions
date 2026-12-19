@@ -884,12 +884,12 @@
     "type": "镇",
     "parentCode": "152522",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应阿巴嘎旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应阿巴嘎旗的条目。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -914,6 +914,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠤᠩᠭᠤᠷᠭᠤᠤᠯ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "阿巴嘎旗人民政府（2026-10-22）",
+        "url": "https://mgl.abg.gov.cn//1B271/1B2715/2026/10/22/e9856b1f0dbfd27fb35a120ac7bace24.html",
+        "note": "阿巴嘎旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-10-22",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -925,12 +935,12 @@
     "type": "镇",
     "parentCode": "152522",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应阿巴嘎旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应阿巴嘎旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -955,6 +965,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠴᠠᠭ᠋ᠠᠨᠨᠠᠭᠤᠷ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "阿巴嘎旗人民政府（2026-10-05）",
+        "url": "https://mgl.abg.gov.cn//1B271/1B2715/2026/12/18/d6c5437acaa453ff3e3ca3a5771ecbfd.html",
+        "note": "阿巴嘎旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-10-05",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -2158,12 +2178,12 @@
     "type": "镇",
     "parentCode": "152525",
     "status": "整理选用",
-    "basis": "公开资料",
-    "sourceIndex": 2,
-    "governmentIndex": null,
+    "basis": "政务用例",
+    "sourceIndex": 3,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
-    "edited": false,
-    "reviewReason": "取项目审阅表分写，保留“满都胡”词尾 ᠬᠤ。",
+    "edited": true,
+    "reviewReason": "东乌珠穆沁旗政府用例保留“满都胡”词尾 ᠬᠤ。原选用稿继续按项目审阅表分写专名。",
     "sources": [
       {
         "kind": "维基数据",
@@ -2188,6 +2208,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠮᠠᠨᠳᠤᠬᠤᠪᠤᠯᠠᠭ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "东乌珠穆沁旗蒙古文政务门户网站（2026-06-26）",
+        "url": "https://mgl.dwq.gov.cn/1B041/1B0413/2026/6/26/9123e88139a7238fb1c77f9a13fb5fb2.html",
+        "note": "东乌珠穆沁旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-06-26",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3014,12 +3044,12 @@
     "type": "镇",
     "parentCode": "152527",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应太仆寺旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应太仆寺旗的条目。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3044,6 +3074,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠴᠢᠶᠠᠨ ᠵᠢᠨ ᠭ᠋ᠸᠦ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "太仆寺旗人民政府（2026-11-24）",
+        "url": "https://mgl.tpsq.gov.cn//1B261/1B2614/2026/11/24/6d614dd1e8dc5e24e37bb95551a09f72.html",
+        "note": "太仆寺旗政府蒙古文正文用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-11-24",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3055,12 +3095,12 @@
     "type": "镇",
     "parentCode": "152527",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应太仆寺旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应太仆寺旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3085,6 +3125,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠬᠤᠩ ᠴᠢ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "太仆寺旗人民政府（2026-03-12）",
+        "url": "https://mgl.tpsq.gov.cn/1B261/1B2614/2026/3/12/6413b1d54443a099652947c8c2e1a8ed.html",
+        "note": "太仆寺旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-03-12",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3096,12 +3146,12 @@
     "type": "镇",
     "parentCode": "152527",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应太仆寺旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应太仆寺旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3126,6 +3176,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠯᠦᠸᠧ ᠲᠦᠸᠧ ᠱᠠᠨ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "太仆寺旗人民政府（2026-09-29）",
+        "url": "https://mgl.tpsq.gov.cn//1B261/1B2614/2026/9/29/708fc2cc26e1350358cef089eb470a62.html",
+        "note": "太仆寺旗政府蒙古文标题用例。原文通名后接 ᠨ，地名字段截取至通名词干。",
+        "encoding": "Unicode",
+        "published": "2026-09-29",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3137,12 +3197,12 @@
     "type": "镇",
     "parentCode": "152527",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应太仆寺旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应太仆寺旗的条目。属地政府用例与选用稿仅变体选择符不同，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3167,6 +3227,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠶᠦᠩ ᠹᠧᠩ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "太仆寺旗人民政府（2026-07-03）",
+        "url": "https://mgl.tpsq.gov.cn/1B261/1B2614/2026/7/3/74dc8673e2fd5bd7ee8ddd9539a18be6.html",
+        "note": "太仆寺旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2026-07-03",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -3643,12 +3713,12 @@
     "type": "镇",
     "parentCode": "152529",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 3,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应正镶白旗的条目。",
+    "reviewReason": "维基数据与开放地图的基本字母一致，采用对应正镶白旗的条目。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -3673,6 +3743,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠰᠢᠩ ᠶᠣᠣ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "锡林郭勒盟正镶白旗（2025-09-30）",
+        "url": "https://mgl.zxbq.gov.cn//1B411/1B4116/2025/10/8/c268c038bbaada5812ce653875f28fcd.html",
+        "note": "正镶白旗政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-09-30",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
@@ -4281,12 +4361,12 @@
     "type": "镇",
     "parentCode": "152531",
     "status": "整理选用",
-    "basis": "公开资料",
+    "basis": "政务用例",
     "sourceIndex": 0,
-    "governmentIndex": null,
+    "governmentIndex": 2,
     "governmentMatchIndex": null,
     "edited": false,
-    "reviewReason": "按多伦县及中文名匹配公开条目，依现行建制选用。未核到政府蒙古文全称。",
+    "reviewReason": "按多伦县及中文名匹配公开条目，依现行建制选用。属地政府用例与选用稿字母写法有别，保留原稿。",
     "sources": [
       {
         "kind": "维基数据",
@@ -4303,6 +4383,16 @@
         "url": null,
         "note": "项目审阅表的旧字库转写，无公开链接。",
         "encoding": "蒙科立转写"
+      },
+      {
+        "kind": "官网用例",
+        "mn": "ᠳ᠋ᠠ ᠪᠸᠢ ᠭᠸᠦ ᠪᠠᠯᠭ᠋ᠠᠰᠤ",
+        "title": "多伦县人民政府（2025-08-29）",
+        "url": "http://mgl.dlx.gov.cn/1B241/1B2415/2025/10/28/d338baaf38eff2714e5b8469e9478f8d.html",
+        "note": "多伦县政府蒙古文标题用例。按原文截取地名部分。",
+        "encoding": "Unicode",
+        "published": "2025-08-29",
+        "checkedOn": "2026-12-19"
       }
     ]
   },
