@@ -1,0 +1,25 @@
+<view class="dm">
+  <view class="caption" wx:if="{{selected}}">
+    <text>内蒙古自治区 · {{selected.scope === 'admin' ? '民政区划' : '历史统计'}}</text>
+    <text>{{selected.asOf}}</text>
+  </view>
+  <view wx:if="{{message}}" class="warning">{{message}}</view>
+  <picker class="picker" wx:for="{{menus}}" wx:key="title" mode="selector" range="{{item.labels}}"
+    value="{{item.index}}" data-index="{{index}}" disabled="{{disabled || item.empty}}" catchchange="onPick">
+    <view class="choice {{disabled || item.empty ? 'disabled' : ''}}">
+      <text class="key">{{item.title}}</text>
+      <text class="value {{item.index ? 'picked' : ''}}">{{item.label}}</text>
+      <text aria-hidden="true">›</text>
+    </view>
+  </picker>
+  <view class="summary" wx:if="{{selected}}">
+    <text selectable="true">{{selected.fullName}}</text>
+    <text class="code" selectable="true">{{selected.code}}</text>
+    <view wx:if="{{selected.match.mn}}">
+      <text>{{selected.match.form}}　</text>
+      <text selectable="true" class="mn">{{selected.match.mn}}</text>
+    </view>
+    <view wx:if="{{selected.scope === 'history'}}" class="warning">历史统计归属，现名和隶属需另核。</view>
+    <button class="reset" size="mini" disabled="{{disabled}}" bindtap="reset">重新选择</button>
+  </view>
+</view>

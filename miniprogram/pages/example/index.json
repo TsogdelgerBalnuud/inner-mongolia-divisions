@@ -1,0 +1,4 @@
+{
+  "navigationBarTitleText": "内蒙古地区选择",
+  "usingComponents": { "diming-picker": "/components/diming-picker/index" }
+}

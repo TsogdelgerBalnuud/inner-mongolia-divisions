@@ -58,7 +58,7 @@ def valid_url(url, url_host):
 
 
 # Only hand-checked Chinese versions, never a general secondary-source fallback.
-PARALLEL_MEDIA = {'www.baotounews.com.cn', 'www.thepaper.cn', 'www.bynesrmtzx.cn', 'www.zblyw.net'}
+PARALLEL_MEDIA = {'szb.northnews.cn', 'www.baotounews.com.cn', 'www.thepaper.cn', 'www.bynesrmtzx.cn', 'www.zblyw.net'}
 
 
 def validate_source(doc, url_host):
@@ -107,6 +107,7 @@ def enrich(regular, refs, local, checks, url_host):
         require(r['town'] == ref['town'] and r['placeName'] == ref['zh']
                 and ref['kind'] == '地方政府蒙古文用例' and ref['form'] in ('含通名', '专名参考')
                 and url_host(ref['url']).endswith('.gov.cn') and ref['note'] and ref['field']
+                and ref.get('ime', False) is False
                 and ref['encoding'] in ('Unicode', '蒙科立转写')
                 and re.fullmatch('[0-9a-f]{64}', ref['pageSha256'])
                 and date.fromisoformat(ref['published']) <= date.fromisoformat(ref['retrieved']),
@@ -154,9 +155,13 @@ def bilingual_rows(regular, sources, url_host):
         if not mn or mn['kind'] not in ('地方政府蒙古文用例', '内蒙古自治区民政厅'):
             continue
         candidates = []
-        for key in r['zhEvidence']:
+        for key in r['zhEvidence'] + r['zhCandidates']:
             doc_id, ordinal = key.rsplit(':', 1)
             doc = sources[doc_id]
+            if key in r['zhCandidates']:
+                if (doc.get('parallelMnUrl') != mn['url']
+                        or doc['names'][int(ordinal)-1]['status'] != '同乡通名待核'):
+                    continue
             if url_host(doc['url']).endswith('.gov.cn') or doc.get('parallelMnUrl') == mn['url']:
                 candidates.append((doc, int(ordinal), key))
         doc, n, evidence = max(candidates, key=lambda item: (
@@ -164,6 +169,8 @@ def bilingual_rows(regular, sources, url_host):
             item[0]['asOf'] or '', item[2]), default=({}, 0, ''))
         if mn['field'] == '蒙汉地名对照':
             kind = '原文蒙汉对照'
+        elif evidence in r['zhCandidates']:
+            kind = '同一报道两版（通名待核）'
         elif doc.get('parallelMnUrl') == mn['url']:
             kind = '同一报道两版' if url_host(doc['url']).endswith('.gov.cn') else '同一报道两版（中文媒体）'
         elif doc:
@@ -299,6 +306,9 @@ def town_audit(towns, others, counties, checks, url_host):
         checked = date.fromisoformat(a['checkedOn'])
         require(a['title'] and a['note'] and valid_url(a['url'], url_host)
                 and (not a['published'] or date.fromisoformat(a['published']) <= checked), f'{code} 复查信息异常')
+        for mirror in a.get('mirrors', []):
+            require(valid_url(mirror['url'], url_host) and mirror['title'] and mirror['asOf'] == '2023'
+                    and date.fromisoformat(mirror['checkedOn']) <= checked, f'{code} 统计转载信息不全')
         full = a.get('fullList', {})
         state = '有同乡同名' if hits else '尚无同乡同名'
         if a.get('clueOnly'):
@@ -440,6 +450,12 @@ def review(rows, regular, docs, audit, checks, url_host):
                 checkedOn=max(d['checkedOn'] for d in docs))
     cohort, info['townAudit'], subset, progress = town_audit(towns, other_towns, output, checks, url_host)
     repeated = recheck(cohort, regular, docs, url_host)
+    if __package__:
+        from .followup import followup
+    else:
+        from followup import followup
+    latest = [a for a in cohort if a.get('furtherReview') == '2.5.0']
+    require(all(r.get('rechecked') == '2.4.0' for r in latest), '25 乡级单位超出前次范围')
     return output, info, cohort, {
         'data/county-review.csv': csv_data(
             ['县级代码','盟市','旗县区','最广资料范围','2023嘎查村条数','同乡同名嘎查村数','资料组数','列名次数',
@@ -447,6 +463,8 @@ def review(rows, regular, docs, audit, checks, url_host):
              '有同乡同名的统计乡级数','尚无同乡同名的统计乡级','复查资料','复查网址','复查日','复查结论'], summary),
         'data/town-review.csv': progress,
         'data/town-recheck.csv': repeated,
+        'data/town-followup.csv': recheck(latest, regular, docs, url_host),
+        'data/places-followup.csv': followup(cohort, regular, docs),
         'data/town-places.csv': place_report(cohort, regular, docs),
         'data/town-audit.csv': subset,
         'data/village-bilingual.csv': csv_data(

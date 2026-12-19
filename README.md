@@ -10,25 +10,30 @@
 
 | 需求 | 入口 | 用法 |
 | --- | --- | --- |
+| 拆分一批地址，保留原表和门牌 | [批量解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses) · [下载离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/workbench.html) | 粘贴或导入 CSV、TSV、TXT，每批最多 5,000 行。重名手选，导出全部行 |
+| 补充或更正蒙古文 | [纠错投稿](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#contribute) | 查地名或代码，竖排比对，附原文和日期。可下载草稿，公开提交需本人确认 |
+| 微信小程序里逐级选地区 | [组件 ZIP](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/diming-picker.zip) · [接入示例](miniprogram/README.md) | 复制组件目录，选择民政或历史统计名录，回传代码、日期、路径和蒙古文 |
 | 把一行地址拆成地区和详情 | [地址解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#address) | 试“图牧吉镇乌雅嘎查12号”。重名时选择上级 |
 | 在表单逐级选地区 | [地区选择器](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#picker) | 2026 民政版到乡镇，2023 统计版到村居。可复制路径和代码 |
-| 用拼音输入中文或传统蒙古文 | [查词](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#ime) · [Rime 包](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/diming-rime.zip) · [CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/ime.csv) | 输入 `wuyagacha` 或 `wygc` 后选词 |
+| 用拼音输入中文或传统蒙古文 | [查词](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#ime) · [Rime 包](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/diming-rime.zip) · [CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/ime.csv) | 输入 `wuyagacha` 或 `wygc` 后选词 |
 
-[下载三合一离线网页](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/toolkit.html) · [下载独立 JavaScript](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/diming.js) · [安装、接入与限制](TOOLKIT.md)。地址和查询只在本地处理。
+[下载三合一离线网页](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/toolkit.html) · [下载独立 JavaScript](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/diming.js) · [安装、接入与限制](TOOLKIT.md)。地址和查询只在本地处理。
 
 **手里有一张名单？** 打开[批量核对](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/batch.html)，粘贴表格或导入 UTF-8 CSV。勾选按盟市、旗县、乡镇、村居顺序排列的列，也可以只选代码列。试试“和平村”和“扎赉特旗图牧吉镇乌雅嘎查”。同名记录列出归属供选择，没依据的蒙古文留空。可复制结果回原表，也可导出带来源的 CSV。
 
-名单只在浏览器本地处理。[下载单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/batch.html)后断网可用，查看外部出处需要联网。每批上限 20,000 行，导出时只包含当前筛选结果。若要逐行贴回原表，先清除筛选并检查空行。唯一匹配仅表示本版数据中只有一项符合输入。
+名单只在浏览器本地处理。[下载单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/batch.html)后断网可用，查看外部出处需要联网。每批上限 20,000 行，导出时只包含当前筛选结果。若要逐行贴回原表，先清除筛选并检查空行。唯一匹配仅表示本版数据中只有一项符合输入。
 
 **乡级以上 1,149 条**，包括自治区、12 个盟市、103 个旗县市区、1,033 个苏木乡镇和街道。区划截至 **2026-06-30**，蒙古文校订于 **2026-12-19**。
 
-**村级历史名录 13,905 条**，包括 3,070 条嘎查、8,042 条其他村委会、2,793 条居委会，另列 687 条类似及虚拟统计记录。中文底表截至 **2023-06-30**。1,011 条有传统蒙古文参考，其中 432 条含通名，579 条仅作专名参考。其余 12,894 条留空。地名、底表机构名、地方资料所载机构名分别提供。
+**村级历史名录 13,905 条**，包括 3,070 条嘎查、8,042 条其他村委会、2,793 条居委会，另列 687 条类似及虚拟统计记录。中文底表截至 **2023-06-30**。1,056 条有传统蒙古文参考，其中 470 条含通名，586 条仅作专名参考。其余 12,849 条留空。地名、底表机构名、地方资料所载机构名分别提供。
 
 **旗县核对进度 · 2026-12-19**　103 个旗县市区均已复查。12 个找到整表，其中 1 个有明确资料时点的政府整表，4 个政府整表时点未明，5 个为历史整表，2 个为二手整表。其余 91 个只有局部资料，部分仅涉及社区。尚未核齐全区现行名单。
 
-[57 个乡级单位再查](data/town-recheck.csv) · [440 条逐村明细](data/town-places.csv) · [原 280 个单位的累计进度](data/town-audit.csv)。本轮 32 个单位的 218 条历史记录有同乡同名用例，25 个单位仍缺精确对应。56 个单位找到来源自身范围内的完整列举，多数来自历史资料。近年网页和旧档分列，详见[范围说明](VILLAGES.md#towns)。
+[25 个单位逐乡结论](FOLLOWUP.md) · [214 条逐村明细](data/places-followup.csv) · [荣丰办事处六村](FOLLOWUP.md#rongfeng)。新增 1 条严格对应，依据为 2023 年规划稿。24 个单位仍无严格对应。荣丰办事处有 4 村见简称用例，仍缺近期独立全表。
 
-全库累计 1,174 组资料共列名 6,725 次，能与 2023 年底表按同乡同名对应的嘎查村有 3,454 条。按旗县查看缺口可先读[逐县复查记录](source/references/county-audit.json)。核对蒙古文可下载[政府用例蒙汉对照 CSV](data/village-bilingual.csv)，按“对照方式”区分同一报道两版和项目配对。
+[前轮 57 个单位](data/town-recheck.csv) · [440 条明细](data/town-places.csv) · [原 280 个单位累计进度](data/town-audit.csv) · [核对范围](VILLAGES.md#towns) · [后续功能建议](ROADMAP.md)
+
+全库累计 1,214 组资料共列名 6,853 次，能与 2023 年底表按同乡同名对应的嘎查村有 3,455 条。按旗县查看缺口可先读[逐县复查记录](source/references/county-audit.json)。核对蒙古文可下载[政府用例蒙汉对照 CSV](data/village-bilingual.csv)，按“对照方式”区分同一报道两版和项目配对。
 
 [旗县汇总 CSV](data/county-review.csv) · [乡镇进度 CSV](data/town-review.csv) · [逐名对照 CSV](data/village-evidence.csv) · [全部资料和日期 JSON](data/county-review.json) · [查机构原称](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/review.html#committee) · [查 ONON 检索记录](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#onon)
 
@@ -49,7 +54,7 @@
 
 ## 上游地址与更新时间
 
-**[v2.4.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.4.0) 于北京时间 2026-12-19 19:10:31 发布**。[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.4.0)提供 UTC 时间。首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
+**[v2.5.0 版本信息与发布时间](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.5.0)** 可按 `published_at` 核对。首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
 
 | 资料 | 上游地址 | 本版对应时间 |
 | --- | --- | --- |
@@ -70,7 +75,7 @@
 ### 如何跟进更新
 
 - **跟随稳定版**　查看[最新发布](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)，或读取[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)的 `tag_name` 和 `published_at`（UTC）。从同一版本下载[校验清单](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest/download/manifest.json)与数据，按 SHA-256 验证。
-- **固定版本**　下载 [v2.4.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.4.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
+- **固定版本**　下载 [v2.5.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.5.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
 - **核对上游**　打开[上游地址与时间清单](upstream.json)或[直接读取 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/upstream.json)。`manifest.json` 中的 `asOf` 是区划截止日，`published` 是民政厅发布日期，`reviewDate` 是蒙古文校订日。
 
 ## 选择数据
@@ -93,7 +98,7 @@
 直接将 `data/names.json` 放入项目即可。需要查询函数时，也可以从 GitHub 安装指定版本，附 TypeScript 类型，无运行时依赖。
 
 ```sh
-npm install https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/archive/refs/tags/v2.4.0.tar.gz
+npm install https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/archive/refs/tags/v2.5.0.tar.gz
 ```
 
 ```js
@@ -140,4 +145,4 @@ print(row['sources'][row['sourceIndex']]['url'])
 
 [Search or copy traditional Mongolian names](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/) for the autonomous region, prefectures, counties and townships of Inner Mongolia. Use `data/names.json` for apps and `data/full.json` for evidence. Join on the 6- or 9-digit string `code`. The Chinese roster is dated 30 June 2026. Mongolian spellings are editorial selections, reviewed on 19 December 2026. Corrections with local sources are welcome.
 
-The [village archive](VILLAGES.md) is a separate historical snapshot dated 30 June 2023. 1,011 entries have a Mongolian reference. The [county comparison](data/county-review.json) preserves dated local usages separately. Never join the two datasets by truncating a statistical code.
+The [village archive](VILLAGES.md) is a separate historical snapshot dated 30 June 2023. 1,056 entries have a Mongolian reference. The [county comparison](data/county-review.json) preserves dated local usages separately. Never join the two datasets by truncating a statistical code.

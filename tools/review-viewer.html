@@ -168,9 +168,13 @@
       <a href="./index.html">乡级以上区划</a>
       <a href="./villages.html">村级统计名录</a>
       <a href="./toolkit.html">地址 · 选区 · 词库 →</a>
+      <a href="./workbench.html#addresses">批量解析地址</a>
+      <a href="./workbench.html#contribute">纠错投稿</a>
       <a href="./batch.html">批量核对地名 →</a>
       <a href="@@RAW@@/data/village-evidence.csv" id="download">逐名对照 CSV</a>
       <a href="@@RAW_TOWNS@@/data/town-review.csv">乡镇进度 CSV</a>
+      <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/town-followup.csv">25 个单位复查 CSV</a>
+      <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/places-followup.csv">214 条逐村对照 CSV</a>
       <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/town-recheck.csv">57 个单位再查 CSV</a>
       <a href="@@RAW_AUDIT@@/data/town-audit.csv">280 个乡级复查 CSV</a>
       <a href="@@RAW_PAIRS@@/data/village-bilingual.csv">蒙汉对照 CSV</a>
@@ -356,7 +360,10 @@ function select(code, writeHash = true) {
       add(item, 'p', entry.note);
       add(item, 'p', (entry.published || '发布日期未明') + ' · ' + entry.checkedOn + ' 查阅');
       sourceLink(item, entry.url, entry.title + ' ↗');
-      if (entry.rechecked) add(item, 'p', 'v' + entry.rechecked + ' 复查 · 同乡同名数包含历史表，其中 ' +
+      for (const m of entry.mirrors || []) {
+        sourceLink(item, m.url, m.title + ' · ' + m.asOf + ' 统计转载 ↗');
+      }
+      if (entry.rechecked) add(item, 'p', 'v' + (entry.furtherReview || entry.rechecked) + ' 复查 · 同乡同名数包含历史表，其中 ' +
         entry.recentGovCodes.length + ' 条见于 2024 年起发布的政府网页（排除已知 2024 年前时点）。');
       if (entry.mnList) {
         const m = entry.mnList;

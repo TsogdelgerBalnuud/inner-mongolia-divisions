@@ -17,6 +17,7 @@ export interface Reference {
   readonly note?: string
   readonly encoding?: string
   readonly pageSha256?: string
+  readonly ime?: false
 }
 export interface MapReview {
   readonly query: string

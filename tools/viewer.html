@@ -191,6 +191,7 @@
       <a href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
       <a id="villages" href="./villages.html">嘎查、村、社区（2023） →</a>
       <a href="./review.html">旗县名单核对 →</a>
+      <a href="./workbench.html#addresses">批量地址解析 →</a>
       <a href="./toolkit.html">地址 · 选区 · 词库 →</a>
       <a href="./batch.html">批量核对地名 →</a>
       <span>下载</span>
@@ -526,10 +527,7 @@ function show(index) {
   }
   const copy = add(el('extras'), 'button', '复制链接');
   copy.onclick = () => copyText(copy, url, '复制链接');
-  const body = [hierarchy(record) + ' ' + record.name + ' ' + record.code, url,
-    '当前选用名 ' + record.mn, '建议写法 ', '来源链接、日期及原文 ', '取舍理由 '].join('\n\n');
-  link(el('extras'), '提交纠错 ↗', repo + '/issues/new?title=' +
-    encodeURIComponent('[地名] ' + record.name + ' ' + record.code) + '&body=' + encodeURIComponent(body));
+  add(el('extras'), 'a', '纠错投稿').href = './workbench.html#contribute?scope=admin&code=' + record.code;
   link(el('extras'), 'ONON 地图核对 ↗', 'https://map.onon.cn/home/index');
   link(el('extras'), '上游与更新 ↗', repo + '/blob/main/SOURCES.md');
   renderCard(el('sources'), record, record.sourceIndex, true);

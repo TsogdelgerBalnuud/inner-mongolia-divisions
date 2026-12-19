@@ -185,6 +185,7 @@
     <div id="downloads" data-root="@@RAW@@">
       <a href="./index.html">← 乡级以上区划</a>
       <a href="./review.html">逐旗县核对 →</a>
+      <a href="./workbench.html#addresses">批量地址解析 →</a>
       <a href="./toolkit.html">地址 · 选区 · 词库 →</a>
       <a href="./batch.html">批量核对地名 →</a>
       <a id="repo" href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
@@ -450,7 +451,7 @@ function evidence(parent, r) {
     const m = r.mapReview;
     add(notes, 'h3', 'ONON 地图 · ' + m.status);
     link(notes, '检索「' + m.query + '」 ↗', m.url);
-    add(notes, 'small', m.checkedOn + ' 查阅 · 未见条目更新时间');
+    add(notes, 'small', m.checkedOn + ' 查阅 · 当次第 ' + m.rank + ' 项 · 未见条目更新时间');
     add(notes, 'p', m.note);
     if (m.mn) {
       const detail = add(notes, 'details');
@@ -480,10 +481,7 @@ function actions(parent, r) {
   copyButton(parent, '复制完整路径', full(r));
   copyButton(parent, '复制统计代码', r.code);
   copyButton(parent, '复制链接', url);
-  const body = [full(r), '2023 年统计代码 ' + r.code, url, '蒙古文参考 ' + (r.mnReference?.mn || '待补'),
-                '建议修改内容 ', '公开来源链接、发布日期及原文 ', '修改依据 '].join('\n\n');
-  link(parent, '提交纠错 ↗', repo + '/issues/new?title=' +
-       encodeURIComponent('[村级] ' + r.name + ' ' + r.code) + '&body=' + encodeURIComponent(body));
+  if (r.placeName !== undefined) add(parent, 'a', '纠错投稿').href = './workbench.html#contribute?scope=history&code=' + r.code;
   link(parent, 'ONON 地图核对 ↗', 'https://map.onon.cn/home/index');
 }
 

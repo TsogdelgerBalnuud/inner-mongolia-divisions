@@ -5,6 +5,7 @@ import csv
 import hashlib
 import html
 import io
+import zipfile
 import json
 import re
 from collections import Counter
@@ -286,8 +287,12 @@ def village_products(meta, rows):
     township_checks = json.loads(read('source/references/town-audit.json'))
     counties, stats, cohort, exports = village_review.review(rows, regular, documents, audit, township_checks, url_host)
     exports['data/town-audit.json'] = encode(cohort)
+    exports['data/town-followup.json'] = encode([a for a in cohort if a.get('furtherReview') == '2.5.0'])
     exports['data/town-recheck.json'] = encode([a for a in cohort if a.get('rechecked') == '2.4.0'])
     exports.update(toolkit.products(meta, rows, regular, read, script_json))
+    exports['docs/workbench.html'] = fill_template(read('tools/workbench-viewer.html'), {
+        **shared_entries(meta), 'KIT': exports['docs/diming.js'].decode(),
+        'TABLE': read('batch.js'), 'WORK': read('tools/workbench.js')})
     exports['docs/toolkit.html'] = fill_template(read('tools/toolkit-viewer.html'), {
         **shared_entries(meta), 'KIT': exports['docs/diming.js'].decode()})
     keys = (*villages.FIELDS, 'kind', 'townMatch', 'townCandidateCode')
@@ -369,6 +374,11 @@ def products():
         'status': dict(Counter(r['status'] for r in rows)),
         'sha256': {path: hashlib.sha256(body).hexdigest() for path, body in files.items()},
     })
+    # The deployed archive is already in the manifest. Keep its component source
+    # runnable from the checkout without adding a second release asset.
+    with zipfile.ZipFile(io.BytesIO(files['data/diming-picker.zip'])) as archive:
+        name = 'components/diming-picker/dataset.js'
+        files['miniprogram/' + name] = archive.read(name)
     return files
 
 

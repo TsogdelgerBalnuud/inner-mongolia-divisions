@@ -1,0 +1,14 @@
+.dm { font-family:"PingFang SC","Noto Sans CJK SC",sans-serif; color:#163e39; background:#fff; border:1px solid #c9dcd4; border-radius:16rpx; overflow:hidden; font-size:29rpx; }
+.caption,.choice { display:flex; align-items:center; justify-content:space-between; padding:24rpx; flex-wrap:wrap; }
+.caption { font-size:25rpx; color:#12634e; background:#eff6f2; }
+.choice { border-bottom:1px solid #e0ebe6; min-height:50rpx; }
+.key { font-size:25rpx; }
+.value { flex:1; margin:0 16rpx; text-align:right; color:#657774; }
+.picked { color:#163e39; font-weight:600; }
+.disabled { opacity:.6; }
+.summary { padding:24rpx; line-height:1.7; }
+.code { display:block; font-family:monospace; }
+.mn { font-family:"Noto Sans Mongolian","Mongolian Baiti",sans-serif; font-size:42rpx; }
+.warning { color:#975012; padding:16rpx 24rpx; font-size:26rpx; }
+.summary .warning { padding:8rpx 0; }
+.summary button { margin-top:14rpx; background:#12634e; color:#fff; }

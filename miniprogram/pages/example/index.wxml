@@ -1,0 +1,5 @@
+<view class="example">
+  <label>选择至村居（2023 年历史统计） <switch color="#12634e" checked="{{scope === 'history'}}" bindchange="switchEdition" /></label>
+  <diming-picker scope="{{scope}}" value="{{code}}" bind:change="changed" bind:invalid="invalid" />
+  <view wx:if="{{result}}" class="output">{{result}}</view>
+</view>

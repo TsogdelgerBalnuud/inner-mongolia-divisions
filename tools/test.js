@@ -49,8 +49,8 @@ assert.equal(api.search('达茂旗')[0].name, '达尔罕茂明安联合旗')
 assert.equal(api.search('归绥市')[0].name, '呼和浩特市')
 
 const villages = require('../villages')
-assert.equal(villages.asOf, '2023-06-30')
-assert.equal(villages.records.length, 13905)
+assert.equal(villages.asOf, manifest.villages.asOf)
+assert.equal(villages.records.length, manifest.villages.count)
 const uya = villages.get('152223106201')
 assert.equal(api.get(uya.code), undefined)
 assert.equal(villages.get('152223106'), undefined)
@@ -62,7 +62,7 @@ for (const q of ['图牧吉镇乌雅嘎查', uya.code, uya.mnReference.mn.replac
 }
 assert.deepEqual(villages.search(' '), [])
 assert.ok(Object.isFrozen(uya.mnReference))
-assert.equal(villages.records.filter(r => r.mnReference).length, 1011)
+assert.equal(villages.records.filter(r => r.mnReference).length, manifest.villages.withReference)
 const example = villages.get('150425104208')
 assert.equal(example.placeName, '关东车村')
 assert.equal(example.committeeName, '关东车村委会')
@@ -89,7 +89,7 @@ assert.throws(() => parseTable('"不闭合'))
 assert.deepEqual(parseTable(formatRows([['=1','@x','一般村']])), [["'=1","'@x",'一般村']])
 
 const regions = require('../regions')
-const {parseAddress, children, lookup} = regions
+const {parseAddress, parseAddresses, children, lookup} = regions
 assert.equal(regions.version, api.version)
 const address = parseAddress('内蒙古 兴安盟，扎赉特旗/图牧吉镇 乌雅嘎查委会 12号楼 1-2')
 assert.equal(address.match.code, uya.code)
@@ -97,7 +97,9 @@ assert.equal(address.detail, '12号楼 1-2')
 assert.equal(address.path[3].code, '152223106')
 assert.equal(address.match.scope, 'history')
 assert.equal(parseAddress('呼市新城区海拉尔东路街道办事处12号').match.code, '150102001')
-assert.equal(parseAddress('和平村').candidates.length, 20)
+const homonyms = villages.records.filter(r => r.placeName === '和平村').map(r => r.code)
+assert.ok(homonyms.length > 1)
+assert.deepEqual(parseAddress('和平村').candidates.map(r => r.code).sort(), homonyms.slice().sort())
 assert.equal(parseAddress('和平村').match, null)
 assert.equal(parseAddress('呼市新城区和平村').status, 'conflict')
 assert.equal(parseAddress('无此地名').status, 'unmatched')
@@ -110,19 +112,109 @@ assert(lookup('WYGC').some(x => x.row.code === uya.code))
 assert.equal(lookup('kun du lun qu')[0].row.name, '昆都仑区')
 assert.equal(lookup('huo lin guo le shi')[0].row.name, '霍林郭勒市')
 assert.throws(() => children(null,'combined'), RangeError)
+
+// A row's position in a batch identifies the source row, including blanks and duplicates.
+assert.equal(typeof parseAddresses, 'function')
+for (const bad of [null, undefined, '和平村', 150000, {length:1}]) {
+  assert.throws(() => parseAddresses(bad), TypeError)
+}
+assert.throws(() => parseAddresses([], 'combined'), RangeError)
+assert.throws(() => parseAddresses([uya.code], 'combined'), RangeError)
+assert.deepEqual(parseAddresses([]), [])
+const inputs = Object.freeze([' 呼市新城区海拉尔东路街道7号 ', '', '和平村3组', '包头市扎赉特旗',
+  '图牧吉镇乌雅嘎查12号', '152223107', '不详', '\t  ', '和平村3组', uya.code])
+const batch = parseAddresses(inputs)
+assert.ok(Array.isArray(batch))
+assert.deepEqual(batch.map(r => r.input), inputs.map(s => s.trim()))
+assert.deepEqual(batch.map(r => r.status), ['matched','unmatched','ambiguous','conflict','matched',
+  'ambiguous','unmatched','unmatched','ambiguous','matched'])
+assert.equal(batch[0].match.scope, 'admin')
+assert.equal(batch[0].detail, '7号')
+assert.equal(batch[2].detail, '3组')
+assert.equal(batch[2].candidates.length, homonyms.length)
+assert.equal(batch[3].recognized, '包头市')
+assert.equal(batch[3].detail, '扎赉特旗')
+assert.deepEqual(batch[3].candidates, [])
+assert.equal(batch[4].match.code, uya.code)
+assert.equal(batch[4].match.scope, 'history')
+assert.equal(batch[4].detail, '12号')
+assert.deepEqual(batch[5].candidates.map(r => r.scope), ['admin','history'])
+for (const r of batch.filter(r => r.status !== 'matched')) {
+  assert.equal(r.match, null)
+  assert.deepEqual(r.path, [])
+}
+for (const scope of ['auto','admin','history']) {
+  assert.deepEqual(parseAddresses(inputs,scope), inputs.map(value => parseAddress(value,scope)))
+}
+assert.equal(parseAddresses([uya.code], 'admin')[0].status, 'unmatched')
+assert.equal(parseAddresses(['152223107'], 'admin')[0].match.name, '图牧吉镇')
+assert.equal(parseAddresses(['152223107'], 'history')[0].match.name, '好力保镇')
+assert.deepEqual(parseTable('甲\t乙\n\n丙\t丁\n', true), [['甲','乙'],[''],['丙','丁']])
+
+// The compact native picker and the public JS API must expose the same tree.
+const model = require('../miniprogram/components/diming-picker/model')
+const dataset = require('../miniprogram/components/diming-picker/dataset')
+assert.throws(() => model.selection('auto', ''))
+assert.throws(() => model.selection('admin', uya.code))
+assert.throws(() => model.selection('history', '000000'))
+const adminCodes = new Set(records.map(r => r.code))
+const historyCodes = new Set()
+for (const v of villages.records) {
+  for (const width of [2,4,6,9,12]) historyCodes.add(v.code.slice(0,width))
+}
 for (const scope of ['admin', 'history']) {
+  const expected = scope === 'admin' ? adminCodes : historyCodes
+  const asOf = scope === 'admin' ? manifest.asOf : manifest.villages.asOf
+  const depth = scope === 'admin' ? 3 : 4
+  const root = children(null, scope)
+  assert.equal(root.length, 1)
+  assert.deepEqual(model.selection(scope, '').match, root[0])
+  assert.equal(dataset[scope].rows.length, expected.size)
   const visited = new Set()
   function walk(parent) {
     for (const row of children(parent, scope)) {
       assert(!visited.has(row.code))
+      assert.ok(expected.has(row.code), scope + ' ' + row.code)
       visited.add(row.code)
       const chain = regions.path(row.code, scope)
-      const test = parseAddress(chain.map(t => t.name).join('') + '12号', scope)
+      if (scope === 'admin') {
+        const official = api.get(row.code)
+        assert.equal(row.name, official.name)
+        assert.equal(row.mn, official.mn)
+        assert.equal(row.parentCode, official.parentCode)
+      } else if (row.depth === depth) {
+        const original = villages.get(row.code)
+        assert.deepEqual(chain.slice(1).map(t => t.name), [original.prefecture, original.county,
+          original.town, original.placeName || original.name])
+        assert.equal(row.mn, original.mnReference?.mn || null)
+        assert.equal(row.form, original.mnReference?.form || null)
+      }
+      const fullName = chain.map(t => t.name).join('')
+      const test = parseAddress(fullName + '12号', scope)
       assert(test.candidates.includes(row), row.code)
       assert.equal(test.detail, '12号')
+      const selected = model.selection(scope, row.code)
+      assert.deepEqual(selected, {scope, asOf, version:regions.version, code:row.code,
+        match:row, path:chain, fullName, complete:row.depth === depth}, scope + ' ' + row.code)
+      const menus = model.columns(selected)
+      assert.equal(menus.length, depth)
+      for (const [i,menu] of menus.entries()) {
+        const ancestor = chain[i]
+        const current = chain[i+1]
+        const list = ancestor ? children(ancestor.code,scope) : []
+        // The first option clears this level but keeps its parent.
+        assert.equal(menu.codes[0], ancestor?.code || '')
+        assert.deepEqual(menu.codes.slice(1), list.map(t => t.code))
+        assert.deepEqual(menu.labels.slice(1), list.map(t => t.name))
+        assert.equal(menu.empty, list.length === 0)
+        assert.equal(menu.index, current ? list.findIndex(t => t.code === current.code) + 1 : 0)
+        assert.equal(menu.label, current?.name || menu.labels[0])
+        if (current) assert.equal(menu.codes[menu.index], current.code)
+      }
       walk(row.code)
     }
   }
   walk(null)
-  assert.equal(visited.size, scope === 'admin' ? 1149 : 15102)
+  assert.equal(visited.size, expected.size)
+  console.log('OK picker:', scope, visited.size)
 }

@@ -53,6 +53,8 @@ try {
   await page.goto(target+'#code=150421105');
   await count(1);
   assert.match(await page.locator('#path').innerText(), /150421105/);
+  assert.equal(await page.locator('#extras a[href*=workbench]').getAttribute('href'),
+               './workbench.html#contribute?scope=admin&code=150421105');
   await page.click('#extras button');
   assert.ok((await page.evaluate(()=>window.copied)).endsWith('#code=150421105'));
   await reset();

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>批量地址解析与地名投稿 · 内蒙古蒙汉地名库</title>
+<style>
+@font-face{font-family:Diming;src:url(data:font/ttf;base64,@@FONT@@) format('truetype');font-display:swap}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{width:min(94%,1120px);margin:auto;color:#163e39;background:#f5f5ef;font:15px/1.6 "PingFang SC","Noto Sans CJK SC",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,p,pre{margin:0}
+h1{font:600 clamp(23px,4vw,32px)/1.5 "Songti SC",serif}
+h2{font-size:19px}h3{font-size:16px}
+a{color:#12634e;text-underline-offset:4px}
+header,footer,.line,nav,.pages,.filters{display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:22px 0}
+small,footer,.note,.muted{font-size:13px;color:#536b66}
+.tabs{gap:0;border-bottom:1px solid #b1c7bd;margin-bottom:16px}
+.tabs a{padding:10px 18px;color:#46615c;text-decoration:none;border-bottom:3px solid transparent;font-weight:600}
+.tabs [aria-current]{border-color:#12634e;color:#12634e}
+.panel{padding:20px;border:1px solid #cddcd4;background:white;border-radius:14px}
+.stack>*+*{margin-top:12px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+label{display:block;font-weight:600}
+input,select,textarea,button,.button{font:inherit;border-radius:8px;background:#fff;color:#163e39;border:1px solid #a9c2b6;padding:9px 12px;max-width:100%}
+input:not([type=checkbox]),textarea,select{display:block;width:100%;margin-top:4px}
+input[type=checkbox]{accent-color:#12634e}
+button,.button{display:inline-block;cursor:pointer;text-decoration:none;color:#12634e;font-weight:600}
+button:hover,.button:hover{background:#edf6ef}
+button:disabled{opacity:.45;cursor:default}
+.primary{background:#12634e;color:white;border-color:#12634e}
+.primary:hover{background:#0e513e;color:white}
+textarea{resize:vertical;min-height:96px}
+:focus-visible{outline:3px solid #50a187;outline-offset:2px}
+.slab{background:#eff6f1;border-radius:10px;padding:14px}
+.warning,[role=alert]{color:#975012}
+[role=alert]:empty{display:none}
+.filters label{flex:1 1 144px}
+#results{margin-top:16px}
+#rows article{border-top:1px solid #dbe5df;padding:14px 0;display:grid;grid-template-columns:38px minmax(0,1fr) minmax(0,1.2fr);gap:12px}
+#rows .ordinal{font-size:13px;color:#56736a;font-variant-numeric:tabular-nums}
+#rows strong{color:#12634e}
+#rows select{margin-top:6px}
+#stats{font-weight:600}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 "PingFang SC",sans-serif}
+.mn{font:24px/1.45 Diming,"Mongolian Baiti",sans-serif;writing-mode:vertical-lr;text-orientation:sideways;max-height:250px;min-height:100px;white-space:pre-wrap}
+.pair{display:flex;align-items:flex-start;gap:20px}
+.pair>div{flex:1;overflow:auto}
+.pair h3{margin-bottom:8px}
+#proposal{font-family:Diming,"PingFang SC","Noto Sans CJK SC",sans-serif;font-size:20px}
+#sourceNote{font-size:14px}
+#draft{max-height:440px;overflow:auto}
+footer details{width:100%}
+#notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:9px 16px;background:#163e39;color:white;border-radius:8px}
+#notice:empty{display:none}
+@media(max-width:760px){.duo{grid-template-columns:1fr}.panel{padding:15px}#rows article{grid-template-columns:26px minmax(0,1fr)}#rows article>div:last-child{grid-column:2}.tabs a{padding:10px 6px;text-align:center;flex:1}input,select,textarea{font-size:16px}.line,.filters{gap:8px}}
+</style>
+</head>
+<body>
+<header>
+<div><h1>内蒙古地名工作台</h1><small id="version"></small></div>
+<nav><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./toolkit.html">地名工具</a><a id="offline" download>下载离线版 ↓</a></nav>
+</header>
+<nav class="tabs" aria-label="选择任务"><a id="addressTab" href="#addresses">批量地址解析</a><a id="editTab" href="#contribute">蒙古文地名纠错投稿</a></nav>
+<main>
+<section id="addresses">
+<div class="duo">
+<div class="panel stack">
+<h2><label for="lines">粘贴地址或导入表格</label></h2>
+<textarea id="lines" rows="6" spellcheck="false" autocomplete="off" placeholder="每行一条，从地区名开始。也可从表格复制多列。"></textarea>
+<div class="line"><button id="example">试用示例</button><button id="clear">清空全部</button></div>
+<label for="file">导入 UTF-8 CSV、TSV 或 TXT</label>
+<input type="file" id="file" accept=".csv,.tsv,.txt,text/plain,text/csv">
+<p class="note">最多 5,000 条、2 MB。请去掉姓名和电话。所有解析和导出均在本机完成。</p>
+</div>
+<div class="panel stack">
+<h2>设置解析范围</h2>
+<div class="filters"><label>输入格式<select id="format"><option value="lines">每行一条地址</option><option value="table">表格或 CSV</option></select></label>
+<label>名录<select id="edition"><option value="auto">自动分辨</option><option value="admin">2026 民政区划</option><option value="history">2023 历史统计</option></select></label></div>
+<div id="tableOptions" class="stack" hidden><label><input id="hasHeader" type="checkbox" checked> 首行为表头</label>
+<label>地址所在列<select id="column"></select></label></div>
+<div class="slab note">按地址开头逐级识别。街巷、门牌等剩余内容放进详情，仍需核实。2023 年村居只沿用当时归属。表格导出保留输入列，原文件不会改变。</div>
+<div class="line"><button class="primary" id="run">批量解析</button><a href="./batch.html">按分列地名核对</a></div>
+<p role="alert" id="error"></p>
+</div>
+</div>
+<section class="panel stack" id="results" hidden>
+<h2 id="stats" aria-live="polite"></h2>
+<div class="line"><label>显示<select id="filter"><option value="all">全部</option><option value="pending">待处理</option><option value="ambiguous">重名待选</option><option value="conflict">归属冲突</option><option value="unmatched">未识别</option><option value="manual">手动选择</option></select></label>
+<button id="copy">复制全部结果</button><button class="primary" id="download">导出全部 CSV</button></div>
+<p class="note">筛选只影响预览。复制和下载包含所有数据行及输入列，保留原顺序。分享前请删除私人地址。为便于表格打开，单元格内换行和制表符会转为空格，疑似公式会加前导单引号。</p>
+<div id="rows"></div>
+<div class="pages"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+</section>
+</section>
+<section id="contribute" hidden>
+<div class="duo">
+<div class="panel stack">
+<h2>找出要核对的地名</h2>
+<label>地名、代码、拼音或蒙古文<input id="query" placeholder="如 乌雅嘎查、152223106201" autocomplete="off"></label>
+<label>核对上级和年份<select id="target"></select></label>
+<div id="chosen" class="note"></div>
+<label>投稿类型<select id="category"><option>补充蒙古文</option><option>更正蒙古文</option><option>分词或间隔</option><option>地名或归属线索</option></select></label>
+<label>建议写法<textarea rows="2" id="proposal" maxlength="180" spellcheck="false" placeholder="按原文粘贴，保留字母变体与间隔"></textarea></label>
+<label>公开出处链接<input id="url" type="url" placeholder="https://" maxlength="500" autocomplete="off"></label>
+<div class="filters"><label>来源机构或材料名称<input id="agency" maxlength="110"></label><label>发布日期（不明留空）<input type="date" id="published"></label></div>
+<label>原文位置和判断依据<textarea id="reason" rows="3" maxlength="450" placeholder="如公告第几段、当地通行写法、地名与机构名的区别"></textarea></label>
+<p class="note">没有网址时请写清可公开核对的牌匾或纸质材料。请勿填入住址、电话、密钥或其他隐私。只有专名时请注明。</p>
+<p id="problem" role="alert"></p>
+</div>
+<div class="panel stack">
+<h2>投稿预览</h2>
+<div class="slab pair"><div><h3>库内写法</h3><div id="before"></div></div><div><h3>建议写法</h3><div id="after"></div></div></div>
+<p id="sourceNote" class="note"></p>
+<pre id="draft"></pre>
+<div class="line"><button id="copyDraft">复制投稿</button><button id="saveDraft">保存草稿</button><button id="resetDraft">清空投稿</button></div>
+<p class="warning">GitHub 议题公开可见。点击下一步会把预填内容交给 GitHub，网址也可能保存到浏览器历史。请在 GitHub 上核对后自行提交。</p>
+<label><input id="consent" type="checkbox"> 我已检查，内容可公开</label>
+<button class="primary" id="open" disabled>打开 GitHub 投稿草稿 ↗</button>
+<p class="note">这里不自动发布，也不直接改库。无需登录即可复制和下载。长稿可复制后粘贴到 GitHub。</p>
+</div>
+</div>
+</section>
+</main>
+<footer><a id="project" href="@@REPO@@">GitHub 项目</a><a href="@@RAW@@/CONTRIBUTING.md">核对与维护规则</a><span>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL</span><details><summary>蒙古文字体许可</summary><pre>@@OFL@@</pre></details></footer>
+<div role="status" id="notice"></div>
+<script>
+@@KIT@@
+</script>
+<script>
+@@TABLE@@
+</script>
+<script>
+@@WORK@@
+</script>
+</body></html>

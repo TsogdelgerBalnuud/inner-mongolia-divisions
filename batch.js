@@ -33,7 +33,7 @@ function indexNames(records) {
 }
 
 // A pasted range can use one or several columns ordered from parent to leaf.
-function parseTable(text) {
+function parseTable(text, keepEmpty = false) {
   const input = text.replace(/^\ufeff/, '').replace(/\r\n?/g, '\n')
   const separator = input.split('\n', 1)[0].includes('\t') ? '\t' : ','
   const result = []
@@ -49,7 +49,7 @@ function parseTable(text) {
       field = ''
       closed = false
       if (c === '\n') {
-        if (row.some(v => v.trim())) result.push(row)
+        if (row.some(v => v.trim()) || (keepEmpty && (i < input.length || !input.endsWith('\n')))) result.push(row)
         row = []
       }
     } else if (c === '"' && !field && !closed) quoted = true

@@ -40,3 +40,4 @@ export function mountPicker(container: HTMLElement, options?: {
   reset(): void
   destroy(): void
 }
+export function parseAddresses(values: readonly string[], scope?: Scope | 'auto'): ReturnType<typeof parseAddress>[]

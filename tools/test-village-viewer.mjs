@@ -103,8 +103,8 @@ try {
   assert.equal(await page.locator('.brief a[href^="./index.html"]').getAttribute('href'),
                './index.html#code=' + government.townCandidateCode);
   assert.ok((await copy('#extras button:nth-child(4)')).endsWith('/villages.html#code='+government.code));
-  const issue = new URL(await page.locator('#extras a').first().getAttribute('href'));
-  assert.ok(issue.searchParams.get('body').includes(government.code));
+  assert.equal(await page.locator('#extras a').first().getAttribute('href'),
+               './workbench.html#contribute?scope=history&code=' + government.code);
   assert.equal(await page.locator('#sources .mong').textContent(),government.mnReference.mn);
   const mnPath = ['150000',government.code.slice(0,4)+'00',government.code.slice(0,6),government.townCandidateCode]
                  .map(key=>parents[key]).join('') + government.mnReference.mn;

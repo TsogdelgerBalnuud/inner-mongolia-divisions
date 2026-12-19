@@ -103,7 +103,7 @@ pre { white-space:pre-wrap;font-size:12px }
 <body>
 <header>
   <div><h1>内蒙古地名工具</h1><small>蒙汉地名库 · <span id="version"></span> · 本机处理，不上传地址</small></div>
-  <nav aria-label="其他查询"><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./batch.html">批量核对</a><a id="offline" download>下载离线版 ↓</a></nav>
+  <nav aria-label="其他查询"><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./batch.html">批量核对</a><a href="./workbench.html#addresses">批量地址</a><a href="./workbench.html#contribute">纠错投稿</a><a id="offline" download>下载离线版 ↓</a></nav>
 </header>
 <nav class="tabs" aria-label="切换工具">
   <a href="#address" aria-controls="address-panel">地址解析</a>
@@ -151,7 +151,7 @@ pre { white-space:pre-wrap;font-size:12px }
   </section>
 </main>
 <footer>
-  <span><a id="project" href="@@REPO@@">GitHub 项目与来源</a> · <a href="./diming.js" download>下载离线 JS</a> · <a href="@@RAW@@/TOOLKIT.md">接入说明</a> · 下载文件需要联网或本地副本</span>
+  <span><a id="project" href="@@REPO@@">GitHub 项目与来源</a> · <a id="mini" download>小程序组件</a> · <a href="./diming.js" download>下载离线 JS</a> · <a href="@@RAW@@/TOOLKIT.md">接入说明</a> · 下载文件需要联网或本地副本</span>
   <span>政府公开资料 · Wikidata · 地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors · ODbL</a></span>
   <details><summary>蒙古文字体许可</summary><pre lang="en">@@OFL@@</pre></details>
 </footer>
@@ -164,6 +164,7 @@ pre { white-space:pre-wrap;font-size:12px }
 const $ = id => document.getElementById(id)
 const release = $('project').href + '/releases/download/v' + Diming.version
 $('version').textContent = 'v' + Diming.version
+$('mini').href = release + '/diming-picker.zip'
 $('offline').href = release + '/toolkit.html'
 $('rime').href = release + '/diming-rime.zip'
 $('csv').href = release + '/ime.csv'

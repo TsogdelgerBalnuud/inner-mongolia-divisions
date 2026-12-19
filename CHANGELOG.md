@@ -1,5 +1,12 @@
 # 更新记录
 
+## v2.5.0 · 2026-12-19
+
+- [批量解析地址](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses)保留输入行、代码、门牌详情和名录日期。支持重名手选、复制和 CSV 导出。[蒙古文纠错投稿](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#contribute)支持竖排预览、间隔检查和保存草稿，确认后可打开 GitHub 预填页。两项共用[单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/workbench.html)。
+- [小程序原生地区选择器 ZIP](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/diming-picker.zip)提供独立的 2026 民政和 2023 统计名录，内含示例与[接入说明](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.5.0/miniprogram/README.md)。通过 WXML 模拟测试，真机字体和系统弹窗待验证。
+- [逐个复查 25 个单位](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.5.0/FOLLOWUP.md)，提供[逐乡表](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/town-followup.csv)和[214 条逐村对照](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/places-followup.csv)。赛湖洞嘎查村有旧规划严格对应。24 个单位仍缺同乡同名证据，荣丰办事处仍缺独立现行全表。
+- 新增地方政府蒙古文用例 45 条，其中 9 条属于这 25 个单位。全库 1,056 条村居有蒙古文参考，470 条含通名。新增 42 条 ONON 抽查，独立于参考计数。[来源与日期](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.5.0/upstream.json)按资料时点、发布日期和核查日分列。村居底表仍截至 2023-06-30。
+
 ## v2.4.0 · 2026-12-19
 
 - [地址解析、地区选择器、输入法词库](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html)可离线使用。地址解析保留门牌详情，重名候选按上级选择。民政区划和历史统计名录独立。提供 [JavaScript](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/diming.js)、[Rime 双方案](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/diming-rime.zip)、[按键 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/ime.csv) 和[接入示例](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.4.0/TOOLKIT.md)。

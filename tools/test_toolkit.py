@@ -38,6 +38,44 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(len(next(r for r in rows if r['code'] == '150223103')['mnList']['names']), 3)
         self.assertEqual(sum(len(t.get('farmGroups', {}).get('groups', [])) for t in rows), 32)
 
+    def test_followup(self):
+        towns = json.loads(self.files['data/town-followup.json'])
+        codes = [r['code'] for r in towns]
+        self.assertEqual(hashlib.sha256(''.join(sorted(codes)).encode()).hexdigest(),
+                         '364333773dafbfd5c793a887e842c2ff526e5201aae25474772ddae9c4448ba1')
+        self.assertEqual(codes, [r['2023统计乡级代码'] for r in self.csv('town-followup')])
+        rows = self.csv('places-followup')
+        self.assertEqual(len(rows), 214)
+        self.assertEqual(len({r['2023统计代码'] for r in rows}), len(rows))
+        for t in towns:
+            group = [r for r in rows if r['2023统计代码'].startswith(t['code'])]
+            self.assertEqual(len(group), t['baseCount'])
+            self.assertEqual(sum(bool(r['严格编号']) for r in group), t['matchedCount'])
+            self.assertEqual(sum(bool(r['蒙古文参考']) for r in group), t['mnCount'])
+            self.assertEqual([r['2023统计代码'] for r in group if r['2024起发布政府网页同乡同名'] == '是'],
+                             t['recentGovCodes'])
+        rf = {r['地名或检索名']: r for r in rows if r['2023统计代码'].startswith('150821402')}
+        self.assertEqual(set(rf), {'荣丰村','先锋村','迎丰村','荣义村','永星村','义丰村'})
+        self.assertEqual(rf['先锋村']['另署乡名'], '隆兴昌镇')
+        self.assertEqual(rf['荣丰村']['另署乡名'], '')
+        self.assertTrue(rf['荣丰村']['另署乡名网址'])
+        self.assertFalse(any(r['严格编号'] or r['蒙古文参考'] for r in rf.values()))
+        self.assertEqual(sum(bool(r['乡名异写候选编号']) for r in rf.values()), 4)
+        self.assertEqual({k for k, r in rf.items() if r['ONON地图写法']}, {'荣义村','义丰村'})
+        exact = [r for r in rows if r['严格编号']]
+        self.assertEqual([(r['地名或检索名'], r['严格资料时点']) for r in exact], [('赛湖洞嘎查村','2023-11')])
+        self.assertFalse(any(t['recentGovCodes'] for t in towns))
+
+    def test_picker_zip(self):
+        with zipfile.ZipFile(io.BytesIO(self.files['data/diming-picker.zip'])) as bundle:
+            self.assertIsNone(bundle.testzip())
+            names = bundle.namelist()
+            self.assertEqual(len(names), len(set(names)))
+            for field in ['dataset.js','index.wxml','index.wxss','index.js','model.js','index.json']:
+                name, = [path for path in names if path.endswith('components/diming-picker/' + field)]
+                if field == 'dataset.js':
+                    self.assertEqual(bundle.read(name), self.files['miniprogram/components/diming-picker/dataset.js'])
+
     def test_rime(self):
         items = self.csv('ime')
         self.assertEqual(len(items), 15053)
@@ -48,7 +86,10 @@ class ToolkitTests(unittest.TestCase):
                 v = villages[r['代码']]
                 self.assertEqual(r['地名'], v['placeName'])
                 mn = v['mnReference'] or {}
-                self.assertEqual(r['蒙古文输出'], mn['mn'] if mn.get('form') == '含通名' else '')
+                self.assertEqual(r['蒙古文输出'], mn['mn'] if mn.get('form') == '含通名' and mn.get('ime', True) else '')
+                if r['代码'] == '150223213206':
+                    self.assertEqual(r['蒙古文输出'], '')
+                    self.assertEqual(r['蒙古文依据范围'], '转写待复核')
             if r['蒙古文输出']:
                 self.assertTrue(r['蒙古文参考'])
                 self.assertNotIn('onon.cn', r['蒙古文参考'])

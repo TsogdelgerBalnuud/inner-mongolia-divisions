@@ -11,6 +11,33 @@ else:
     import villages, village_review
 
 
+def picker(payload, read, script_json):
+    # The native selectors only need labels, paths and scope. Exclude addresses,
+    # search aliases and keyboard metadata to keep the mini program data small.
+    compact = {'version': payload['version']}
+    for scope in ('admin', 'history'):
+        edition = payload[scope]
+        compact[scope] = dict(asOf=edition['asOf'], rows=[
+            node[:6] if node[4] else node[:4] for node in edition['nodes']])
+    folder = 'components/diming-picker/'
+    data = ('// ODbL 1.0 · © OpenStreetMap contributors · see README.md\nmodule.exports = '
+            + script_json(compact) + '\n').encode()
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, 'w') as archive:
+        for name in ['LICENSE', 'LICENSE-MIT', 'README.md', folder + 'dataset.js', folder + 'model.js',
+                     *(base + 'index.' + ext for base in (folder, 'pages/example/')
+                       for ext in ('js', 'json', 'wxml', 'wxss'))]:
+            item = zipfile.ZipInfo(name)
+            item.create_system = 3
+            item.external_attr = 0o100644 << 16
+            if name == folder + 'dataset.js':
+                body = data
+            else:
+                body = read(name if name.startswith('LICENSE') else 'miniprogram/' + name).encode()
+            archive.writestr(item, body)
+    return {'data/diming-picker.zip': out.getvalue()}
+
+
 def rime(version, tables, read):
     out = io.BytesIO()
     with zipfile.ZipFile(out, 'w') as archive:
@@ -113,7 +140,8 @@ def products(meta, rows, regular, read, script_json):
         ref = row['mnReference'] or {}
         mn, form = ref.get('mn'), ref.get('form')
         path = ' / '.join([row['prefecture'], row['county'], row['town'], place or row['name']])
-        keys = words(c, place, villages.AS_OF, mn, form, villages.ORIGIN + '/villages.csv',
+        ime_form = form if ref.get('ime', True) else '转写待复核'
+        keys = words(c, place, villages.AS_OF, mn, ime_form, villages.ORIGIN + '/villages.csv',
                      ref.get('url'), ref.get('published') or ref.get('modifiedAt'), path) if place else []
         leaves.append([c, parent, 4, place or row['name'], mn, form, sorted(set(more) - {place}), *keys])
     if set(spellings) != {r[3] for r in csv_rows}:
@@ -123,5 +151,5 @@ def products(meta, rows, regular, read, script_json):
     script = read('tools/region-kit.js').replace('@@PAYLOAD@@', script_json(payload))
     header = ['代码','底表截至','层级路径','地名','全拼键','首字母键','蒙古文输出','蒙古文依据范围',
               '中文上游','蒙古文参考','蒙古文来源发布日期或修订时间','项目蒙古文核对日']
-    return {'docs/diming.js':script.encode(), 'data/ime.csv':village_review.csv_data(header, csv_rows),
+    return {**picker(payload, read, script_json), 'docs/diming.js':script.encode(), 'data/ime.csv':village_review.csv_data(header, csv_rows),
             'data/diming-rime.zip':rime(meta['version'],tables,read)}

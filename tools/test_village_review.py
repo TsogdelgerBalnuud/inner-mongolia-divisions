@@ -114,7 +114,7 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(row['mapReview']['status'], '不采用')
         self.assertEqual(row['mnReference']['kind'], '地方政府蒙古文用例')
         self.assertIsNone(row['committeeName'])
-        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 114)
+        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 156)
         old = json.loads(build.read('source/references/village-mn.json'))
         self.assertEqual(len(old), 551)
         for code, ref in old.items():
@@ -157,7 +157,11 @@ class ReviewTests(unittest.TestCase):
             self.assertEqual(r['committeeName'] or '', p['底表机构原称'])
             self.assertNotIn('onon.cn', p['蒙古文网址'])
             if p['中文证据编号']:
-                self.assertIn(p['中文证据编号'], r['zhEvidence'])
+                if p['对照方式'] == '同一报道两版（通名待核）':
+                    self.assertIn(p['中文证据编号'], r['zhCandidates'])
+                    self.assertNotIn(p['中文证据编号'], r['zhEvidence'])
+                else:
+                    self.assertIn(p['中文证据编号'], r['zhEvidence'])
             else:
                 self.assertIn(p['对照方式'], ('仅与统计底表对照', '原文蒙汉对照'))
         self.assertTrue({'石窑沟村','安定壕村'} <= {p['地名或检索名'] for p in pairs if p['对照方式'] == '同一报道两版'})

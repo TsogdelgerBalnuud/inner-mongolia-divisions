@@ -1,0 +1,4 @@
+page { background:#f5f5ef; }
+.example { padding:28rpx; color:#163e39; }
+.example label { display:flex; align-items:center; justify-content:space-between; font-size:27rpx; margin:24rpx 0; }
+.output { padding-top:32rpx; }

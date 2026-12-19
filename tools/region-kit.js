@@ -109,6 +109,11 @@
     return {input, status, match, path:match ? path(match.code, match.scope) : [],
       recognized:input.slice(0,pos), detail, candidates:conflict ? [] : current.slice()}
   }
+  function parseAddresses(values, scope = 'auto') {
+    if (!Array.isArray(values)) throw new TypeError('请传入地址数组')
+    if (scope !== 'auto') dataset(scope)
+    return values.map(value => parseAddress(value, scope))
+  }
   function lookup(query, limit = 30) {
     const q = normalize(String(query ?? '').toLowerCase()).key
     if (!q) return []
@@ -173,7 +178,7 @@
     container.appendChild(box)
     return {value, set, reset:() => set(root.code), destroy:() => box.remove()}
   }
-  const api = Object.freeze({version:payload.version, parseAddress, children, path, lookup, mountPicker})
+  const api = Object.freeze({version:payload.version, parseAddress, parseAddresses, children, path, lookup, mountPicker})
   if (typeof module === 'object' && module.exports) module.exports = api
   else root.Diming = api
 })(typeof globalThis === 'object' ? globalThis : this, @@PAYLOAD@@)

@@ -1,6 +1,6 @@
 # 蒙汉地名查证入口
 
-本页记录 2026-12-19 核查过的来源和检索方法。入口只用于找资料。判断某条地名的依据，按代码查看 [full.json](data/full.json) 的 `sources` 和 `reviewReason`。引用政府材料时保留标题、发布日期、原文和行政归属。
+本页记录 2026-12-19 核查过的来源和检索方法。入口只用于找资料。乡级以上按代码查看 [full.json](data/full.json) 的 `sources` 和 `reviewReason`。查村居请看[逐名中文证据](data/village-evidence.csv)和[政府用例蒙汉对照](data/village-bilingual.csv)。引用政府材料时保留标题、发布日期、原文和行政归属。
 
 | 需要确认的内容 | 从哪里查 | 使用边界 |
 | --- | --- | --- |
@@ -26,12 +26,12 @@
 
 ### 村级抽查 · 2026-12-19
 
-[114 条检索记录](source/references/onon-checks.json) · [按村查看](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#onon) · [ONON 地图入口](https://map.onon.cn/home/index)
+[156 条检索记录](source/references/onon-checks.json) · [按村查看](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#onon) · [ONON 地图入口](https://map.onon.cn/home/index)
 
 最初从历史表的嘎查类记录中，按县级统计分组选择有辨识度的中文关键词。取“嘎查”及之前的部分作为检索词，个别原称后面另有“村”或“社区”。查询词与底表原称分开保存。按当时首条结果核对专名、通名和可读的地址，查到多个相近结果时也查看后续项。抽查不代表全库覆盖率、命中率或权威性。
 
-- 54 条旗县吻合，9 条待复核。可见的 63 条候选中有 60 条含通名、3 条仅专名。未核实到乡镇的候选不因地名相似自动收录。地图中的“莫勒黑哈达嘎查”对应科尔沁右翼中旗，“阿拉腾呼少嘎查”显示乌拉特中旗温更镇，首条标注只写专名。
-- 51 条不采用。搜“卜尔汉图嘎查”时首项指向九原区，与历史表昆都仑区不符。搜“阿嘎如泰嘎查”时前几项是药企，该嘎查另查到[九原区政府蒙古文用例](https://mgl.jiuyuanqu.gov.cn//1912/19121/2025/4/8/eed50da26dfa8c863a0783a5f34acb86.html)。
+- 累计 75 条旗县吻合，16 条待复核。91 条候选中有 82 条含通名、9 条仅专名。未核实到乡镇的候选不因地名相似自动收录。地图中的“莫勒黑哈达嘎查”对应科尔沁右翼中旗，“阿拉腾呼少嘎查”显示乌拉特中旗温更镇，首条标注只写专名。
+- 65 条不采用。搜“卜尔汉图嘎查”时首项指向九原区，与历史表昆都仑区不符。搜“阿嘎如泰嘎查”时前几项是药企，该嘎查另查到[九原区政府蒙古文用例](https://mgl.jiuyuanqu.gov.cn//1912/19121/2025/4/8/eed50da26dfa8c863a0783a5f34acb86.html)。
 - 以 `query` 复查。地图标注没有可核到的单项更新时间，`published` 留空，`checkedOn` 为本项目查阅日。地图文字的间隔如有统一，另存 `original`。记录只供出处核对，地图资料的使用条件请向原站确认。
 
 
@@ -47,6 +47,22 @@
 
 ### v2.4.0 的 ONON 复查
 
-2026-12-19 从本次 57 个单位所涉村名及嘎查名中抽查。[新增的 18 条可辨结果](source/references/onon-checks.json)逐条记录检索词、顺序、查阅日与判断。前八里庄村、西水磨村、哈达呼少村、公山湾村、呼和点素嘎查、希拉哈达嘎查 6 条能核到旗县。另 12 条首项指向异地、学校、山名或专名不符。未可靠刷新的查询不记作无结果。
+2026-12-19 从当时 57 个单位所涉村名及嘎查名中抽查。[该版累计记录](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.4.0/source/references/onon-checks.json)中新增的 18 条可辨结果逐条记录检索词、顺序、查阅日与判断。前八里庄村、西水磨村、哈达呼少村、公山湾村、呼和点素嘎查、希拉哈达嘎查 6 条能核到旗县。另 12 条首项指向异地、学校、山名或专名不符。未可靠刷新的查询不记作无结果。
 
 [达茂旗政府蒙古文公告](http://mgl.dmlhq.gov.cn//1B093/1B0931/2026/10/9/75020fae8d7c681706f353bf92bdb627.html)列出希拉穆仁镇所辖 3 个嘎查。其中呼和点素嘎查的旧字形转写为 ᠬᠦᠭᠡᠳᠡᠷᠡᠰᠦ ᠭᠠᠴᠠᠭ᠎ᠠ，地图首项为 ᠬᠥᠬᠡ ᠳᠡᠷᠡᠰᠦ ᠭᠠᠴᠠᠭ᠎ᠠ。原文有旧字形转换、元音及分词差别。[该条记录](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#code=150223103202)分别显示两侧用例，不凭地图改写政府来源。
+
+<a id="onon25"></a>
+
+### v2.5.0 的 ONON 复查
+
+2026-12-19 针对[余下 25 个乡级单位](FOLLOWUP.md)的村名和嘎查名，新增 42 条可回查的检索记录。其中 **21 条旗县吻合、7 条待复核、14 条不采用**。前两类合计 28 条，22 条带通名，6 条只见专名。加上前几轮，这 25 个单位的 [214 条逐村明细](data/places-followup.csv)中有 53 条附地图记录。全库累计的 156 条还包括其他地区。
+
+| 复查对象 | 如何判断 |
+| --- | --- |
+| [荣丰办事处六村](FOLLOWUP.md#rongfeng) | 荣义村、义丰村可核到五原县，未核到办事处。荣丰、先锋、迎丰、永星加“五原县”复查仍未确认。六村均未把地图用例填入蒙古文主字段。 |
+| [查彬塔拉嘎查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#code=150421203201) | 第 8 项地址可核到阿鲁科尔沁旗。保留实际结果序号，未核实到苏木。 |
+| [塔林花嘎查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#code=150421206204) | 地图第 3 项只有近似专名。[旗政府蒙古文文章](http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html)另有带“嘎查”的写法。两处词间隔有别，地图候选仍待核。 |
+| [阿拉腾敖都嘎查村](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#code=150223213206) | [内蒙古日报](https://szb.northnews.cn/nmgrb/html/2026-09/21/content_58254_287990.htm)与[达茂旗政府蒙古文稿](http://mgl.dmlhq.gov.cn/1B096/1B0961/2026/9/24/ae099e813fc9122bac1a68520a2917ee.html)的项目细节一致。旧字形转写有重复字母且分词与地图不同。可查原文，暂不加入蒙古文输入法输出。 |
+| [塔利村](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#code=150102403201) | 首项指村委会。即使旗县相符，也不把机构通名用作村名。 |
+
+查名称归属可先看[乡级汇总 CSV](data/town-followup.csv)，再到[原文列名和出处](data/town-followup.json)核对乡名与材料日期。两种文字的报道可以写同一件事，报道中的通名仍可能与历史底表不同。本版[政府用例蒙汉对照](data/village-bilingual.csv)另有 5 项标作“同一报道两版（通名待核）”，与 30 项“同一报道两版”、2 项“同一报道两版（中文媒体）”分开统计。这 5 组材料不计入主表同乡同名证据，详见[判读说明](VILLAGES.md#新增地方政府蒙古文证据)。
