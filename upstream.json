@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Shanghai",
   "release": {
-    "tag": "v2.12.0",
-    "publishedAt": "2026-12-19T16:45:03Z",
-    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.12.0",
-    "commit": "115ca609e299d3fc8998dfcc6ea2ede28d752915",
-    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/manifest.json",
-    "manifestSha256": "fb16d85b3a5938ff035285b21b27221e84ebcffb9a40629024d41ecf7acec5e2",
-    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/full.json",
+    "tag": "v3.0.0",
+    "publishedAt": "2026-12-19T16:53:00Z",
+    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v3.0.0",
+    "commit": "5856992a2e05b911a96c5e56672393fa8063589f",
+    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/manifest.json",
+    "manifestSha256": "de5f2ebfcc93315ae9d011b32af659a5e8bfa6a989e995d1a7f3279862adfa6a",
+    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/full.json",
     "mongolianReviewDate": "2026-12-19",
-    "apiUrl": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.12.0",
+    "apiUrl": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v3.0.0",
     "note": "GitHub 正式发布时间以 UTC 记录。上游资料的截止日期、网页发布日期和项目核对时间各自独立。"
   },
   "updates": {
@@ -447,6 +447,13 @@
       "commit": "115ca609e299d3fc8998dfcc6ea2ede28d752915",
       "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.12.0",
       "manifestSha256": "fb16d85b3a5938ff035285b21b27221e84ebcffb9a40629024d41ecf7acec5e2"
+    },
+    {
+      "tag": "v3.0.0",
+      "publishedAt": "2026-12-19T16:53:00Z",
+      "commit": "5856992a2e05b911a96c5e56672393fa8063589f",
+      "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v3.0.0",
+      "manifestSha256": "de5f2ebfcc93315ae9d011b32af659a5e8bfa6a989e995d1a7f3279862adfa6a"
     }
   ],
   "verification": {
