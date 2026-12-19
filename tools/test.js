@@ -250,3 +250,5 @@ for (const scope of ['admin', 'history']) {
 }
 
 require('./test-spacing.cjs')
+
+require('./test-variants.cjs')

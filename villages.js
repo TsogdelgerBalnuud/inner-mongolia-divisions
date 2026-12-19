@@ -32,3 +32,23 @@ function search(query) {
 }
 
 module.exports = {asOf, records, get, search}
+
+// Separate API so the original search retains its exact scope.
+let rankVariants
+function searchVariants(query, {near=true, county='', mongolianOnly=false}={}) {
+  const {records: evidence, sources} = require('./data/variants.json')
+  if (!rankVariants) {
+    rankVariants = require('./variant-index')(records.map(r => {
+      const e = evidence[r.code]
+      return [r.code, r.prefecture, r.county, r.town, r.placeName || '', r.name, r.mnReference?.mn || '',
+        null, null, null, null, null, e && [e.type, e.type === 'town' ? e.town : e.label],
+        r.observedCommittees.map(o => o.name)]
+    }))
+  }
+  return rankVariants(query, near, String(county), mongolianOnly).map(({r, rank, label}) => {
+    const e = evidence[r[0]]
+    return {record: get(r[0]), reason: label, candidate: rank >= 2,
+      evidence: e ? {...e, sources: e.sources.map(k=>({...sources[k]}))} : null}
+  })
+}
+module.exports.searchVariants = searchVariants

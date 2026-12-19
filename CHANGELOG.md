@@ -1,5 +1,9 @@
 # 更新记录
 
+## v2.9.0 · 2026-12-20
+
+- [蒙汉地名别名与异写搜索](VARIANTS.md)　按原字优先查村居、地方机构名和蒙古文，另列三组同镇异写及新城区三村归属证据。
+
 ## v2.8.0 · 2026-12-19
 
 - [112 条逐名核查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#trace)可直接筛选已补和待补，保留检索词、原文网址、网页日期、取舍和 ONON 首屏结果。新增 trace-112.csv 和 trace-112.json。

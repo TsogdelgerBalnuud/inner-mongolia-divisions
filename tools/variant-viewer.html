@@ -1,0 +1,116 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; img-src data:">
+<title>蒙汉地名异写搜索 · 内蒙古地名库</title>
+<style>
+@font-face{font-family:mn;src:url(data:font/ttf;base64,@@FONT@@)}
+*{box-sizing:border-box}html{background:#f7f6f0;color:#1a3331;font:16px/1.6 system-ui,"PingFang SC",sans-serif;--g:#006954;--rule:#d5ded8;--muted:#536861}
+body{max-width:1050px;margin:auto;padding:0 30px 30px}header,header div,.row,.query,.tools,.examples,.status{display:flex;align-items:center;gap:12px}
+header,.row,.status{justify-content:space-between}header{height:76px;border-bottom:1px solid var(--rule)}header div{font-weight:650;letter-spacing:.09em}header small{letter-spacing:.07em}
+small,footer,.intro,.context,.empty{color:var(--muted)}h1{font-size:clamp(29px,4vw,42px);margin:32px 0 4px;font-weight:720;letter-spacing:-.035em}
+.intro{margin:0 0 22px;font-size:15px}button,select,input{color:inherit;font:inherit}button,select{cursor:pointer}button{border:1px solid var(--rule);border-radius:8px;background:transparent;padding:6px 13px;font-size:14px}
+button:hover{border-color:var(--g);color:var(--g);background:white}a{color:var(--g);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.query{background:white;padding:6px 12px 6px 18px;border:1.5px solid #54796e;border-radius:12px;box-shadow:0 4px 12px #294b3e08;gap:14px}
+.query:focus-within{outline:3px solid #05654d26;border-color:var(--g)}input[type=search]{background:transparent;flex:1;min-width:0;border:0;outline:none;padding:5px 0;font-size:20px;font-family:system-ui,mn;line-height:1.9}
+input::-webkit-search-cancel-button{display:none}.clear{border:none;color:var(--muted);padding:8px}select{border:0;border-left:1px solid var(--rule);background:white;padding:6px 4px 6px 15px;font-size:15px;max-width:32%}
+.examples,.tools{flex-wrap:wrap}.examples{margin-top:14px;font-size:14px;gap:8px}.examples button{border-radius:24px;padding:4px 12px;background:#fff9;font-family:system-ui,mn}
+.examples button[aria-pressed=true]{color:var(--g);background:#def0e9;border-color:#b7d6c7}
+.status{margin:32px 0 14px;flex-wrap:wrap}.status strong{font-size:18px}.tools label{display:flex;align-items:center;gap:5px;font-size:14px}.tools input{width:16px;height:16px;accent-color:var(--g)}
+#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+article{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;min-width:0}
+article:only-child{grid-column:1/-1}.flag{font-size:13px;padding:2px 9px;color:var(--g);background:#e4f2ec;border-radius:5px}.soft{color:#86440c;background:#fff0d9}
+code{font-size:13px;color:var(--muted);letter-spacing:.06em}h2{margin:13px 0 4px;line-height:1.45;font-size:23px}.context{font-size:15px}.town{color:#203d36;font-weight:600}
+.mn{font-family:mn;font-size:24px;line-height:1.95;overflow-wrap:anywhere}.mnlabel,.foot,.hint,.extra,.copy,.notice{font-size:14px}
+.mnlabel,.foot{color:var(--muted)}.empty{font-size:14px;margin:22px 0 7px}.box{margin-top:15px;border-top:1px solid #ebefed;padding-top:14px}
+.extra{line-height:1.8;background:#f7f5ed;border-radius:7px;margin:14px 0 0;padding:12px;color:#53492e}.extra a{display:inline-block;margin-right:9px}
+.foot{padding-top:14px;margin-top:auto}.copy{background:white;padding:4px 9px}.hint{margin:15px 0;color:var(--muted)}#more{display:block;margin:20px auto}#more[hidden]{display:none}
+footer{border-top:1px solid var(--rule);margin-top:32px;padding-top:18px;font-size:13px}footer summary{cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere}svg{flex-shrink:0}
+@media(max-width:720px){body{padding:0 16px 26px}header{height:64px}h1{margin-top:24px}input[type=search]{font-size:16px}.query{flex-wrap:wrap;gap:4px 9px;padding:6px 12px}select{max-width:100%;width:100%;border:0;border-top:1px solid var(--rule);padding:9px 0;border-radius:0}.status{margin-top:24px;gap:8px}#list{grid-template-columns:minmax(0,1fr)}article{padding:16px}.tools{gap:10px}.row{flex-wrap:wrap}h2{font-size:21px}.intro{font-size:14px}header small{font-size:12px}.examples button{font-size:13px}}
+</style></head><body>
+<header><div><svg width="28" height="32" viewBox="0 0 28 32" fill="none" aria-hidden="true"><path d="M14 30Q2 18 2 13a12 12 0 0 1 24 0q0 5-12 17Z" fill="#006954"/><circle cx="14" cy="13" r="6.8" stroke="#fff" stroke-width="1.6"/><path d="M14 3V23M6 13H22" stroke="#fff" stroke-width="1.6"/></svg>内蒙古地名库</div><small>离线可用 · v@@VERSION@@</small></header>
+<main><h1>蒙汉地名异写搜索</h1>
+<p class="intro">按原字优先显示。遇到相近写法，请先核对所属旗县和苏木乡镇。</p>
+<div class="query"><svg width="22" height="22" fill="none" stroke="#386459" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+<input id="q" type="search" maxlength="160" autocomplete="off" spellcheck="false" aria-label="查地名" placeholder="输入中文、传统蒙古文或代码" value="科尔沁左翼后旗 巴音套海嘎查"><button class="clear" id="clear">清空</button><select id="county" aria-label="选择历史旗县"><option value="">全部旗县市区</option></select></div>
+<div class="examples" id="examples"><span>试一试</span></div>
+<div class="status"><strong id="count" aria-live="polite"></strong><div class="tools"><label><input type="checkbox" id="wide" checked>包括近似写法</label><label><input type="checkbox" id="only">仅看有蒙古文的</label></div></div>
+<div id="list"></div><button id="more" hidden>再显示 20 条</button>
+<p id="hint" class="hint"></p></main>
+<footer>收录 2023 年 6 月 30 日统计底表的 13,905 条常规村居，@@MCOUNT@@ 条有蒙古文参考。单列的地方资料按各自日期使用。检索在本机完成，打开出处需要联网。<p><a href="https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/main/VILLAGES.md" target="_blank" rel="noopener noreferrer">底表及资料范围</a>　·　© OpenStreetMap contributors　·　Wikidata　·　Noto Sans Mongolian</p>
+<details><summary>匹配方法与许可</summary><p>按地名、统计原称、历史路径、统计代码和蒙古文参考做片段检索，支持空格分词。近似匹配额外比较“巴音／巴彦”、三组有同镇文献可对读的中文异写，并忽略蒙古文空白、变体选择符及部分格式符。新城区三村另列区政府 2024 年所载路径。候选与历史记录分别保留，不推断两条记录指同一地点，不自动改字或推算现行村级代码。</p><pre>@@NOTICES@@</pre></details></footer>
+<script>
+const records=@@DATA@@;
+const $=id=>document.getElementById(id)
+function elem(tag,txt,cl){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cl)e.className=cl;return e}
+function link(txt,url){const a=elem('a',txt);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
+@@ENGINE@@
+const results=variantIndex(records)
+const counties=new Map(records.map(r=>[r[0].slice(0,6),[r[1],r[2]]]))
+let last='',group
+for(const [value,[p,c]]of counties){
+ if(last!==p){group=elem('optgroup');group.label=last=p;$('county').append(group)}
+ group.append(new Option(c,value))
+}
+function copyButton(str,label){
+ const b=elem('button',label,'copy')
+ b.onclick=async()=>{
+  try{await navigator.clipboard.writeText(str);b.textContent='已复制'}
+  catch{b.textContent='请选中文字复制'}
+  setTimeout(()=>b.textContent=label,1800)
+ }
+ return b
+}
+function card({r,rank,label}){
+ const [code,p,c,t,n,old,mn,form,kind,url,pub,review,e]=r,a=elem('article')
+ const top=elem('div',null,'row')
+ top.append(elem('span',label,rank>1?'flag soft':'flag'),elem('code',code))
+ const context=elem('div',p+' · '+c+' · ','context')
+ context.append(elem('span',t,'town'))
+ a.append(top,elem('h2',n||old),context)
+ for(const name of r[13])if(name.includes($('q').value.trim())&&name!==old)a.append(elem('div','地方资料机构名　'+name,'mnlabel'))
+ if(old!==n&&n)a.append(elem('div','底表原称　'+old,'mnlabel'))
+ if(e){
+  const box=elem('div',null,'extra')
+  if(e[0]==='town'){
+   box.append(elem('b','2024 年区政府列名　'+e[1]+' · '+e[2]),elem('div','上方保留 2023 年统计归属。逐村生效日待核。'),link('2024-07-04 区划页',e[3]),link(e[5]+' 街道稿',e[4]))
+  }else{
+   box.append(elem('b','同镇资料用名　'+e[1]),elem('div','与底表用字有出入，需核对是否同一地点。'),link('2026 年市场区域表 · '+e[2],e[3]+'#page='+e[2].match(/\d+/)[0]))
+  }
+  a.append(box)
+ }
+ if(mn){
+  const box=elem('div',null,'box'),line=elem('div',null,'row'),m=elem('div',mn,'mn');m.lang='mn-Mong'
+  line.append(elem('span','传统蒙古文 · '+form,'mnlabel'),copyButton(mn,'复制原字'))
+  box.append(line,m,link(kind+(pub?' · '+pub:review?' · '+review+' 查阅':''),url))
+  box.lastChild.className='mnlabel';a.append(box)
+ }else a.append(elem('div','暂无蒙古文参考','empty'))
+ const bottom=elem('div',null,'row foot')
+ bottom.append(link('查看村居记录 ↗','https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#code='+code),copyButton(code,'复制代码'))
+ a.append(bottom)
+ return a
+}
+let found=[],shown=0
+function page(){
+ for(const entry of found.slice(shown,shown+20))$('list').append(card(entry))
+ shown=Math.min(shown+20,found.length)
+ $('more').hidden=shown>=found.length
+}
+function update(){
+ const value=$('q').value.trim()
+ found=results(value,$('wide').checked,$('county').value,$('only').checked)
+ const exact=found.filter(x=>x.rank<2).length,others=found.length-exact
+ $('count').textContent=!value.replace(/[\s\u180b-\u180f\u200b-\u200d\u2060\ufeff]/gu,"")?'输入要查的地名':found.length?'共 '+found.length+' 条'+(others?'　·　原字 '+exact+' 条，候选 '+others+' 条':''):'未找到匹配'
+ $('list').replaceChildren();shown=0;page()
+ $('hint').textContent=!value.replace(/[\s\u180b-\u180f\u200b-\u200d\u2060\ufeff]/gu,"")?'试试上面的例子，或输入旗县和地名。':!found.length?'可以去掉通名、放宽旗县范围，或另查统计原称。':found.length>1?'每条结果独立保留。可选旗县或输入乡镇名缩小范围，近似写法不能用来自动改名。':'本次筛选仅命中一条。历史名录中的归属需结合当地资料核实。'
+ for(const btn of $('examples').querySelectorAll('button'))btn.setAttribute('aria-pressed',String(btn.textContent===value))
+}
+for(const q of ['科尔沁左翼后旗 巴音套海嘎查','巴彦杭盖','阿拉腾宝拉格','万通路街道塔利村','ᠪᠠᠶᠠᠨᠬᠠᠩᠭᠠᠢ']){
+ const b=elem('button',q);b.onclick=()=>{$('q').value=q;$('wide').checked=true;$('only').checked=false;$('county').value='';update()}
+ $('examples').append(b)
+}
+$('q').oninput=update
+for(const id of ['wide','county','only'])$(id).onchange=update
+$('more').onclick=page;$('clear').onclick=()=>{$('q').value='';$('county').value='';update();$('q').focus()}
+update();
+</script></body></html>

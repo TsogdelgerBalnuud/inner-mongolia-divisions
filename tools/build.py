@@ -14,9 +14,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn, village_review, batch, toolkit, localdata, history
+    from . import villages, village_mn, village_review, batch, toolkit, localdata, history, variants
 else:
-    import villages, village_mn, village_review, batch, toolkit, localdata, history
+    import villages, village_mn, village_review, batch, toolkit, localdata, history, variants
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -381,6 +381,7 @@ def products():
     refs = [s for r in rows for s in r['sources']]
     village_summary, village_files = village_products(meta, rows)
     files.update(village_files)
+    files.update(variants.products(ROOT, meta, json.loads(files['data/villages.json']), shared_entries(meta)['FONT'], fill_template))
     timeline, yearly = history.products(rows, meta)
     files['data/history.json'] = encode(timeline)
     files['data/history.csv'] = yearly

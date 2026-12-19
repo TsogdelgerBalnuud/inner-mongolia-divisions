@@ -80,3 +80,20 @@ export const asOf: string
 export const records: readonly Village[]
 export function get(code: string | number): Village | undefined
 export function search(query: string): Village[]
+export interface VariantHit {
+  record: Village
+  reason: string
+  candidate: boolean
+  evidence: null | {
+    type: 'variant' | 'town'
+    code: string
+    historical: string
+    town: string
+    label: string
+    locator: string
+    sources: Array<{agency: string, title: string, url: string, published: string | null, checkedOn: string}>
+  }
+}
+export function searchVariants(query: string, options?: {
+  near?: boolean, county?: string, mongolianOnly?: boolean
+}): VariantHit[]
