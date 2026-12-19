@@ -4,7 +4,10 @@
 const {lookupKey} = require('./search')
 const asOf = require('./data/manifest.json').villages.asOf
 const records = Object.freeze(require('./data/villages.json').map(r => Object.freeze({
-  ...r, mnReference: r.mnReference && Object.freeze({...r.mnReference})
+  ...r, zhEvidence: Object.freeze([...r.zhEvidence]), zhCandidates: Object.freeze([...r.zhCandidates]),
+  observedCommittees: Object.freeze(r.observedCommittees.map(o => Object.freeze({...o}))),
+  mapReview: r.mapReview && Object.freeze({...r.mapReview}),
+  mnReference: r.mnReference && Object.freeze({...r.mnReference})
 })))
 const byCode = new Map(records.map(r => [r.code, r]))
 const index = records.map(r => ({
@@ -20,7 +23,8 @@ function search(query) {
   const q = lookupKey(query)
   if (!q) return []
   return index.filter(({r, path, mn}) =>
-    r.code.startsWith(q) || path.includes(q) || mn.includes(q)
+    r.code.startsWith(q) || path.includes(q) || r.placeName?.includes(q) ||
+    r.observedCommittees.some(o => o.name.includes(q)) || mn.includes(q)
   ).map(hit => hit.r)
 }
 

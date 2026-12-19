@@ -143,3 +143,7 @@ assert len(exact) == 336
 ```
 
 昭君路街道的政府匹配索引为 `0`。白泥井镇能追溯到政府用例，调整间隔后匹配索引为空。核对时可同时查阅来源的 `title`、`note`、`encoding` 和网页上下文。政务门户、维基数据及地图对象都可能更新，链接指向的现有内容可能与本版摘录有差异。
+
+## 村级独立证据
+
+上文行政区划出处数量只统计乡级以上记录。村级的[历史统计归档、逐旗县核对方法及时间口径](VILLAGES.md)、[逐村证据](data/village-evidence.csv)、[旗县完整来源表](data/county-review.json)、[地方政府蒙古文用例](source/references/local-mn.json)和[地图检索记录](source/references/onon-checks.json)单独维护。查阅日与上游发布日期分开，资料未标时间时保留空值。

@@ -50,4 +50,18 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 
 `code` 为 12 位字符串。表格软件导入时请将代码列设为文本。`kind` 为统计类别，`prefecture`、`county`、`town` 为历史分组。`townCandidateCode` 可以为空，非空只表示在乡级以上快照找到同一辖区的唯一同名乡镇。`townMatch` 的“同名异码”同样不表示村居已经转隶。
 
-`mnReference` 为 null 表示未收录可信对照。有对照时 `mn` 为参考写法，`form` 为“专名参考”或“含通名”，`zh` 是对照出处中的中文名。`url`、`kind`、`field` 表示原链接、来源、取值字段。开放资料附对象及上级修订版、上级链接与对象时间。政府资料附发文日期、查阅日期与转写说明。CSV 的 `sourceDate` 对应资料页日期或整个对象修订时间。两种对照都不作为官方审定名。
+`mnReference` 为 null 表示未收录可信对照。有对照时 `mn` 为参考写法，`form` 为“专名参考”或“含通名”，`zh` 是对照的中文名，地方政府蒙古文用例按底表地名对应。`url`、`kind`、`field` 表示原链接、来源、取值字段。开放资料附对象及上级修订版、上级链接与对象时间。政府资料附发文日期、查阅日期与转写说明。CSV 的 `sourceDate` 对应资料页日期或整个对象修订时间。两种对照都不作为官方审定名。
+
+## 旗县核对与机构原称
+
+| 文件 | 使用方式 |
+| --- | --- |
+| [county-review.csv](county-review.csv) | 103 行，含每个旗县的资料覆盖范围、统计底数、去重后同乡同名数和代表来源 |
+| [county-review.json](county-review.json) | 各旗县的全部来源，包括只报数量、历史和未找到名单的检索记录 |
+| [village-evidence.csv](village-evidence.csv) | 逐条原称、地名、机构、对照状态、原文位置、日期和网址。一次列名一行，同一村可能重复出现 |
+
+村级 JSON 保留原字段。地名检索使用 `placeName`，从机构名拆出时查看 `nameMethod`。`committeeName` 仅保留底表明确写出的机构称谓，包括简称。`observedCommittees` 是能对应的其他公开资料原称和日期，不选定唯一现名。CSV 将多项用 `|` 分隔，完整出处见逐名表。`zhEvidence` 是同乡同名的资料索引，`zhCandidates` 是仅县内同名的索引，格式为 `来源编号:从 1 开始的序号`，对应 `docs[].id` 和 `docs[].names[序号 - 1]`。不在底表的名称只列在核对资料中，不编造统计代码。
+
+每县 `scope` 取所查资料中覆盖范围最广的一类，不能用来判断是否最新。`baseCount` 与 `matchedCount` 只计嘎查、其他村委会两个历史统计类别。每份资料 `published` 为网页标注发布日期，`asOf` 为资料时点或文件落款，详见 `note`，精度可到年、月或日。`checkedOn` 为项目查阅日。未见日期用 null，CSV 留空。`count` 表示原文数量，取值口径见该条说明。`clueOnly` 为真时，即使名称一致也不作命中。每次列名的 `matchedCode` 为同乡同名历史代码，`candidateCode` 仅提供县内同名线索，二者互斥。
+
+蒙古文参考中的 `attested` 保留属格词组用于回查。`mapReview` 单列 ONON 搜索结果，包括未采用原因。地图候选与机构名称均独立于 `mnReference`。参见[来源、比较规则和例外](../VILLAGES.md)。

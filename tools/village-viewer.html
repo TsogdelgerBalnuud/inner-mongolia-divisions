@@ -120,6 +120,7 @@
   .empty p { font-size: 13px; margin: 10px 0 18px; }
   .caption button, #with-mn { font-size: 13px; }
   .brief { padding-top: 8px; line-height: 1.7; }
+  .brief button { font-size: 12px; padding: 4px 7px; margin: 6px 6px 0 0; }
   .brief p, .brief div { margin-top: 5px; }
   .brief h3 { margin: 16px 0 1px; font-size: 15px; }
   .brief h3:first-child { margin-top: 0; }
@@ -183,6 +184,7 @@
   <div>
     <div id="downloads" data-root="@@RAW@@">
       <a href="./index.html">← 乡级以上区划</a>
+      <a href="./review.html">逐旗县核对 →</a>
       <a id="repo" href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
     </div>
     <div id="stats"></div>
@@ -196,7 +198,8 @@
   <select id="kind" aria-label="村级类型"></select>
   <select id="mn" aria-label="蒙古文参考">
     <option value="">蒙古文不限</option>
-    <option value="has">有蒙古文</option>
+    <option value="has">有蒙古文参考</option>
+    <option value="onon">ONON 核对记录</option>
     <option value="gov">政务来源</option>
     <option value="open">开放数据来源</option>
     <option value="none">暂无参考</option>
@@ -260,6 +263,7 @@ const full = r => ['内蒙古自治区', ...hierarchy(r), r.name].join('');
 const number = n => n.toLocaleString('en-US');
 const provider = ref => !ref ? 'none' : ['OpenStreetMap', 'Wikidata'].includes(ref.kind) ? 'open' : 'gov';
 const kindLabel = ref => provider(ref) === 'open' ? '开放数据' : '政务来源';
+const countyScopes = @@COUNTIES@@;
 const byCode = new Map(records.map(r => [r.code, r]));
 const regularCount = records.filter(standard).length;
 const mnCount = records.filter(r => r.mnReference).length;
@@ -278,7 +282,8 @@ function link(parent, label, address) {
   if (!address) return null;
   let url;
   try { url = new URL(address); } catch { return null; }
-  if (url.protocol !== 'https:' || url.username || url.password || url.port ||
+  const govHTTP = url.protocol === 'http:' && url.hostname.endsWith('.gov.cn');
+  if ((!govHTTP && url.protocol !== 'https:') || url.username || url.password || url.port ||
       !(url.hostname.endsWith('.gov.cn') || ['www.openstreetmap.org','www.wikidata.org',
         'github.com','raw.githubusercontent.com','map.onon.cn'].includes(url.hostname))) return null;
   const a = add(parent, 'a', label);
@@ -358,7 +363,7 @@ const index = records.map(r => {
     ? ['150000', r.code.slice(0,4)+'00', r.code.slice(0,6), r.townCandidateCode].map(c => parents[c]).join('')
     : '';
   return [full(r), full(r).replace('街道办事处', '街道'), r.code, mnPath + (ref?.mn || ''),
-          ref?.zh, ref?.original].filter(Boolean).map(normalize).join('|');
+          r.placeName, r.committeeName, ...(r.observedCommittees || []).map(x => x.name), ref?.zh, ref?.original, r.mapReview?.mn].filter(Boolean).map(normalize).join('|');
 });
 
 function reference(parent, ref) {
@@ -388,6 +393,34 @@ function reference(parent, ref) {
 function evidence(parent, r) {
   const notes = add(parent, 'div', '', 'brief');
   const ref = r.mnReference;
+  if (standard(r)) {
+    add(notes, 'h3', '地名与机构');
+    add(notes, 'div', '地名　' + (r.placeName || '待核') + '　·　' + r.nameMethod);
+    add(notes, 'div', '原载机构　' + (r.committeeName || '底表未列机构名称'));
+    if (r.placeName) copyButton(notes, '复制地名', r.placeName);
+    if (r.committeeName) copyButton(notes, '复制原载机构名', r.committeeName);
+    for (const obs of r.observedCommittees) {
+      add(notes, 'div', '当地资料原称　' + obs.name);
+      add(notes, 'small', '发布 ' + (obs.published || '未标注') + ' · 资料时点 ' + (obs.asOf || '未标注') +
+        ' · 查阅 ' + obs.checkedOn);
+      copyButton(notes, '复制当地原称', obs.name);
+    }
+    if (r.nameMethod.includes('拆分')) add(notes, 'small', '拆出的地名供检索，机构简称保留原样。');
+    const code = r.code.slice(0, 6);
+    if (countyScopes[code]) {
+      add(notes, 'h3', '属地公开资料');
+      const anchor = add(notes, 'a', r.county + ' · ' + countyScopes[code] + ' ↗');
+      const countyLink = './review.html#code=' + code;
+      anchor.href = countyLink;
+      if (r.zhEvidence.length || r.zhCandidates.length) {
+        anchor.href = countyLink + '&record=' + r.code;
+        if (r.zhCandidates.length) add(notes, 'small', '另有 ' + r.zhCandidates.length +
+          ' 处县内同名，乡镇未列明或与底表不同。请查看原文。');
+      }
+      add(notes, 'small', r.zhEvidence.length ? '同乡同名 ' + r.zhEvidence.length +
+          ' 处，资料时点及原文请见旗县核对页。' : '暂无同乡同名佐证，不能据此推断撤销或更名。');
+    } else add(notes, 'small', '单列的统计分组，未自动并入现行旗县。');
+  }
   if (ref) {
     add(notes, 'h3', '蒙古文依据');
     link(notes, ref.kind + ' · ' + ref.zh + ' ↗', ref.url);
@@ -403,8 +436,26 @@ function evidence(parent, r) {
       ? '仅供核对专名，不能直接当作村居或机构全称。'
       : '写法含地名通名，供核对地名使用，机构全称仍需另查。');
     if (ref.note) add(notes, 'p', ref.note);
+    if (ref.attested) {
+      const detail = add(notes, 'details');
+      add(detail, 'summary', '核对报道中的属格形式');
+      add(detail, 'div', ref.attested, 'mong').lang = 'mn-Mong';
+    }
     if (ref.original) add(notes, 'small', '参考写法已统一间隔，展开原文可核对来源字符。');
     if (ref.kind === 'OpenStreetMap') link(notes, '© OpenStreetMap contributors · ODbL', 'https://www.openstreetmap.org/copyright');
+  }
+  if (r.mapReview) {
+    const m = r.mapReview;
+    add(notes, 'h3', 'ONON 地图 · ' + m.status);
+    link(notes, '检索「' + m.query + '」 ↗', m.url);
+    add(notes, 'small', m.checkedOn + ' 查阅 · 未见条目更新时间');
+    add(notes, 'p', m.note);
+    if (m.mn) {
+      const detail = add(notes, 'details');
+      add(detail, 'summary', '查看候选写法（未计入蒙古文参考）');
+      add(detail, 'div', m.mn, 'mong').lang = 'mn-Mong';
+      if (m.original) add(detail, 'small', '原标注使用窄不换行空格，已统一显示。');
+    }
   }
   add(notes, 'h3', '2023 年统计归属');
   add(notes, 'p', hierarchy(r).join(' › '));
@@ -504,7 +555,7 @@ function filter() {
   const [group, area, county, kind, mn] = ['scope','area','county','kind','mn'].map(id => el(id).value);
   matches = records.filter((r, i) => {
     if (!scope(r, group) || (area && r.prefecture !== area) || (county && !r.code.startsWith(county))) return false;
-    if ((kind && r.kind !== kind) || (mn === 'has' ? !r.mnReference : mn && mn !== provider(r.mnReference))) return false;
+    if ((kind && r.kind !== kind) || (mn === 'has' ? !r.mnReference : mn === 'onon' ? !r.mapReview : mn && mn !== provider(r.mnReference))) return false;
     return !exact || index[i].includes(exact) || (terms.length > 1 && terms.every(term => index[i].includes(term)));
   });
   el('count').textContent = number(matches.length) + ' 条';
@@ -525,6 +576,7 @@ function reset(mn = '', code = '') {
 function openHash() {
   const code = location.hash.match(/^#code=(15\d{10})$/);
   if (code) reset('', code[1]);
+  else if (location.hash === '#onon') reset('onon');
   else if (location.hash === '#mn') reset('has');
   else if (location.hash !== '#title' || position < 0) reset();
 }

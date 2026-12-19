@@ -1,6 +1,6 @@
 # 内蒙古行政区划蒙汉对照
 
-[查乡级以上](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/) · [查嘎查、村、社区](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html) · [下载稳定版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)
+[查乡级以上](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/) · [查嘎查、村、社区](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html) · [逐旗县核对](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/review.html) · [下载稳定版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)
 
 [表格 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/raw/main/data/names.csv) · [精简 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/names.json) · [逐条出处 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/full.json) · [离线网页版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/raw/main/docs/index.html) · [提交纠错](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/issues/new)
 
@@ -8,7 +8,11 @@
 
 **乡级以上 1,149 条**，包括自治区、12 个盟市、103 个旗县市区、1,033 个苏木乡镇和街道。区划截至 **2026-06-30**，蒙古文校订于 **2026-12-19**。
 
-**村级历史名录 13,905 条**，包括 3,070 条嘎查、8,042 条其他村委会、2,793 条居委会，另列 687 条类似及虚拟统计记录。中文底表截至 **2023-06-30**。551 条有传统蒙古文对照，其中 46 条含通名，505 条仅作专名参考。其余 13,354 条留空，欢迎按来源补证。
+**村级历史名录 13,905 条**，包括 3,070 条嘎查、8,042 条其他村委会、2,793 条居委会，另列 687 条类似及虚拟统计记录。中文底表截至 **2023-06-30**。680 条有传统蒙古文参考，其中 158 条含通名，522 条仅作专名参考。其余 13,225 条留空。地名、底表机构名、地方资料所载机构名分别提供。
+
+**旗县核对进度 · 2026-12-19**　103 个旗县市区均已检索。5 个查到整县名单，97 个只有局部资料，白云鄂博矿区未查到行政村名单。已整理 2,539 次列名，1,621 条嘎查、村委会类记录有同乡同名佐证。整表中有旧版及未标时点的资料，全区现行完整名单仍待核实。
+
+[旗县汇总 CSV](data/county-review.csv) · [逐名对照 CSV](data/village-evidence.csv) · [全部资料和日期 JSON](data/county-review.json) · [查机构原称](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/review.html#committee) · [查 ONON 检索记录](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#onon)
 
 [村级表格](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/raw/main/data/villages.csv) · [村级 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/villages.json) · [村级离线页](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/raw/main/docs/villages.html) · [只看蒙古文对照](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#mn) · [来源与筛查说明](VILLAGES.md)
 
@@ -27,7 +31,7 @@
 
 ## 上游地址与更新时间
 
-**[v2.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.0.0) 于北京时间 2026-12-19 12:52:10 发布**。[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.0.0)提供 UTC 时间。首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
+**[v2.1.0 版本信息与发布时间](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.1.0)** 可按 `published_at` 核对。首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
 
 | 资料 | 上游地址 | 本版对应时间 |
 | --- | --- | --- |
@@ -36,6 +40,7 @@
 | 其他蒙古文用例 | [各地政府原文与选用依据](SOURCES.md) · [Wikidata](https://query.wikidata.org/) · [OpenStreetMap 区域数据](https://download.openstreetmap.fr/extracts/asia/china/) | 维基查询结果保存于 2026-12-18，地图数据同步至 2026-12-17 08:38:08 |
 | ONON 个例对照 | [地图](https://map.onon.cn/home/index) · [查证记录](REFERENCES.md) | 2026-12-19 逐条检索，未批量导入 |
 | 历史村居及蒙古文参考 | [固定中文归档](https://github.com/modood/Administrative-divisions-of-China/tree/c49d495b40ac73eb1a66f6eeae5f8fd10696f035) · [民政厅、地图及维基来源](VILLAGES.md) | 2023-06-30 统计快照，2026-12-19 复核。村级地图资料同步至 2026-12-19 08:42:34 |
+| 旗县公开资料 | [完整来源与原文定位](data/county-review.json) · [地方政府蒙古文](source/references/local-mn.json) | 2026-12-19 查阅，逐项记录资料时点，未标明的留空 |
 | 项目校订 | [逐条来源及取舍](data/full.json) · [更新记录](CHANGELOG.md) | 内部审阅表日期为 2026-10-13，蒙古文校订于 **2026-12-19** |
 
 2026-12-19 12:58 在本地复查民政厅栏目，最新完整表仍为上述六月版。1,149 组中文名和代码均一致，自治区蒙古文区划页仍可核到 116 项摘录。**按上游公告和纠错线索人工核实后更新，无固定周期。** 计划每月 1 日北京时间 10:17 [检查上游](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/actions/workflows/monitor.yml)，只生成报告，校订稿由维护者复核后更新。
@@ -47,7 +52,7 @@
 ### 如何跟进更新
 
 - **跟随稳定版**　查看[最新发布](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)，或读取[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)的 `tag_name` 和 `published_at`（UTC）。从同一版本下载[校验清单](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest/download/manifest.json)与数据，按 SHA-256 验证。
-- **固定版本**　下载 [v2.0.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.0.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.0.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
+- **固定版本**　下载 [v2.1.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.1.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.1.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
 - **核对上游**　打开[上游地址与时间清单](upstream.json)或[直接读取 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/upstream.json)。`manifest.json` 中的 `asOf` 是区划截止日，`published` 是民政厅发布日期，`reviewDate` 是蒙古文校订日。
 
 ## 选择数据
@@ -70,7 +75,7 @@
 直接将 `data/names.json` 放入项目即可。需要查询函数时，也可以从 GitHub 安装指定版本，附 TypeScript 类型，无运行时依赖。
 
 ```sh
-npm install https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/archive/refs/tags/v2.0.0.tar.gz
+npm install https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/archive/refs/tags/v2.1.0.tar.gz
 ```
 
 ```js
@@ -117,4 +122,4 @@ print(row['sources'][row['sourceIndex']]['url'])
 
 [Search or copy traditional Mongolian names](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/) for the autonomous region, prefectures, counties and townships of Inner Mongolia. Use `data/names.json` for apps and `data/full.json` for evidence. Join on the 6- or 9-digit string `code`. The Chinese roster is dated 30 June 2026. Mongolian spellings are editorial selections, reviewed on 19 December 2026. Corrections with local sources are welcome.
 
-The [village archive](VILLAGES.md) is a separate historical snapshot dated 30 June 2023. Only 551 entries have a Mongolian reference. Never join the two datasets by truncating a statistical code.
+The [village archive](VILLAGES.md) is a separate historical snapshot dated 30 June 2023. 680 entries have a Mongolian reference. The [county comparison](data/county-review.json) preserves dated local usages separately. Never join the two datasets by truncating a statistical code.

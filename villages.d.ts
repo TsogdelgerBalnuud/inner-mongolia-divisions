@@ -2,7 +2,8 @@ export interface Reference {
   readonly zh: string
   readonly mn: string
   readonly original?: string
-  readonly kind: 'OpenStreetMap' | 'Wikidata' | '内蒙古自治区民政厅'
+  readonly attested?: string
+  readonly kind: 'OpenStreetMap' | 'Wikidata' | '内蒙古自治区民政厅' | '地方政府蒙古文用例'
   readonly form: '专名参考' | '含通名'
   readonly url: string
   readonly field: string
@@ -17,7 +18,35 @@ export interface Reference {
   readonly encoding?: string
   readonly pageSha256?: string
 }
+export interface MapReview {
+  readonly query: string
+  readonly url: string
+  readonly checkedOn: string
+  readonly published: null
+  readonly rank: number
+  readonly status: '待复核' | '不采用' | '旗县吻合'
+  readonly form?: '含通名' | '专名参考'
+  readonly mn: string | null
+  readonly original?: string
+  readonly county?: string
+  readonly note: string
+}
+export interface CommitteeUsage {
+  readonly name: string
+  readonly url: string
+  readonly published: string | null
+  readonly asOf: string | null
+  readonly checkedOn: string
+  readonly evidence: string
+}
 export interface Village {
+  readonly observedCommittees: readonly CommitteeUsage[]
+  readonly placeName: string | null
+  readonly committeeName: string | null
+  readonly nameMethod: '机构名拆分' | '底表原载' | '筹备处拆分' | '未拆出'
+  readonly zhEvidence: readonly string[]
+  readonly zhCandidates: readonly string[]
+  readonly mapReview: MapReview | null
   readonly code: string
   readonly name: string
   readonly kind: '嘎查' | '居委会' | '村委会'

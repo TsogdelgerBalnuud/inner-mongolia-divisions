@@ -13,9 +13,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn
+    from . import villages, village_mn, village_review
 else:
-    import villages, village_mn
+    import villages, village_mn, village_review
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -269,25 +269,50 @@ def village_products(meta, rows):
         r['mnReference'] = refs.get(r['code'])
     regular = [r for r in records if villages.is_standard(r)]
     extra = [r for r in records if not villages.is_standard(r)]
-    buf = io.StringIO(newline='')
-    writer = csv.writer(buf, lineterminator='\r\n')
+    local = json.loads(read('source/references/local-mn.json'))
+    checks = json.loads(read('source/references/onon-checks.json'))
+    pending = json.loads(read('source/references/local-mn-pending.json'))
+    require(pending.keys() <= by_code.keys() and not pending.keys() & (refs.keys() | local.keys()),
+            '待核蒙古文已混入参考或代码无效')
+    for code, entry in pending.items():
+        require(entry['reason'] and entry['source']['zh'] == by_code[code]['name'], f'{code} 待核原因或地名异常')
+        for ref in [entry['source']] + ([entry['other']] if entry.get('other') else []):
+            require(url_host(ref['url']).endswith('.gov.cn') and ref['mn']
+                    and date.fromisoformat(ref['published']) <= date.fromisoformat(ref['retrieved']),
+                    f'{code} 待核记录缺出处')
+    village_review.enrich(regular, refs, local, checks, url_host)
+    documents = json.loads(read('source/references/county-rosters.json'))
+    counties, stats, exports = village_review.review(rows, regular, documents, url_host)
     keys = (*villages.FIELDS, 'kind', 'townMatch', 'townCandidateCode')
-    writer.writerow(['asOf', *keys, 'mnReference', 'form', 'sourceKind', 'sourceUrl', 'revision', 'sourceDate'])
+    header = ['asOf', *keys, 'mnReference', 'form', 'sourceKind', 'sourceUrl', 'revision', 'sourceDate',
+              'placeName', 'committeeName', 'nameMethod', 'zhEvidence', 'retrieved', 'encoding',
+              'mapQuery', 'mapStatus', 'mapCandidate', 'mapCheckedOn', 'mapUrl', 'mapNote', 'zhCandidates', 'observedCommittees']
+    cells = []
     for r in regular:
         s = r['mnReference'] or {}
-        cells = [villages.AS_OF, *(r[k] for k in keys), *(s.get(k) for k in ('mn', 'form', 'kind', 'url', 'revision')),
-                 s.get('published') or s.get('modifiedAt')]
-        require(not any(str(v).lstrip().startswith(('=', '+', '-', '@')) for v in cells), f"{r['code']} CSV 字段")
-        writer.writerow(cells)
+        check = r['mapReview'] or {}
+        cells.append([villages.AS_OF, *(r[k] for k in keys), *(s.get(k) for k in ('mn', 'form', 'kind', 'url', 'revision')),
+                      s.get('published') or s.get('modifiedAt'), r['placeName'], r['committeeName'], r['nameMethod'],
+                      '|'.join(r['zhEvidence']), s.get('retrieved'), s.get('encoding'),
+                      *(check.get(k) for k in ('query', 'status', 'mn', 'checkedOn', 'url', 'note')),
+                      '|'.join(r['zhCandidates']), '|'.join(x['name'] for x in r['observedCommittees'])])
     summary = dict(asOf=villages.AS_OF, count=len(regular), statisticalOther=len(extra),
                    withReference=len(refs), forms=dict(Counter(r['form'] for r in refs.values())),
-                   kinds=dict(Counter(r['kind'] for r in regular)))
+                   kinds=dict(Counter(r['kind'] for r in regular)),
+                   providers=dict(Counter(r['kind'] for r in refs.values())),
+                   nameMethods=dict(Counter(r['nameMethod'] for r in regular)), review=stats,
+                   mapChecks=dict(Counter(r['status'] for r in checks.values())))
     template = read('tools/village-viewer.html')
     entries = shared_entries(meta)
-    entries.update(VILLAGES=script_json(records), PARENTS=script_json({r['code']: r['mn'] for r in rows}))
+    entries.update(COUNTIES=script_json({g['code']: g['scope'] for g in counties}),
+                   VILLAGES=script_json(records), PARENTS=script_json({r['code']: r['mn'] for r in rows}))
     return summary, {
+        **exports,
+        'data/county-review.json': encode(counties),
+        'docs/review.html': fill_template(read('tools/review-viewer.html'),
+                                          dict(REPO=entries['REPO'], RAW=entries['RAW'], REVIEW=script_json(counties))),
         'data/villages.json': encode(regular),
-        'data/villages.csv': buf.getvalue().encode('utf-8-sig'),
+        'data/villages.csv': village_review.csv_data(header, cells),
         'data/statistical-other.json': encode(extra),
         'docs/villages.html': fill_template(template, entries),
     }

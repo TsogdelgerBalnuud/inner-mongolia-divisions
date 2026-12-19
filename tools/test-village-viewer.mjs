@@ -112,6 +112,17 @@ try {
   await count(1);
   await detail(government);
   await shot('government');
+  await page.goto(target+'#onon');
+  await page.waitForFunction(() => document.querySelector('#mn').value === 'onon');
+  await count(57);
+  await open('150207202201');
+  assert.match(await page.textContent('.brief'), /首条为药企/);
+  await open('150425104208');
+  assert.match(await page.textContent('.brief'), /关东车村村民委员会/);
+  assert.match(await page.textContent('.brief'), /关东车村委会/);
+  await open('150303104240');
+  assert.equal(await page.locator('.brief a[href*="record="]').getAttribute('href'),
+               './review.html#code=150303&record=150303104240');
   await open(adjusted.code);
   assert.equal(await copy('#sources .caption button'), adjusted.mnReference.mn);
   await page.click('article summary');
@@ -135,8 +146,8 @@ try {
       const range = document.createRange();
       const line = parseFloat(getComputedStyle(box).lineHeight);
       for (const r of JSON.parse(document.getElementById('data').textContent)) {
-        if (!r.mnReference) continue;
-        for (const text of [r.mnReference.mn,r.mnReference.original].filter(Boolean)) {
+        if (!r.mnReference && !r.mapReview) continue;
+        for (const text of [r.mnReference?.mn,r.mnReference?.original,r.mnReference?.attested,r.mapReview?.mn].filter(Boolean)) {
           box.textContent = text;
           if (box.scrollHeight>box.clientHeight+1 || box.scrollWidth>box.clientWidth+1) overflow.push(r.code);
           for (const m of text.matchAll(/[^ ]+/gu)) {

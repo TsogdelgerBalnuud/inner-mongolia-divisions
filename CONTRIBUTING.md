@@ -66,6 +66,14 @@ python3 tools/monitor.py --sample 6 > monitor.json
 
 ## 村级资料
 
-村级数据与乡级以上数据独立维护，详见 [VILLAGES.md](VILLAGES.md)。保留历史统计名称和代码，新增参考名请以 12 位代码作为 `source/references/village-mn.json` 的键，附村居与乡级的出处及版本。对照 [98 项暂缓采用的线索](source/references/village-skipped.json)避免重复引入错配。官方、社区原文分开标明，专名不自动补通名。切换统计年份时保留旧表及分类规则，重新核对归属。
+村级数据与乡级以上数据独立维护，详见 [VILLAGES.md](VILLAGES.md)。保留历史统计名称和代码，新增开放地图或维基参考名请以 12 位代码作为 `source/references/village-mn.json` 的键，附村居与乡级的出处及版本。对照 [98 项暂缓采用的线索](source/references/village-skipped.json)避免重复引入错配。官方、社区原文分开标明，专名不自动补通名。切换统计年份时保留旧表及分类规则，重新核对归属。
 
-构建命令会同步生成两张离线网页。修改模板后可用安装了 Playwright 和 Chromium 的环境运行 `node tools/test-viewer.mjs docs/index.html`。村级浏览器测试执行 `node tools/test-village-viewer.mjs docs/villages.html`。如需指定浏览器，用环境变量 `CHROME_PATH` 设置路径。
+构建命令会同步生成三张离线网页。修改模板后可用安装了 Playwright 和 Chromium 的环境运行 `node tools/test-viewer.mjs docs/index.html`。村级浏览器测试执行 `node tools/test-village-viewer.mjs docs/villages.html`。如需指定浏览器，用环境变量 `CHROME_PATH` 设置路径。
+
+### 维护旗县核对记录
+
+1. 优先查政府公布的最新行政区划、建制调整批复、苏木乡镇名录和现行村居公告。按六位县级代码和资料来源，在 [county-rosters.json](source/references/county-rosters.json) 追加资料。每条来源使用固定的 `县级代码-网址 SHA-256 前十位` 编号。同一网址有新版本时保留旧版，另加日期区分编号。保留网页日期、文件时点、查阅日期、定位和覆盖说明。乡镇未列出时用空字符串。仅检索摘要时注明 `clueOnly: true`。原文没有机构名时不要自行扩写。请勿提交个人、银行账号、联系方式等无关内容。
+2. 属地政府蒙古文证据在 [local-mn.json](source/references/local-mn.json)，同时检查[待核线索](source/references/local-mn-pending.json)。保存 HTML 原始字节的 SHA-256，录入原页公示日期、上级、编码、通名情况和判定理由。对旧字形按 [SOURCES.md](SOURCES.md) 所列版本转写后复核。地图核对进入 [onon-checks.json](source/references/onon-checks.json)，有异写保留出处。
+3. 在仓库根目录运行 `python3 tools/build.py`，检查逐名差异及村级统计，更新文档、测试与 `upstream.json`。运行 `python3 tools/build.py --check`、`python3 -m unittest discover -s tools` 和 `node tools/test.js`。离线核对页测试用 `node tools/test-review-viewer.mjs docs/review.html`。上游月度检查不自动采纳任何村级更名。
+
+用 `python3 tools/check_village_sources.py --online --code 150207` 复查指定前缀的公开蒙古文网页。省略代码会逐页复查全部地方政府蒙古文证据。也可用 `--directory 目录` 替换 `--online`，按网址 UTF-8 字节 SHA-256 前 15 位作为本地文件名读取原始网页。网页摘要变化时须复核正文和时间，即使只有页眉变化也可能触发提示。旧字形只校验文件摘要。脚本不改动参考名。

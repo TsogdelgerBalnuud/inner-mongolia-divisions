@@ -1,8 +1,51 @@
-# 嘎查、村、社区中文基表 · 2023 年统计快照
+# 嘎查、村、社区 · 历史底表与地方公开资料核对
 
-**村级资料截至 2023-06-30。** [中文基表](source/villages-2023.csv)收录内蒙古 12 个盟市的 14,592 条历史统计记录。常规村居 13,905 条，另有 596 条类似单位、91 条虚拟记录。村级统计范围和乡级以上民政名录各有时点与编码体系。查找今天的名称、归属或辖区边界时，还需核实当地最新公告。
+**历史统计底表截至 2023-06-30。** [中文基表](source/villages-2023.csv)收录内蒙古 12 个盟市的 14,592 条历史统计记录。常规村居 13,905 条，另有 596 条类似单位、91 条虚拟记录。村级统计范围和乡级以上民政名录各有时点与编码体系。查找今天的名称、归属或辖区边界时，还需核实当地最新公告。
 
-[在线查询](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html) · [对照记录](source/references/village-mn.json) · [暂缓采用的 98 项](source/references/village-skipped.json) · [社区来源筛查摘要](source/references/village-summary.json) · [字段](data/README.md)
+[在线查询](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html) · [v2.0.0 对照记录](source/references/village-mn.json) · [开放数据暂缓采用的 98 项](source/references/village-skipped.json) · [社区来源筛查摘要](source/references/village-summary.json) · [字段](data/README.md)
+
+## 2026-12-19 逐旗县核对
+
+[按旗县查看资料](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/review.html) · [每县一行](data/county-review.csv) · [逐名对照表](data/village-evidence.csv) · [完整来源及核对结果](data/county-review.json)
+
+当前有两种时间口径。2023 年统计底表用来识别历史记录。地方名单、公告与报道按各自的资料日期使用。[国家统计局答复](https://www.stats.gov.cn/hd/lyzx/zxgk/202509/t20250903_1960996.html)说明自 2024 年 10 月起不再公开具体统计用区划代码。本次未找到同时具有全区逐村名称、统一时点和上级归属的更新官方全表。不能用项目查阅日或附件上传日标记全区现状。
+
+对 103 个旗县市区，记录 475 组县级资料，按主链接去重 186 个网址。来源中有 5 份整县名单、97 个旗县只有局部名单，白云鄂博矿区查到街道资料，未查到行政村名单。局部名单包括部分仅有社区的市辖区或县级市。缺名单不能推定为零村。一个自治区公告涉及多个旗县时，每个旗县单列一组。检索摘要和未核到原公告的转载只作线索。
+
+| 整县名单原页 | 原页列名 | 这份名单同乡同名 | 资料时间和局限 |
+| --- | ---: | ---: | --- |
+| [乌海市海南区](https://hainanqu.gov.cn/bfhn/yxhn/xzqh/) | 8 | 6 | 截至 2025-12。两村在底表中属于另一镇 |
+| [赤峰市元宝山区](https://www.ybs.gov.cn/zjybs/xzqh/) | 66 | 66 | 统计年未标明，只取行政村 |
+| [准格尔旗](https://zge.gov.cn/wxzge/jyzge/xzqh/index_45338_16701.html) | 158 | 147 | 未标时点，11 个名称未直接对应 |
+| [乌审旗](https://wsq.gov.cn/zwgk/zc/bmwj/zrzyj/202109/t20210922_1752415.html) | 61 | 0 | 2021-08-10 历史分级表，未逐村标注乡镇。另查[旗情概况](https://wsq.gov.cn/qqgk/)的总量，无法据此判断更名 |
+| [西乌珠穆沁旗](https://www.xwq.gov.cn/xwzmqq/xwfy/qxgk/qhrk/index.html) | 93 | 64 | 页面人口统计有年份，嘎查名单未单独标明时点 |
+
+表中“同乡同名”只针对该行原页。网页县级汇总同时计算其他来源，并按统计代码去重。全区 2,539 次列名中，1,744 次同乡同名，392 次仅县内同名，6 次重名待分辨，317 次未对应，80 次仅为线索。去重后有 1,621 条嘎查、村委会类历史记录和 46 条居委会类记录找到同乡同名的公开用例。在 2026 年标注发布日期的资料中，能这样对应 747 条嘎查、村委会类记录。一次出现只说明特定资料使用了该名称。没有以列名次数、公告发布日期或乡级以上区划表推定村级存续。
+
+### 怎样判读差异
+
+- [曙光村对照](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/review.html#code=150303&record=150303104240)和赛汗乌素村在 2023 底表列于巴音陶亥镇。海南区[行政区划](https://hainanqu.gov.cn/bfhn/yxhn/xzqh/)、[区情简介](https://hainanqu.gov.cn/bfhn/yxhn/qqjj/)、[2025 年曙光村报道](https://www.hainanqu.gov.cn/c/2025-03-21/92210.shtml)及[2026 年赛汗乌素村报道](https://www.hainanqu.gov.cn/c/2026-06-12/196257.shtml)使用拉僧庙镇。原代码不迁移，具体建制调整生效日待查。
+- 准格尔旗原页写“达坝席利嘎查”，底表写“达坝席利嘎查村”。镶黄旗[2026 年调研报道](https://www.nmxhq.gov.cn/nmxhq/zwgk/xxgk/zfxxgkml/zfhy/qthy/2026033011032682520/index.html)写“呼尔敦高勒嘎查”，[第七届全国文明村镇名单](https://www.wenming.cn/wmsjk/20250523/a903e8c8c5e048b0b3d1a71bf6f99595/c.html)写“呼日敦高勒嘎查”。遇到不同用字、方位或通名，保留异写。
+- 整县资料不足时，次选苏木乡镇政府名录、地价表、集体建设用地公示、行政许可、项目清单、[示范村复核公示](https://sfj.chifeng.gov.cn/zxdt/202607/t20260720_2794382.html)、党政网站报道等。各自仅能证明原文覆盖的范围。地价区片、学区、社区、自然村或村集体经济组织不能替代行政村建制资料。
+
+### 地名和村居委员会名称
+
+以[关东车村](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#code=150425104208)为例，底表原载“关东车村委会”，[全国文明村镇名单](https://www.wenming.cn/wmsjk/20250523/a903e8c8c5e048b0b3d1a71bf6f99595/c.html)列“关东车村”，[自治区 2026-12-09 公示](https://www.nmgshgzb.gov.cn/shgzb/xwdt_gzdt/6b1889d7f14cb1a04a5b8364.shtml)写“关东车村村民委员会”。这三种用途分别保留。公开资料列出的 90 条[机构原称](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/review.html#committee)中，84 条可按同乡同名关联，47 条与底表原称字符串不同，其中包括简称差异。另 6 条保留在来源表。
+
+- `name` 保留底表原文。`committeeName` 仅在原文明确出现委员会名称或简称时填写，共 10,440 条。只有嘎查、村或社区地名时留空。当地公告原称在 `observedCommittees` 中逐条附出处，原文中位于前面的盟市、旗县、乡镇另列，详见原文定位。
+- `placeName` 为地名或按规则拆出的检索名，`nameMethod` 标记取法。保留 3,462 条底表地名，另从委员会名称中提取 10,440 条，从社区筹备处名称提取 2 条。“机械生产队”留空。去掉机构后缀后保留已有的“嘎查”“村”“社区”，普通村委会名只补足一次“村”字。未将底表本来写作“嘎查村”“嘎查社区”的地名截短。拆分结果还需按地名公告复核。
+- 比对时，必须在同一旗县、同一乡镇、同一地名下唯一对应，仅对“街道办事处”与“街道”归一。2023 单列开发区等统计分组不自动移入相邻旗县。乡镇缺失或不符时，唯一县内同名只作候选。蒙古文均用于核对地名，不自动添加委员会的蒙古文后缀。
+
+## 新增地方政府蒙古文证据
+
+截至本次核对，常规村居 **680 条**有蒙古文参考，含通名 158 条、仅专名 522 条。按历史分类为嘎查 477 条、其他村委会 202 条、居委会 1 条。其余 13,225 条留空。
+
+在下述原有 551 条之外，[地方政府蒙古文用例](source/references/local-mn.json)新收 129 条，来自 112 个页面，页面标注日期介于 2021-04-30 和 2026-12-17，查阅日为 2026-12-19。按报道中的旗县、苏木乡镇、地名专名和通名与统计底表对应。中文对照由项目整理。相邻旗县政府转载的跨县名单以正文所列地区为准。政府使用过某种写法，无法单凭报道确认蒙古文已经审定。
+
+其中 71 条为 Unicode，58 条由旧字形按[固定版 Mongol Library](https://github.com/suragch/mongol-library/blob/206193c5c45bfee417086e4e3ad1dd9562218956/mongol-library/src/main/java/net/studymongolian/mongollibrary/MongolCode.java#L138)转写，可能有字母歧义。112 条有独立通名，17 条只取专名并将带属格的原词组保存在 `attested`。4 条在 `original` 保留统一间隔前的写法，显示时统一使用 U+180E 并去掉紧邻的多余空格，保留变体选择符。[另 6 条](source/references/local-mn-pending.json)因近名、音形疑问或异写暂缓采用。
+
+[ONON 地图检索记录](source/references/onon-checks.json)单独列出 57 个查询词，含首条结果的取舍及查阅日，详见[复查说明](REFERENCES.md)。未见单条更新时间，保留为空。未将地图候选计入 680 条。
+
 
 ## 上游、时间与验证
 
@@ -68,7 +111,7 @@ python3 tools/villages.py --download
 
 可选的第二份归档核查使用[固定 CSV 压缩包](https://raw.githubusercontent.com/adyliu/china_area/eea7df71f46367de0bb8031d76a00b778c704cd6/area_code_2024.csv.gz)。将其保存在仓库外，执行 `python3 tools/villages.py --crosscheck /path/to/area_code_2024.csv.gz`，只比对内蒙古村级代码和名称。下载的全国数据无需提交。
 
-## 村级蒙古文参考名如何复查
+## v2.0.0 原有 551 条村级蒙古文参考如何复查
 
 村级中文基表按 2023-06-30 统计体系保留，蒙古文参考资料于 2026-12-19 核对。两者结合只说明名称和历史归属可对照。上游未写出通名的记录仅供查找专名，项目没有自动补写村、嘎查或社区，也没有从汉语读音生成蒙古文。蒙古文有来源仍可能有错字、音译异写或年代差异。
 
