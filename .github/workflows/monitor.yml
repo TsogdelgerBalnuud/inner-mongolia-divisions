@@ -1,0 +1,38 @@
+name: Check upstream sources
+on:
+  schedule:
+    - cron: '17 2 1 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare official pages and sample reference links
+        run: |
+          python3 -B tools/monitor.py --sample 6 > "$RUNNER_TEMP/monitor.json" || status=$?
+          python3 - "$RUNNER_TEMP/monitor.json" <<'PY'
+          import json, os, sys
+          with open(sys.argv[1], encoding='utf-8') as f:
+              report = json.load(f)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as f:
+              print('## 上游复查', report['checkedAt'], file=f)
+              print('本版区划截止日', report['asOf'], file=f)
+              for key, label in [('checks', '已核对'), ('changes', '变动线索'), ('unavailable', '未能核对')]:
+                  print('-', label, len(report[key]), file=f)
+              print('\n下载 monitor.json 核对来源。仅生成报告，未修改名录。', file=f)
+          PY
+          exit "${status:-0}"
+      - name: Save source report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: upstream-report
+          path: ${{ runner.temp }}/monitor.json
+          if-no-files-found: error
+          retention-days: 62
