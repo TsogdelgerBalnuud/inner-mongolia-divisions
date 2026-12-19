@@ -14,9 +14,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn, village_review, batch, toolkit, localdata, history, variants
+    from . import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, proof
 else:
-    import villages, village_mn, village_review, batch, toolkit, localdata, history, variants
+    import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, proof
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -396,6 +396,7 @@ def products():
         'ENGINE': read('address-history.js'), 'APP': read('tools/address-app.js')})
     files['docs/spacing.html'] = fill_template(read('tools/spacing-viewer.html'), {
         **shared_entries(meta), 'SPACING': read('tools/spacing.js')})
+    files['docs/proof.html'] = proof.render(ROOT, meta['version'], doc, json.loads(files['data/villages.json']))
     files['data/manifest.json'] = encode({
         'villages': village_summary,
         **{k: meta[k] for k in ('schemaVersion', 'version', 'asOf', 'published', 'reviewDate', 'levels', 'credit')},

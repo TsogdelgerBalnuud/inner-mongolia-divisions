@@ -253,3 +253,4 @@ require('./test-spacing.cjs')
 
 require('./test-variants.cjs')
 require('./test-address.cjs')
+require('./test-proof.cjs')
