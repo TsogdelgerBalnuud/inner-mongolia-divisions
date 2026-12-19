@@ -1,5 +1,11 @@
 # 纠错与维护
 
+## 分地区批量纠错
+
+[下载所属地区 Excel](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html)，按[回填指南](LOCAL.md)填写浅黄色建议列。在[本机检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#check)版本、代码、原值、材料和日期后，只分享修改稿。公开前请删除私人信息。资料类型、日期不明时留空。审核人逐项查看原文、行政范围与时间，不批量覆盖原表。
+
+固定保留 v2.6.0 的 24 个 `review26` 代码。多种乡名仅在同一原表段确有依据时列入 `sourceTowns`。分场和社区参考需保留通名与原文，勿扩写为村或机构。新增或改动模板时同时复测 [XLSX 往返](tools/test-local-viewer.mjs)。
+
 ## 蒙古文地名、通名与归属投稿
 
 使用[纠错投稿页](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#contribute)，也可从地名详情进入。先核对名录年份、完整路径、代码。重名时务必选定上级。新增地名可选其上级并写出原称。地名和委员会分别提供，保留材料的蒙古文原字符、出处、发布日期及页码或段落。无公开网页时注明线下材料的版本和可核对位置。

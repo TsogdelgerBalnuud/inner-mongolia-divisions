@@ -167,7 +167,7 @@
     <div class="links">
       <a href="./index.html">乡级以上区划</a>
       <a href="./villages.html">村级统计名录</a>
-      <a href="./toolkit.html">地址 · 选区 · 词库 →</a>
+      <a href="./local.html">地区 Excel · 回填</a><a href="./toolkit.html">地址 · 选区 · 词库 →</a>
       <a href="./workbench.html#addresses">批量解析地址</a>
       <a href="./workbench.html#contribute">纠错投稿</a>
       <a href="./batch.html">批量核对地名 →</a>
@@ -176,6 +176,9 @@
       <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/town-followup.csv">25 个单位复查 CSV</a>
       <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/places-followup.csv">214 条逐村对照 CSV</a>
       <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/town-recheck.csv">57 个单位再查 CSV</a>
+      <a href="./local.html#review">24 个单位按地区下载</a>
+      <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/town-revisit.csv">24 个单位复查 CSV</a>
+      <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/places-revisit.csv">207 条逐村对照 CSV</a>
       <a href="@@RAW_AUDIT@@/data/town-audit.csv">280 个乡级复查 CSV</a>
       <a href="@@RAW_PAIRS@@/data/village-bilingual.csv">蒙汉对照 CSV</a>
       <a href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
@@ -292,6 +295,7 @@ function documentView({doc, names}, open) {
   add(meta, 'span', '检索 ' + date(doc.checkedOn));
   if (doc.count != null) add(meta, 'span', '原文数量 ' + fmt(doc.count));
   if (doc.listType) add(meta, 'b', doc.listType);
+  if (doc.attachment) sourceLink(meta, doc.attachment, '原附件 ↗');
   if (doc.alternateUrl) sourceLink(meta, doc.alternateUrl, '补充原文 ↗');
   if (doc.clueOnly) add(body, 'p', '检索线索，未核到原公告全文。', 'note');
   if (doc.note) add(body, 'p', doc.note, 'note');
@@ -360,10 +364,11 @@ function select(code, writeHash = true) {
       add(item, 'p', entry.note);
       add(item, 'p', (entry.published || '发布日期未明') + ' · ' + entry.checkedOn + ' 查阅');
       sourceLink(item, entry.url, entry.title + ' ↗');
+      add(add(item, 'p'), 'a', '下载本地名录和回填表').href = './local.html#town=' + entry.code;
       for (const m of entry.mirrors || []) {
         sourceLink(item, m.url, m.title + ' · ' + m.asOf + ' 统计转载 ↗');
       }
-      if (entry.rechecked) add(item, 'p', 'v' + (entry.furtherReview || entry.rechecked) + ' 复查 · 同乡同名数包含历史表，其中 ' +
+      if (entry.rechecked) add(item, 'p', 'v' + (entry.review26 || entry.furtherReview || entry.rechecked) + ' 复查 · 同乡同名数包含历史表，其中 ' +
         entry.recentGovCodes.length + ' 条见于 2024 年起发布的政府网页（排除已知 2024 年前时点）。');
       if (entry.mnList) {
         const m = entry.mnList;
@@ -378,9 +383,10 @@ function select(code, writeHash = true) {
         sourceLink(item, farm.attachment, farm.published + ' 河湖长公示附件 ↗');
       }
       for (const f of [entry.fullList, ...(entry.otherLists || [])].filter(Boolean)) {
-        add(item, 'p', [f.category, f.sourceTown, f.count + ' 项', f.asOf || '名单时点未明'].join(' · '));
+        add(item, 'p', [f.category, (f.sourceTowns || [f.sourceTown]).join('、'), f.count + ' 项', f.asOf || '名单时点未明'].join(' · '));
         add(item, 'p', f.names.join('、'));
         add(item, 'p', f.note);
+        if (f.attachment) sourceLink(item, f.attachment, '下载名单原附件 ↗');
         if (f.url !== entry.url) sourceLink(item, f.url, f.title + ' ↗');
       }
     }

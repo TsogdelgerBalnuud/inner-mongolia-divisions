@@ -14,9 +14,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn, village_review, batch, toolkit
+    from . import villages, village_mn, village_review, batch, toolkit, localdata
 else:
-    import villages, village_mn, village_review, batch, toolkit
+    import villages, village_mn, village_review, batch, toolkit, localdata
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -286,6 +286,11 @@ def village_products(meta, rows):
     audit = json.loads(read('source/references/county-audit.json'))
     township_checks = json.loads(read('source/references/town-audit.json'))
     counties, stats, cohort, exports = village_review.review(rows, regular, documents, audit, township_checks, url_host)
+    exports['docs/local.html'] = fill_template(read('tools/local-viewer.html'), {
+        **shared_entries(meta), 'LOCAL': script_json(localdata.payload(meta, rows, regular, documents, cohort)),
+        'TABLE': read('batch.js'), 'XLSX': read('tools/region-xlsx.js'), 'FORMS': read('tools/region-forms.js'),
+        'APP': read('tools/local-app.js')})
+    exports['data/town-revisit.json'] = encode([a for a in cohort if a.get('review26') == '2.6.0'])
     exports['data/town-audit.json'] = encode(cohort)
     exports['data/town-followup.json'] = encode([a for a in cohort if a.get('furtherReview') == '2.5.0'])
     exports['data/town-recheck.json'] = encode([a for a in cohort if a.get('rechecked') == '2.4.0'])

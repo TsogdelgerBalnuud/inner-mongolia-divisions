@@ -59,12 +59,33 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(rf['先锋村']['另署乡名'], '隆兴昌镇')
         self.assertEqual(rf['荣丰村']['另署乡名'], '')
         self.assertTrue(rf['荣丰村']['另署乡名网址'])
-        self.assertFalse(any(r['严格编号'] or r['蒙古文参考'] for r in rf.values()))
-        self.assertEqual(sum(bool(r['乡名异写候选编号']) for r in rf.values()), 4)
+        self.assertFalse(any(r['严格编号'] for r in rf.values()))
+        self.assertEqual({k for k,r in rf.items() if r['蒙古文参考']},set(rf)-{'永星村'})
+        self.assertEqual(sum(bool(r['乡名异写候选编号']) for r in rf.values()), 6)
         self.assertEqual({k for k, r in rf.items() if r['ONON地图写法']}, {'荣义村','义丰村'})
         exact = [r for r in rows if r['严格编号']]
         self.assertEqual([(r['地名或检索名'], r['严格资料时点']) for r in exact], [('赛湖洞嘎查村','2023-11')])
         self.assertFalse(any(t['recentGovCodes'] for t in towns))
+
+    def test_revisit(self):
+        towns = json.loads(self.files['data/town-revisit.json'])
+        codes = [t['code'] for t in towns]
+        self.assertEqual(hashlib.sha256(''.join(sorted(codes)).encode()).hexdigest(),
+                         '6dc426a6a7c0bac23a29e5905ccf5ea63470614974d6f088ee3a7522564e8bd6')
+        self.assertEqual(codes, [r['2023统计乡级代码'] for r in self.csv('town-revisit')])
+        rows = self.csv('places-revisit')
+        self.assertEqual(len(rows), 207)
+        self.assertEqual(rows, [r for r in self.csv('places-followup') if r['2023统计代码'][:9] in codes])
+        sheets = {t['code']: t.get('fullList') for t in towns}
+        rf = sheets['150821402']
+        self.assertEqual((rf['asOf'], rf['published']), ('2022', '2026-07-23'))
+        self.assertEqual(rf['names'], '迎丰村 荣义村 永星村 先锋村 荣丰村 义丰村'.split())
+        self.assertEqual(sheets['150625200']['count'], 12)
+        self.assertEqual(len(sheets['150625200']['sourceTowns']), 2)
+        self.assertTrue(all(t.get('review26') == '2.6.0' for t in towns))
+        for t in towns:
+            group = [r for r in rows if r['2023统计代码'].startswith(t['code'])]
+            self.assertEqual(sum(bool(r['蒙古文参考']) for r in group), t['mnCount'])
 
     def test_picker_zip(self):
         with zipfile.ZipFile(io.BytesIO(self.files['data/diming-picker.zip'])) as bundle:

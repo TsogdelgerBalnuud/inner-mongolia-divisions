@@ -218,3 +218,30 @@ for (const scope of ['admin', 'history']) {
   assert.equal(visited.size, expected.size)
   console.log('OK picker:', scope, visited.size)
 }
+
+// Exercise the actual offline export data and correction contract without a browser.
+{
+  const fs = require('node:fs')
+  const vm = require('node:vm')
+  const read = f => fs.readFileSync(require.resolve('../'+f),'utf8')
+  const local = JSON.parse(read('docs/local.html').match(/<script id="data" type="application\/json">(.*?)<\/script>/s)[1])
+  const forms = vm.runInNewContext(read('tools/region-forms.js')+'\nRegionForms',{URL})
+  const list = [...forms.records(local,'history'), ...forms.records(local,'admin')]
+  const all = new Map(list.map(r=>[r.code,r]))
+  assert.equal(all.size,manifest.count+manifest.villages.count)
+  assert.equal(local.version,api.version)
+  const table = forms.generate(local,list.filter(r=>r.code.startsWith('150821402')),true,
+    'https://example.org/','https://example.org/repository','荣丰')[0]
+  const rows = [table.columns.map(c=>c[0]),...table.rows].map((cells,i)=>({index:i+1,cells}))
+  const validate = () => forms.validate(local,all,rows,local.reviewDate)
+  assert.equal(forms.submission(validate(),local).length,0)
+  const cell = (label,value) => { rows[1].cells[rows[0].cells.indexOf(label)] = value }
+  cell('建议蒙古文','ᠮᠣᠩᠭᠣᠯ  ᠲᠠᠯ᠎ᠠ')
+  cell('材料名称','测试材料')
+  cell('原文位置与说明','测试第 1 页')
+  assert.throws(()=>forms.submission(validate(),local))
+  cell('建议蒙古文','ᠮᠣᠩᠭᠣᠯ ᠲᠠᠯ᠎ᠠ')
+  assert.equal(forms.submission(validate(),local).length,1)
+  cell('版本','0.0.0')
+  assert.throws(()=>forms.submission(validate(),local))
+}

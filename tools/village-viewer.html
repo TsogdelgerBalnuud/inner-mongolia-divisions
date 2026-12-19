@@ -186,7 +186,7 @@
       <a href="./index.html">← 乡级以上区划</a>
       <a href="./review.html">逐旗县核对 →</a>
       <a href="./workbench.html#addresses">批量地址解析 →</a>
-      <a href="./toolkit.html">地址 · 选区 · 词库 →</a>
+      <a href="./local.html">地区 Excel · 回填</a><a href="./toolkit.html">地址 · 选区 · 词库 →</a>
       <a href="./batch.html">批量核对地名 →</a>
       <a id="repo" href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
     </div>
@@ -435,13 +435,13 @@ function evidence(parent, r) {
                   ref.modifiedAt && '更新于 ' + ref.modifiedAt.slice(0, 10),
                   ref.published && '发布于 ' + ref.published, ref.retrieved && '查阅于 ' + ref.retrieved];
     add(notes, 'small', meta.filter(Boolean).join(' · '));
-    add(notes, 'p', ref.form === '专名参考'
-      ? '仅供核对专名，不能直接当作村居或机构全称。'
+    add(notes, 'p', ref.form !== '含通名'
+      ? ref.form + '，不能直接当作村居或机构全称。'
       : '写法含地名通名，供核对地名使用，机构全称仍需另查。');
     if (ref.note) add(notes, 'p', ref.note);
     if (ref.attested) {
       const detail = add(notes, 'details');
-      add(detail, 'summary', '核对报道中的属格形式');
+      add(detail, 'summary', ref.form === '分场名参考' ? '核对原文农场名与分场称谓' : '核对报道中的属格形式');
       add(detail, 'div', ref.attested, 'mong').lang = 'mn-Mong';
     }
     if (ref.original) add(notes, 'small', '参考写法已统一间隔，展开原文可核对来源字符。');

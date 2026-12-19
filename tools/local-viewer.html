@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>地区 Excel 与批量纠错 · 内蒙古蒙汉地名</title>
+<style>
+@font-face{font-family:DimingMongol;src:url(data:font/ttf;base64,@@FONT@@) format("truetype");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f5ef;color:#173d34;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:1160px;margin:auto;padding:32px 28px}
+a{color:#12634e;text-underline-offset:4px}
+header,nav,.actions,.links,.filters,footer,.rail{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+header,footer,.rail{justify-content:space-between}
+header{padding-bottom:19px;border-bottom:1px solid #cddad1}
+nav,footer,.small,.links{font-size:14px}
+header strong{font-size:17px}header span{margin-left:9px;font-size:13px;color:#516f63}
+h1{font-size:clamp(26px,4vw,35px);line-height:1.3;letter-spacing:-.03em;margin:29px 0 8px}
+h2{font-size:20px;margin:0 0 10px}h3{font-size:15px;margin:0 0 8px}
+p{margin:6px 0 14px;color:#51675f}
+nav a,.links a{text-decoration:none;border-bottom:1px solid #96bcaa}
+.switch{display:flex;gap:6px;margin:22px 0 17px;border-bottom:1px solid #c2d5ca}
+.switch a{font-size:16px;padding:8px 15px;border-bottom:3px solid transparent;text-decoration:none}
+.switch a[aria-current]{font-weight:650;border-color:#12634e}
+.layout{display:grid;grid-template-columns:minmax(300px, .9fr) minmax(0,1.65fr);gap:18px;align-items:start}
+article{background:white;border:1px solid #dae4dc;padding:24px;border-radius:14px;min-width:0}
+.controls{display:grid;gap:14px}
+select,button,textarea,input{max-width:100%;color:inherit;font:inherit}
+select,textarea,button,input[type=file]{border:1px solid #a6beb1;border-radius:8px;background:#fff;padding:9px 11px}
+select,textarea,input[type=file]{display:block;width:100%;margin-top:4px}
+select{text-overflow:ellipsis;white-space:nowrap}
+button{font-weight:600;color:#11614d;padding:10px 16px;cursor:pointer}
+button.primary{background:#12634e;color:white;border-color:#12634e}
+button:hover:not(:disabled),a:hover{filter:brightness(.82)}
+button:disabled{opacity:.5;cursor:default}
+input[type=checkbox]{accent-color:#12634e;vertical-align:middle;width:17px;height:17px;margin:0 6px 2px 0}
+:focus-visible{outline:3px solid #cf8c35;outline-offset:3px}
+.links{border-top:1px solid #dfebe5;padding-top:14px;gap:6px 15px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);padding:16px 0;margin:13px 0 18px;background:#e9f5ef;border-radius:10px;text-align:center;color:#305949;font-size:14px}
+.metrics div+div{border-left:1px solid #c7dfd2}
+.metrics strong{display:block;font-variant-numeric:tabular-nums;font-size:27px;color:#0c5a44}
+.actions{gap:10px;margin:12px 0}
+.note{background:#fffaea;border-left:3px solid #cb973c;padding:10px 13px;font-size:14px}
+[lang=mn-Mong]{font-family:DimingMongol,sans-serif;font-size:21px;line-height:1.55}
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;font-size:14px}
+th,td{border-bottom:1px solid #e2ebe4;padding:9px 5px;vertical-align:top}
+th{font-weight:500;color:#586b63}
+td small{display:block;font-size:12px;color:#597067}
+td:first-child,th:first-child{width:28%}td:last-child,th:last-child{width:41%}
+summary{cursor:pointer;color:#155b49;font-weight:600}
+details{margin-top:14px}textarea{resize:vertical}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:330px;overflow:auto}
+footer{margin-top:25px;padding-top:18px;color:#53685f;border-top:1px solid #cddad1;gap:4px}
+footer details{width:100%;margin-top:7px}
+.bad{color:#a03e25}
+.entry{padding:12px 2px;border-top:1px solid #dae4dc;white-space:pre-wrap}
+.entry p{margin:4px 0;font-size:14px}
+#summary{font-weight:600;margin-bottom:12px}
+#more{margin:12px 0}
+[hidden]{display:none!important}
+@media(max-width:760px){main{padding:20px 14px}.layout{grid-template-columns:minmax(0,1fr)}article{padding:17px}nav{gap:5px 15px}.controls{gap:10px}.metrics strong{font-size:22px}.metrics{font-size:13px}.switch a{padding:7px 11px}.actions button{flex-grow:1}.actions{gap:7px}th,td{padding:8px 3px}td:first-child,th:first-child{width:33%}td:last-child,th:last-child{width:38%}td small{font-size:11px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <strong>内蒙古蒙汉地名<span id="version"></span></strong>
+  <nav><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./review.html">旗县资料</a><a href="./workbench.html#contribute">单条纠错</a><a href="@@RAW@@/docs/local.html" id="offline" download>离线版 ↓</a></nav>
+</header>
+<h1>地区名录与批量纠错</h1>
+<p>按地区导出 Excel，带上原名、蒙古文和出处。填好后在本页检查，文件留在你的设备上。</p>
+<div class="switch"><a id="selectTab" href="#download">按地区下载</a><a id="checkTab" href="#check">检查回填</a></div>
+<section id="downloadPane" class="layout">
+<article class="controls">
+<label>名录<select id="scope"><option value="history">村居统计 · 2023-06-30</option><option value="admin">乡级以上民政区划 · 2026-06-30</option></select></label>
+<label>盟市<select id="area"></select></label>
+<label>旗县区<select id="county"></select></label>
+<label>苏木乡镇街道<select id="town"></select></label>
+<div class="filters">
+<label id="ruralFilter"><input type="checkbox" id="rural">只看嘎查村等农村条目</label>
+<label id="missingFilter"><input type="checkbox" id="missing">仅缺蒙古文</label>
+<label id="reviewFilter"><input type="checkbox" id="review">只看本轮复查的 24 个单位</label>
+</div>
+<div class="links"><a href="#town=150821402">荣丰六村</a><a href="#review">本轮 207 条</a><a href="#all">恢复全部</a></div>
+</article>
+<article>
+<div class="rail"><h2 id="range"></h2><a id="detail">查看依据 ↗</a></div>
+<div class="metrics" aria-live="polite"><div><strong id="total"></strong>选中条目</div><div><strong id="withMn"></strong>有蒙古文</div><div><strong id="missingMn"></strong>待补蒙古文</div></div>
+<div class="actions"><button id="download" class="primary">下载地区名录 .xlsx</button><button id="template">下载纠错回填表 .xlsx</button></div>
+<p class="small" id="status" role="status"></p>
+<p class="note" id="notice"></p>
+<h3 id="previewTitle">名录预览</h3>
+<table aria-labelledby="previewTitle"><thead><tr><th>地名与代码</th><th id="context"></th><th>蒙古文参考</th></tr></thead><tbody id="sample"></tbody></table>
+<details><summary>怎么请当地人核对？</summary>
+<p>把回填表发给熟悉当地的人，按行在浅黄色列写建议，附材料名称和原文位置。无改动的行可以不填。请保留代码、原名、表头和版本。完成后保存为 .xlsx，打开“检查回填”。</p></details>
+</article>
+</section>
+<section id="checkPane" class="layout" hidden>
+<article>
+<h2>选择回填文件</h2>
+<p>使用本版模板，保留“纠错回填”工作表。只读取该页的值，请先把公式转成纯文本。</p>
+<label>本地 Excel 文件<input id="file" type="file" accept=".xlsx"></label>
+<p class="small">若浏览器不支持解压，可从表格中复制含表头的整行，粘贴到下面。</p>
+<label>粘贴回填内容<textarea id="paste" rows="5" placeholder="包含第一行表头和全部原列" spellcheck="false"></textarea></label>
+<div class="actions"><button id="inspect" class="primary">检查粘贴内容</button><button id="clear">清空</button></div>
+</article>
+<article><h2>检查结果</h2>
+<div id="summary" role="status"></div>
+<div id="deliver" hidden>
+<p class="note">只导出修改过的行及对应原值。请逐一核查证据，删去姓名、电话、住址等私人信息。通过检查只代表格式符合要求。</p>
+<div class="actions"><button class="primary" id="json">下载修改稿 JSON</button><button id="copy">复制修改稿</button></div>
+<details><summary>准备公开投稿</summary>
+<p>点击后，短稿会随网址传给 GitHub，可能保留在浏览器历史中。仍需你确认发布。长稿请在新议题中自行粘贴，或附上删去私人信息的修改稿。请勿公开整份工作簿。</p>
+<label><input type="checkbox" id="consent">已核对修改稿，愿意在 GitHub 公开</label>
+<div class="actions"><button id="issue" disabled>打开 GitHub 投稿草稿 ↗</button></div></details>
+<p id="tip" class="small" role="status"></p>
+</div>
+<div id="errors"></div><button id="more" hidden>显示更多</button>
+</article>
+</section>
+<footer><span>ODbL 1.0 · 含 © OpenStreetMap contributors · <a href="@@REPO@@" id="repo">GitHub 仓库</a></span><a href="https://map.onon.cn/home/index">ONON 地图 ↗</a>
+<details><summary>蒙古文字体许可</summary><pre>@@OFL@@</pre></details></footer>
+</main>
+<script id="data" type="application/json">@@LOCAL@@</script>
+<script>
+@@TABLE@@
+</script>
+<script>
+@@XLSX@@
+@@FORMS@@
+@@APP@@
+</script>
+</body></html>

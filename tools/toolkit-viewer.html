@@ -103,7 +103,7 @@ pre { white-space:pre-wrap;font-size:12px }
 <body>
 <header>
   <div><h1>内蒙古地名工具</h1><small>蒙汉地名库 · <span id="version"></span> · 本机处理，不上传地址</small></div>
-  <nav aria-label="其他查询"><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./batch.html">批量核对</a><a href="./workbench.html#addresses">批量地址</a><a href="./workbench.html#contribute">纠错投稿</a><a id="offline" download>下载离线版 ↓</a></nav>
+  <nav aria-label="其他查询"><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./local.html">地区 Excel · 回填</a><a href="./batch.html">批量核对</a><a href="./workbench.html#addresses">批量地址</a><a href="./workbench.html#contribute">纠错投稿</a><a id="offline" download>下载离线版 ↓</a></nav>
 </header>
 <nav class="tabs" aria-label="切换工具">
   <a href="#address" aria-controls="address-panel">地址解析</a>
@@ -145,7 +145,7 @@ pre { white-space:pre-wrap;font-size:12px }
       <div class="examples"><h3>Rime 地名输入方案</h3></div>
       <p>用汉语全拼或首字母输入，在中文、传统蒙古文两套方案中选择输出文字。</p>
       <div class="actions"><a class="button primary" id="rime" download>下载 Rime 包 ↓</a><a class="button" id="csv" download>词库 CSV ↓</a></div>
-      <p class="muted">蒙古文输出只收录项目选用的全称和含通名的用例。专名参考和 ONON 地图候选不进入蒙古文词库。拼音仅用于检索和输入。</p>
+      <p class="muted">蒙古文输出只收录项目选用的全称和含通名的用例。专名、分场名、社区名参考、待核转写和 ONON 地图候选不进入蒙古文词库。拼音仅用于检索和输入。</p>
     </aside>
     <div class="results"><p id="count" role="status"></p><div id="word-list"></div><button id="more" hidden>显示更多</button></div>
   </section>
@@ -349,7 +349,7 @@ function words(limit = 12) {
     const actions = add(left, 'div', null, 'actions')
     copyButton(actions, '复制中文', row.name)
     source(actions, row)
-    if (row.mn && row.form !== '专名参考') mongolian(card, row)
+    if (row.mn && ['含通名','项目选用'].includes(row.form)) mongolian(card, row)
   }
 }
 $('query').oninput = () => words()

@@ -241,6 +241,28 @@
     "mn": null,
     "note": "首条在阿鲁科尔沁旗，标注为山名。"
   },
+  "150223107201": {
+    "query": "那仁宝力格嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到达茂旗对应项。"
+  },
+  "150223107202": {
+    "query": "呼格吉乐图嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠬᠥᠭᠵᠢᠯᠲᠦ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应达尔罕茂明安联合旗，未确认到乡级。地图更新日期未见。",
+    "county": "达尔罕茂明安联合旗",
+    "form": "含通名"
+  },
   "150223107203": {
     "query": "希拉朝鲁嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -250,6 +272,38 @@
     "status": "不采用",
     "mn": null,
     "note": "首条在乌拉特中旗，未对应达茂旗。"
+  },
+  "150223107204": {
+    "query": "巴音杭盖嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到达茂旗对应项。"
+  },
+  "150223107205": {
+    "query": "巴音满都拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到达茂旗对应项。"
+  },
+  "150223107206": {
+    "query": "巴音塔拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 3,
+    "status": "旗县吻合",
+    "mn": "ᠪᠠᠶᠠᠨ ᠲᠠᠯ᠎ᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第3项地址对应达尔罕茂明安联合旗，未确认到乡级。地图更新日期未见。",
+    "county": "达尔罕茂明安联合旗",
+    "form": "含通名"
   },
   "150223108200": {
     "query": "开林河嘎查",
@@ -263,6 +317,16 @@
     "county": "达尔罕茂明安联合旗",
     "form": "含通名",
     "original": "ᠬᠡᠭᠡᠷ᠎ᠡ ᠶᠢᠨ ᠭᠤᠣᠯ ᠭᠠᠴᠠᠭ᠎ᠠ"
+  },
+  "150223108201": {
+    "query": "白音查干嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到达茂旗对应项。"
   },
   "150223108202": {
     "query": "吉忽龙图嘎查",
@@ -286,6 +350,36 @@
     "county": "达尔罕茂明安联合旗",
     "form": "专名参考"
   },
+  "150223108204": {
+    "query": "巴音敖包嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 7,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗第7项专名不符，未见嘎查通名。"
+  },
+  "150223108205": {
+    "query": "乌兰宝力格嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到达茂旗对应项。"
+  },
+  "150223213200": {
+    "query": "查干敖包嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 8,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗第8项专名前另有巴嘎成分，未见嘎查通名。"
+  },
   "150223213201": {
     "query": "希拉哈达嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -298,6 +392,16 @@
     "county": "达尔罕茂明安联合旗",
     "form": "含通名"
   },
+  "150223213202": {
+    "query": "阿拉腾图格嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 2,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗第2项及第7项分别为其他专名，不对应图格。"
+  },
   "150223213206": {
     "query": "阿拉腾敖都嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -309,6 +413,26 @@
     "note": "第1项地址对应达尔罕茂明安联合旗，未核到乡级，地图时间未明。与属地政府蒙古文用例分列，保留原文差别。",
     "county": "达尔罕茂明安联合旗",
     "form": "含通名"
+  },
+  "150223213207": {
+    "query": "哈沙图嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 5,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗第5项专名前另有查干成分。"
+  },
+  "150223213208": {
+    "query": "额尔登嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到达茂旗对应项。"
   },
   "150421103204": {
     "query": "扬子嘎查",
@@ -342,6 +466,141 @@
     "mn": null,
     "note": "首条指向新巴尔虎左旗。"
   },
+  "150421106201": {
+    "query": "乌和尔楚鲁嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠦᠬᠡᠷ ᠴᠢᠯᠠᠭᠤ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421106202": {
+    "query": "达拉哈嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 2,
+    "status": "旗县吻合",
+    "mn": "ᠳᠠᠯᠬ᠋᠎ᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第2项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421106203": {
+    "query": "花根塔拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠬᠤᠸᠠ᠎ᠶᠢᠨ ᠲᠠᠯ᠎ᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名",
+    "original": "ᠬᠤᠸᠠ ᠶᠢᠨ ᠲᠠᠯ᠎ᠠ ᠭᠠᠴᠠᠭ᠎ᠠ"
+  },
+  "150421106204": {
+    "query": "图古日根塔拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠲᠥᠭᠦᠷᠢᠭᠬᠡᠨ ᠲᠠᠯ᠎ᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421106205": {
+    "query": "温都尔花嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "本页未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421106206": {
+    "query": "乌兰绍荣嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 6,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗第六项专名不符。"
+  },
+  "150421106207": {
+    "query": "乌兰哈达嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗首项专名为乌兰巴日嘎苏一类，不能据此填乌兰哈达。"
+  },
+  "150421106208": {
+    "query": "布敦花嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 7,
+    "status": "待复核",
+    "mn": "ᠪᠦᠳᠦᠭᠦᠨ ᠬᠤᠸᠠ",
+    "note": "第7项地址对应阿鲁科尔沁旗，仅见专名，不能确认嘎查。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "专名参考"
+  },
+  "150421106209": {
+    "query": "呼舒毛都嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠬᠤᠰᠢᠭᠤ ᠮᠣᠳᠣ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421106210": {
+    "query": "宝力召嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "本页未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421106211": {
+    "query": "尚欣毛都嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗首项为尚欣嘎查，缺少毛都，不能混同。"
+  },
+  "150421106212": {
+    "query": "达木嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 3,
+    "status": "旗县吻合",
+    "mn": "ᠳᠠᠮ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第3项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
   "150421106213": {
     "query": "努古斯台嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -354,6 +613,28 @@
     "county": "阿鲁科尔沁旗",
     "form": "含通名"
   },
+  "150421106214": {
+    "query": "专业嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "本页未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421106215": {
+    "query": "阿嘎坦花嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠠᠬᠠᠳᠠ ᠬᠤᠸᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
   "150421202200": {
     "query": "巴彦呼舒嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -363,6 +644,88 @@
     "status": "不采用",
     "mn": null,
     "note": "首条在乌拉特后旗。"
+  },
+  "150421202201": {
+    "query": "敖勒吉尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠠᠭᠤᠯᠵᠠᠷ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421202202": {
+    "query": "乌日都呼布嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠤᠷᠢᠳᠤ ᠬᠥᠪ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421202203": {
+    "query": "芒哈特嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠮᠠᠩᠬᠠᠲᠤ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421202204": {
+    "query": "波日和嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠪᠡᠷᠬᠡ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421202205": {
+    "query": "珠日和嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 2,
+    "status": "旗县吻合",
+    "mn": "ᠵᠢᠷᠦᠬᠡ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第2项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421202206": {
+    "query": "呼斯图包勒格嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "本页未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421203200": {
+    "query": "塔本陶勒盖嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 3,
+    "status": "待复核",
+    "mn": "ᠲᠠᠪᠤᠨ ᠲᠣᠯᠣᠭᠠᠢ",
+    "note": "第3项地址对应阿鲁科尔沁旗，仅见专名，不能确认嘎查。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "专名参考"
   },
   "150421203201": {
     "query": "查彬塔拉嘎查",
@@ -377,6 +740,98 @@
     "form": "含通名",
     "original": "ᠴᠠᠪ ᠤᠨ ᠲᠠᠯ᠎ᠠ ᠭᠠᠴᠠᠭ᠎ᠠ"
   },
+  "150421203202": {
+    "query": "巴彦诺尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 7,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗第七项为巴润淖尔一类，专名不符。"
+  },
+  "150421203203": {
+    "query": "乌兰巴日嘎苏嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "待复核",
+    "mn": "ᠤᠯᠠᠭᠠᠨᠪᠤᠷᠭᠠᠰᠤ",
+    "note": "第1项地址对应阿鲁科尔沁旗，仅见专名，不能确认嘎查。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "专名参考"
+  },
+  "150421203204": {
+    "query": "尚欣嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠱᠠᠩᠰᠢᠨ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421203205": {
+    "query": "衙门嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠶᠠᠮᠤᠨ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421203206": {
+    "query": "查干花嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠴᠠᠭᠠᠨ ᠬᠤᠸᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421203207": {
+    "query": "沙日塔拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠰᠢᠷ᠎ᠠ ᠲᠠᠯ᠎ᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421203208": {
+    "query": "陶海嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠲᠣᠬᠤᠢ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421203209": {
+    "query": "宝冷嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 5,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗第五项多出尚欣成分，未核实为宝冷嘎查。"
+  },
   "150421206200": {
     "query": "海拉苏台嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -388,6 +843,42 @@
     "note": "第1项地址对应阿鲁科尔沁旗，未核到乡级，地图时间未明。",
     "county": "阿鲁科尔沁旗",
     "form": "含通名"
+  },
+  "150421206201": {
+    "query": "沙巴日台嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠰᠢᠪᠠᠷᠲᠠᠢ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206202": {
+    "query": "巴彦包勒格嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠪᠠᠶᠠᠨ ᠪᠤᠯᠠᠭ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206203": {
+    "query": "巴彦查干嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 9,
+    "status": "待复核",
+    "mn": "ᠪᠠᠶᠠᠨᠴᠠᠭᠠᠨ",
+    "note": "第9项地址对应阿鲁科尔沁旗，仅见专名，不能确认嘎查。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "专名参考"
   },
   "150421206204": {
     "query": "塔林花嘎查",
@@ -421,6 +912,180 @@
     "status": "不采用",
     "mn": null,
     "note": "首条在扎鲁特旗。"
+  },
+  "150421206207": {
+    "query": "毛浩尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠮᠤᠬᠤᠷ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206208": {
+    "query": "包日浩特嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421206209": {
+    "query": "查干敖包嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421206210": {
+    "query": "阿拉坦温都尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠠᠯᠲᠠᠨ ᠥᠨᠳᠥᠷ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206211": {
+    "query": "德布勒嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 2,
+    "status": "旗县吻合",
+    "mn": "ᠳᠡᠪᠡᠯᠢ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第2项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206212": {
+    "query": "拉嘎赛花嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠯᠠᠭᠰᠠ ᠬᠤᠸᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206213": {
+    "query": "那杰嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421206214": {
+    "query": "乌日都那杰嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421206215": {
+    "query": "哈日诺尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421206216": {
+    "query": "那日苏台嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 2,
+    "status": "旗县吻合",
+    "mn": "ᠨᠠᠷᠠᠰᠤᠲᠠᠢ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第2项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206217": {
+    "query": "雅图特嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421206218": {
+    "query": "沙日包特嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421206219": {
+    "query": "达尔罕乌拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠳᠠᠷᠬᠠᠨ ᠠᠭᠤᠯᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206220": {
+    "query": "玛尼图嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
+  },
+  "150421206221": {
+    "query": "阿日呼布嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠠᠷᠤ ᠭᠦᠪ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应阿鲁科尔沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "阿鲁科尔沁旗",
+    "form": "含通名"
+  },
+  "150421206222": {
+    "query": "和日木嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到阿鲁科尔沁旗对应项。"
   },
   "150422200205": {
     "query": "东哈达英格嘎查",
@@ -831,6 +1496,16 @@
     "form": "含通名",
     "county": "杭锦旗"
   },
+  "150625200200": {
+    "query": "巴音乌素嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到杭锦旗对应项。"
+  },
   "150625200201": {
     "query": "脑高岱嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -854,6 +1529,16 @@
     "note": "第2项地址对应杭锦旗，未核到乡级，地图时间未明。",
     "county": "杭锦旗",
     "form": "含通名"
+  },
+  "150625200203": {
+    "query": "哈夏图嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到杭锦旗对应项。"
   },
   "150625200204": {
     "query": "沙日摩仁嘎查",
@@ -879,6 +1564,50 @@
     "county": "杭锦旗",
     "form": "专名参考"
   },
+  "150625200206": {
+    "query": "巴音孟和嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠪᠠᠶᠠᠨ ᠮᠥᠩᠬᠡ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应杭锦旗，未确认到乡级。地图更新日期未见。",
+    "county": "杭锦旗",
+    "form": "含通名"
+  },
+  "150625200207": {
+    "query": "乌日根嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 2,
+    "status": "旗县吻合",
+    "mn": "ᠥᠷᠭᠡᠨ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第2项地址对应杭锦旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "杭锦旗",
+    "form": "含通名"
+  },
+  "150625200208": {
+    "query": "阿日善嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到杭锦旗对应项。"
+  },
+  "150625200209": {
+    "query": "巴音嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到杭锦旗对应项。"
+  },
   "150625200210": {
     "query": "敖楞布拉格嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -890,6 +1619,16 @@
     "note": "第1项地址对应杭锦旗，未核到乡级，地图时间未明。",
     "county": "杭锦旗",
     "form": "含通名"
+  },
+  "150625200211": {
+    "query": "巴音温都尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首项有嘎查通名但地址未给旗县，无法区分同名嘎查。"
   },
   "150626100208": {
     "query": "沙如勒努图克嘎查",
@@ -1142,6 +1881,16 @@
     "mn": null,
     "note": "首条地址在武川县。"
   },
+  "150823201200": {
+    "query": "呼和温都尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到乌拉特前旗对应项。"
+  },
   "150823201201": {
     "query": "沙德格嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -1153,6 +1902,16 @@
     "note": "第2项地址对应乌拉特前旗，未核到乡级，地图时间未明。",
     "county": "乌拉特前旗",
     "form": "含通名"
+  },
+  "150823201202": {
+    "query": "海流斯太嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到乌拉特前旗对应项。"
   },
   "150823201203": {
     "query": "毕克梯嘎查",
@@ -1509,6 +2268,28 @@
     "county": "苏尼特右旗",
     "form": "含通名"
   },
+  "152524100207": {
+    "query": "脑敏塔拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到苏尼特右旗对应项。"
+  },
+  "152524101205": {
+    "query": "巴彦高勒嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 2,
+    "status": "旗县吻合",
+    "mn": "ᠪᠠᠶᠠᠨ ᠭᠤᠣᠯ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第2项地址对应苏尼特右旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "苏尼特右旗",
+    "form": "含通名"
+  },
   "152524101206": {
     "query": "敦达乌苏嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -1520,6 +2301,90 @@
     "note": "同旗专名近似，未见嘎查通名，仍需核实所指。",
     "county": "苏尼特右旗",
     "form": "专名参考"
+  },
+  "152524101207": {
+    "query": "巴彦塔拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到苏尼特右旗对应项。"
+  },
+  "152524101208": {
+    "query": "巴彦洪格尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到苏尼特右旗对应项。"
+  },
+  "152524101209": {
+    "query": "巴彦德勒格尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首项地址仅见巴彦德力格尔嘎查与内蒙等字样，未核到旗县。"
+  },
+  "152524101210": {
+    "query": "巴彦敖日格勒嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠪᠠᠶᠠᠨ ᠣᠷᠭᠢᠯ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应苏尼特右旗，未确认到乡级。地图更新日期未见。",
+    "county": "苏尼特右旗",
+    "form": "含通名"
+  },
+  "152524101211": {
+    "query": "洪格尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到苏尼特右旗对应项。"
+  },
+  "152524101212": {
+    "query": "巴彦宝拉格嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 7,
+    "status": "不采用",
+    "mn": null,
+    "note": "同旗第7项及第8项均为敖包，未见嘎查通名。"
+  },
+  "152524101213": {
+    "query": "乌兰哈达嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首屏未核到苏尼特右旗对应项。"
+  },
+  "152524101214": {
+    "query": "查干乌拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠴᠠᠭᠠᠨ ᠠᠭᠤᠯᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应苏尼特右旗，未确认到乡级。地图更新日期未见。",
+    "county": "苏尼特右旗",
+    "form": "含通名"
   },
   "152524203202": {
     "query": "乌日根高勒嘎查",
@@ -1540,6 +2405,30 @@
     "status": "不采用",
     "mn": null,
     "note": "首条同旗近名，后半专名不符，不作为村名依据。"
+  },
+  "152525103200": {
+    "query": "巴彦布日都嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 2,
+    "status": "旗县吻合",
+    "mn": "ᠪᠠᠶᠠᠨ ᠪᠦᠷᠢᠳᠦ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第2项地址对应东乌珠穆沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "东乌珠穆沁旗",
+    "form": "含通名"
+  },
+  "152525103201": {
+    "query": "满都呼宝拉格嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠮᠠᠨᠳᠤᠬᠤ ᠪᠤᠯᠠᠭ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "第1项地址对应东乌珠穆沁旗，未确认到乡级。地图更新日期未见。与其他蒙古文资料分列。",
+    "county": "东乌珠穆沁旗",
+    "form": "含通名"
   },
   "152525103202": {
     "query": "陶森淖尔嘎查",

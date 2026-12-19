@@ -33,7 +33,7 @@
         mn:mn || null, form:form || null})
       byCode.set(code, row)
       append(children, parentCode, row)
-      for (const label of new Set([name, ...names, form !== '专名参考' && mn].filter(Boolean)
+      for (const label of new Set([name, ...names, ['含通名','项目选用'].includes(form) && mn].filter(Boolean)
                                      .map(x => normalize(x).key))) {
         if (!label) continue
         append(labels, label, row)
@@ -121,7 +121,7 @@
     for (const item of dictionary) {
       const {row,pinyin,initials} = item
       const terms = [row.code, row.name, pinyin, initials]
-      if (row.mn && row.form !== '专名参考') terms.push(normalize(row.mn).key)
+      if (row.mn && ['含通名','项目选用'].includes(row.form)) terms.push(normalize(row.mn).key)
       if (terms.includes(q)) exact.push(item)
       else if (terms.some(t => t.startsWith(q))) prefix.push(item)
       else if (row.name.includes(q)) near.push(item)

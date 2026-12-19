@@ -114,7 +114,13 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(row['mapReview']['status'], '不采用')
         self.assertEqual(row['mnReference']['kind'], '地方政府蒙古文用例')
         self.assertIsNone(row['committeeName'])
-        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 156)
+        maps = {c: r['mapReview'] for c, r in self.villages.items() if r['mapReview']}
+        self.assertEqual(maps, json.loads(build.read('source/references/onon-checks.json')))
+        self.assertEqual(len(maps), 237)
+        for c in ('150821402203', '150821402205'):
+            self.assertEqual(maps[c]['status'], '旗县吻合')
+            self.assertNotEqual(maps[c]['mn'], self.villages[c]['mnReference']['mn'])
+            self.assertFalse(self.villages[c]['mnReference']['ime'])
         old = json.loads(build.read('source/references/village-mn.json'))
         self.assertEqual(len(old), 551)
         for code, ref in old.items():

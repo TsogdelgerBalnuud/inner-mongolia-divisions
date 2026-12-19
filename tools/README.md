@@ -1,6 +1,6 @@
-# 生成与核对 · v2.5.0
+# 生成与核对 · v2.6.0
 
-[工具使用指南](../TOOLKIT.md) · [数据索引](../data/README.md) · [25 个乡级单位复查](../FOLLOWUP.md) · [维护与发布](../CONTRIBUTING.md)
+[工具使用指南](../TOOLKIT.md) · [数据索引](../data/README.md) · [24 个单位与荣丰六村](../REVISIT.md) · [25 个乡级单位复查](../FOLLOWUP.md) · [维护与发布](../CONTRIBUTING.md)
 
 ## 本地构建和基础测试
 
@@ -23,6 +23,7 @@ node tools/test.js
 | 村级底表与地方资料 | [villages.py](villages.py) 处理底表，[village_review.py](village_review.py) 区分地名和机构原称，[followup.py](followup.py) 生成本轮 214 条逐村对照。[check_village_sources.py](check_village_sources.py) 联网复查政府蒙古文页面摘要 |
 | 地址、地区和词库 JavaScript API | [region-kit.js](region-kit.js) 提供逻辑，[toolkit.py](toolkit.py) 内嵌数据生成 [diming.js](../docs/diming.js)，[regions.js](../regions.js) 从 Node 引用同一文件。改接口时同步 [类型声明](../regions.d.ts) |
 | 单条地址解析、地区选择和词库页 | [toolkit-viewer.html](toolkit-viewer.html) |
+| 地区 Excel 与批量回填 | [数据整理](localdata.py)、[页面](local-viewer.html)、[交互](local-app.js)、[列与校验](region-forms.js)、[XLSX 读写](region-xlsx.js)。支持浏览器本地生成与读取本项目模板，测试包括全区回读和编辑后检查 |
 | 整列地址解析与纠错投稿 | [workbench-viewer.html](workbench-viewer.html) 和 [workbench.js](workbench.js)。表格读写复用 [batch.js](../batch.js)，分列地名核对另见 [batch-viewer.html](batch-viewer.html) |
 | 微信小程序组件 | [组件源码](../miniprogram/components/diming-picker)、[示例页](../miniprogram/pages/example)和[接入说明](../miniprogram/README.md)。`dataset.js` 由构建程序生成 |
 | Rime | [安装说明模板](rime.txt) 与[固定键表](../source/references/ime-pinyin.tsv)。生成输入法包后在独立用户目录验证，保留原有配置 |
@@ -40,6 +41,7 @@ node tools/test-review-viewer.mjs docs/review.html
 node tools/test-batch-viewer.mjs docs/batch.html
 node tools/test-toolkit-viewer.mjs docs/toolkit.html
 node tools/test-workbench-viewer.mjs docs/workbench.html
+node tools/test-local-viewer.mjs docs/local.html
 ```
 
 <a id="picker"></a>

@@ -102,7 +102,7 @@ class BuildTests(unittest.TestCase):
         info = json.loads(self.files['data/manifest.json'])['villages']
         self.assertEqual(info['count'], len(main))
         self.assertEqual(info['statisticalOther'], len(extra))
-        self.assertEqual(info['forms'], {'专名参考': 586, '含通名': 470})
+        self.assertEqual(info['forms'], {'专名参考': 593, '含通名': 524, '分场名参考': 6, '社区名参考': 1})
         self.assertTrue(all(r['mnReference'] is None for r in extra))
         self.assertEqual(sum(bool((r['mnReference'] or {}).get('original')) for r in main), 29)
         self.assertEqual(build.script_json('</script>'), '"\\u003c/script>"')

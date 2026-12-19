@@ -14,3 +14,4 @@ source/references/ime-pinyin.tsv linguist-generated=true
 data/*.zip binary
 miniprogram/components/diming-picker/dataset.js linguist-generated=true
 docs/workbench.html linguist-generated=true
+docs/local.html linguist-generated=true

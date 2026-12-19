@@ -1,4 +1,6 @@
-# 25 个乡级单位逐村复查
+# 25 个乡级单位逐村复查 · v2.5.0
+
+> 以下保留 v2.5.0 发布时的结论。新证据见 [v2.6.0 复查](REVISIT.md)和[荣丰六村](REVISIT.md#rongfeng)。本页下载链接固定为旧版。
 
 [逐村对照 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/places-followup.csv) · [乡级汇总 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/town-followup.csv) · [各版逐名原文](data/town-followup.json) · [全部证据与原文位置](data/village-evidence.csv)
 
@@ -11,6 +13,8 @@
 <a id="rongfeng"></a>
 
 ## 五原县隆兴昌镇荣丰办事处
+
+> 本节为旧版记录。新版已找到县政府 2022 年项目表中的六村并列记录及五条蒙古文用例。[查看新依据](REVISIT.md#rongfeng)
 
 [查原称和上下文](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/review.html#code=150821&record=150821402) · [乡村百科](https://xiangcunbaike.com/en/item/5331) · [2023 区划资料](https://xzqh.org/show/china/2023/15/150821.html)
 

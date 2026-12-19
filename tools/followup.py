@@ -90,7 +90,7 @@ def _farm(row, farm):
     return [None] * len(FARM_FIELDS)
 
 
-def followup(cohort, regular, docs):
+def followup(cohort, regular, docs, relations=None):
     """Return a BOM-prefixed CSV, keeping candidate scopes and map labels separate."""
     if __package__:
         from .village_review import csv_data
@@ -117,6 +117,8 @@ def followup(cohort, regular, docs):
         for field in ('fullList', 'farmGroups'):
             if town.get(field):
                 headings.add(town[field]['sourceTown'])
+        for sheet in [town.get('fullList', {}), *town.get('otherLists', [])]:
+            headings.update(sheet.get('sourceTowns', ()))
         headings.update(SHORT_HEADINGS.get(tc, ()))
         others = set(OTHER_HEADINGS.get(tc, ()))
         headings.update(others)
@@ -151,6 +153,9 @@ def followup(cohort, regular, docs):
                 else:
                     which = 1 if heading == row['town'] else 2
                 buckets[which].append((doc, item, key, why))
+        if relations is not None:
+            relations[code] = {key: label + ' · ' + why for label, bucket in zip(PREFIXES, buckets)
+                               for doc, item, key, why in sorted(bucket, key=lambda e: e[2])}
         mn, onon = row['mnReference'] or {}, row['mapReview'] or {}
         result.append([code, town['prefecture'], town['county'], row['town'], row['placeName'],
                        row['committeeName'], row['name'], '是' if row['zhEvidence'] else '否',

@@ -1,11 +1,12 @@
-# 数据索引与字段 · v2.5.0
+# 数据索引与字段 · v2.6.0
 
-[版本附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.5.0) · [文件校验和数量](manifest.json) · [上游地址与时间](../upstream.json) · [构建与复测](../tools/README.md)
+[版本附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.6.0) · [文件校验和数量](manifest.json) · [上游地址与时间](../upstream.json) · [构建与复测](../tools/README.md)
 
 | 要查的内容 | 从这里开始 |
 | --- | --- |
 | 2026-06-30 的乡级以上 1,149 条区划 | [中文与蒙古文 CSV](names.csv) · [精简 JSON](names.json) · [逐条依据](full.json) |
 | 2023-06-30 的 13,905 条常规村居 | [村居 CSV](villages.csv) · [村居 JSON](villages.json) · [核对范围](../VILLAGES.md) |
+| 24 个单位与荣丰六村 | [逐乡核对](town-revisit.csv) · [207 条逐村](places-revisit.csv) · [Excel 与回填](../LOCAL.md) · [结论与范围](../REVISIT.md) |
 | 上轮余下的 25 个单位和 214 条记录 | [乡级汇总](town-followup.csv) · [逐村对照](places-followup.csv) · [荣丰办事处六村](../FOLLOWUP.md#rongfeng) |
 | 地名与机构名、原文位置、不同年份证据 | [逐名表](village-evidence.csv) · [全部资料](county-review.json) · [政府蒙古文用例](village-bilingual.csv) |
 | 解析地址、纠错、地区选择、输入法 | [工具使用指南](../TOOLKIT.md) · [JavaScript](../docs/diming.js) · [小程序组件包](diming-picker.zip) · [接入方法](../miniprogram/README.md) · [Rime 包](diming-rime.zip) · [词库明细](ime.csv) |
@@ -58,20 +59,24 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 
 | 文件 | 内容 |
 | --- | --- |
-| [villages.json](villages.json) | 13,905 条常规村居，含代码、名称、历史所属和对照状态。1,056 条有蒙古文参考，其中 470 条含通名，586 条仅有专名 |
-| [villages.csv](villages.csv) | 同一批记录。UTF-8 BOM，`mnReference` 展平为参考名，`form` 区分专名和含通名。来源、修订号、日期另列 |
+| [villages.json](villages.json) | 13,905 条常规村居，含代码、名称、历史所属和对照状态。1,124 条有蒙古文参考，524 条含通名、593 条仅有专名，6 条分场名和 1 条社区名另标 |
+| [villages.csv](villages.csv) | 同一批记录。UTF-8 BOM，`mnReference` 展平为参考名，`form` 标明参考范围。来源、修订号、日期另列 |
 | [statistical-other.json](statistical-other.json) | 687 个类似单位和虚拟统计记录，单独提供 |
 
 `code` 为 12 位字符串。表格软件导入时请将代码列设为文本。`kind` 为统计类别，`prefecture`、`county`、`town` 为历史分组。`townCandidateCode` 可以为空，非空只表示在乡级以上快照找到同一辖区的唯一同名乡镇。`townMatch` 的“同名异码”同样不表示村居已经转隶。
 
-`mnReference` 为 null 表示未收录可信对照。有对照时 `mn` 为参考写法，`form` 为“专名参考”或“含通名”，`zh` 是对照的中文名，地方政府蒙古文用例按底表地名对应。`url`、`kind`、`field` 表示原链接、来源、取值字段。开放资料附对象及上级修订版、上级链接与对象时间。政府资料附发文日期、查阅日期与转写说明。CSV 的 `sourceDate` 对应资料页日期或整个对象修订时间。两种对照都不作为官方审定名。
+`mnReference` 为 null 表示未收录可信对照。有对照时 `mn` 为参考写法，`form` 为“专名参考”“含通名”“分场名参考”或“社区名参考”，`zh` 是对照的中文名，地方政府蒙古文用例按底表地名对应。`url`、`kind`、`field` 表示原链接、来源、取值字段。开放资料附对象及上级修订版、上级链接与对象时间。政府资料附发文日期、查阅日期与转写说明。CSV 的 `sourceDate` 对应资料页日期或整个对象修订时间。两种对照都不作为官方审定名。
+
+## 本轮 24 个单位
+
+[town-revisit.json](town-revisit.json) 固定 `review26` 标记的 24 个单位。字段沿用上轮，另有可选的原文乡名数组 `sourceTowns` 和原附件 `attachment`。同一表段的多种写法只用于核对该段数量。荣丰另存 `ononRevisit`。网页日期、附件年度和本次查阅日分开看。[town-revisit.csv](town-revisit.csv) 为摘要，[places-revisit.csv](places-revisit.csv) 含 207 个代码、74 条蒙古文参考和单列的 ONON 记录。旧批次沿用原代码范围，证据随版本更新。
 
 ## 25 个乡级单位后续核对
 
-本轮沿用 v2.4.0 尚无同乡同名记录的 25 个统计乡级代码，范围固定。详见[复查说明](../FOLLOWUP.md)。本版其中 1 个单位找到历史同乡同名用例，24 个仍缺严格对应。发布于近年的网页也可能转载旧名单，需一起查看资料时点。
+v2.5.0 沿用 v2.4.0 尚无同乡同名记录的 25 个统计乡级代码，范围固定。详见[复查说明](../FOLLOWUP.md)。其中 1 个单位找到历史同乡同名用例，24 个仍缺严格对应。发布于近年的网页也可能转载旧名单，需一起查看资料时点。
 
 - [town-followup.csv](town-followup.csv) · [town-followup.json](town-followup.json) 每个单位一行或一个对象。JSON 的 `fullList` 和可选 `otherLists` 保留原文自身范围内的列举。`recentGovCodes` 单列通过近期政府网页筛选的代码。
-- [places-followup.csv](places-followup.csv) 每个 2023 年统计代码一行，共 214 行，54 条有蒙古文参考。严格对应、同乡候选、乡名异写候选、另署乡名分列，编号可回查[逐名表](village-evidence.csv)的来源编号和序号。河湖长责任范围、ONON 地图写法与采用的蒙古文参考分别记录。候选、责任范围和地图标签都不能单独证明现行隶属关系。
+- [places-followup.csv](places-followup.csv) 每个 2023 年统计代码一行，共 214 行，74 条有蒙古文参考。严格对应、同乡候选、乡名异写候选、另署乡名分列，编号可回查[逐名表](village-evidence.csv)的来源编号和序号。河湖长责任范围、ONON 地图写法与采用的蒙古文参考分别记录。候选、责任范围和地图标签都不能单独证明现行隶属关系。
 
 ## 旗县核对与机构原称
 
@@ -83,9 +88,9 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 | [town-review.csv](town-review.csv) | 2023 年有嘎查村记录的 816 个乡级统计单位。分列同乡同名、有蒙古文参考、有机构原称用例的记录数。单列统计分组的 8 行未做旗县匹配，相关单元格为空 |
 | [town-recheck.csv](town-recheck.csv) · [JSON](town-recheck.json) | v2.3.0 余下 57 个单位。近年政府网页单列，原表范围与历史时点见 [说明](../VILLAGES.md#towns) |
 | [town-places.csv](town-places.csv) | 对应 440 个村级代码各一行。示例状态、机构原称、蒙古文及 ONON 取舍分开 |
-| [ime.csv](ime.csv) · [Rime 安装包](diming-rime.zip) | 15,053 条地名记录及按键、出处。其中 1,618 条有蒙古文输出，包括 469 条含通名的村居。另 1 条转写有疑问，暂不输出。见[地名工具](../TOOLKIT.md) |
+| [ime.csv](ime.csv) · [Rime 安装包](diming-rime.zip) | 15,053 条地名记录及按键、出处。其中 1,666 条有蒙古文输出，包括 517 条含通名的村居。另 7 条异写或转写有疑问，暂不输出。见[地名工具](../TOOLKIT.md) |
 | [town-audit.csv](town-audit.csv) · [JSON](town-audit.json) | v2.2.0 中缺少同乡同名记录的 280 个乡级单位。复查原文与整表原文可以不同，整表原乡名和完整列名见 `fullList.sourceTown` 与 `fullList.names`。缺少此对象表示未核实完整列举 |
-| [village-bilingual.csv](village-bilingual.csv) | 506 条有政府蒙古文出处的地名。按“对照方式”筛选原文蒙汉对照、同一报道两版、不同政府资料对照或仅与统计底表对照。中文资料优先列同篇，其余按发布日期和资料时点选一份，全部证据见逐名表 |
+| [village-bilingual.csv](village-bilingual.csv) | 574 条有政府蒙古文出处的地名。按“对照方式”筛选原文蒙汉对照、同一报道两版、不同政府资料对照或仅与统计底表对照。中文资料优先列同篇，其余按发布日期和资料时点选一份，全部证据见逐名表 |
 
 `audit` 记录本轮逐县复查，`listType` 标明整表依据。历史整表按文件所属年代或适用期划分，二手整理与未标时点的政府原文另列。`townCount` 和 `missingTowns` 仅涉及 2023 年辖有嘎查村类记录的统计乡级单位，后者列出尚无同乡同名用例的单位。没有乡镇缺口也不能推断每个村都已核到。
 
@@ -95,4 +100,4 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 
 每县 `scope` 取所查资料中覆盖范围最广的一类，不能用来判断是否最新。`baseCount` 与 `matchedCount` 只计嘎查、其他村委会两个历史统计类别。每份资料 `published` 为网页标注发布日期，`asOf` 为资料时点或文件落款，详见 `note`，精度可到年、月或日。`checkedOn` 为项目查阅日。未见日期用 null，CSV 留空。`count` 表示原文数量，取值口径见该条说明。`clueOnly` 为真时，即使名称一致也不作命中。每次列名的 `matchedCode` 为同乡同名历史代码，`candidateCode` 仅提供县内同名或同乡简称线索，二者互斥。
 
-蒙古文参考中的 `attested` 保留属格词组用于回查。`mapReview` 单列 ONON 搜索结果，包括未采用原因。地图候选与机构名称均独立于 `mnReference`。参见[来源、比较规则和例外](../VILLAGES.md)。
+蒙古文参考中的 `attested` 保留属格词组或农场与分场原名用于回查。`mapReview` 单列 ONON 搜索结果，包括未采用原因。地图候选与机构名称均独立于 `mnReference`。参见[来源、比较规则和例外](../VILLAGES.md)。

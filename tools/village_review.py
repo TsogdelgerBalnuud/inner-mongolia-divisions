@@ -65,6 +65,10 @@ def validate_source(doc, url_host):
     code = doc['code']
     require(doc['scope'] in SCOPES and doc['title'] and doc['agency'] and doc['note'], f'{code} 来源信息不全')
     require(valid_url(doc['url'], url_host), f'{code} 资料地址异常')
+    if doc.get('attachment'):
+        require(valid_url(doc['attachment'], url_host) and url_host(doc['attachment']) == url_host(doc['url'])
+                and re.fullmatch('[0-9a-f]{64}', doc['attachmentSha256']),
+                f'{code} 资料附件站点不符')
     if doc.get('alternateUrl'):
         require(url_host(doc['alternateUrl']) and doc['alternateUrl'].startswith('https://'), f'{code} 补充链接异常')
     checked = date.fromisoformat(doc['checkedOn'])
@@ -105,7 +109,7 @@ def enrich(regular, refs, local, checks, url_host):
         r = by_code[c]
         raw = ref.get('original', ref['mn'])
         require(r['town'] == ref['town'] and r['placeName'] == ref['zh']
-                and ref['kind'] == '地方政府蒙古文用例' and ref['form'] in ('含通名', '专名参考')
+                and ref['kind'] == '地方政府蒙古文用例' and ref['form'] in ('含通名', '专名参考', '分场名参考', '社区名参考')
                 and url_host(ref['url']).endswith('.gov.cn') and ref['note'] and ref['field']
                 and ref.get('ime', False) is False
                 and ref['encoding'] in ('Unicode', '蒙科立转写')
@@ -119,8 +123,14 @@ def enrich(regular, refs, local, checks, url_host):
             require(r['kind'] == '嘎查' and ref['attested'].startswith(raw + ' ')
                     and re.fullmatch(r'ᠭᠠᠴᠠᠭ᠋?ᠠᠨ[᠎ ]ᠤ᠋?', ref['attested'].rsplit(' ', 1)[-1]),
                     f'{c} 缺少原文属格形式')
+        if ref['form'] == '分场名参考':
+            require(re.fullmatch(r'[一二三四五六七八九十]+分场村', r['placeName'])
+                    and ref['attested'].endswith(' ' + raw)
+                    and re.fullmatch(r'[^ ]+ ᠬᠤᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠ[ᠢᠶ]', raw), f'{c} 分场称谓异常')
+        if ref['form'] == '社区名参考':
+            require(r['kind'] == '居委会' and raw.endswith(' ᠨᠡᠶᠢᠭᠡᠮ ᠲᠣᠭᠣᠷᠢᠭ'), f'{c} 社区称谓异常')
         generic = re.sub('[\u180b-\u180f]', '', ref['mn'].split(' ')[-1])
-        require(ref['form'] == '专名参考' or (' ' in ref['mn'] and generic in
+        require(ref['form'] != '含通名' or (' ' in ref['mn'] and generic in
                 ({'ᠭᠠᠴᠠᠭᠠ'} if r['kind'] == '嘎查' else {'ᠲᠣᠰᠬᠣᠨ', 'ᠲᠣᠰᠬᠤᠨ', 'ᠲᠣᠰᠭᠣᠨ', 'ᠲᠣᠰᠭᠤᠨ'})),
                 f'{c} 蒙古文或通名异常')
         refs[c] = ref
@@ -306,6 +316,11 @@ def town_audit(towns, others, counties, checks, url_host):
         checked = date.fromisoformat(a['checkedOn'])
         require(a['title'] and a['note'] and valid_url(a['url'], url_host)
                 and (not a['published'] or date.fromisoformat(a['published']) <= checked), f'{code} 复查信息异常')
+        if a.get('ononRevisit'):
+            follow = a['ononRevisit']
+            require(follow['url'] == 'https://map.onon.cn/home/index' and follow['published'] is None
+                    and date.fromisoformat(follow['checkedOn']) <= checked and follow['note']
+                    and len(set(follow['queries'])) == total, f'{code} 地图复查范围不符')
         for mirror in a.get('mirrors', []):
             require(valid_url(mirror['url'], url_host) and mirror['title'] and mirror['asOf'] == '2023'
                     and date.fromisoformat(mirror['checkedOn']) <= checked, f'{code} 统计转载信息不全')
@@ -315,9 +330,14 @@ def town_audit(towns, others, counties, checks, url_host):
             state += '（复查入口仅见摘要）'
         for sheet in ([full] if full else []) + a.get('otherLists', []):
             doc = sources[sheet['sourceId']]
+            require(all(doc.get(k) == sheet.get(k) for k in ('attachment', 'attachmentSha256')),
+                    f'{code} 整表附件不符')
             require(doc['code'] == county and not doc.get('clueOnly') and sheet['note'] and sheet['category']
                     and all(doc[k] == sheet[k] for k in ('url','title','published','asOf')), f'{code} 整表来源不符')
-            names = [n['name'] for n in doc['names'] if n['town'] == sheet['sourceTown']
+            headings = sheet.get('sourceTowns', [sheet['sourceTown']])
+            require(sheet['sourceTown'] in headings and len(set(headings)) == len(headings)
+                    and set(headings) <= {n['town'] for n in doc['names']}, f'{code} 原文乡名未在来源中出现')
+            names = [n['name'] for n in doc['names'] if n['town'] in headings
                      and (re.match(r'^[0-9]{9}2[0-9]{2}', n['locator']) if sheet.get('statisticalSection')
                           else not n['name'].endswith(('社区','居委会','居民委员会')))]
             require(len(names) == len(set(names)) == sheet['count'] > 0, f'{code} 整表数量或原文乡名不符')
@@ -454,6 +474,7 @@ def review(rows, regular, docs, audit, checks, url_host):
         from .followup import followup
     else:
         from followup import followup
+    revisit = [a for a in cohort if a.get('review26') == '2.6.0']
     latest = [a for a in cohort if a.get('furtherReview') == '2.5.0']
     require(all(r.get('rechecked') == '2.4.0' for r in latest), '25 乡级单位超出前次范围')
     return output, info, cohort, {
@@ -463,6 +484,8 @@ def review(rows, regular, docs, audit, checks, url_host):
              '有同乡同名的统计乡级数','尚无同乡同名的统计乡级','复查资料','复查网址','复查日','复查结论'], summary),
         'data/town-review.csv': progress,
         'data/town-recheck.csv': repeated,
+        'data/town-revisit.csv': recheck(revisit, regular, docs, url_host),
+        'data/places-revisit.csv': followup(revisit, regular, docs),
         'data/town-followup.csv': recheck(latest, regular, docs, url_host),
         'data/places-followup.csv': followup(cohort, regular, docs),
         'data/town-places.csv': place_report(cohort, regular, docs),

@@ -1,5 +1,13 @@
 # 更新记录
 
+## v2.6.0 · 2026-12-19
+
+- [按地区下载 Excel](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html)，名录按盟市、旗县区和苏木乡镇筛选，地名与机构原称分列，保留蒙古文依据、时间和来源链接。[离线单文件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.6.0/local.html)可在浏览器直接使用。
+- [批量回填检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#check)支持导入填好的 XLSX 或按整行粘贴，逐行检查版本、原值、代码、重复项、间隔和证据。只导出改动行，公开前需人工确认。
+- [24 个单位逐名复查](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.6.0/REVISIT.md)，新增 55 组县级中文资料。207 条中蒙古文参考从 54 条增加到 74 条。[荣丰六村](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#town=150821402)在五原县 2022 年项目附件中并列，5 村有蒙古文参考。24 个单位仍无与统计底表严格同乡同名的对应。村级中文底表继续保留 2023-06-30 时点。
+- 全区新增 68 条地方政府蒙古文用例，现有 1,124 条参考。新增分场名与社区名标记。ONON 新查 81 条，地图单列。7 条含通名的异写或转写暂缓输入法输出。
+- [24 行乡级摘要](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.6.0/town-revisit.csv) · [207 条逐村对照](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.6.0/places-revisit.csv) · [逐乡来源及其他表段](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.6.0/town-revisit.json) · [Excel 用法](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.6.0/LOCAL.md)
+
 ## v2.5.0 · 2026-12-19
 
 - [批量解析地址](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses)保留输入行、代码、门牌详情和名录日期。支持重名手选、复制和 CSV 导出。[蒙古文纠错投稿](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#contribute)支持竖排预览、间隔检查和保存草稿，确认后可打开 GitHub 预填页。两项共用[单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/workbench.html)。
