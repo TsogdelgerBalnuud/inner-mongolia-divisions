@@ -1,0 +1,410 @@
+{
+  "guide": "../../BOOKS.md",
+  "calis": [
+    {
+      "checkedOn": "2026-12-20",
+      "catalog": "CALIS",
+      "record": "18173079",
+      "title": "ᠬᠢᠲᠠᠳ ᠮᠣᠩᠭᠤᠯ ᠬᠠᠷᠢᠴᠠᠭᠤᠯᠤᠭᠰᠠᠨ ᠥᠪᠥᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠭᠠᠵᠠᠷ ᠤᠨ ᠨᠡᠷ᠎ᠡ ᠶᠢᠨ ᠭᠠᠷ ᠠᠪᠤᠯᠭ᠎ᠠ汉蒙对照内蒙古自治区地名手册 / ᠬᠥᠭᠵᠢᠬᠦ ᠭᠤᠤᠯᠠᠨ ᠨᠠᠶᠢᠷᠠᠭᠤᠯᠪᠠ",
+      "bibliographicISBN": "7-204-07352-5:CNY50.00",
+      "year": "2005",
+      "url": "https://opac2.calis.edu.cn/prod-api/opac/codex/ekb/opac/bibliography/holding/libinfo/435756ec18b3ae6eab027f69ee7806c5?language=zh-cn",
+      "searchUrl": "https://opac2.calis.edu.cn/search?searchType=bibliography&searchField=bath.isbn&searchWord=7-204-07352-5",
+      "holdings": [
+        {
+          "library": "内蒙古师范大学图书馆",
+          "service": "返回式馆际互借"
+        }
+      ],
+      "sha256": "d71cba0fb1913d95606e63a632c1b12768836e350db57231a0460904be671b3c"
+    },
+    {
+      "checkedOn": "2026-12-20",
+      "catalog": "CALIS",
+      "record": "8130856",
+      "title": "汉蒙对照内蒙古自治区地名手册 / 《汉蒙对照内蒙古地名手册》编委会",
+      "bibliographicISBN": "978-7-204-07352-8:CNY50.00",
+      "year": "2005",
+      "url": "https://opac2.calis.edu.cn/prod-api/opac/codex/ekb/opac/bibliography/holding/libinfo/783dda9a1498f03e8a37b2ff48980cb4?language=zh-cn",
+      "searchUrl": "https://opac2.calis.edu.cn/search?searchType=bibliography&searchField=bath.isbn&searchWord=7-204-07352-5",
+      "holdings": [
+        {
+          "library": "内蒙古大学图书馆",
+          "service": "返回式馆际互借"
+        }
+      ],
+      "sha256": "04a976f0cc1d9a210457152c0900c50ac5e454d1dfe78c3b4978a4e64f30cd5b"
+    },
+    {
+      "checkedOn": "2026-12-20",
+      "catalog": "CALIS",
+      "record": "18160106",
+      "title": "ᠬᠢᠲᠠᠳ ᠮᠣᠩᠭᠤᠯ ᠬᠠᠷᠢᠴᠠᠭᠤᠯᠤᠭᠰᠠᠨ ᠥᠪᠥᠷ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠭᠠᠵᠠᠷ ᠤᠨ ᠨᠡᠷ᠎ᠡ ᠶᠢᠨ ᠲᠣᠯᠢ / ᠬᠠᠰᠪᠠᠭᠠᠲᠤᠷ, ᠯᠢᠣ ᠵᠢᠶᠧ ᠭᠠᠷᠳᠠᠨ ᠪᠢᠴᠢᠪᠡ",
+      "bibliographicISBN": "7-204-05481-4:ᠭᠤᠶᠣ ᠬᠠᠪᠢᠰᠤᠲᠠᠢ:CHY60.00",
+      "year": "2000",
+      "url": "https://opac2.calis.edu.cn/prod-api/opac/codex/ekb/opac/bibliography/holding/libinfo/785d6d1103e62793a539bad9a5cf9c0f?language=zh-cn",
+      "searchUrl": "https://opac2.calis.edu.cn/search?searchType=bibliography&searchField=bath.isbn&searchWord=7-204-05481-4",
+      "holdings": [
+        {
+          "library": "内蒙古师范大学图书馆",
+          "service": "返回式馆际互借"
+        }
+      ],
+      "sha256": "3fd0607aa8b02ba1e26fe2a66ec092d1565193185d1ce2431bbda22bd292b168"
+    },
+    {
+      "checkedOn": "2026-12-20",
+      "catalog": "CALIS",
+      "record": "2002102",
+      "title": "内蒙古地名词典 : 汉蒙对照 / 《汉蒙对照内蒙古地名词典》编委会主编",
+      "bibliographicISBN": "7-204-05481-4:精装:CNY60.00",
+      "year": "2000",
+      "url": "https://opac2.calis.edu.cn/prod-api/opac/codex/ekb/opac/bibliography/holding/libinfo/fa6f3d254c5a2e2130b37e80c59ca7b6?language=zh-cn",
+      "searchUrl": "https://opac2.calis.edu.cn/search?searchType=bibliography&searchField=bath.isbn&searchWord=7-204-05481-4",
+      "holdings": [
+        {
+          "library": "北京大学图书馆",
+          "service": "文献传递"
+        },
+        {
+          "library": "内蒙古大学图书馆",
+          "service": "返回式馆际互借"
+        },
+        {
+          "library": "中央民族大学图书馆",
+          "service": "返回式馆际互借"
+        },
+        {
+          "library": "南京大学图书馆",
+          "service": "返回式馆际互借"
+        },
+        {
+          "library": "复旦大学图书馆",
+          "service": "返回式馆际互借"
+        },
+        {
+          "library": "华东师范大学图书馆",
+          "service": "返回式馆际互借"
+        }
+      ],
+      "sha256": "2f04b174ab845d7a6af95dfde3962087e7568d5e34cacb4689398a3e166ff667"
+    }
+  ],
+  "dictionarySales": [
+    {
+      "page": "https://book.kongfz.com/636608/8534711860/",
+      "seller": "草原狼图书店的书摊",
+      "priceCNY": 160,
+      "posted": "2025-07-26",
+      "checkedOn": "2026-12-20",
+      "note": "页面标注一件在售、卖家超过 10 天未登录。配送、实时库存及交易情况待询。",
+      "listingSha256": "a3ad97793d3cb76c8ce543ad08f6cca2e0846cec755f3a31bcb1baf3d89b9b6c",
+      "photos": [
+        {
+          "number": 1,
+          "note": "封面，汉蒙对照内蒙古地名词典，编委会编，内蒙古人民出版社。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/efacffdf/6d3e7bbfb3fd4b81_b.jpg",
+          "sha256": "464495267b3b70db3549125929e062d4fbc85bc2b5e818af270770b7355a2265"
+        },
+        {
+          "number": 2,
+          "note": "居民点 A 部竖排蒙汉对照，含阿巴、阿布等开头词。照片内未见每条上级、页码或待补 104 项对应条目。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/fefbcfce/9c19111756e1b753_b.jpg",
+          "sha256": "42cd9719e91366b7c0f0b3b9c3216113741202ab958c164dfdeef3f38f5a65f3"
+        },
+        {
+          "number": 3,
+          "note": "中文 CIP、版权页。哈斯巴特尔、刘杰执笔，内蒙古人民出版社，ISBN 7-204-05481-4，CIP（2000）第 79958 号。2000 年 12 月第 1 版，2001 年 8 月第 1 次印刷，印数 1–1500，定价 60.00 元。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/bcecdacb/e72b8f77d1e3b21c_b.jpg",
+          "sha256": "884113100911ae32e306442aa97c57db87885053ea1cb8bad2f901dcae52ce85"
+        }
+      ]
+    },
+    {
+      "page": "https://book.kongfz.com/488429/9114912951/",
+      "seller": "乔文良的书店",
+      "priceCNY": 150,
+      "posted": "2025-11-15",
+      "checkedOn": "2026-12-20",
+      "note": "页面标注一件在售、卖家超过 10 天未登录。配送、实时库存及交易情况待询。",
+      "listingSha256": "e0899f976805a558d0913e8aabdf0eeac44523fc436e4af67b5160b0964ae8ce",
+      "photos": [
+        {
+          "number": 1,
+          "note": "封面，题名与第一家一致。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/bbbeabfe/1acd4ccc5d21d716_b.jpg",
+          "sha256": "0da44d3684701bafeecddaa0682f9ffd5df7d5a5fe1b4b04e81fa07819044339"
+        },
+        {
+          "number": 2,
+          "note": "书口。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/adfadcfb/271ea81a1d09fb23_b.jpg",
+          "sha256": "3d720f0ce0311ceb2b2b5cec7645e0878591cdcf725fd6566196764a94795484"
+        },
+        {
+          "number": 3,
+          "note": "书脊侧面。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/ccbcaaff/61133ba261539488_b.jpg",
+          "sha256": "252455aae5fdd2493b483c9476c8bc1de76e94e2021203cab6dab06c6d5572be"
+        },
+        {
+          "number": 4,
+          "note": "书口和页角。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/cedddbdf/4d28c5a1f9719e86_b.jpg",
+          "sha256": "334b9bba4ca2a6808a33d6eefe33257a182d86ccf6336b01aada2f87ccff3e28"
+        },
+        {
+          "number": 5,
+          "note": "封底，ISBN 7-204-05481-4，条形码 9787204054817，定价 60.00 元。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/afefeacc/c73f6e214839e844_b.jpg",
+          "sha256": "2f4008dcbae0464ad68fa2921410a65fc88585a411360898cee814c1f0f8b079"
+        },
+        {
+          "number": 6,
+          "note": "书末蒙古文版印制信息，2000 年 12 月、2001 年 8 月和 60.00 元与第一家版权页一致。对页只见部分统计表，不能当作嘎查名录。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/fbaedbfd/2c2fc8b94603647d_b.jpg",
+          "sha256": "e5a952c6c6436e3cf04dc4fe2b858b27c8d27ff266af504504516ee96caafa5e"
+        },
+        {
+          "number": 7,
+          "note": "左侧中文版权页和右侧蒙文题名，画面模糊，不能逐字引用。",
+          "url": "https://www0.kfzimg.com/sw/kfz-cos/kfzimg/edaabeea/9ceda0cc9cdcfe5d_b.jpg",
+          "sha256": "c084ef3d7319832c734fba51e76d270660aa11ef9d6cd0b716feb62d02eed83c"
+        }
+      ]
+    }
+  ],
+  "checkedOn": "2026-12-20",
+  "coverage": "按统计代码所属地区推荐查书。没有核实原页，不构成任何一条地名的蒙古文证据。",
+  "regional": [
+    {
+      "counties": [
+        "新城区"
+      ],
+      "count": 1,
+      "title": "内蒙古自治区地名志-呼和浩特市分册",
+      "year": "1985",
+      "language": "Chinese 汉语 Mongolian 蒙古语",
+      "nlcNumber": "003222069",
+      "pagination": "371页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-6967415066607521187&dataSource=ucs01&query=呼和浩特市分册",
+      "lookup": "沙梁村先查当时郊区及村名表，另有同年仅标汉文的372页记录。",
+      "pageSha256": "60323a8614fd32c8299cf0572cef5dd315227d3b4676685ff2c1103acb724c7f"
+    },
+    {
+      "counties": [
+        "土默特右旗"
+      ],
+      "count": 7,
+      "title": "内蒙古自治区地名志-包头市分册",
+      "year": "1985",
+      "language": "Chinese 汉语",
+      "nlcNumber": "003222101",
+      "pagination": "820页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-4496129549266359288&dataSource=ucs01&query=包头市分册",
+      "lookup": "摘要涉及自然村和居民点，称有758条蒙古语地名。语种字段仅列汉语，未能证明有蒙文字形。",
+      "pageSha256": "184a109813509fbd8718f1399b6624f32d7a4aed9696feb28e4a9ceab77ea741"
+    },
+    {
+      "counties": [
+        "达尔罕茂明安联合旗"
+      ],
+      "count": 8,
+      "title": "达尔罕茂明安联合旗地名志",
+      "year": "2012",
+      "language": "Chinese 汉语 Mongolian 蒙古语",
+      "nlcNumber": "010644774",
+      "pagination": "678页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-1340817854806550689&dataSource=ucs01&query=达尔罕茂明安联合旗地名志",
+      "lookup": "旗民政局编制的678页本，先查居民点部分。另有1997年287页汉文记录。",
+      "pageSha256": "6cdb3994a17812a00dfb4ecec09329e83b33b2d7143a9b511eace07e36ea3499"
+    },
+    {
+      "counties": [
+        "阿鲁科尔沁旗"
+      ],
+      "count": 9,
+      "title": "赤峰市地名志",
+      "year": "1987",
+      "language": "Chinese 汉语 Mongolian 蒙古语",
+      "nlcNumber": "003275590",
+      "pagination": "10,914页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=8267395322196481363&dataSource=ucs01&query=赤峰市地名志",
+      "lookup": "王凤隆总编，赤峰市人民政府出版，题名附1947-1987。摘要称收录嘎查、村以上行政区划名称2962条。与同年仅标汉文的自治区地名志赤峰市分册分开。",
+      "pageSha256": "4aed733cfecb9a19399523f10ea335d305987852a0fc6b07ca9aa7c13c4b6b3b"
+    },
+    {
+      "counties": [
+        "杭锦旗"
+      ],
+      "count": 2,
+      "title": "内蒙古自治区地名志-伊克昭盟分册",
+      "year": "1986",
+      "language": "Chinese 汉语 Mongolian 蒙古语",
+      "nlcNumber": "003221559",
+      "pagination": "14,493,191页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-1291031547277399439&dataSource=ucs01&query=伊克昭盟分册",
+      "lookup": "优先核重要地名录及旧苏木，区分同名巴音乌素与邻近巴音孟和。",
+      "pageSha256": "f907d9170ecf23a296a66ba1bb58b8abdab44fa9d19600736c28184beb614566"
+    },
+    {
+      "counties": [
+        "临河区",
+        "磴口县",
+        "乌拉特前旗"
+      ],
+      "count": 66,
+      "title": "内蒙古自治区地名志-巴彦淖尔盟分册",
+      "year": "1987",
+      "language": "Chinese 汉语 Mongolian 蒙古语",
+      "nlcNumber": "003220594",
+      "pagination": "12,445页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=7948259998857347132&dataSource=ucs01&query=巴彦淖尔盟分册",
+      "lookup": "先查农场旧称与分场，再查沙德格苏木。65 个农场、生产队和实验场等统计名称不能直接视为历史地名。",
+      "pageSha256": "3e9a8c9b892c1a6c9427274a15fd1db038a2824e0677fcf24e7de1df86c68693"
+    },
+    {
+      "counties": [
+        "苏尼特右旗",
+        "东乌珠穆沁旗"
+      ],
+      "count": 11,
+      "title": "内蒙古自治区地名志-锡林郭勒盟分册",
+      "year": "1987",
+      "language": "Chinese 汉语 Mongolian 蒙古语",
+      "nlcNumber": "003221442",
+      "pagination": "22,433,159页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-4263682467977846502&dataSource=ucs01&query=锡林郭勒盟分册",
+      "lookup": "优先查标准地名录及嘎查、村释文。社区名称与原有居民点分列。",
+      "pageSha256": "bfc2b30c0ad090620d7a06355aba55667b739eb0abf70f843dfea28a2f3833c0"
+    }
+  ],
+  "supplementary": [
+    {
+      "counties": [
+        "苏尼特右旗"
+      ],
+      "count": 10,
+      "title": "永远的故乡",
+      "year": "2011",
+      "language": "Mongolian 蒙古语",
+      "nlcNumber": "006017700",
+      "pagination": "299页",
+      "isbn": "978-7-204-11313-2",
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-4766690064571748392&dataSource=ucs01&query=978-7-204-11313-2",
+      "lookup": "补充查阅。并列正题名为《永远的故乡》，关键词含地名、苏尼特右旗。10条与锡林郭勒盟分册重叠。",
+      "pageSha256": "5f027077336545a0a7accb09e580b72025343429c3649e55ba38dc6d6aebc77e"
+    },
+    {
+      "counties": [
+        "阿鲁科尔沁旗"
+      ],
+      "count": 9,
+      "title": "内蒙古自治区地名志-赤峰市分册",
+      "year": "1987",
+      "language": "Chinese 汉语",
+      "nlcNumber": "003222728",
+      "pagination": "10,914页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-8201292081505570258&dataSource=ucs01&query=赤峰市分册",
+      "lookup": "摘要含嘎查、村及以上地名，优先查阿旗段。语种字段仅列汉语。",
+      "pageSha256": "3905bb7d2b3311bbce0cfee06819a1bf4a2964aa4cc440a032664ac3b0a44d69"
+    },
+    {
+      "counties": [
+        "阿鲁科尔沁旗"
+      ],
+      "count": 9,
+      "title": "阿鲁科尔沁旗地名研究",
+      "year": "2016",
+      "language": "Mongolian 蒙古语",
+      "nlcNumber": "008659816",
+      "pagination": "69页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=2960382808653553306&dataSource=ucs01&query=阿鲁科尔沁旗地名",
+      "lookup": "斯琴塔娜，内蒙古师范大学蒙古语学位论文。适合按嘎查及旧苏木查蒙古文语境。",
+      "pageSha256": "9eaf898592e628ed6aa1267dbb82bff1ac2e4a8bb65d469ec8e73b8560ef740a"
+    },
+    {
+      "counties": [
+        "阿鲁科尔沁旗"
+      ],
+      "count": 9,
+      "title": "阿鲁科尔沁旗地名文化",
+      "year": "2024",
+      "language": "Chinese 汉语",
+      "nlcNumber": "014003700",
+      "pagination": "508页",
+      "isbn": "978-7-204-17735-6",
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-6439604541281489342&dataSource=ucs01&query=阿鲁科尔沁旗地名",
+      "lookup": "汉语。内蒙古人民出版社，优先查行政区划历史沿革及其文化部分。",
+      "pageSha256": "057555508e922e7361920dd58baa3dd9ace2f33d84df14c8e6012fb23baa4370"
+    },
+    {
+      "counties": [
+        "土默特右旗"
+      ],
+      "count": 7,
+      "title": "土默特右旗志",
+      "year": "1994",
+      "language": "Chinese 汉语",
+      "nlcNumber": "000967369",
+      "pagination": "21,1291页",
+      "isbn": "7-204-02486-9",
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-818869661548216413&dataSource=ucs01&query=土默特右旗志",
+      "lookup": "汉语。内蒙古人民出版社，按旧村名与位置核对。",
+      "pageSha256": "b1030ceb006bea2d875f8eebf522ec47334c4659f5c289974c85b3577b06c17e"
+    },
+    {
+      "counties": [
+        "土默特右旗"
+      ],
+      "count": 7,
+      "title": "土默特右旗志",
+      "year": "2009",
+      "language": "Chinese 汉语",
+      "nlcNumber": "004404779",
+      "pagination": "23,1127页",
+      "isbn": "978-7-80723-190-5",
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=-230553124999924282&dataSource=ucs01&query=土默特右旗志",
+      "lookup": "汉语。远方出版社，时段1991至2008，行政归属按2008年。",
+      "pageSha256": "94c26c7a57708da59d478ed687a56f42939106114dd020e046a4b6a3a49c6f07"
+    },
+    {
+      "counties": [
+        "土默特右旗"
+      ],
+      "count": 7,
+      "title": "土默特地区地名文化研究",
+      "year": "2022",
+      "language": "Chinese 汉语",
+      "nlcNumber": "012588231",
+      "pagination": "318页",
+      "isbn": null,
+      "checkedOn": "2026-12-20",
+      "url": "http://find.nlc.cn/search/showDocDetails?docId=374071768547921890&dataSource=ucs01&query=土默特地名",
+      "lookup": "陈硒，内蒙古大学汉语学位论文，涵盖土默特地区，未证实对应七个村名。",
+      "pageSha256": "4840fb4a6a1a4533dc74d60754c926119cef57e60e7fb3b33f842f5341b63354"
+    }
+  ]
+}

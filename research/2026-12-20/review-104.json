@@ -1,0 +1,5195 @@
+{
+  "checkedOn": "2026-12-20",
+  "baseline": "2023-06-30",
+  "release": "v3.0.0",
+  "cohort": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/data/research-106.json",
+  "method": "README.md",
+  "sources": "sources.json",
+  "books": "books.json",
+  "onon": {
+    "checkedOn": "2026-12-20",
+    "url": "https://map.onon.cn/home/index",
+    "published": null,
+    "operator": "https://www.onon.cn/cn/",
+    "method": "按 2023 年统计代码关联 v3.0.0 剩余项目。匿名访问 ONON 公开地图的蒙古文界面，按前次查询词检索，每次等待新结果显示后核对首屏。补充词包含地名短式、限定上级和试查异写，不能据此认定别名。original 保留可逐字对读的检索结果原字和间隔，仅供排查。区划地址由地图旧字形转写，可能存在字母歧义。该站为开放式标注，未见条目更新日。",
+    "transcriptionSource": "https://github.com/suragch/mongol-library/blob/206193c5c45bfee417086e4e3ad1dd9562218956/mongol-library/src/main/java/net/studymongolian/mongollibrary/MongolCode.java#L138",
+    "digestMethod": "首屏每行按换行拆分为原字和地址等字段，逐行组成数组。对无额外空白、保留 Unicode 字符的 UTF-8 JSON 数组取 SHA-256。"
+  },
+  "items": {
+    "150102403200": {
+      "prefecture": "呼和浩特市",
+      "county": "新城区",
+      "town": "东河街道",
+      "name": "沙梁村委会",
+      "placeName": "沙梁村",
+      "committeeName": "沙梁村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 10
+      },
+      "review": "首项在土默特左旗，与呼和浩特市新城区不符。",
+      "onon": {
+        "query": "沙梁村",
+        "checkedAt": "2026-12-20T01:01:40+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "5fe8a2f864763aeb3a03e1bb7b45584022ffdb64de2b4c7591a541397d5a2998",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项在土默特左旗，与呼和浩特市新城区不符。",
+        "supplements": [
+          {
+            "query": "东河街道沙梁村",
+            "checkedAt": "2026-12-20T01:10:37+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "27b17b87009b9cbd5b05e0de64e0b7df36ffc8d65ff718e8d39d0653ab6ea0c3",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "首项为新城区东街街道。第2、3项标为社区公共服务站，未确认东河街道沙梁村。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "东河街道有区政府列名，未核得当地沙梁村蒙古文原字。",
+      "earlierUrls": [
+        "https://inews.nmgnews.com.cn/system/2023/01/29/013400182.shtml",
+        "http://mgl.xinchengqu.gov.cn//1211/12115/2024/11/11/3a5a5e3dc6507b623af35e1cc6b8a642.html"
+      ],
+      "bookNLC": "003222069",
+      "mnReference": null
+    },
+    "150221500201": {
+      "prefecture": "包头市",
+      "county": "土默特右旗",
+      "town": "九峰山生态管理区",
+      "name": "小坤兑村委会",
+      "placeName": "小坤兑村",
+      "committeeName": "小坤兑村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "onon": {
+        "query": "小坤兑村",
+        "checkedAt": "2026-12-20T01:01:42+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "d758995f1dd6ba05c8dd99fddb1a6ae6c828299899c37a4c1630194a51922793",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠪᠠᠭ᠎ᠠ ᠬᠥᠨᠳᠡᠢ ᠲᠣᠰᠬᠤᠨ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠲᠦ᠋ᠮᠡᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://www.yfbzb.com/inviteBid/detail/20260716_614501563.html",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "bookNLC": "003222101",
+      "mnReference": null
+    },
+    "150221500202": {
+      "prefecture": "包头市",
+      "county": "土默特右旗",
+      "town": "九峰山生态管理区",
+      "name": "老窝铺村委会",
+      "placeName": "老窝铺村",
+      "committeeName": "老窝铺村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 12
+      },
+      "review": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "onon": {
+        "query": "老窝铺村",
+        "checkedAt": "2026-12-20T01:01:44+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "343fbad31d8c7979402ba53d8c421cb4bcb9506482aaa00e029315b4790b6ad9",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠯᠤᠤ ᠸᠧ ᠫᠦ᠋ ᠲᠣᠰᠬᠤᠨ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠲᠦ᠋ᠮᠡᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://nm.cnr.cn/hlnmg/20260420/t20260420_527592876.shtml",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "bookNLC": "003222101",
+      "mnReference": null
+    },
+    "150221500216": {
+      "prefecture": "包头市",
+      "county": "土默特右旗",
+      "town": "九峰山生态管理区",
+      "name": "耳沁尧村委会",
+      "placeName": "耳沁尧村",
+      "committeeName": "耳沁尧村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "首项在土默特右旗，ᠸᠴᠢᠷ 与耳沁尧的对应仍需核实。",
+      "onon": {
+        "query": "耳沁尧村",
+        "checkedAt": "2026-12-20T01:01:46+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "6813f00291760da7eb62a400b84be84a1e809979d5af3b1ad64ab89e24e4ca17",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "待复核",
+        "original": "ᠸᠴᠢᠷ ᠲᠣᠰᠬᠤᠨ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠲᠦ᠋ᠮᠡᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项在土默特右旗，ᠸᠴᠢᠷ 与耳沁尧的对应仍需核实。",
+        "supplements": [
+          {
+            "query": "耳沁尧",
+            "checkedAt": "2026-12-20T01:15:25+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "db81bab80896f8bdc98f10071f3741d23747fe0ac7eda5497f818b44b469886c",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "去掉村字后首项为东乌珠穆沁旗满都呼宝拉格嘎查，未能核准土默特右旗原候选。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://nm.cnr.cn/hlnmg/20260420/t20260420_527592876.shtml",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "bookNLC": "003222101",
+      "mnReference": null
+    },
+    "150221500217": {
+      "prefecture": "包头市",
+      "county": "土默特右旗",
+      "town": "九峰山生态管理区",
+      "name": "公山湾村委会",
+      "placeName": "公山湾村",
+      "committeeName": "公山湾村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "onon": {
+        "query": "公山湾村",
+        "checkedAt": "2026-12-20T01:01:48+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "37adadc3922d13421d2357375a6d241df726087db59c96850be300807db5bdc6",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠭᠦᠩ ᠱᠠᠨ ᠸᠠᠨ ᠲᠣᠰᠬᠤᠨ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠲᠦ᠋ᠮᠡᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://fgw.chifeng.gov.cn/xycf/news/MDAvNzE",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "bookNLC": "003222101",
+      "mnReference": null
+    },
+    "150221500219": {
+      "prefecture": "包头市",
+      "county": "土默特右旗",
+      "town": "九峰山生态管理区",
+      "name": "石人塔村委会",
+      "placeName": "石人塔村",
+      "committeeName": "石人塔村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "onon": {
+        "query": "石人塔村",
+        "checkedAt": "2026-12-20T01:01:50+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "8a4a79654ff79317f8782efcb885c3e365b8794d09f31d8a02f96a9c1025e897",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠱᠢ ᠷᠧᠨ ᠲᠠ ᠲᠣᠰᠬᠤᠨ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠲᠦ᠋ᠮᠡᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://www.xzqh.org/show/china/2021/15/150221.html",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "bookNLC": "003222101",
+      "mnReference": null
+    },
+    "150221500220": {
+      "prefecture": "包头市",
+      "county": "土默特右旗",
+      "town": "九峰山生态管理区",
+      "name": "香桂铺村委会",
+      "placeName": "香桂铺村",
+      "committeeName": "香桂铺村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "onon": {
+        "query": "香桂铺村",
+        "checkedAt": "2026-12-20T01:01:52+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "f81330399add13df0c9458501205292128ba385379ac0150cb40312288c43a00",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠰᠢᠶᠠᠩ ᠭᠦᠢ ᠫᠦ᠋ ᠲᠣᠰᠬᠤᠨ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠲᠦ᠋ᠮᠡᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://fgw.chifeng.gov.cn/xycf/news/MDAvNzE",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "bookNLC": "003222101",
+      "mnReference": null
+    },
+    "150221500221": {
+      "prefecture": "包头市",
+      "county": "土默特右旗",
+      "town": "九峰山生态管理区",
+      "name": "九峰源村委会",
+      "placeName": "九峰源村",
+      "committeeName": "九峰源村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 18
+      },
+      "review": "首项指向土默特左旗山名，不能对应九峰源村。同屏第5项林场、第6项景区均未作村名。",
+      "onon": {
+        "query": "九峰源村",
+        "checkedAt": "2026-12-20T01:01:54+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "53ed83812b17ce1fb7295edc198c6cda5ce4cd2cbeb4c7fc82acf4d9d0bdbcf7",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向土默特左旗山名，不能对应九峰源村。同屏第5项林场、第6项景区均未作村名。",
+        "supplements": [
+          {
+            "query": "九峰山九峰源",
+            "checkedAt": "2026-12-20T01:13:18+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "5bba92abe0a970846a30ea8cbc96c27355a2361670b7958cd2c9650fd68b6844",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "首两项为土默特左旗山名，第3、4项是林场及景区，无法由此对应九峰源村。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://www.yfbzb.com/inviteBid/detail/20261214_657159565.html",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "bookNLC": "003222101",
+      "mnReference": null
+    },
+    "150223108200": {
+      "prefecture": "包头市",
+      "county": "达尔罕茂明安联合旗",
+      "town": "巴音花镇",
+      "name": "开林河嘎查村",
+      "placeName": "开林河嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 21
+      },
+      "review": "首项为达茂旗内地名，尚未核到乡级。",
+      "onon": {
+        "query": "开林河嘎查",
+        "checkedAt": "2026-12-20T01:01:57+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "a4a06dca94ce761741f0ddb0ac87e3b20dd32a71baa499d92484434c1290147a",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠬᠡᠭᠡᠷ᠎ᠡ ᠶᠢᠨ ᠭᠤᠣᠯ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳᠠᠷᠬᠠᠨ ᠮᠣᠣᠮᠢᠩᠭᠠᠨ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项为达茂旗内地名，尚未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150223.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/4018873d5b733aeb32133903b142134d.html"
+      ],
+      "bookNLC": "010644774",
+      "mnReference": null
+    },
+    "150223108203": {
+      "prefecture": "包头市",
+      "county": "达尔罕茂明安联合旗",
+      "town": "巴音花镇",
+      "name": "敖龙忽洞嘎查村",
+      "placeName": "敖龙忽洞嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 8,
+        "open_page": 8,
+        "find_in_page": 0,
+        "queryCount": 38
+      },
+      "review": "前两项在达茂旗，只有专名，缺嘎查通名。",
+      "onon": {
+        "query": "敖龙忽洞嘎查",
+        "checkedAt": "2026-12-20T01:01:59+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "314c370972d200d19231f93bf8de68d00e53cee2ee3f70a164c854ff8ea00c9a",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "待复核",
+        "original": "ᠣᠯᠠᠨ ᠬᠤᠳᠳᠤᠭ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳᠠᠷᠬᠠᠨ ᠮᠣᠣᠮᠢᠩᠭᠠᠨ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "前两项在达茂旗，只有专名，缺嘎查通名。",
+        "supplements": [
+          {
+            "query": "敖龙呼都格嘎查",
+            "checkedAt": "2026-12-20T01:13:20+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "73e6fa561d6f1e19801984d3b68a1192f9e35cdf903dd30fbc1ae5444844919c",
+            "previousOriginalRank": 2,
+            "sameLabelsAsBase": false,
+            "note": "第2项仍为原地图候选专名，未见嘎查通名。试查词不能据此认定为正式异写。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://www.baotounews.com.cn/443516/2025/06/39643429.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/4018873d5b733aeb32133903b142134d.html"
+      ],
+      "bookNLC": "010644774",
+      "mnReference": null
+    },
+    "150223108204": {
+      "prefecture": "包头市",
+      "county": "达尔罕茂明安联合旗",
+      "town": "巴音花镇",
+      "name": "巴音敖包嘎查村",
+      "placeName": "巴音敖包嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "达茂旗内第七项专名不符。第2项名称更相近，但地址为乌拉特中旗。",
+      "onon": {
+        "query": "巴音敖包嘎查",
+        "checkedAt": "2026-12-20T01:04:39+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "22e177151eb3478e4b68976d4695d05102ee178899833c2a8fe353d056f42ab0",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "达茂旗内第七项专名不符。第2项名称更相近，但地址为乌拉特中旗。",
+        "supplements": [
+          {
+            "query": "巴音花镇巴彦敖包嘎查",
+            "checkedAt": "2026-12-20T01:13:22+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "ddab548d0ab8eb58ff31552137b3666e8353ed3241175d42f6d1d126851fccfe",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "加巴音花镇并试巴彦写法，首项为镇名，未确认达茂旗目标嘎查。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://www.nm.jcy.gov.cn/dwjs1/ztjy/xpzrtzxx/mtbd1/201603/t20160317_1766140.shtml",
+        "https://www.spp.gov.cn/spp/zdgz/202109/t20210924_530585.shtml",
+        "http://mgl.dmlhq.gov.cn//1B092/1B0923/2026/5/11/91eaea2f6b547950bcb854f9187efc89.html"
+      ],
+      "bookNLC": "010644774",
+      "mnReference": null
+    },
+    "150223108205": {
+      "prefecture": "包头市",
+      "county": "达尔罕茂明安联合旗",
+      "town": "巴音花镇",
+      "name": "乌兰宝力格嘎查村",
+      "placeName": "乌兰宝力格嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 11
+      },
+      "review": "首项指向新巴尔虎左旗，首屏未确认达茂旗对应项。",
+      "onon": {
+        "query": "乌兰宝力格嘎查",
+        "checkedAt": "2026-12-20T01:02:15+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "71181048c4b28e9a943ce20cab1f1f080d202cb57fc45269c4024973fc6979eb",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向新巴尔虎左旗，首屏未确认达茂旗对应项。",
+        "supplements": [
+          {
+            "query": "巴音花镇乌兰布拉格嘎查",
+            "checkedAt": "2026-12-20T01:13:25+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "4f3d1864972cff40d58ac52d9c171c27dd77c33b04893a843d8a66913f4a3d3f",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "试布拉格写法并加镇名，首项为湖名，未核到目标嘎查。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://www.eiacloud.com/gs/detail/1?id=60119SkNFM",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/4018873d5b733aeb32133903b142134d.html"
+      ],
+      "bookNLC": "010644774",
+      "mnReference": null
+    },
+    "150223213201": {
+      "prefecture": "包头市",
+      "county": "达尔罕茂明安联合旗",
+      "town": "达尔汗苏木",
+      "name": "希拉哈达嘎查村",
+      "placeName": "希拉哈达嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 10,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 25
+      },
+      "review": "首项为达茂旗内地名，第五项有村通名，需核对所指。",
+      "onon": {
+        "query": "希拉哈达嘎查",
+        "checkedAt": "2026-12-20T01:02:17+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "fe3bed22d7ede1e1a20c333e13ea2d8759e9d0ead325152ba2b3d5a82282e1f4",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠰᠢᠷ᠎ᠠ ᠬᠠᠳᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠤᠭᠤᠲᠤ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳᠠᠷᠬᠠᠨ ᠮᠣᠣᠮᠢᠩᠭᠠᠨ ᠬᠣᠯᠪᠣᠭᠠᠲᠤ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项为达茂旗内地名，第五项有村通名，需核对所指。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150223.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/b8c31c11feec26194137f213f82dc438.html"
+      ],
+      "bookNLC": "010644774",
+      "mnReference": null
+    },
+    "150223213202": {
+      "prefecture": "包头市",
+      "county": "达尔罕茂明安联合旗",
+      "town": "达尔汗苏木",
+      "name": "阿拉腾图格嘎查村",
+      "placeName": "阿拉腾图格嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 19
+      },
+      "review": "达茂旗内第二、第七项的专名均与图格不符。",
+      "onon": {
+        "query": "阿拉腾图格嘎查",
+        "checkedAt": "2026-12-20T01:02:19+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "573564a914d15d41af323df107bc991cee5ec5f7a90a0ce49f036bb24b8dd177",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "达茂旗内第二、第七项的专名均与图格不符。",
+        "supplements": [
+          {
+            "query": "阿拉坦图格嘎查",
+            "checkedAt": "2026-12-20T01:13:27+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "522b8eaa9125a46cac925eab638478c90293778cf72cbdb486fdeae23102a779",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "改用阿拉坦检索，首项是阿拉坦布拉格一类地名，未见图格对应。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://www.forestry.gov.cn/lyj/1/cybhdt/20260727/682275.html",
+        "https://www.forestry.gov.cn/c/www/ggzyxx/630709.jhtml",
+        "http://mgl.dmlhq.gov.cn/1B096/1B0961/2026/9/24/ae099e813fc9122bac1a68520a2917ee.html"
+      ],
+      "bookNLC": "010644774",
+      "mnReference": null
+    },
+    "150223213207": {
+      "prefecture": "包头市",
+      "county": "达尔罕茂明安联合旗",
+      "town": "达尔汗苏木",
+      "name": "哈沙图嘎查村",
+      "placeName": "哈沙图嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 16
+      },
+      "review": "首项含方位词且归属未标明，第5项属达茂旗，但多出查干，暂不合并。",
+      "onon": {
+        "query": "哈沙图嘎查",
+        "checkedAt": "2026-12-20T01:08:36+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "d763ba985c3e6d96a4f72b83bc6fd5df9007dad7199fa1401c9b33bb55f1c03f",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项含方位词且归属未标明，第5项属达茂旗，但多出查干，暂不合并。",
+        "supplements": [
+          {
+            "query": "达尔汗苏木哈沙图",
+            "checkedAt": "2026-12-20T01:13:30+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "51d60c63efc068d1d19b498812b3cd3e19150d2aef8d6cfc4d00d7271560edab",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "加达尔汗苏木检索，首项归属空缺，未核到目标嘎查。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150223.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/b8c31c11feec26194137f213f82dc438.html"
+      ],
+      "bookNLC": "010644774",
+      "mnReference": null
+    },
+    "150223213208": {
+      "prefecture": "包头市",
+      "county": "达尔罕茂明安联合旗",
+      "town": "达尔汗苏木",
+      "name": "额尔登嘎查村",
+      "placeName": "额尔登嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 18
+      },
+      "review": "首项为四子王旗，未采作达茂旗用例。",
+      "onon": {
+        "query": "额尔登嘎查",
+        "checkedAt": "2026-12-20T01:08:56+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "f1b6e213ac7f15faae7a44587a0aa48c77aef300506121f4d58104b56d070c79",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为四子王旗，未采作达茂旗用例。",
+        "supplements": [
+          {
+            "query": "达尔汗苏木额尔德尼嘎查",
+            "checkedAt": "2026-12-20T01:13:32+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "954de73fb9a228881df4e205d85d2663707285aa216af82e87974641f3407624",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "试额尔德尼写法，首项归属空缺，未核到达茂旗目标嘎查。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150223.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/b8c31c11feec26194137f213f82dc438.html"
+      ],
+      "bookNLC": "010644774",
+      "mnReference": null
+    },
+    "150421106214": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "扎嘎斯台镇",
+      "name": "专业嘎查村",
+      "placeName": "专业嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 11
+      },
+      "review": "首项是土默特左旗商户，不能据此确定专业嘎查。",
+      "onon": {
+        "query": "专业嘎查",
+        "checkedAt": "2026-12-20T01:05:24+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "62221c929a314ed1fd1ed5615a17e10631f27fe440a9dba2daa1fe55637e68f4",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项是土默特左旗商户，不能据此确定专业嘎查。",
+        "supplements": [
+          {
+            "query": "扎嘎斯台专业嘎查",
+            "checkedAt": "2026-12-20T01:13:34+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "b2082c9c9d806996d7f81348eec4e5ddc87baf91040fcc62c925be6c2f9d13b1",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "首项为扎鲁特旗的嘎查，未对应阿鲁科尔沁旗扎嘎斯台镇专业嘎查。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2020/11/18/79ec496b6c37403a91a95f4c99d055db.html",
+        "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150001/gpx-tender/2023/2/14/402881dd85c7dfa801864db1359e6819.pdf?accessCode=f2b272b5638a8c8c0052b51b032960d6#page=17",
+        "https://neimenggu.jianyu360.cn/jybx/20261217_261216115855430.html",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150421206200": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "巴彦温都尔苏木",
+      "name": "海拉苏台嘎查村",
+      "placeName": "海拉苏台嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 11
+      },
+      "review": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+      "onon": {
+        "query": "海拉苏台嘎查",
+        "checkedAt": "2026-12-20T01:05:25+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "3ca16959d98bca4bd37b7c418ad415bb4912c6b952595eff9de32b3e62ba06b9",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠬᠠᠢᠯᠠᠰᠤᠲᠠᠢ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠤᠯᠠᠭᠠᠨᠬᠠᠳᠠ ᠬᠣᠲᠠ ᠶᠢᠨ ᠠᠷᠤ ᠬᠣᠷᠴᠢᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "补贴表可核中文专名，未载蒙古文。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html",
+        "https://www.chifeng.gov.cn/ywdt/qxdt/202609/t20260915_2817482.html",
+        "https://szb.northnews.cn/nmgrb/html/2025-01/26/content_50512_250133.htm",
+        "https://xzqh.org/show/china/2021/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150421206205": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "巴彦温都尔苏木",
+      "name": "吉布图嘎查村",
+      "placeName": "吉布图嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 5,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 19
+      },
+      "review": "地图短名第 3 项同旗，仅专名。全称首项在扎鲁特旗。未见同苏木原文。",
+      "onon": {
+        "query": "吉布图嘎查",
+        "checkedAt": "2026-12-20T01:05:28+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "ad8dc03ed464c8ebc22bbbf6a8df72b02ba543f89d2f8ac6692c1cb8c2523a1f",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "旧词首项仍跨旗。去掉嘎查后新见同旗专名候选，未直接采纳。",
+        "note": "首项指向扎鲁特旗，跨旗同名不能套用。",
+        "supplements": [
+          {
+            "query": "吉布图",
+            "checkedAt": "2026-12-20T01:13:36+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "338044ac7601d59a37e32ef6c7f369a7b08fd4bd7776e56176addc8f84f4d324",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "第3项为赤峰市阿鲁科尔沁旗内的同名专名，未显示乡镇与嘎查通名。不可拼接扎鲁特旗同名嘎查的通名。",
+            "candidate": {
+              "rank": 3,
+              "original": "ᠵᠢᠪᠠᠲᠤ",
+              "areaTranscription": "ᠤᠯᠠᠭᠠᠨᠬᠠᠳᠠ ᠬᠣᠲᠠ ᠶᠢᠨ ᠠᠷᠤ ᠬᠣᠷᠴᠢᠨ ᠬᠣᠰᠢᠭᠤ",
+              "county": "阿鲁科尔沁旗",
+              "status": "同旗专名待核"
+            }
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "补贴表可核中文专名，未载蒙古文。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html",
+        "https://nmj.chifeng.gov.cn/zwxx/tzgg/gsgg/202403/t20240308_2273524.html",
+        "https://xzqh.org/show/china/2021/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150421206206": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "巴彦温都尔苏木",
+      "name": "阿木斯尔嘎查村",
+      "placeName": "阿木斯尔嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "首项指向扎鲁特旗，跨旗同名不能套用。",
+      "onon": {
+        "query": "阿木斯尔嘎查",
+        "checkedAt": "2026-12-20T01:05:30+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "95027489e8adb2801a7dab32fb4daf6aecbda22ec6dbd24d74bb88ee0e56c7da",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向扎鲁特旗，跨旗同名不能套用。",
+        "supplements": [
+          {
+            "query": "阿木斯尔",
+            "checkedAt": "2026-12-20T01:13:38+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "60bcc240bca60902ae9ea69defb8083de487e054f70af8ddd87065289a7a1695",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "单搜专名仍首先指向扎鲁特旗，未见阿鲁科尔沁旗内对应嘎查。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "补贴表可核中文专名，未载蒙古文。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://www.spp.gov.cn/zdgz/202211/t20221110_592358.shtml",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150421206207": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "巴彦温都尔苏木",
+      "name": "毛浩尔嘎查村",
+      "placeName": "毛浩尔嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 5,
+        "open_page": 6,
+        "find_in_page": 1,
+        "queryCount": 23
+      },
+      "review": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。第3项与第6项带附加音节，分开处理。",
+      "onon": {
+        "query": "毛浩尔嘎查",
+        "checkedAt": "2026-12-20T01:05:32+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "9d0da56269a1ebdb94575e842d9e9d52666d4ace4d3d7cbc1bf959ebe2e8014b",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠮᠤᠬᠤᠷ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠤᠯᠠᠭᠠᠨᠬᠠᠳᠠ ᠬᠣᠲᠠ ᠶᠢᠨ ᠠᠷᠤ ᠬᠣᠷᠴᠢᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。第3项与第6项带附加音节，分开处理。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "补贴表可核中文专名，未载蒙古文。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn/17210/172101/2024/12/6/64ad22185f247c7bb7858e2f7c63ee45.html",
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150421206210": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "巴彦温都尔苏木",
+      "name": "阿拉坦温都尔嘎查村",
+      "placeName": "阿拉坦温都尔嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 12
+      },
+      "review": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+      "onon": {
+        "query": "阿拉坦温都尔嘎查",
+        "checkedAt": "2026-12-20T01:05:35+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "99ec7ae3dddd2440a3f5daae95f9f4d9ff19175b53de30ff0fa72bee53e81217",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠠᠯᠲᠠᠨ ᠥᠨᠳᠥᠷ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠤᠯᠠᠭᠠᠨᠬᠠᠳᠠ ᠬᠣᠲᠠ ᠶᠢᠨ ᠠᠷᠤ ᠬᠣᠷᠴᠢᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "OpenAlfa 复用了暂缓的 OSM 节点，同一来源不能互证。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150421206212": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "巴彦温都尔苏木",
+      "name": "拉嘎赛花嘎查村",
+      "placeName": "拉嘎赛花嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 20
+      },
+      "review": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+      "onon": {
+        "query": "拉嘎赛花嘎查",
+        "checkedAt": "2026-12-20T01:05:37+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "01dd6148114760b2d54bcb2acb30080a4d72481204852e718c27bc6bc9badad9",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠯᠠᠭᠰᠠ ᠬᠤᠸᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠤᠯᠠᠭᠠᠨᠬᠠᠳᠠ ᠬᠣᠲᠠ ᠶᠢᠨ ᠠᠷᠤ ᠬᠣᠷᠴᠢᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "补贴表可核中文专名，未载蒙古文。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150001/gpx-tender/2023/2/14/402881dd85c7dfa801864db1359e6819.pdf?accessCode=f2b272b5638a8c8c0052b51b032960d6#page=17",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150421206217": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "巴彦温都尔苏木",
+      "name": "雅图特嘎查村",
+      "placeName": "雅图特嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "首项指向镶黄旗，同名不能套用。",
+      "onon": {
+        "query": "雅图特嘎查",
+        "checkedAt": "2026-12-20T01:05:39+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "b65d5a1e133f8f84c8edcc3f36777e656e201ae610e867297c9c1c75a7119bc5",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向镶黄旗，同名不能套用。",
+        "supplements": [
+          {
+            "query": "雅图特",
+            "checkedAt": "2026-12-20T01:13:40+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "9f126993abde4e918594cf78f5bf5337f495032b04bf9a1e079af4e61d58b3aa",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "单搜专名仍首先指向镶黄旗，未见目标嘎查。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "OpenAlfa 有中文和罗马字，未见可采的传统蒙古文。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://szb.northnews.cn/nmgrb/resfile/2024-07-12/08/nmgrb2024071208.pdf#page=1",
+        "https://www.spp.gov.cn/zdgz/202211/t20221110_592358.shtml",
+        "https://www.geodoi.ac.cn/DOIPaper/HTML/2022139404/202204139411.html",
+        "https://xzqh.org/show/china/2021/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150421206222": {
+      "prefecture": "赤峰市",
+      "county": "阿鲁科尔沁旗",
+      "town": "巴彦温都尔苏木",
+      "name": "和日木嘎查村",
+      "placeName": "和日木嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 19
+      },
+      "review": "首项指向东乌珠穆沁旗，同名不能套用。",
+      "onon": {
+        "query": "和日木嘎查",
+        "checkedAt": "2026-12-20T01:05:41+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "14a54d56a834a8b3f9c4fdf5b463f76fe68200b07fde3e4fe6e04e22f47448d0",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向东乌珠穆沁旗，同名不能套用。",
+        "supplements": [
+          {
+            "query": "和日木",
+            "checkedAt": "2026-12-20T01:13:42+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "5a3a235eeb65db91b3d5f7c4dc5ea6ef04c5668f69789ca12b9fcd59e2d07532",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "首项仍指向东乌珠穆沁旗，阿鲁科尔沁旗内第3项专名不同。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "补贴表可核中文专名，未载蒙古文。",
+      "earlierUrls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://huhehaote.pbc.gov.cn/huhehaote/129797/129815/129818/5482995/2025080511173175295/2023082915423795704.pdf#page=3",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "bookNLC": "003275590",
+      "mnReference": null
+    },
+    "150625200200": {
+      "prefecture": "鄂尔多斯市",
+      "county": "杭锦旗",
+      "town": "伊和乌素苏木",
+      "name": "巴音乌素嘎查村",
+      "placeName": "巴音乌素嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "杭锦旗蒙古文报道中连续元音写法不一，未核得可辨标牌。",
+      "onon": {
+        "query": "巴音乌素嘎查",
+        "checkedAt": "2026-12-20T01:05:44+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "beb80a95cc3ca6515a88219041adc24f25731eac8798fe698e5cbe894ae23903",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项未显示可用于确定苏木的地址。",
+        "supplements": [
+          {
+            "query": "伊和乌素苏木巴音乌素嘎查",
+            "checkedAt": "2026-12-20T01:13:12+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "776baae6dd6a9f2def5415955f51a4edab521ef6a2cb1f8d2cfe68393d29d926",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "首项指向奈曼旗。杭锦旗内第2项与第5项专名不同，未确认巴音乌素。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [
+        "F6"
+      ],
+      "earlierNote": "旗政府原文字形待核，保留待查记录。",
+      "earlierUrls": [
+        "http://mgl.hjq.gov.cn/1591/15913/2023/5/6/e0dbd3629f7d2a4d81ea20698611d520.html",
+        "https://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/ghjh/zxgh/202605/t20260522_1846628.html",
+        "http://mgl.hjq.gov.cn/1591/15913/2021/3/16/7a53c9f16da564217435747b998bef8c.html"
+      ],
+      "bookNLC": "003221559",
+      "mnReference": null
+    },
+    "150625200210": {
+      "prefecture": "鄂尔多斯市",
+      "county": "杭锦旗",
+      "town": "伊和乌素苏木",
+      "name": "敖楞布拉格嘎查村",
+      "placeName": "敖楞布拉格嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 4,
+        "find_in_page": 1,
+        "queryCount": 21
+      },
+      "review": "两处杭锦旗沿革文字与地图有差异，现场合影横幅受遮挡。",
+      "onon": {
+        "query": "敖楞布拉格嘎查",
+        "checkedAt": "2026-12-20T01:05:45+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "b8877894f04c7821d3e7afe12201256888efc76a81e3961569734a3fde8a3b71",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠣᠯᠠᠨ ᠪᠤᠯᠠᠭ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠣᠷᠳᠣᠰ ᠬᠣᠲᠠ ᠶᠢᠨ ᠬᠠᠩᠭᠢᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "杭锦旗首项含通名，第二项只见专名。缺苏木层级的直接印证。旧字形转写的政府蒙古文仍有疑点，保留地图库原字作比对。",
+        "supplements": [
+          {
+            "query": "敖伦布拉格嘎查",
+            "checkedAt": "2026-12-20T01:13:14+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "bd9ae25457824a5ddff4d6c1cdc505046989fec9163aca4a6fe10c904b8da25b",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "改用敖伦检索，首项指向鄂托克旗，未能解决原蒙古文用字疑问。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [
+        "F7",
+        "F8"
+      ],
+      "earlierNote": "旗政府原文字形待核，保留待查记录。",
+      "earlierUrls": [
+        "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/0f15c4b022a9d809dbc2fec93575bb42.html",
+        "https://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/ghjh/zxgh/202605/t20260522_1846628.html",
+        "https://szb.northnews.cn/nmgrb/html/2025-04/22/content_51627_255754.htm",
+        "https://nxw.org.cn/webnews/a/f/b/h/content_174080.shtml",
+        "https://szb.northnews.cn/nmgrb/resfile/2024-04-03/08/nmgrb2024040308.pdf#page=1"
+      ],
+      "bookNLC": "003221559",
+      "mnReference": null
+    },
+    "150802400201": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "一分场村委会",
+      "placeName": "一分场村",
+      "committeeName": "一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+      "onon": {
+        "query": "狼山农场一分场",
+        "checkedAt": "2026-12-20T01:05:47+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "78663e83ca13da539d58a02de832ff4dbf189b824f2b276707b40cc4694c924d",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.bynesrmtzx.cn/content/202603/17/c458431.html",
+        "https://www.sohu.com/a/475621289_121123864",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802400202": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "二分场村委会",
+      "placeName": "二分场村",
+      "committeeName": "二分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+      "onon": {
+        "query": "狼山农场二分场",
+        "checkedAt": "2026-12-20T01:05:49+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "b870dad1569d2b1bd562950d3b435ac18bec9f02c19a038ce44b8c5b0b58c469",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/475621289_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802400204": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "四分场村委会",
+      "placeName": "四分场村",
+      "committeeName": "四分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "狼山农场四分场",
+        "checkedAt": "2026-12-20T01:05:51+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "6008814b7bdc77fe57417047f7c2ab9260326bfa1bc54059f4c91c3c1ba77958",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z61"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802400205": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "五分场村委会",
+      "placeName": "五分场村",
+      "committeeName": "五分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "狼山农场五分场",
+        "checkedAt": "2026-12-20T01:05:53+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "459008c41f8f315ee6f5d03cdc3af72b8cd94e1f28ccddb5b8e1698aaa96835d",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场五中队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z59",
+        "Z61"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261125_619662.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802400206": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "六分场村委会",
+      "placeName": "六分场村",
+      "committeeName": "六分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 16
+      },
+      "review": "另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "狼山农场六分场",
+        "checkedAt": "2026-12-20T01:05:55+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "0141a85b9abda42b65909da297f0a3334876e629c1273daedeb6142035de0ccf",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场六中队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z61"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802400207": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "七分场村委会",
+      "placeName": "七分场村",
+      "committeeName": "七分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "狼山农场七分场",
+        "checkedAt": "2026-12-20T01:05:57+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "ceb30aa6af0c12ce3a3e98ec80a08f42080af7e2b6bc65345658fa4673e65a5a",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场七中队三小队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z61"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261124_619313.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802400208": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "八分场村委会",
+      "placeName": "八分场村",
+      "committeeName": "八分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 16
+      },
+      "review": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+      "onon": {
+        "query": "狼山农场八分场",
+        "checkedAt": "2026-12-20T01:05:58+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "882755d20b6f3282e4735949acb49c7ff2870739007caf4f2fee6d51e3f19865",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202504/t20250427_73652.html?senior=true",
+        "https://www.bynesrmtzx.cn/content/202505/13/c395531.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802400209": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "九分场村委会",
+      "placeName": "九分场村",
+      "committeeName": "九分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 5,
+        "open_page": 7,
+        "find_in_page": 2,
+        "queryCount": 17
+      },
+      "review": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+      "onon": {
+        "query": "狼山农场九分场",
+        "checkedAt": "2026-12-20T01:06:00+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "278b662dcfa37be8fb1ca169adf31194281a2d4d250f6001ed76dea12e0a9bde",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202511/t20251126_75004.html?senior=true",
+        "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261124_619313.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202511/t20251126_75004.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802400211": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市狼山农场农牧业发展有限公司",
+      "name": "十一分场村委会",
+      "placeName": "十一分场村",
+      "committeeName": "十一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+      "onon": {
+        "query": "狼山农场十一分场",
+        "checkedAt": "2026-12-20T01:06:02+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "78663e83ca13da539d58a02de832ff4dbf189b824f2b276707b40cc4694c924d",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为狼山农场二中队的音写，不能按序号推断分场或对应村名。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/475621289_121123864",
+        "https://www.forestry.gov.cn/html/main/main_72/20200122163947779131881/file/20200122164019266140597.pdf",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802401202": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市临农农牧业发展有限公司",
+      "name": "二分场村委会",
+      "placeName": "二分场村",
+      "committeeName": "二分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 5,
+        "find_in_page": 2,
+        "queryCount": 16
+      },
+      "review": "首项为临河农场总场，不能推算本分场写法。",
+      "onon": {
+        "query": "临河农场二分场",
+        "checkedAt": "2026-12-20T01:06:04+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "64de73c904726231994e4e3743717f9f52cda905de6d34ada3823ed4bd38c96c",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为临河农场总场，不能推算本分场写法。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html",
+        "http://mgl.linhe.gov.cn//1783/17835/2024/4/25/7c90d9c84e69c96de79e249bc523655c.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802401203": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市临农农牧业发展有限公司",
+      "name": "三分场村委会",
+      "placeName": "三分场村",
+      "committeeName": "三分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 9
+      },
+      "review": "首项为临河农场总场，不能推算本分场写法。",
+      "onon": {
+        "query": "临河农场三分场",
+        "checkedAt": "2026-12-20T01:06:05+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "64de73c904726231994e4e3743717f9f52cda905de6d34ada3823ed4bd38c96c",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为临河农场总场，不能推算本分场写法。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802401204": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市临农农牧业发展有限公司",
+      "name": "四分场村委会",
+      "placeName": "四分场村",
+      "committeeName": "四分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 20
+      },
+      "review": "另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "临河农场四分场",
+        "checkedAt": "2026-12-20T01:06:07+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "cc259af4d1ec47a7a0c5665f522e38784310bf546d82c9eecffd11dd990e9d2a",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为临河农场第四队，不能等同四分场。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z66"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802401205": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市临农农牧业发展有限公司",
+      "name": "五分场村委会",
+      "placeName": "五分场村",
+      "committeeName": "五分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 6,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 22
+      },
+      "review": "首项为临河农场总场，不能推算本分场写法。",
+      "onon": {
+        "query": "临河农场五分场",
+        "checkedAt": "2026-12-20T01:06:09+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "64de73c904726231994e4e3743717f9f52cda905de6d34ada3823ed4bd38c96c",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为临河农场总场，不能推算本分场写法。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/475621289_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802401206": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市临农农牧业发展有限公司",
+      "name": "六分场村委会",
+      "placeName": "六分场村",
+      "committeeName": "六分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 9
+      },
+      "review": "首项为临河农场总场，不能推算本分场写法。",
+      "onon": {
+        "query": "临河农场六分场",
+        "checkedAt": "2026-12-20T01:06:10+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "34a80d40b14c18e89b02c2b9400f02b4e84b4862baaf08ab4daa2766a62f5e86",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为临河农场总场，不能推算本分场写法。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202611/t20261111_615993.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202605/t20260506_75945.html?senior=true",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802401209": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市临农农牧业发展有限公司",
+      "name": "九分场村委会",
+      "placeName": "九分场村",
+      "committeeName": "九分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 10
+      },
+      "review": "首项为临河农场总场，不能推算本分场写法。",
+      "onon": {
+        "query": "临河农场九分场",
+        "checkedAt": "2026-12-20T01:06:12+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "64de73c904726231994e4e3743717f9f52cda905de6d34ada3823ed4bd38c96c",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为临河农场总场，不能推算本分场写法。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802401210": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市临农农牧业发展有限公司",
+      "name": "十分场村委会",
+      "placeName": "十分场村",
+      "committeeName": "十分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "供水改造方案、建设及完工公示均列临河农场十分场、十一分场。",
+      "onon": {
+        "query": "临河农场十分场",
+        "checkedAt": "2026-12-20T01:06:14+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "64de73c904726231994e4e3743717f9f52cda905de6d34ada3823ed4bd38c96c",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为临河农场总场，不能推算本分场写法。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z29",
+        "Z41",
+        "Z114"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://bynr.gov.cn/zfxxgk/fdzdgk/cxjs/202608/t20260811_507553.html",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150802401211": {
+      "prefecture": "巴彦淖尔市",
+      "county": "临河区",
+      "town": "巴彦淖尔市临农农牧业发展有限公司",
+      "name": "十一分场村委会",
+      "placeName": "十一分场村",
+      "committeeName": "十一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "供水改造方案、建设及完工公示均列临河农场十分场、十一分场。",
+      "onon": {
+        "query": "临河农场十一分场",
+        "checkedAt": "2026-12-20T01:06:16+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "e8b02d86eaca8b967a8ef576196eb9739d1d80b7b79603879f4f654ec3e5abb9",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为临河农场总场，不能推算本分场写法。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z29",
+        "Z41",
+        "Z114"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://bynr.gov.cn/zfxxgk/fdzdgk/cxjs/202608/t20260811_507553.html",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822400200": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦乌兰布和农场有限责任公司",
+      "name": "一分场村委会",
+      "placeName": "一分场村",
+      "committeeName": "一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "河湖长名录责任项为“一分场”。仅核责任区中文。",
+      "onon": {
+        "query": "乌兰布和农场一分场",
+        "checkedAt": "2026-12-20T01:06:17+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "7039f93a62096a578bf9642a283a3f35e656adeafa26ef16102a914c3cf81bce",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202611/t20261104_898593.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822400201": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦乌兰布和农场有限责任公司",
+      "name": "二分场村委会",
+      "placeName": "二分场村",
+      "committeeName": "二分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 11
+      },
+      "review": "河湖长名录责任项为“二分场”。仅核责任区中文。",
+      "onon": {
+        "query": "乌兰布和农场二分场",
+        "checkedAt": "2026-12-20T01:06:19+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "ee5ee582bfc941ae0f1e8f0b5a1924452ff0cc4ab2b90f06386c10db350a3fd3",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822400202": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦乌兰布和农场有限责任公司",
+      "name": "三分场村委会",
+      "placeName": "三分场村",
+      "committeeName": "三分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 7,
+        "find_in_page": 2,
+        "queryCount": 19
+      },
+      "review": "河湖长名录责任项为“三分场”。仅核责任区中文。",
+      "onon": {
+        "query": "乌兰布和农场三分场",
+        "checkedAt": "2026-12-20T01:06:21+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "e1218f8028e52ecfabd6ea10b6d9e4ebb1e20b4fd4779c10d72d28177b57a1ba",
+        "contextOnly": [
+          {
+            "rank": 1,
+            "label": "ᠤᠯᠠᠭᠠᠨ ᠪᠤᠬ᠎ᠠ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠭᠤᠷᠪᠠᠳᠤᠭᠠᠷ ᠬᠤᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠳᠥᠷᠪᠡᠳᠦᠭᠡᠷ ᠪᠠᠷᠢᠭᠠᠳᠠ",
+            "areaTranscription": "ᠪᠠᠶᠠᠨᠨᠠᠭᠤᠷ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳ᠋ᠸᠠᠭᠺᠸᠤ ᠰᠢᠶᠠᠨ"
+          },
+          {
+            "rank": 2,
+            "label": "ᠤᠯᠠᠭᠠᠨ ᠪᠤᠬ᠎ᠠ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠭᠤᠷᠪᠠᠳᠤᠭᠠᠷ ᠬᠤᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠵᠢᠷᠭᠤᠳᠤᠭᠠᠷ ᠪᠠᠷᠢᠭᠠᠳᠠ",
+            "areaTranscription": "ᠪᠠᠶᠠᠨᠨᠠᠭᠤᠷ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳ᠋ᠸᠠᠭᠺᠸᠤ ᠰᠢᠶᠠᠨ"
+          }
+        ],
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮已标出下属队名。本轮将语境原字单列，仍未核到独立分场或村名。",
+        "note": "前二项为磴口县乌兰布和农场三分场四队、六队。三分场见于下属队名，未截取作村名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202511/t20251106_846965.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822400203": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦乌兰布和农场有限责任公司",
+      "name": "四分场村委会",
+      "placeName": "四分场村",
+      "committeeName": "四分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“四分场”。仅核责任区中文。",
+      "onon": {
+        "query": "乌兰布和农场四分场",
+        "checkedAt": "2026-12-20T01:06:23+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "d994c094d342bf9ddb88a101951b0860731fb0616b5ccf2643f38aa7a9ab63d7",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822400204": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦乌兰布和农场有限责任公司",
+      "name": "五分场村委会",
+      "placeName": "五分场村",
+      "committeeName": "五分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 6,
+        "find_in_page": 2,
+        "queryCount": 15
+      },
+      "review": "河湖长名录责任项为“五分场”。仅核责任区中文。另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "乌兰布和农场五分场",
+        "checkedAt": "2026-12-20T01:06:24+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "0ead58dd44c530db81a6232921f840597dc79c4dfaafd2ce5b2d5fc98ac77c26",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228",
+        "Z71"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynr.gov.cn/ywdt/tpxw/202602/t20260225_4951.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822400205": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦乌兰布和农场有限责任公司",
+      "name": "六分场村委会",
+      "placeName": "六分场村",
+      "committeeName": "六分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "河湖长名录责任项为“六分场”。仅核责任区中文。",
+      "onon": {
+        "query": "乌兰布和农场六分场",
+        "checkedAt": "2026-12-20T01:06:26+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "0f8bb60ba6eb91050c6eb8e5c9aaf1247ac3689b3cc413b928670609650867de",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为乌兰布和农场三分场下属六队，未直接用作分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822400206": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦乌兰布和农场有限责任公司",
+      "name": "七分场村委会",
+      "placeName": "七分场村",
+      "committeeName": "七分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 18
+      },
+      "review": "河湖长名录责任项为“七分场”。仅核责任区中文。",
+      "onon": {
+        "query": "乌兰布和农场七分场",
+        "checkedAt": "2026-12-20T01:06:28+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "e10d46b24806ed1b5b64e00e18bf8024bd2c43fff30a7333d0bd4ce7ad6fd9ad",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822400207": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦乌兰布和农场有限责任公司",
+      "name": "八分场村委会",
+      "placeName": "八分场村",
+      "committeeName": "八分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 4,
+        "find_in_page": 2,
+        "queryCount": 17
+      },
+      "review": "河湖长名录责任项为“八分场”。仅核责任区中文。",
+      "onon": {
+        "query": "乌兰布和农场八分场",
+        "checkedAt": "2026-12-20T01:06:29+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "31db9d2967d78c926da3fe0babf49e8e323392b01260c1cbd1cae9c0ff12c395",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822401200": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦巴彦套海农场有限责任公司",
+      "name": "一分场村委会",
+      "placeName": "一分场村",
+      "committeeName": "一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“一、二分场”。合列不作合并依据。",
+      "onon": {
+        "query": "巴彦套海农场一分场",
+        "checkedAt": "2026-12-20T01:06:32+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "95129a597d1d4be83e11d6ac19c93e3a6b55eddd7c1a593d7de9eba922fbe34e",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822401201": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦巴彦套海农场有限责任公司",
+      "name": "二分场村委会",
+      "placeName": "二分场村",
+      "committeeName": "二分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“一、二分场”。合列不作合并依据。",
+      "onon": {
+        "query": "巴彦套海农场二分场",
+        "checkedAt": "2026-12-20T01:06:33+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "b35f95deaf1016af9b4ae91f4b9a53926dde9c032f9eca2cf12e0a09ea688d51",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场。未确认巴彦套海对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822401202": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦巴彦套海农场有限责任公司",
+      "name": "三分场村委会",
+      "placeName": "三分场村",
+      "committeeName": "三分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "河湖长名录责任项为“三分场、机械队”。合列不作合并依据。",
+      "onon": {
+        "query": "巴彦套海农场三分场",
+        "checkedAt": "2026-12-20T01:06:35+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "6e15223e54155e59f6bbca83a4fb54b6b03dfd1070a0577d2848519ce4ff1897",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822401203": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦巴彦套海农场有限责任公司",
+      "name": "四分场村委会",
+      "placeName": "四分场村",
+      "committeeName": "四分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "河湖长名录责任项为“四、八分场”。合列不作合并依据。",
+      "onon": {
+        "query": "巴彦套海农场四分场",
+        "checkedAt": "2026-12-20T01:06:38+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "1dc2c6e328586bcb93ae366067890c4eadf2dbaef6d752d0b6830afa3db65d55",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822401204": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦巴彦套海农场有限责任公司",
+      "name": "五分场村委会",
+      "placeName": "五分场村",
+      "committeeName": "五分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 12
+      },
+      "review": "河湖长名录责任项为“五、七分场”。合列不作合并依据。",
+      "onon": {
+        "query": "巴彦套海农场五分场",
+        "checkedAt": "2026-12-20T01:06:39+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "acc17f6373d02204c5a27bafe896c8e7d02891e873b184aeb050ea3b3090fe48",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场。未确认巴彦套海对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822401205": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦巴彦套海农场有限责任公司",
+      "name": "六分场村委会",
+      "placeName": "六分场村",
+      "committeeName": "六分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 5,
+        "open_page": 9,
+        "find_in_page": 0,
+        "queryCount": 21
+      },
+      "review": "河湖长名录责任项为“六分场”。仅核责任区中文。",
+      "onon": {
+        "query": "巴彦套海农场六分场",
+        "checkedAt": "2026-12-20T01:06:41+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "c37ccbe9451adcdec43cc0f537ccd30a9d12ecc57dd3876875335237b7973deb",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822401206": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦巴彦套海农场有限责任公司",
+      "name": "机械生产队",
+      "placeName": null,
+      "committeeName": null,
+      "nameMethod": "未拆出",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "河湖长名录列“三分场、机械队”，机械队与机械生产队是否同一单位待查。",
+      "onon": {
+        "query": "巴彦套海农场机械生产队",
+        "checkedAt": "2026-12-20T01:06:43+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "5db35c54f17d69710d0f258cc86cfae10bd891b769c68ec632bbc12ee6d98461",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为机械设备相关机构。未确认巴彦套海对应项。",
+        "supplements": [
+          {
+            "query": "巴彦套海农场机械队",
+            "checkedAt": "2026-12-20T01:15:46+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "5db35c54f17d69710d0f258cc86cfae10bd891b769c68ec632bbc12ee6d98461",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": true,
+            "note": "改用机械队仍先显示机械设备机构，不能认定为农场的生产队名称。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "招标公告的机械队是简称，未确认与机械生产队等同。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822401207": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦巴彦套海农场有限责任公司",
+      "name": "九分场村委会",
+      "placeName": "九分场村",
+      "committeeName": "九分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "该农场的分场级河湖长责任项中未见此编号，不能据此推断撤销。",
+      "onon": {
+        "query": "巴彦套海农场九分场",
+        "checkedAt": "2026-12-20T01:06:45+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "9182000f48154327fa1844d893739830b16cd2c51b7e808a7fbbba0f0ffdbc42",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402200": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "一分场村委会",
+      "placeName": "一分场村",
+      "committeeName": "一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 9
+      },
+      "review": "河湖长名录责任项为“一、四分场”。合列不作合并依据。",
+      "onon": {
+        "query": "哈腾套海农场一分场",
+        "checkedAt": "2026-12-20T01:06:47+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "b8492e5c62b8cc3813848664136358776c9d7618f998368c5173264f2ef5cde1",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402201": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "二分场村委会",
+      "placeName": "二分场村",
+      "committeeName": "二分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 10,
+        "find_in_page": 2,
+        "queryCount": 12
+      },
+      "review": "河湖长名录责任项为“二分场”。仅核责任区中文。另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "哈腾套海农场二分场",
+        "checkedAt": "2026-12-20T01:06:48+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "24731e75ec42cdf41b6a5d8e5fb746094180a38a09699a8cdacb764ce573018a",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228",
+        "Z139"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202611/t20261104_898593.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402202": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "三分场村委会",
+      "placeName": "三分场村",
+      "committeeName": "三分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "河湖长名录责任项为“三分场”。仅核责任区中文。",
+      "onon": {
+        "query": "哈腾套海农场三分场",
+        "checkedAt": "2026-12-20T01:10:35+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "0180114e72c77c07e14484244b3f24eec41ccacdf33b201baa9111a90a93ccb7",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202309/01/c325224.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402203": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "四分场村委会",
+      "placeName": "四分场村",
+      "committeeName": "四分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "河湖长名录责任项为“一、四分场”。合列不作合并依据。另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "哈腾套海农场四分场",
+        "checkedAt": "2026-12-20T01:09:23+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "453282034f0d44e900a533deed54765b295ce13463025ba89dac9ec806c480dc",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228",
+        "Z140"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402204": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "五分场村委会",
+      "placeName": "五分场村",
+      "committeeName": "五分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "河湖长名录责任项为“五分场”。仅核责任区中文。",
+      "onon": {
+        "query": "哈腾套海农场五分场",
+        "checkedAt": "2026-12-20T01:09:25+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "3d4dc75fe9917ffb88d2cc2941d541102d365f49aa32dfaf11abbb7ba17520e6",
+        "contextOnly": [
+          {
+            "rank": 1,
+            "label": "ᠬᠠᠳᠠᠨ ᠲᠣᠬᠤᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠲᠠᠪᠤᠳᠤᠭᠠᠷ ᠬᠤᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠬᠤᠶᠠᠳᠤᠭᠠᠷ ᠪᠠᠷᠢᠭᠠᠳᠠ",
+            "areaTranscription": "ᠪᠠᠶᠠᠨᠨᠠᠭᠤᠷ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳ᠋ᠸᠠᠭᠺᠸᠤ ᠰᠢᠶᠠᠨ"
+          }
+        ],
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮已标出下属队名。本轮将语境原字单列，仍未核到独立分场或村名。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202611/t20261104_898593.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402205": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "六分场村委会",
+      "placeName": "六分场村",
+      "committeeName": "六分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“六分场”。仅核责任区中文。",
+      "onon": {
+        "query": "哈腾套海农场六分场",
+        "checkedAt": "2026-12-20T01:09:26+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "c02803f9b12facdeb86f30e6fee856a137345e5dc311139cbdeffc1ee140e127",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202309/01/c325224.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402206": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "七分场村委会",
+      "placeName": "七分场村",
+      "committeeName": "七分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 9,
+        "find_in_page": 1,
+        "queryCount": 20
+      },
+      "review": "河湖长名录责任项为“七、九分场”。合列不作合并依据。",
+      "onon": {
+        "query": "哈腾套海农场七分场",
+        "checkedAt": "2026-12-20T01:09:28+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "0b50c844e8ab57e708cc54c53ea0fbd127a9c00f4c4197f68e2949c8658d38d1",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402207": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "八分场村委会",
+      "placeName": "八分场村",
+      "committeeName": "八分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 12
+      },
+      "review": "河湖长名录责任项为“八分场”。仅核责任区中文。另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "哈腾套海农场八分场",
+        "checkedAt": "2026-12-20T01:09:31+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "04d3cb03b1f471cda6aca362aa2c348f1fe23ba41b3ea79d81b58e79391410f3",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228",
+        "Z138"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822402209": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦哈腾套海农场有限责任公司",
+      "name": "十分场村委会",
+      "placeName": "十分场村",
+      "committeeName": "十分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 7,
+        "find_in_page": 2,
+        "queryCount": 17
+      },
+      "review": "河湖长名录责任项为“十分场”。仅核责任区中文。",
+      "onon": {
+        "query": "哈腾套海农场十分场",
+        "checkedAt": "2026-12-20T01:09:32+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "0b50c844e8ab57e708cc54c53ea0fbd127a9c00f4c4197f68e2949c8658d38d1",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403200": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "一分场村委会",
+      "placeName": "一分场村",
+      "committeeName": "一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“一分场”。仅核责任区中文。",
+      "onon": {
+        "query": "包尔盖农场一分场",
+        "checkedAt": "2026-12-20T01:09:34+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "ae0ceaad4f10ea12a6d1c91939075afdab90e49034b3b6fd1d273b9cbe0f214a",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向纳林套海农场，未确认包尔盖对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://paper.people.com.cn/rmrbhwb/images/2023-07/20/04/rmrbhwb2023072004.pdf#page=1",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202604/t20260402_892589.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403201": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "二分场村委会",
+      "placeName": "二分场村",
+      "committeeName": "二分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“二分场”。仅核责任区中文。",
+      "onon": {
+        "query": "包尔盖农场二分场",
+        "checkedAt": "2026-12-20T01:09:35+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "3d9e2e27d1705e28aea1a8b849155b5e843d3cf6424bc7cd2696f28b25e65845",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项标在东乌珠穆沁旗，农牧场名也不符，未用作磴口县包尔盖农场的分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403202": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "三分场村委会",
+      "placeName": "三分场村",
+      "committeeName": "三分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“三分场”。仅核责任区中文。",
+      "onon": {
+        "query": "包尔盖农场三分场",
+        "checkedAt": "2026-12-20T01:09:37+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "22055ebda121b10d716ce81a75797b53a76ea1a582763e5c54a5725dd2487524",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项标在扎鲁特旗，农牧场名也不符，未用作磴口县包尔盖农场的分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403203": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "四分场村委会",
+      "placeName": "四分场村",
+      "committeeName": "四分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 10
+      },
+      "review": "河湖长名录责任项为“四、八分场”。合列不作合并依据。",
+      "onon": {
+        "query": "包尔盖农场四分场",
+        "checkedAt": "2026-12-20T01:09:39+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "b3fe57819def816528ff666761232acf9781022e8e47d756e2b9fa221fdd0616",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项标在扎鲁特旗，农牧场名也不符，未用作磴口县包尔盖农场的分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403204": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "五分场村委会",
+      "placeName": "五分场村",
+      "committeeName": "五分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 8,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "河湖长名录责任项为“五、九分场”。合列不作合并依据。",
+      "onon": {
+        "query": "包尔盖农场五分场",
+        "checkedAt": "2026-12-20T01:09:41+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "ad612d1b8b0189475ac1d5d73801f5a0f9d93a1072a5e0882048ad062bb8dc71",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项标在扎鲁特旗，农牧场名也不符，未用作磴口县包尔盖农场的分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403205": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "六分场村委会",
+      "placeName": "六分场村",
+      "committeeName": "六分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“六分场”。仅核责任区中文。",
+      "onon": {
+        "query": "包尔盖农场六分场",
+        "checkedAt": "2026-12-20T01:09:43+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "18614e6827261e090aa1e7754af19c6147328ec751efe8b28c9e63eba856badc",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向纳林套海农场，未确认包尔盖对应项。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://paper.people.com.cn/rmrbhwb/images/2023-07/20/04/rmrbhwb2023072004.pdf#page=1",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403206": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "七分场村委会",
+      "placeName": "七分场村",
+      "committeeName": "七分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 9,
+        "find_in_page": 0,
+        "queryCount": 16
+      },
+      "review": "该农场的分场级河湖长责任项中未见此编号，不能据此推断撤销。",
+      "onon": {
+        "query": "包尔盖农场七分场",
+        "checkedAt": "2026-12-20T01:09:45+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "e49c8a19864c521e79b2392a9339e86ef9aedc2f7ef9694d6d1cc625d098092c",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项标在东乌珠穆沁旗，农牧场名也不符，未用作磴口县包尔盖农场的分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403207": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "八分场村委会",
+      "placeName": "八分场村",
+      "committeeName": "八分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 8,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "河湖长名录责任项为“四、八分场”。合列不作合并依据。",
+      "onon": {
+        "query": "包尔盖农场八分场",
+        "checkedAt": "2026-12-20T01:09:47+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "1f2a45992df0d324eff33c8c2d5bff80222a2a04ffbf1dc56e2f67a0fb721a4b",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项标在临河区，农牧场名也不符，未用作磴口县包尔盖农场的分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403208": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "九分场村委会",
+      "placeName": "九分场村",
+      "committeeName": "九分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 8,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "河湖长名录责任项为“五、九分场”。合列不作合并依据。",
+      "onon": {
+        "query": "包尔盖农场九分场",
+        "checkedAt": "2026-12-20T01:09:48+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "e49c8a19864c521e79b2392a9339e86ef9aedc2f7ef9694d6d1cc625d098092c",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项标在东乌珠穆沁旗，农牧场名也不符，未用作磴口县包尔盖农场的分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822403209": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦包尔盖农场有限责任公司",
+      "name": "十分场村委会",
+      "placeName": "十分场村",
+      "committeeName": "十分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 12
+      },
+      "review": "河湖长名录责任项为“十分场”。仅核责任区中文。",
+      "onon": {
+        "query": "包尔盖农场十分场",
+        "checkedAt": "2026-12-20T01:09:50+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "e49c8a19864c521e79b2392a9339e86ef9aedc2f7ef9694d6d1cc625d098092c",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项标在东乌珠穆沁旗，农牧场名也不符，未用作磴口县包尔盖农场的分场名。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404200": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "一分场村委会",
+      "placeName": "一分场村",
+      "committeeName": "一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 10
+      },
+      "review": "河湖长名录责任项为“一、二分场”。合列不作合并依据。",
+      "onon": {
+        "query": "纳林套海农场一分场",
+        "checkedAt": "2026-12-20T01:10:11+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "9467fe53f57d019f9b6091090e6bcefacb91c333e5878edb56c8d952d8520bf5",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "分场标注",
+        "original": "ᠨᠠᠷᠢᠨᠲᠣᠬᠤᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠨᠢᠭᠡᠳᠦᠭᠡᠷ ᠬᠤ᠋ᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠠᠶᠠᠨᠨᠠᠭᠤᠷ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳ᠋ᠧᠩᠺᠧᠦ ᠰᠢᠶᠠᠨ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项指向磴口县，纳林套海农场和分场序号相合。地图未带村通名，仅存分场标注。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "ONON 有同编号的分场标注，缺少历史村居全称的对应材料。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404201": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "二分场村委会",
+      "placeName": "二分场村",
+      "committeeName": "二分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "河湖长名录责任项为“一、二分场”。合列不作合并依据。另有项目公告或报道能定位分场中文名。",
+      "onon": {
+        "query": "纳林套海农场二分场",
+        "checkedAt": "2026-12-20T01:10:13+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "5a14e53fcbf4795755b0dda5c627535794e609007aa0fb47dbe4780c656f9121",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为纳林套海一分场，分场序号不符。",
+        "supplements": [
+          {
+            "query": "纳林套海农场第二分场",
+            "checkedAt": "2026-12-20T01:15:49+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "dc15f89e97303cb55e46839f4f7d777354fec253e60455fa7c59a9892d360ae4",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "在序号前补“第”后，前三项仍依次为纳林套海一、六、三分场，并未对应所查编号。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z1",
+        "Z228",
+        "Z239"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404202": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "三分场村委会",
+      "placeName": "三分场村",
+      "committeeName": "三分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 5,
+        "open_page": 8,
+        "find_in_page": 0,
+        "queryCount": 21
+      },
+      "review": "河湖长名录责任项为“三、九分场”。合列不作合并依据。",
+      "onon": {
+        "query": "纳林套海农场三分场",
+        "checkedAt": "2026-12-20T01:10:15+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "fa0e6a01829b1b3c60f453c7c053df09116f1e5e0831f5d9eb695efc326ee65a",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "分场标注",
+        "original": "ᠨᠠᠷᠢᠨᠲᠣᠬᠤᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠭᠤᠷᠪᠠᠳᠤᠭᠠᠷ ᠬᠤ᠋ᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠠᠶᠠᠨᠨᠠᠭᠤᠷ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳ᠋ᠤᠩᠺᠸᠤ ᠰᠢᠶᠠᠨ ᠤ ᠨᠠᠷᠢᠨᠲᠣᠬᠤᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠭᠤᠷᠪᠠᠳᠤᠭᠠᠷ ᠬᠤᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项指向磴口县，纳林套海农场和分场序号相合。地图未带村通名，仅存分场标注。地址栏另列至纳林套海农场三分场。地址为旧字形，其转写与标题的变体选择符有别，均出自同一条目。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "ONON 有同编号的分场标注，缺少历史村居全称的对应材料。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404203": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "四分场村委会",
+      "placeName": "四分场村",
+      "committeeName": "四分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 12
+      },
+      "review": "河湖长名录责任项为“四、五分场”。合列不作合并依据。",
+      "onon": {
+        "query": "纳林套海农场四分场",
+        "checkedAt": "2026-12-20T01:10:17+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "bab100856ebf52285aad82d39d2b05cc24c5c9ae1fb8380e2925474993224b0e",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为纳林套海一分场，分场序号不符。",
+        "supplements": [
+          {
+            "query": "纳林套海农场第四分场",
+            "checkedAt": "2026-12-20T01:15:50+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "6105096453bfd65801e1127cd0d48009db7942965c4f78aa1cb8c9b7114f4f22",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "在序号前补“第”后，前三项仍依次为纳林套海一、六、三分场，并未对应所查编号。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404204": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "五分场村委会",
+      "placeName": "五分场村",
+      "committeeName": "五分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 5,
+        "open_page": 8,
+        "find_in_page": 1,
+        "queryCount": 22
+      },
+      "review": "河湖长名录责任项为“四、五分场”。合列不作合并依据。",
+      "onon": {
+        "query": "纳林套海农场五分场",
+        "checkedAt": "2026-12-20T01:10:19+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "702d97e515aa18dbb805788301d06bffcb22eca888719a2060ad5ec9265c1380",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为纳林套海一分场，分场序号不符。",
+        "supplements": [
+          {
+            "query": "纳林套海农场第五分场",
+            "checkedAt": "2026-12-20T01:15:52+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "9d0c1177f0f3156d02de7ce5eef0f89c14a8fc0d47caa1ca904bfde718164368",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "在序号前补“第”后，前三项仍依次为纳林套海一、六、三分场，并未对应所查编号。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+        "https://wlgdj.bynr.gov.cn/zwfw/ggfw/202310/t20231016_327020.html",
+        "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404205": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "六分场村委会",
+      "placeName": "六分场村",
+      "committeeName": "六分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“六、七分场”。合列不作合并依据。",
+      "onon": {
+        "query": "纳林套海农场六分场",
+        "checkedAt": "2026-12-20T01:10:21+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "4e2f09becae1cecbd93c268a42dcd8cf9ac16adc9b508429adf71bf2d0386042",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "分场标注",
+        "original": "ᠨᠠᠷᠢᠨᠲᠣᠬᠤᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠵᠢᠷᠭᠤᠳᠤᠭᠠᠷ ᠬᠤ᠋ᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ",
+        "rank": 1,
+        "areaTranscription": "ᠪᠠᠶᠠᠨᠨᠠᠭᠤᠷ ᠬᠣᠲᠠ ᠶᠢᠨ ᠳ᠋ᠧᠩᠺᠧᠦ ᠰᠢᠶᠠᠨ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项指向磴口县，纳林套海农场和分场序号相合。地图未带村通名，仅存分场标注。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "ONON 有同编号的分场标注，缺少历史村居全称的对应材料。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404206": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "七分场村委会",
+      "placeName": "七分场村",
+      "committeeName": "七分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 17
+      },
+      "review": "河湖长名录责任项为“六、七分场”。合列不作合并依据。",
+      "onon": {
+        "query": "纳林套海农场七分场",
+        "checkedAt": "2026-12-20T01:10:23+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "a6aaa790e1e8f3e88fc56c61845a32f366fc1418ee208a3d7006ef515877df61",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为纳林套海一分场，分场序号不符。",
+        "supplements": [
+          {
+            "query": "纳林套海农场第七分场",
+            "checkedAt": "2026-12-20T01:15:54+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "96c1d68bbecc4e549e62bb7c29370b7dc7349239568eb70b2079d3d2ca7adf7e",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "在序号前补“第”后，前三项仍依次为纳林套海一、六、三分场，并未对应所查编号。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404207": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "九分场村委会",
+      "placeName": "九分场村",
+      "committeeName": "九分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 14
+      },
+      "review": "河湖长名录责任项为“三、九分场”。合列不作合并依据。",
+      "onon": {
+        "query": "纳林套海农场九分场",
+        "checkedAt": "2026-12-20T01:10:24+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "a6aaa790e1e8f3e88fc56c61845a32f366fc1418ee208a3d7006ef515877df61",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为纳林套海一分场，分场序号不符。",
+        "supplements": [
+          {
+            "query": "纳林套海农场第九分场",
+            "checkedAt": "2026-12-20T01:15:56+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "e30452c4ae6df71fb4458634e80165583deb8b00323d5393a5d2ec9fa772f6e9",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "在序号前补“第”后，前三项仍依次为纳林套海一、六、三分场，并未对应所查编号。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822404208": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "磴口县农垦纳林套海农场有限责任公司",
+      "name": "十一分场村委会",
+      "placeName": "十一分场村",
+      "committeeName": "十一分场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "该农场的分场级河湖长责任项中未见此编号，不能据此推断撤销。",
+      "onon": {
+        "query": "纳林套海农场十一分场",
+        "checkedAt": "2026-12-20T01:10:26+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "9467fe53f57d019f9b6091090e6bcefacb91c333e5878edb56c8d952d8520bf5",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为纳林套海一分场，分场序号不符。",
+        "supplements": [
+          {
+            "query": "纳林套海农场第十一分场",
+            "checkedAt": "2026-12-20T01:15:58+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "14211dd1349e2eef98ec9d56db9ee5cbc902d827a74817f8bed180a47a1d31fe",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "在序号前补“第”后，前三项仍依次为纳林套海一、六、三分场，并未对应所查编号。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z1",
+        "Z228"
+      ],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822405200": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "中国林业科学研究院沙漠林业实验中心",
+      "name": "一实验场村委会",
+      "placeName": "一实验场村",
+      "committeeName": "一实验场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 18
+      },
+      "review": "实验场与县内五家农场公司分开核对，不能套用同编号的分场。",
+      "onon": {
+        "query": "沙漠林业实验中心第一实验场",
+        "checkedAt": "2026-12-20T01:10:28+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "386124b760ac00ddbfcf481d6673520a43bc71cb8e0bdd2174605f43af697221",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为回民区第二实验小学，不能用于林业实验场。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+        "https://www.forestry.gov.cn/c/www/gkzfzbgg/671408.jhtml",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "https://www.forestry.gov.cn/c/www/hmgzdt/512991.jhtml",
+        "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822405201": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "中国林业科学研究院沙漠林业实验中心",
+      "name": "二实验场村委会",
+      "placeName": "二实验场村",
+      "committeeName": "二实验场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "实验场与县内五家农场公司分开核对，不能套用同编号的分场。",
+      "onon": {
+        "query": "沙漠林业实验中心第二实验场",
+        "checkedAt": "2026-12-20T01:10:30+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "a2c974e623105bd58fa8514e59452ce70bd2c83eb56d3a89f450b2683934fcb5",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为回民区第二实验小学，不能用于林业实验场。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+        "https://www.forestry.gov.cn/c/www/hmgzdt/512991.jhtml",
+        "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822405202": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "中国林业科学研究院沙漠林业实验中心",
+      "name": "三实验场村委会",
+      "placeName": "三实验场村",
+      "committeeName": "三实验场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 7,
+        "find_in_page": 0,
+        "queryCount": 19
+      },
+      "review": "实验场与县内五家农场公司分开核对，不能套用同编号的分场。",
+      "onon": {
+        "query": "沙漠林业实验中心第三实验场",
+        "checkedAt": "2026-12-20T01:10:32+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "386124b760ac00ddbfcf481d6673520a43bc71cb8e0bdd2174605f43af697221",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为回民区第二实验小学，不能用于林业实验场。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+        "https://www.forestry.gov.cn/u/cms/zny/202610/23095707yzvk.pdf",
+        "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150822405203": {
+      "prefecture": "巴彦淖尔市",
+      "county": "磴口县",
+      "town": "中国林业科学研究院沙漠林业实验中心",
+      "name": "四实验场村委会",
+      "placeName": "四实验场村",
+      "committeeName": "四实验场村委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 2,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 10
+      },
+      "review": "实验场与县内五家农场公司分开核对，不能套用同编号的分场。",
+      "onon": {
+        "query": "沙漠林业实验中心第四实验场",
+        "checkedAt": "2026-12-20T01:10:33+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "386124b760ac00ddbfcf481d6673520a43bc71cb8e0bdd2174605f43af697221",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为回民区第二实验小学，不能用于林业实验场。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "须核同一场、同一编号的原文，分场或实验场与村委会分别取证。",
+      "earlierUrls": [
+        "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+        "https://www.forestry.gov.cn/u/cms/zny/202610/23095707yzvk.pdf",
+        "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "150823201200": {
+      "prefecture": "巴彦淖尔市",
+      "county": "乌拉特前旗",
+      "town": "沙德格苏木",
+      "name": "呼和温都尔嘎查村",
+      "placeName": "呼和温都尔嘎查村",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "沙德格苏木地名的两处旧编码转写有差别。",
+      "onon": {
+        "query": "呼和温都尔嘎查",
+        "checkedAt": "2026-12-20T01:08:58+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "e9c67b1e5fdf308f348264dc81f48068fbcb87d9101c5b7204f815b441f665fd",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为新巴尔虎右旗，第6、7项缺少归属且只有专名，第10项为乌拉特中旗，未确认乌拉特前旗沙德格苏木所指。",
+        "supplements": [
+          {
+            "query": "沙德格苏木呼和温都尔嘎查",
+            "checkedAt": "2026-12-20T01:13:16+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "30717210765302ed2798d612f9e583e8135fc0ad6beb3d8241f4e615e1ec68d1",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "限定沙德格苏木后首项是阿拉善左旗的林业机构。第5项为新巴尔虎右旗，仍不能用于乌拉特前旗。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [
+        "F4",
+        "F5"
+      ],
+      "earlierNote": "呼和温都尔涉及同名异地且写法不一。",
+      "earlierUrls": [
+        "https://www.wltqq.gov.cn/zjqq/xzqh/202512/t20251210_212794.html",
+        "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202512/W020251215738946146736.xlsx",
+        "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202611/t20261117_617082.html",
+        "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202512/t20251215_205622.html",
+        "https://www.bynesrmtzx.cn/content/202608/06/c494085.html",
+        "http://mgl.wltqq.gov.cn//1703/17031/2026/4/20/768103e9085d324020c358ed37f9f73d.html",
+        "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202604/t20260417_205701.html",
+        "http://mgl.wltqq.gov.cn/1702/17023/2026/2/5/2d15b7385b7fd3ad0f03626f24637bb4.html",
+        "http://mgl.wltqq.gov.cn/1703/17031/2025/5/23/a9396c39b0153f00c297d3b2ee64c453.html",
+        "http://mgl.wltqq.gov.cn//1702/17022/2026/9/8/820bb3aa5cea3232078c3c3007b3494d.html"
+      ],
+      "bookNLC": "003220594",
+      "mnReference": null
+    },
+    "152524100202": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "赛汉塔拉镇",
+      "name": "巴彦高毕嘎查社区",
+      "placeName": "巴彦高毕嘎查社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 5,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 28
+      },
+      "review": "首项为东乌珠穆沁旗，未据此认定同一地名。",
+      "onon": {
+        "query": "巴彦高毕嘎查",
+        "checkedAt": "2026-12-20T01:09:00+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "2b3198e2ade39d473e7a645d7303d2fab7e3d154ce9f886d980888b7794f058f",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为东乌珠穆沁旗，未据此认定同一地名。",
+        "supplements": [
+          {
+            "query": "赛汉塔拉巴彦高毕",
+            "checkedAt": "2026-12-20T01:13:44+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "d10d732849ca61f2dd2caba26a2ae83681ca913708a3433f946c9f4e60fdc3ea",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "加赛汉塔拉后未见苏尼特右旗内符合目标的嘎查条目。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "市场区域表可查中文，尚缺同镇独立蒙古文用例。",
+      "earlierUrls": [
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/7/9/ab1d7957b91fe72d6b8d66cd7be34338.html",
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026032317005985694/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032509003651661/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524100204": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "赛汉塔拉镇",
+      "name": "哈登胡舒嘎查社区",
+      "placeName": "哈登胡舒嘎查社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 7,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 28
+      },
+      "review": "2026 年集体经济项目名单列明该镇、嘎查中文名。",
+      "onon": {
+        "query": "哈登胡舒嘎查",
+        "checkedAt": "2026-12-20T01:09:02+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "54d1817586cb98b21519d3fbe254cd6811ae0d9964903c524a0e0aa5f1b19ecb",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠬᠠᠳᠠᠨ ᠬᠤᠰᠢᠭᠤ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠰᠢᠯᠢ ᠶᠢᠨ ᠭᠣᠣᠯ ᠠᠶᠢᠮᠠᠭ ᠤᠨ ᠰᠥᠨᠢᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项指向苏尼特右旗，未核到镇级。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z12"
+      ],
+      "fieldSources": [],
+      "earlierNote": "市场区域表可查中文，尚缺同镇独立蒙古文用例。",
+      "earlierUrls": [
+        "https://www.nmgqq.com.cn/xuanchuanjiaoyu/yizhiyiji/xilinguolemeng/2026-11-06/435699.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/xwfbh/2025032510342371842/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508593975354/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032509003651661/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524101200": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "朱日和镇",
+      "name": "额很乌苏村委会社区",
+      "placeName": "额很乌苏村委会社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 2,
+        "find_in_page": 0,
+        "queryCount": 30
+      },
+      "review": "朱日和镇五村供水工程列该村，保留统计原称。另见赛罕乌力吉苏木额很乌苏嘎查，须排除。",
+      "onon": {
+        "query": "额很乌苏村",
+        "checkedAt": "2026-12-20T01:09:05+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "16b9975264555f67b70214c64a7787934a7b9095aa15239bd9ef3325df88f6df",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "待复核",
+        "original": "ᠡᠬᠢ ᠶᠢᠨ ᠤᠰᠤ ᠲᠣᠰᠬᠤᠨ",
+        "rank": 1,
+        "areaTranscription": "ᠰᠢᠯᠢ ᠶᠢᠨ ᠭᠣᠣᠯ ᠠᠶᠢᠮᠠᠭ ᠤᠨ ᠰᠥᠨᠢᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项为苏尼特右旗村名，须与另一苏木的同名嘎查区分。第2项另带方位限定，不能把两个条目合并。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z12",
+        "Z146"
+      ],
+      "fieldSources": [],
+      "earlierNote": "市场区域表可查中文，尚缺同镇独立蒙古文用例。",
+      "earlierUrls": [
+        "http://mgl.sntyq.gov.cn/1B395/1B3951/2024/12/11/15dc00c2963cefcc3a5aff3ec2b5fd5f.html",
+        "https://www.tpsq.gov.cn/tpsq/ztzl/gdzt/tpsqtpgjzt/52f6795f8776428c9d16842435c3abf4/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524101201": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "朱日和镇",
+      "name": "乌兰村委会社区",
+      "placeName": "乌兰村委会社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 3,
+        "find_in_page": 0,
+        "queryCount": 19
+      },
+      "review": "朱日和镇五村供水工程列该村，保留统计原称。",
+      "onon": {
+        "query": "乌兰村",
+        "checkedAt": "2026-12-20T01:09:07+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "4eeda613156b0f9d3099a8050c3c9f20aeda93753035943f30d52927f0bc2e5e",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首屏多见山口等地物，未确认本村。",
+        "supplements": [
+          {
+            "query": "朱日和镇乌兰村",
+            "checkedAt": "2026-12-20T01:13:46+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "12547d85b4c9f6a4d6f09778ca7b2dee648f12f837a1a1dfd9c2d2aef5db8442",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "加朱日和镇后首项为山名，未见目标村。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z146"
+      ],
+      "fieldSources": [],
+      "earlierNote": "市场区域表可查中文，尚缺同镇独立蒙古文用例。",
+      "earlierUrls": [
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524101202": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "朱日和镇",
+      "name": "榆树村委会社区",
+      "placeName": "榆树村委会社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 1,
+        "find_in_page": 0,
+        "queryCount": 13
+      },
+      "review": "朱日和镇五村供水工程列该村，保留统计原称。",
+      "onon": {
+        "query": "榆树村",
+        "checkedAt": "2026-12-20T01:09:09+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "cd9a6047fdda0ddbdeff3f27b68417a4d51c42b66349c252a30015268bfdc4f5",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项在武川县，不能对应本村。",
+        "supplements": [
+          {
+            "query": "朱日和镇榆树村",
+            "checkedAt": "2026-12-20T01:13:48+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "c1d22f51ca2deb0ea2b14c597bb68adb3b2fd1d8f2412ac6670e1008098ca977",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "首项地址为开鲁县大榆树镇一带，未核到朱日和镇榆树村。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z146"
+      ],
+      "fieldSources": [],
+      "earlierNote": "市场区域表可查中文，尚缺同镇独立蒙古文用例。",
+      "earlierUrls": [
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524101203": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "朱日和镇",
+      "name": "哈敦乌苏村委会社区",
+      "placeName": "哈敦乌苏村委会社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 3,
+        "open_page": 4,
+        "find_in_page": 0,
+        "queryCount": 24
+      },
+      "review": "朱日和镇五村供水工程列该村，保留统计原称。照片可辨双语宣传字样，未核得双语村牌。",
+      "onon": {
+        "query": "哈敦乌苏村",
+        "checkedAt": "2026-12-20T01:09:11+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "fbe46a21e1fd55c679d87e7883d0895f413090b8f67ec5787e861b246b1a1397",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "第十项为敦达乌苏，与哈敦乌苏有别。",
+        "supplements": [
+          {
+            "query": "哈敦乌苏",
+            "checkedAt": "2026-12-20T01:13:49+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "3986ecac818e7d47ffe9b5fc3a3f75acdf447e4c44e4cbf1d3df45a3db4a5c4b",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "去掉村字后第10项仍是苏尼特右旗敦达乌苏，不能用于哈敦乌苏。"
+          }
+        ]
+      },
+      "zhSources": [
+        "Z146"
+      ],
+      "fieldSources": [
+        "F1",
+        "F2"
+      ],
+      "earlierNote": "旗政府蒙古文稿有连续元音，需另一份独立原文复核。",
+      "earlierUrls": [
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/gk/xwfbh/2025032510342371842/index.html",
+        "https://mgl.sntyq.gov.cn/1B391/1B3916/2026/8/27/79288addfa96a8c21f2e1a4d4046212c.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524101206": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "朱日和镇",
+      "name": "敦达乌苏嘎查社区",
+      "placeName": "敦达乌苏嘎查社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 4,
+        "open_page": 6,
+        "find_in_page": 1,
+        "queryCount": 19
+      },
+      "review": "第一、第七项在苏尼特右旗，仅专名，未证实对应嘎查。第8项另带东向限定。",
+      "onon": {
+        "query": "敦达乌苏嘎查",
+        "checkedAt": "2026-12-20T01:09:13+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "2f8ce5a6f94e03dabb18f50d6e2a0e0013669e6cbc80aa08011e224fde8286f6",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "待复核",
+        "original": "ᠳᠤᠮᠳᠠ ᠤᠰᠤ",
+        "rank": 1,
+        "areaTranscription": "ᠰᠢᠯᠢ ᠶᠢᠨ ᠭᠣᠣᠯ ᠠᠶᠢᠮᠠᠭ ᠤᠨ ᠰᠥᠨᠢᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "第一、第七项在苏尼特右旗，仅专名，未证实对应嘎查。第8项另带东向限定。",
+        "supplements": [
+          {
+            "query": "朱日和镇敦达乌苏",
+            "checkedAt": "2026-12-20T01:13:52+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "12547d85b4c9f6a4d6f09778ca7b2dee648f12f837a1a1dfd9c2d2aef5db8442",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "限定朱日和镇后首项为山名，未见目标嘎查通名。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "市场区域表可查中文，尚缺同镇独立蒙古文用例。",
+      "earlierUrls": [
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026090115571637047/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524101210": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "朱日和镇",
+      "name": "巴彦敖日格勒嘎查社区",
+      "placeName": "巴彦敖日格勒嘎查社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 6,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 23
+      },
+      "review": "2026 年集体经济项目名单列明该镇、嘎查中文名。",
+      "onon": {
+        "query": "巴彦敖日格勒嘎查",
+        "checkedAt": "2026-12-20T01:09:15+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "13f4b3ba2229e2681c9b73848132619dcec6acd52163a0be5e0c1227856448e6",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠪᠠᠶᠠᠨ ᠣᠷᠭᠢᠯ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠰᠢᠯᠢ ᠶᠢᠨ ᠭᠣᠣᠯ ᠠᠶᠢᠮᠠᠭ ᠤᠨ ᠰᠥᠨᠢᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项为苏尼特右旗，未核到镇级。",
+        "supplements": []
+      },
+      "zhSources": [
+        "Z12"
+      ],
+      "fieldSources": [],
+      "earlierNote": "市场区域表可查中文，尚缺同镇独立蒙古文用例。",
+      "earlierUrls": [
+        "https://www.sntyq.gov.cn/sntyq/xw/zwlb/2025032510080490459/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026032317005985694/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524101213": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "朱日和镇",
+      "name": "乌兰哈达嘎查社区",
+      "placeName": "乌兰哈达嘎查社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 6,
+        "open_page": 5,
+        "find_in_page": 0,
+        "queryCount": 30
+      },
+      "review": "首项为阿鲁科尔沁旗的乌兰巴日嘎苏一类专名，跨旗且未对应乌兰哈达。",
+      "onon": {
+        "query": "乌兰哈达嘎查",
+        "checkedAt": "2026-12-20T01:09:17+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "48d23d2cd7773358608b49bbe3728b8a9f50115a7878c8bde80357d2c5f74172",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项为阿鲁科尔沁旗的乌兰巴日嘎苏一类专名，跨旗且未对应乌兰哈达。",
+        "supplements": [
+          {
+            "query": "朱日和镇乌兰哈达",
+            "checkedAt": "2026-12-20T01:13:54+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "e2f90fdf7d53126ef5f931662ba4e39e0877083efcdf22a9a8d81c21ccdf4fac",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "限定朱日和镇后首项为山名，未见目标嘎查。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "市场区域表可查中文，尚缺同镇独立蒙古文用例。",
+      "earlierUrls": [
+        "http://mgl.sntyq.gov.cn/1B392/1B3923/2026/8/27/a9ba996fe792e69af37096d8cca766d3.html",
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508525183204/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152524101214": {
+      "prefecture": "锡林郭勒盟",
+      "county": "苏尼特右旗",
+      "town": "朱日和镇",
+      "name": "查干乌拉嘎查社区",
+      "placeName": "查干乌拉嘎查社区",
+      "committeeName": null,
+      "nameMethod": "底表原载",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 6,
+        "open_page": 9,
+        "find_in_page": 0,
+        "queryCount": 28
+      },
+      "review": "朱日和镇报道转写见连续元音，地图只到旗级。",
+      "onon": {
+        "query": "查干乌拉嘎查",
+        "checkedAt": "2026-12-20T01:09:19+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "097342bc3fc97662d43cca6f0507a53b9d2c04b4e9bc2d73726b6a4e8a825848",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "旗县吻合",
+        "original": "ᠴᠠᠭᠠᠨ ᠠᠭᠤᠯᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+        "rank": 1,
+        "areaTranscription": "ᠰᠢᠯᠢ ᠶᠢᠨ ᠭᠣᠣᠯ ᠠᠶᠢᠮᠠᠭ ᠤᠨ ᠰᠥᠨᠢᠳ ᠪᠠᠷᠠᠭᠤᠨ ᠬᠣᠰᠢᠭᠤ",
+        "comparison": "与上轮保留的地图候选原字一致。",
+        "note": "首项为苏尼特右旗，未核到镇级。",
+        "supplements": []
+      },
+      "zhSources": [],
+      "fieldSources": [
+        "F3"
+      ],
+      "earlierNote": "旗政府蒙古文稿有连续元音，需另一份独立原文复核。",
+      "earlierUrls": [
+        "https://www.sntyq.gov.cn/sntyq/sj/czsj/2025011615380458212/index.html",
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/11/11/c4294f16d69cea689a6b939b20abb600.html",
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/11/11/c0ee64819c901636d7ef7270e0887ae3.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508525183204/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    },
+    "152525103208": {
+      "prefecture": "锡林郭勒盟",
+      "county": "东乌珠穆沁旗",
+      "town": "满都呼宝拉格镇",
+      "name": "宝格达乌拉农村牧区社区居委会",
+      "placeName": "宝格达乌拉农村牧区社区",
+      "committeeName": "宝格达乌拉农村牧区社区居委会",
+      "nameMethod": "机构名拆分",
+      "deepseek": {
+        "model": "deepseek-flash",
+        "search": 5,
+        "open_page": 6,
+        "find_in_page": 0,
+        "queryCount": 15
+      },
+      "review": "首项指向鄂托克前旗的农牧机构，未能对应目标社区。",
+      "onon": {
+        "query": "宝格达乌拉农村牧区社区",
+        "checkedAt": "2026-12-20T01:09:21+08:00",
+        "firstPageRows": 10,
+        "firstPageSha256": "016a54e2bed52a64da0151af6e256d25945d5a6d8c6552d07030b56335c76da3",
+        "checkedOn": "2026-12-20",
+        "published": null,
+        "url": "https://map.onon.cn/home/index",
+        "status": "不采用",
+        "original": null,
+        "rank": null,
+        "areaTranscription": null,
+        "comparison": "上轮未保留可逐字对比的候选，本轮仍未确认。",
+        "note": "首项指向鄂托克前旗的农牧机构，未能对应目标社区。",
+        "supplements": [
+          {
+            "query": "满都呼宝拉格镇宝格达乌拉",
+            "checkedAt": "2026-12-20T01:16:00+08:00",
+            "firstPageRows": 10,
+            "firstPageSha256": "db81bab80896f8bdc98f10071f3741d23747fe0ac7eda5497f818b44b469886c",
+            "previousOriginalRank": null,
+            "sameLabelsAsBase": false,
+            "note": "加镇名后前两项均是满都呼宝拉格一类地名，未据此填宝格达乌拉社区。"
+          }
+        ]
+      },
+      "zhSources": [],
+      "fieldSources": [],
+      "earlierNote": "未取得该地点和上级同时可核对的蒙古文原字。",
+      "earlierUrls": [
+        "https://mgl.dwq.gov.cn/1B041/1B0412/2026/10/9/e8d8191b243bf4d325cf5b28562400a7.html",
+        "https://mgl.dwq.gov.cn/1B041/1B0412/2026/4/16/23aa210d5e057224cf132ce9cc739c94.html",
+        "https://www.dwq.gov.cn/eportal/ui?pageId=5e513518126549af89300d1aa10fdb59&qnId=e32a11743dd144daa3c182504b1a0d97",
+        "https://mw.xlgl.gov.cn/eportal/ui?articleKey=ad7dae8676314dfab2a3b9c813c3bfe8&columnId=b0c6e9beb2de4d2582f5eb8dddcb1602&pageId=6d4a786c2987477a9497764e53c05a6a",
+        "https://www.dwq.gov.cn/dwq/zwgk/zfgzbg/2026011914485470455/index.html",
+        "https://www.xzqh.org/show/china/2019/15/152525.html",
+        "https://xzqh.org/show/china/2021/15/152525.html"
+      ],
+      "bookNLC": "003221442",
+      "mnReference": null
+    }
+  },
+  "counts": {
+    "items": 104,
+    "counties": 10,
+    "townCodes": 19,
+    "deepseek": {
+      "search": 365,
+      "open_page": 517,
+      "find_in_page": 19,
+      "queryCount": 1698
+    },
+    "onon": {
+      "不采用": 82,
+      "旗县吻合": 15,
+      "待复核": 4,
+      "分场标注": 3
+    },
+    "extraQueries": 31,
+    "added": 0
+  }
+}

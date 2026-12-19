@@ -8,7 +8,9 @@
 
 ## 直接使用
 
-**[全部 15 项工具](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/tools.html)**　[106 条逐名复查](RESEARCH.md) · [复查表 CSV](data/research-106.csv) · [两本地名工具书](BOOKS.md)
+[104 个待补地名的后续复查](research/2026-12-20/README.md) · [下载离线查书页](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/raw/main/research/2026-12-20/reader.html) · [查书表 CSV](research/2026-12-20/review-104.csv) · [两本书的购买与借阅](BOOKS.md)
+
+**[全部 15 项工具](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/tools.html)**　[106 条逐名复查](RESEARCH.md) · [106 条复查表 CSV](data/research-106.csv)
 
 | 需求 | 入口 | 用法 |
 | --- | --- | --- |

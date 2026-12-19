@@ -1,5 +1,9 @@
 # 106 个村级地名的复查记录
 
+[104 个待补地名的后续复查](research/2026-12-20/README.md) · [查书表 CSV](research/2026-12-20/review-104.csv) · [两本书的购买与借阅](BOOKS.md)
+
+以下保留 v3.0.0 发布时的 106 条复查记录。
+
 **2026-12-20 查阅。** [下载逐名 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/research-106.csv) · [完整 JSON](data/research-106.json) · [查看目前待补项](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#unresolved) · [两本工具书](BOOKS.md)
 
 复查范围固定为 [v2.8.0 逐名表](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/trace-112.csv)中当时没有蒙古文参考的 106 个统计代码。原表已有 6 项，本次再补 2 项，余下 104 项留空。24 个乡级统计单位的 207 条记录中已有 103 条参考。
