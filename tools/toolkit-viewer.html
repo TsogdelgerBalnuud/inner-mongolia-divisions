@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>地名工具 · 内蒙古蒙汉地名库</title>
+<style>
+@font-face { font-family:DimingMongol;src:url(data:font/ttf;base64,@@FONT@@) format('truetype');font-display:swap }
+:root { --ink:#143f3c;--pine:#126550;--muted:#4e6763;--line:#d2dfd7;--soft:#eff6f0;--warn:#85420c }
+* { box-sizing:border-box;min-width:0 }
+[hidden] { display:none!important }
+body { width:min(94%,1120px);margin:auto;background:#f3f5f1;color:var(--ink);font:15px/1.65 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere }
+a { color:var(--pine);text-underline-offset:3px }
+h1,h2,h3,p,dl,dd { margin:0 }
+h1,.name { font:600 clamp(25px,3vw,32px)/1.35 "Songti SC",serif;letter-spacing:.04em }
+h2 { font-size:18px }
+h3 { font-size:16px }
+code { font:15px/1.65 ui-monospace,monospace;color:var(--pine) }
+header,footer,nav,.line,.links,.actions { display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center }
+header,footer,.line { justify-content:space-between }
+header { padding:28px 0 21px }
+header nav { font-size:14px }
+small,.muted,footer,dt { color:var(--muted);font-size:13px }
+.tabs { gap:0;border-bottom:1px solid #bdcfc2;margin-bottom:20px }
+.tabs a { padding:10px 24px 11px;font-weight:600;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px }
+.tabs a[aria-current] { color:var(--pine);border-color:var(--pine) }
+.tabs a:hover { background:#e9f0e8 }
+.tabs small { margin-left:auto }
+section { display:grid;grid-template-columns:minmax(300px,36%) minmax(0,1fr);align-items:start;gap:18px }
+aside,article,.results { background:white;border:1px solid var(--line);border-radius:12px;padding:22px }
+aside { display:grid;gap:14px }
+button,input,textarea,select,.button { border:1px solid #b9cfc2;background:white;color:var(--ink);padding:9px 12px;border-radius:7px;font:inherit;max-width:100% }
+input,textarea,select { width:100%;font-size:16px;background:#fbfcfb }
+textarea { display:block;resize:vertical;min-height:88px }
+button,.button,select,summary { cursor:pointer }
+button,.button { text-decoration:none;font-size:14px }
+button:hover,.button:hover,select:enabled:hover { background:var(--soft) }
+button:disabled,select:disabled { opacity:.6;cursor:default }
+.primary { background:var(--pine);color:white;border-color:var(--pine);font-weight:600 }
+.primary:enabled:hover,.primary[href]:hover { background:#084d3b }
+:focus-visible { outline:3px solid #c07c32;outline-offset:2px }
+.line .primary { flex:1 }
+.actions { gap:7px }
+.actions button { font-size:13px;padding:6px 10px }
+.examples { display:grid;gap:6px;border-top:1px solid var(--line);padding-top:14px }
+.examples button { text-align:left;padding:6px 0;background:none;border:none;color:var(--pine);font-size:13px }
+.examples button:hover { text-decoration:underline;text-underline-offset:3px }
+.tag { display:inline-block;font-size:13px;font-weight:550;padding:2px 8px;border-radius:5px;color:#105e49;background:#e1f3e8 }
+.history { color:var(--warn);background:#fff0d9 }
+.record { display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;padding:20px 0;align-items:start }
+.record h2 { margin:0 0 4px }
+.record code { letter-spacing:.04em }
+.record dl { display:grid;gap:8px;margin-top:16px }
+.record dd { font-size:16px;white-space:pre-wrap }
+.mn { writing-mode:vertical-lr;text-orientation:sideways;word-break:keep-all;overflow-wrap:normal;font:26px/1.55 DimingMongol,"Mongolian Baiti",sans-serif;color:#0c5847;max-height:230px;max-width:100%;overflow:auto }
+.script { display:grid;justify-items:center;gap:10px;padding:14px;background:var(--soft);border-radius:8px;width:110px }
+.script button { padding:5px 8px;font-size:12px }
+.links { margin-top:16px;font-size:14px }
+.record + .actions { border-top:1px solid var(--line);padding-top:16px }
+.choices { display:grid;gap:8px;margin-top:14px;max-height:56vh;overflow:auto;padding:4px }
+.choices button { text-align:left }
+.choices small { display:block }
+.diming-picker { display:grid;gap:10px }
+#word-list article { border-radius:0;border:none;border-top:1px solid var(--line);padding:16px 0 0;margin-top:16px }
+#word-list .record { padding:0;align-items:center }
+#word-list h3 { font-size:20px }
+#word-list .actions,#more { margin-top:12px }
+#word-list code { display:block }
+#word-list .script { padding:8px }
+#word-list .mn { font-size:22px;max-height:160px }
+footer { margin:20px 0;padding-top:12px;border-top:1px solid var(--line) }
+pre { white-space:pre-wrap;font-size:12px }
+#notice { position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:8px 18px;background:var(--ink);color:white;border-radius:8px;max-width:90%;pointer-events:none }
+#notice:empty { display:none }
+@media(max-width:800px) {
+  section { grid-template-columns:minmax(0,1fr);gap:12px }
+  #parsed { scroll-margin-top:12px }
+  header { padding:16px 0 12px }
+  .tabs { margin-bottom:12px }
+  .tabs a { flex:1;text-align:center;padding:9px 0 }
+  .tabs small { display:none }
+  aside,article,.results { padding:16px }
+  .diming-picker { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .examples { display:flex;flex-wrap:wrap;gap:3px 12px;align-items:center;padding-top:8px }
+  .examples button { padding:5px 0 }
+}
+@media(max-width:520px) {
+  nav,.tabs { font-size:14px;gap:6px 10px }
+  .tabs { gap:0 }
+  .diming-picker { grid-template-columns:minmax(0,1fr) }
+  aside { gap:10px }
+  .record { gap:8px;padding:14px 0 }
+  .script { width:86px;padding:10px 4px }
+  .script button { padding:5px 3px }
+  .record dd { font-size:14px }
+  #word-list .script { padding:7px 4px }
+  .actions button { padding:7px 9px }
+}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>内蒙古地名工具</h1><small>蒙汉地名库 · <span id="version"></span> · 本机处理，不上传地址</small></div>
+  <nav aria-label="其他查询"><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./batch.html">批量核对</a><a id="offline" download>下载离线版 ↓</a></nav>
+</header>
+<nav class="tabs" aria-label="切换工具">
+  <a href="#address" aria-controls="address-panel">地址解析</a>
+  <a href="#picker" aria-controls="picker-panel">地区选择器</a>
+  <a href="#ime" aria-controls="ime-panel">输入法词库</a>
+  <small id="editions"></small>
+</nav>
+<noscript>请启用 JavaScript 以使用本地工具。</noscript>
+<main>
+  <section id="address-panel" aria-label="地址解析">
+    <aside>
+      <h2><label for="input">输入一条地址或代码</label></h2>
+      <textarea rows="3" id="input" placeholder="从地区名开始，可带街巷和门牌号" autocomplete="off" spellcheck="false"></textarea>
+      <div class="line"><button class="primary" id="run">解析地址</button><button id="clear">清空</button></div>
+      <p class="muted">按开头连续出现的地名匹配。村居使用历史统计代码，门牌等剩余文字原样保留，请自行核实。</p>
+      <div class="examples" id="examples">
+        <small>试一试</small>
+        <button>内蒙古兴安盟扎赉特旗图牧吉镇乌雅嘎查12号</button>
+        <button>呼市新城区海拉尔东路街道</button>
+        <button>和平村</button>
+      </div>
+    </aside>
+    <article id="parsed" aria-live="polite"></article>
+  </section>
+  <section id="picker-panel" aria-label="地区选择器" hidden>
+    <aside>
+      <div class="line"><h2><label for="scope">选择名录</label></h2><button id="reset">重置</button></div>
+      <select id="scope"><option value="admin">现行区划</option><option value="history">历史统计</option></select>
+      <div id="menus"></div>
+      <p class="muted">可停在任意一级。切换名录会重新选择，历史村居的上级沿用当年统计归属。</p>
+    </aside>
+    <article id="picked" aria-live="polite"></article>
+  </section>
+  <section id="ime-panel" aria-label="输入法词库" hidden>
+    <aside>
+      <h2><label for="query">查找词条</label></h2>
+      <input id="query" type="search" value="乌雅嘎查" placeholder="中文、蒙古文、拼音、首字母或代码" autocomplete="off" spellcheck="false">
+      <div class="actions" id="suggestions"><small>示例</small></div>
+      <div class="examples"><h3>Rime 地名输入方案</h3></div>
+      <p>用汉语全拼或首字母输入，在中文、传统蒙古文两套方案中选择输出文字。</p>
+      <div class="actions"><a class="button primary" id="rime" download>下载 Rime 包 ↓</a><a class="button" id="csv" download>词库 CSV ↓</a></div>
+      <p class="muted">蒙古文输出只收录项目选用的全称和含通名的用例。专名参考和 ONON 地图候选不进入蒙古文词库。拼音仅用于检索和输入。</p>
+    </aside>
+    <div class="results"><p id="count" role="status"></p><div id="word-list"></div><button id="more" hidden>显示更多</button></div>
+  </section>
+</main>
+<footer>
+  <span><a id="project" href="@@REPO@@">GitHub 项目与来源</a> · <a href="./diming.js" download>下载离线 JS</a> · <a href="@@RAW@@/TOOLKIT.md">接入说明</a> · 下载文件需要联网或本地副本</span>
+  <span>政府公开资料 · Wikidata · 地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors · ODbL</a></span>
+  <details><summary>蒙古文字体许可</summary><pre lang="en">@@OFL@@</pre></details>
+</footer>
+<div id="notice" role="status"></div>
+<script>
+@@KIT@@
+</script>
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const release = $('project').href + '/releases/download/v' + Diming.version
+$('version').textContent = 'v' + Diming.version
+$('offline').href = release + '/toolkit.html'
+$('rime').href = release + '/diming-rime.zip'
+$('csv').href = release + '/ime.csv'
+const adminDate = Diming.children(null, 'admin')[0].asOf
+const historyDate = Diming.children(null, 'history')[0].asOf
+$('editions').textContent = '现行区划 ' + adminDate + ' · 历史统计 ' + historyDate
+$('scope').options[0].textContent = '现行区划 · 至乡镇街道 · ' + adminDate
+$('scope').options[1].textContent = '历史统计 · 至嘎查村居 · ' + historyDate
+
+function add(parent, tag, text, cls) {
+  const node = document.createElement(tag)
+  if (text != null) node.textContent = text
+  if (cls) node.className = cls
+  parent.append(node)
+  return node
+}
+function button(parent, label, handler, cls) {
+  const b = add(parent, 'button', label, cls)
+  b.addEventListener('click', handler)
+  return b
+}
+let noticeTimer
+function copyButton(parent, label, value, cls) {
+  button(parent, label, async () => {
+    try {
+      await navigator.clipboard.writeText(value)
+    } catch {
+      // On local files the Clipboard API may be unavailable.
+      const tmp = add(document.body, 'textarea')
+      tmp.style.position = 'fixed'
+      tmp.style.top = '-1000px'
+      tmp.value = value
+      tmp.select()
+      let ok = false
+      try { ok = document.execCommand('copy') } catch {}
+      tmp.remove()
+      if (!ok) return window.prompt('请手动复制', value)
+    }
+    clearTimeout(noticeTimer)
+    $('notice').textContent = '已复制' + label.slice(2).trim()
+    noticeTimer = setTimeout(() => { $('notice').textContent = '' }, 1800)
+  }, cls)
+}
+function edition(row) {
+  return (row.scope === 'history' ? '历史统计 ' : '现行区划 ') + row.asOf
+}
+function source(parent, row) {
+  if (row.scope === 'history' && row.depth < 4 && !Diming.path(row.code, 'admin').length) return
+  const label = row.depth === 4 ? '查看村居来源' : row.scope === 'history' ? '对照现行同码记录' : '查看区划来源'
+  const link = add(parent, 'a', label + ' ↗')
+  link.href = (row.depth === 4 ? './villages.html' : './index.html') + '#code=' + row.code
+  link.target = '_blank'
+  link.rel = 'noopener noreferrer'
+}
+function mongolian(parent, row) {
+  const box = add(parent, 'div', null, 'script')
+  add(box, 'small', row.form || '蒙古文')
+  add(box, 'div', row.mn, 'mn').lang = 'mn-Mong'
+  copyButton(box, row.form === '专名参考' ? '复制专名' : '复制蒙古文', row.mn)
+}
+function names(path, separator = '') { return path.map(r => r.name).join(separator) }
+function field(list, label, value, cls) {
+  add(list, 'dt', label)
+  add(list, 'dd', value, cls)
+}
+function region(parent, selection, address) {
+  const {match:row, path} = selection
+  const header = add(parent, 'div', null, 'line')
+  add(header, 'span', edition(row), 'tag ' + row.scope)
+  add(header, 'small', row.level + (address?.status === 'ambiguous' ? ' · 手动选择' : ''))
+  const card = add(parent, 'div', null, 'record')
+  const left = add(card, 'div')
+  add(left, 'h2', row.name, 'name')
+  add(left, 'code', row.code)
+  const list = add(left, 'dl')
+  field(list, '所属地区', names(path, ' / '), 'path')
+  if (address) {
+    field(list, '识别到的原文', address.recognized, 'recognized')
+    field(list, '详细地址 · 未核实', address.detail || '无', 'detail')
+  }
+  if (row.mn) mongolian(card, row)
+  else field(list, '蒙古文', '待补')
+  const actions = add(parent, 'div', null, 'actions')
+  const fullName = names(path)
+  if (address) copyButton(actions, '复制完整地址', fullName + address.detail, 'primary')
+  else copyButton(actions, '复制完整名称', fullName, 'primary')
+  copyButton(actions, '复制代码', row.code)
+  if (address?.detail) copyButton(actions, '复制详情', address.detail)
+  const values = address ? {input:address.input, recognized:address.recognized, detail:address.detail,
+    manual:address.status === 'ambiguous', scope:row.scope, asOf:row.asOf, match:row, path} : selection
+  copyButton(actions, '复制 JSON', JSON.stringify(values, null, 2))
+  if (address?.status === 'ambiguous') button(actions, '重新选择', showAddress)
+  const links = add(parent, 'div', null, 'links')
+  source(links, row)
+  if (address) {
+    const link = add(links, 'a', '在选择器中打开 →')
+    link.href = '#picker'
+    link.addEventListener('click', () => mount(row.scope, row.code))
+  }
+}
+function parse() {
+  const box = $('parsed')
+  box.replaceChildren()
+  const result = Diming.parseAddress($('input').value)
+  if (!result.input) return add(box, 'p', '输入地址或点选示例，查看地名、归属和详细地址。', 'muted')
+  if (result.status === 'matched') return region(box, result, result)
+  if (result.status === 'ambiguous') {
+    add(box, 'h2', '找到 ' + result.candidates.length + ' 条候选，请按归属和日期选择')
+    if (result.detail) add(box, 'p', '保留详情 · ' + result.detail, 'muted')
+    const choices = add(box, 'div', null, 'choices')
+    for (const row of result.candidates) {
+      const path = Diming.path(row.code, row.scope)
+      const choice = button(choices, names(path, ' / '), () => {
+        box.replaceChildren()
+        region(box, {match:row, path}, result)
+        revealAddress()
+      })
+      add(choice, 'small', edition(row) + ' · ' + row.code)
+    }
+    return
+  }
+  add(box, 'h2', result.status === 'conflict' ? '前后地区归属不一致' : '未识别出地名')
+  add(box, 'p', '请检查地址开头和上级地区，或切换到地区选择器逐级查找。', 'muted')
+  if (result.recognized) add(box, 'p', '已识别部分 · ' + result.recognized)
+  add(box, 'p', '待核对 · ' + result.detail)
+}
+function revealAddress() {
+  if (matchMedia('(max-width:800px)').matches) $('parsed').scrollIntoView({block:'nearest'})
+}
+function showAddress() {
+  parse()
+  revealAddress()
+}
+$('run').onclick = showAddress
+$('input').oninput = () => {
+  $('parsed').replaceChildren()
+  add($('parsed'), 'p', '点击「解析地址」或按回车键查看结果。', 'muted')
+}
+$('input').onkeydown = event => {
+  if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
+    event.preventDefault()
+    showAddress()
+  }
+}
+$('clear').onclick = () => { $('input').value = ''; parse(); $('input').focus() }
+for (const sample of $('examples').querySelectorAll('button')) {
+  sample.onclick = () => { $('input').value = sample.textContent; showAddress() }
+}
+
+let picker
+function mount(scope, code) {
+  $('scope').value = scope
+  picker?.destroy()
+  function display(selection) {
+    $('picked').replaceChildren()
+    region($('picked'), selection)
+  }
+  picker = Diming.mountPicker($('menus'), {scope, code, onChange:display})
+  display(picker.value())
+}
+$('scope').onchange = () => mount($('scope').value)
+$('reset').onclick = () => picker.reset()
+
+function words(limit = 12) {
+  const query = $('query').value.trim()
+  const found = Diming.lookup(query, limit + 1)
+  const list = $('word-list')
+  list.replaceChildren()
+  $('more').hidden = found.length <= limit
+  $('more').onclick = () => words(limit + 12)
+  $('count').textContent = !query ? '输入地名、代码或拼音开始查询。' :
+    !found.length ? '未找到词条，请试试其他写法。' :
+    found.length > limit ? '显示前 ' + limit + ' 条，可继续缩小查询范围。' : '找到 ' + found.length + ' 条词条'
+  for (const {row, pinyin, initials} of found.slice(0, limit)) {
+    const article = add(list, 'article')
+    const card = add(article, 'div', null, 'record')
+    const left = add(card, 'div')
+    add(left, 'h3', row.name)
+    add(left, 'code', pinyin + ' · ' + initials)
+    add(left, 'p', names(Diming.path(row.code, row.scope), ' / '), 'muted')
+    add(left, 'small', edition(row) + ' · ' + row.code)
+    const actions = add(left, 'div', null, 'actions')
+    copyButton(actions, '复制中文', row.name)
+    source(actions, row)
+    if (row.mn && row.form !== '专名参考') mongolian(card, row)
+  }
+}
+$('query').oninput = () => words()
+let initialized = false
+function switchTool() {
+  const active = ['#address','#picker','#ime'].includes(location.hash) ? location.hash : '#address'
+  for (const link of document.querySelectorAll('.tabs a')) {
+    const current = link.hash === active
+    $(link.getAttribute('aria-controls')).hidden = !current
+    if (current) link.setAttribute('aria-current', 'page')
+    else link.removeAttribute('aria-current')
+  }
+  if (active === '#picker' && !picker) mount('admin')
+  if (active === '#ime' && !initialized) {
+    const example = Diming.lookup($('query').value, 1)[0]
+    if (example) for (const term of [example.pinyin, example.initials, example.row.name]) {
+      button($('suggestions'), term, () => { $('query').value = term; words() })
+    }
+    words()
+    initialized = true
+  }
+}
+$('input').value = $('examples').querySelector('button').textContent
+parse()
+window.addEventListener('hashchange', () => {
+  switchTool()
+  window.scrollTo(0,0)
+})
+switchTool()
+</script>
+</body>
+</html>

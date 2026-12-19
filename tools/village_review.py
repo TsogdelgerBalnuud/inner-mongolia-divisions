@@ -54,7 +54,11 @@ def compare(item, candidates, clue=False):
 def valid_url(url, url_host):
     host = url_host(url)
     return url.startswith('https://') or (url.startswith('http://') and
-           (host.endswith('.gov.cn') or host in {'ydyl.china.com.cn', 'nm.people.com.cn'}))
+           (host.endswith('.gov.cn') or host in {'ydyl.china.com.cn', 'nm.people.com.cn', 'www.zblyw.net'}))
+
+
+# Only hand-checked Chinese versions, never a general secondary-source fallback.
+PARALLEL_MEDIA = {'www.baotounews.com.cn', 'www.thepaper.cn', 'www.bynesrmtzx.cn', 'www.zblyw.net'}
 
 
 def validate_source(doc, url_host):
@@ -81,7 +85,8 @@ def validate_source(doc, url_host):
                     f'{code} 政府整表缺依据或时点分类不符')
     if doc.get('parallelMnUrl'):
         require(url_host(doc['parallelMnUrl']).endswith('.gov.cn') and names
-                and url_host(doc['url']).endswith('.gov.cn'), f'{code} 对照报道缺原文')
+                and (url_host(doc['url']).endswith('.gov.cn') or url_host(doc['url']) in PARALLEL_MEDIA),
+                f'{code} 对照报道缺原文')
     for item in names:
         require(item['name'].strip() and item['locator'] and isinstance(item['town'], str), f'{code} 缺地名定位')
 
@@ -152,7 +157,7 @@ def bilingual_rows(regular, sources, url_host):
         for key in r['zhEvidence']:
             doc_id, ordinal = key.rsplit(':', 1)
             doc = sources[doc_id]
-            if url_host(doc['url']).endswith('.gov.cn'):
+            if url_host(doc['url']).endswith('.gov.cn') or doc.get('parallelMnUrl') == mn['url']:
                 candidates.append((doc, int(ordinal), key))
         doc, n, evidence = max(candidates, key=lambda item: (
             item[0].get('parallelMnUrl') == mn['url'], item[0]['published'] or '',
@@ -160,7 +165,7 @@ def bilingual_rows(regular, sources, url_host):
         if mn['field'] == '蒙汉地名对照':
             kind = '原文蒙汉对照'
         elif doc.get('parallelMnUrl') == mn['url']:
-            kind = '同一报道两版'
+            kind = '同一报道两版' if url_host(doc['url']).endswith('.gov.cn') else '同一报道两版（中文媒体）'
         elif doc:
             kind = '不同政府资料对照'
         else:
@@ -200,6 +205,84 @@ AUDIT_FIELDS = ['复查结果','复查资料','复查网址','网页发布日期
                 '整表原文乡名','整表列名数','整表资料时点','整表发布日期','整表网址','整表范围说明','整表逐名原称']
 
 
+def place_report(cohort, regular, docs):
+    """One row per historical rural record, with separate evidence and candidates."""
+    towns = {a['code']: a for a in cohort if a.get('rechecked') == '2.4.0'}
+    sources = {d['id']: d for d in docs}
+    rows = []
+    for r in regular:
+        t = towns.get(r['code'][:9])
+        if not t or r['kind'] == '居委会':
+            continue
+        exact = bool(r['zhEvidence'])
+        recent = r['code'] in t['recentGovCodes']
+        choices = []
+        for key in r['zhEvidence'] or r['zhCandidates']:
+            ref, index = key.split(':')
+            source = sources[ref]
+            doc = source['names'][int(index)-1]
+            choices.append((source, doc, key))
+        source, doc, key = max(choices, key=lambda item: (
+            item[0]['url'].split('/')[2].endswith('.gov.cn'),
+            item[0]['asOf'] or item[0]['published'] or '', item[2]), default=({}, {}, ''))
+        mn, onon = r['mnReference'] or {}, r['mapReview'] or {}
+        rows.append([r['code'], t['prefecture'], t['county'], t['town'], r['placeName'], r['committeeName'],
+                     r['name'], '是' if exact else '否', '是' if recent else '否', doc.get('status'), key,
+                     doc.get('town'), doc.get('name'), source.get('url'), source.get('asOf'), source.get('published'),
+                     source.get('checkedOn'), mn.get('mn'), mn.get('form'), mn.get('url'),
+                     mn.get('published') or mn.get('modifiedAt'), mn.get('retrieved'),
+                     onon.get('status'), onon.get('query'), onon.get('url'), onon.get('checkedOn')])
+    return csv_data(['2023统计代码','盟市','旗县区','统计乡名','地名或检索名','机构原称','统计原名','同乡同名含历史',
+                     '2024起发布政府网页同乡同名','示例状态','示例编号','示例乡名','示例原称','示例网址','资料时点',
+                     '网页发布日期','查阅日','蒙古文参考','通名情况','蒙古文网址','发布日期或修订时间','蒙古文查阅日',
+                     'ONON取舍','ONON查询词','地图网址','地图查阅日'], rows)
+
+
+def recheck(cohort, regular, docs, url_host):
+    """Keep historical coincidences distinct from recent dated government examples."""
+    sources = {d['id']: d for d in docs}
+    by_town = defaultdict(list)
+    for r in regular:
+        if r['kind'] != '居委会':
+            by_town[r['code'][:9]].append(r)
+    report = []
+    for a in cohort:
+        if a.get('rechecked') != '2.4.0':
+            continue
+        recent = []
+        for row in by_town[a['code']]:
+            for key in row['zhEvidence']:
+                doc = sources[key.split(':')[0]]
+                if ((doc['published'] or '') >= '2024-01-01' and url_host(doc['url']).endswith('.gov.cn')
+                        and (not doc['asOf'] or doc['asOf'] >= '2024')):
+                    recent.append(row['code'])
+                    break
+        a['recentGovCodes'] = recent
+        f = a.get('fullList', {})
+        farm = a.get('farmGroups', {})
+        m = a.get('mnList', {})
+        if m:
+            refs = [r for r in by_town[a['code']] if r['code'] in m['codes']]
+            require([r['code'] for r in refs] == m['codes'] and m['codes'] and m['note']
+                    and all(r['mnReference'] and r['mnReference']['form'] == '含通名'
+                            and r['mnReference']['url'] == m['url']
+                            and r['mnReference']['published'] == m['published']
+                            and r['mnReference']['retrieved'] == m['checkedOn'] for r in refs),
+                    f"{a['code']} 蒙古文整表与逐条证据不一致")
+            m['names'] = [r['mnReference']['mn'] for r in refs]
+        report.append([a['code'], a['prefecture'], a['county'], a['town'], a['baseCount'], a['matchedCount'],
+                       len(recent), '、'.join(recent), a['mnCount'], a['title'], a['url'], a['published'],
+                       a['checkedOn'], a['note'], *(f.get(k) for k in ('category','sourceTown','count','asOf',
+                       'published','url','note')), '、'.join(f.get('names', [])), len(a.get('otherLists', [])),
+                       '、'.join(farm.get('groups', [])), farm.get('attachment'), farm.get('published'), farm.get('coverage'),
+                       '、'.join(m.get('names', [])), m.get('url'), m.get('published'), m.get('note')])
+    return csv_data(['2023统计乡级代码','盟市','旗县区','2023统计乡级名称','2023嘎查村数','同乡同名含历史',
+                     '其中2024起发布政府网页同名数','对应统计代码','有蒙古文参考数','复查资料','复查网址','网页发布日期',
+                     '查阅日','复查说明','整表来源类型','整表原文乡名','整表列名数','整表资料时点','整表发布日期',
+                     '整表网址','整表范围说明','整表逐名原称','另有整表数','河湖长责任范围','河湖长附件','公示日',
+                     '责任范围限制','蒙古文公告列名','蒙古文网址','蒙古文发布日期','蒙古文范围说明'], report)
+
+
 def town_audit(towns, others, counties, checks, url_host):
     """Track an immutable cohort independently of current exact matches."""
     entries = {r['code']: r for r in checks}
@@ -220,15 +303,23 @@ def town_audit(towns, others, counties, checks, url_host):
         state = '有同乡同名' if hits else '尚无同乡同名'
         if a.get('clueOnly'):
             state += '（复查入口仅见摘要）'
+        for sheet in ([full] if full else []) + a.get('otherLists', []):
+            doc = sources[sheet['sourceId']]
+            require(doc['code'] == county and not doc.get('clueOnly') and sheet['note'] and sheet['category']
+                    and all(doc[k] == sheet[k] for k in ('url','title','published','asOf')), f'{code} 整表来源不符')
+            names = [n['name'] for n in doc['names'] if n['town'] == sheet['sourceTown']
+                     and (re.match(r'^[0-9]{9}2[0-9]{2}', n['locator']) if sheet.get('statisticalSection')
+                          else not n['name'].endswith(('社区','居委会','居民委员会')))]
+            require(len(names) == len(set(names)) == sheet['count'] > 0, f'{code} 整表数量或原文乡名不符')
+            sheet['names'] = names
         if full:
-            doc = sources[full['sourceId']]
-            require(doc['code'] == county and not doc.get('clueOnly') and full['note'] and full['category']
-                    and all(doc[k] == full[k] for k in ('url','title','published','asOf')), f'{code} 整表来源不符')
-            names = [n['name'] for n in doc['names'] if n['town'] == full['sourceTown']
-                     and not n['name'].endswith(('社区','居委会','居民委员会'))]
-            require(len(names) == len(set(names)) == full['count'] > 0, f'{code} 整表数量或原文乡名不符')
-            full['names'] = names
-            state = '来源列全 · ' + state
+            state = full['category'] + '列全 · ' + state
+        if a.get('farmGroups'):
+            farm = a['farmGroups']
+            require(farm['code'] == code and farm['groups'] and farm['coverage'] and farm['note']
+                    and valid_url(farm['url'], url_host) and valid_url(farm['attachment'], url_host)
+                    and date.fromisoformat(farm['published']) <= date.fromisoformat(farm['checkedOn']),
+                    f'{code} 农场分组缺来源')
         a.update(prefecture=area, county=name, town=town, baseCount=total, matchedCount=hits,
                  mnCount=mn, committeeCount=orgs, result=state)
         reviewed.append(a)
@@ -348,12 +439,15 @@ def review(rows, regular, docs, audit, checks, url_host):
                 matchedRegular=sum(bool(r['zhEvidence']) for r in regular),
                 checkedOn=max(d['checkedOn'] for d in docs))
     cohort, info['townAudit'], subset, progress = town_audit(towns, other_towns, output, checks, url_host)
+    repeated = recheck(cohort, regular, docs, url_host)
     return output, info, cohort, {
         'data/county-review.csv': csv_data(
             ['县级代码','盟市','旗县区','最广资料范围','2023嘎查村条数','同乡同名嘎查村数','资料组数','列名次数',
              '代表资料','原文','网页发布日期','资料时点','查阅日','范围与限制','整表类型','含嘎查村的统计乡级数',
              '有同乡同名的统计乡级数','尚无同乡同名的统计乡级','复查资料','复查网址','复查日','复查结论'], summary),
         'data/town-review.csv': progress,
+        'data/town-recheck.csv': repeated,
+        'data/town-places.csv': place_report(cohort, regular, docs),
         'data/town-audit.csv': subset,
         'data/village-bilingual.csv': csv_data(
             ['2023统计代码','盟市','旗县区','苏木乡镇','地名或检索名','底表机构原称','蒙古文参考','通名情况',

@@ -114,7 +114,7 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(row['mapReview']['status'], '不采用')
         self.assertEqual(row['mnReference']['kind'], '地方政府蒙古文用例')
         self.assertIsNone(row['committeeName'])
-        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 96)
+        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 114)
         old = json.loads(build.read('source/references/village-mn.json'))
         self.assertEqual(len(old), 551)
         for code, ref in old.items():

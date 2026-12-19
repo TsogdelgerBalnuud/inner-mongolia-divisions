@@ -1,0 +1,23 @@
+内蒙古地名输入方案 v@@VERSION@@
+https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions
+核对按键、上级、出处及日期请看同版 data/ime.csv 和 TOOLKIT.md。
+
+1. 备份 Rime 用户文件夹。如果已有同名文件请先比对。将本包 4 个 yaml 文件放到该目录。
+2. 在方案选单的设置中勾选“内蒙古地名·蒙古文”和“内蒙古地名·中文”。
+   如需用 default.custom.yaml，在已有 patch 下的 schema_list 列表末尾追加两行，保留原方案和缩进。
+     - schema: diming
+     - schema: diming_zh
+   没有自定义文件时，亦可新建 default.custom.yaml，内容如下（只追加方案）：
+patch:
+  "schema_list/+":
+    - schema: diming
+    - schema: diming_zh
+3. 重新部署，切换到需要的方案。输入 wuyagacha 或 wygc 后选词。
+4. 卸载时从选单或自定义配置移除上述两项，删除这四个文件，重新部署。
+参考 https://github.com/rime/home/wiki/CustomizationGuide
+
+键码是中文全名的无声调拼音或首字母，ü 用 v，数字逐字读，仅供检索，多音字并未逐条审音。
+中文含 2026-06-30 民政区划和 2023-06-30 统计村居拆分地名。历史名可能已变。
+蒙古文仅含区划库项目选用写法和带通名的村居参考。未加入仅专名、地图复查项或推译。
+同文同键合并。重名请用工具页核对上级。显示蒙古文需要系统和字体支持。
+数据库 ODbL 1.0，含 © OpenStreetMap contributors。代码 MIT。上游清单见同版 SOURCES.md、VILLAGES.md 和 REFERENCES.md。

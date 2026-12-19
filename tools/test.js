@@ -62,7 +62,7 @@ for (const q of ['图牧吉镇乌雅嘎查', uya.code, uya.mnReference.mn.replac
 }
 assert.deepEqual(villages.search(' '), [])
 assert.ok(Object.isFrozen(uya.mnReference))
-assert.equal(villages.records.filter(r => r.mnReference).length, 948)
+assert.equal(villages.records.filter(r => r.mnReference).length, 1011)
 const example = villages.get('150425104208')
 assert.equal(example.placeName, '关东车村')
 assert.equal(example.committeeName, '关东车村委会')
@@ -87,3 +87,42 @@ assert.equal(resolve('和平').status, '未匹配')
 assert.deepEqual(parseTable('\ufeff旗,村\r\n甲旗,"村,1"'), [['旗','村'],['甲旗','村,1']])
 assert.throws(() => parseTable('"不闭合'))
 assert.deepEqual(parseTable(formatRows([['=1','@x','一般村']])), [["'=1","'@x",'一般村']])
+
+const regions = require('../regions')
+const {parseAddress, children, lookup} = regions
+assert.equal(regions.version, api.version)
+const address = parseAddress('内蒙古 兴安盟，扎赉特旗/图牧吉镇 乌雅嘎查委会 12号楼 1-2')
+assert.equal(address.match.code, uya.code)
+assert.equal(address.detail, '12号楼 1-2')
+assert.equal(address.path[3].code, '152223106')
+assert.equal(address.match.scope, 'history')
+assert.equal(parseAddress('呼市新城区海拉尔东路街道办事处12号').match.code, '150102001')
+assert.equal(parseAddress('和平村').candidates.length, 20)
+assert.equal(parseAddress('和平村').match, null)
+assert.equal(parseAddress('呼市新城区和平村').status, 'conflict')
+assert.equal(parseAddress('无此地名').status, 'unmatched')
+assert.equal(parseAddress('152223107').status, 'ambiguous')
+assert.equal(parseAddress('152223107', 'admin').match.name, '图牧吉镇')
+assert.equal(parseAddress('152223107', 'history').match.name, '好力保镇')
+assert.equal(parseAddress(uya.mnReference.mn.replace(/᠎/g, ' ')).match.code, uya.code)
+assert.equal(lookup('wu ya ga cha')[0].row.code, uya.code)
+assert(lookup('WYGC').some(x => x.row.code === uya.code))
+assert.equal(lookup('kun du lun qu')[0].row.name, '昆都仑区')
+assert.equal(lookup('huo lin guo le shi')[0].row.name, '霍林郭勒市')
+assert.throws(() => children(null,'combined'), RangeError)
+for (const scope of ['admin', 'history']) {
+  const visited = new Set()
+  function walk(parent) {
+    for (const row of children(parent, scope)) {
+      assert(!visited.has(row.code))
+      visited.add(row.code)
+      const chain = regions.path(row.code, scope)
+      const test = parseAddress(chain.map(t => t.name).join('') + '12号', scope)
+      assert(test.candidates.includes(row), row.code)
+      assert.equal(test.detail, '12号')
+      walk(row.code)
+    }
+  }
+  walk(null)
+  assert.equal(visited.size, scope === 'admin' ? 1149 : 15102)
+}

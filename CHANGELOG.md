@@ -1,5 +1,12 @@
 # 更新记录
 
+## v2.4.0 · 2026-12-19
+
+- [地址解析、地区选择器、输入法词库](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html)可离线使用。地址解析保留门牌详情，重名候选按上级选择。民政区划和历史统计名录独立。提供 [JavaScript](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/diming.js)、[Rime 双方案](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/diming-rime.zip)、[按键 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/ime.csv) 和[接入示例](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.4.0/TOOLKIT.md)。
+- [逐项复查 57 个单位](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/town-recheck.csv)，附[逐村 440 行明细](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.4.0/town-places.csv)。56 个单位有来源自身范围的完整列举，多数为历史资料。32 个单位的 218 条历史记录有同乡同名用例，25 个单位仍缺精确对应。五原县隆兴昌镇荣丰办事处仍缺独立整表。
+- 新增 145 组中文资料、1,192 次列名。保留不同年份原称、蒙古文公告和分场责任范围，村居底表仍截至 2023-06-30。
+- 新增 63 条政府蒙古文用例，其中本轮 57 个单位内增加 7 条。全库村居合计 1,011 条蒙古文参考，含通名 432 条。ONON 另列 18 条新记录，6 条旗县吻合，12 条不采用。
+
 ## v2.3.0 · 2026-12-19
 
 - [批量核对名单](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/batch.html)支持粘贴表格、选列、按归属区分同名、复制结果和导出 CSV。下载 batch.html 可直接离线使用，输入不上传。

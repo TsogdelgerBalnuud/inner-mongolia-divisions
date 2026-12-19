@@ -13,9 +13,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn, village_review, batch
+    from . import villages, village_mn, village_review, batch, toolkit
 else:
-    import villages, village_mn, village_review, batch
+    import villages, village_mn, village_review, batch, toolkit
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -286,6 +286,10 @@ def village_products(meta, rows):
     township_checks = json.loads(read('source/references/town-audit.json'))
     counties, stats, cohort, exports = village_review.review(rows, regular, documents, audit, township_checks, url_host)
     exports['data/town-audit.json'] = encode(cohort)
+    exports['data/town-recheck.json'] = encode([a for a in cohort if a.get('rechecked') == '2.4.0'])
+    exports.update(toolkit.products(meta, rows, regular, read, script_json))
+    exports['docs/toolkit.html'] = fill_template(read('tools/toolkit-viewer.html'), {
+        **shared_entries(meta), 'KIT': exports['docs/diming.js'].decode()})
     keys = (*villages.FIELDS, 'kind', 'townMatch', 'townCandidateCode')
     header = ['asOf', *keys, 'mnReference', 'form', 'sourceKind', 'sourceUrl', 'revision', 'sourceDate',
               'placeName', 'committeeName', 'nameMethod', 'zhEvidence', 'retrieved', 'encoding',

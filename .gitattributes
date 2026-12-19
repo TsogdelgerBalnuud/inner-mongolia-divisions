@@ -8,3 +8,7 @@ docs/villages.html linguist-generated=true
 source/villages-2023.csv text eol=lf
 docs/review.html linguist-generated=true
 docs/batch.html linguist-generated=true
+docs/toolkit.html linguist-generated=true
+docs/diming.js linguist-generated=true
+source/references/ime-pinyin.tsv linguist-generated=true
+data/*.zip binary

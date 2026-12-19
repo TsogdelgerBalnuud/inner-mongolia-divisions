@@ -167,9 +167,11 @@
     <div class="links">
       <a href="./index.html">乡级以上区划</a>
       <a href="./villages.html">村级统计名录</a>
+      <a href="./toolkit.html">地址 · 选区 · 词库 →</a>
       <a href="./batch.html">批量核对地名 →</a>
       <a href="@@RAW@@/data/village-evidence.csv" id="download">逐名对照 CSV</a>
       <a href="@@RAW_TOWNS@@/data/town-review.csv">乡镇进度 CSV</a>
+      <a href="https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/town-recheck.csv">57 个单位再查 CSV</a>
       <a href="@@RAW_AUDIT@@/data/town-audit.csv">280 个乡级复查 CSV</a>
       <a href="@@RAW_PAIRS@@/data/village-bilingual.csv">蒙汉对照 CSV</a>
       <a href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
@@ -346,7 +348,7 @@ function select(code, writeHash = true) {
   if (row.townAudits?.length) {
     const group = add(audit, 'details');
     group.open = foundTowns.length > 0;
-    add(group, 'summary', '上版缺少同乡同名依据的 ' + row.townAudits.length + ' 个乡级单位 · 逐乡复查');
+    add(group, 'summary', 'v2.2.0 缺少同乡同名依据的 ' + row.townAudits.length + ' 个乡级单位 · 逐乡复查');
     for (const entry of row.townAudits) {
       const item = add(group, 'details');
       item.open = foundTowns.includes(entry);
@@ -354,8 +356,21 @@ function select(code, writeHash = true) {
       add(item, 'p', entry.note);
       add(item, 'p', (entry.published || '发布日期未明') + ' · ' + entry.checkedOn + ' 查阅');
       sourceLink(item, entry.url, entry.title + ' ↗');
-      const f = entry.fullList;
-      if (f) {
+      if (entry.rechecked) add(item, 'p', 'v' + entry.rechecked + ' 复查 · 同乡同名数包含历史表，其中 ' +
+        entry.recentGovCodes.length + ' 条见于 2024 年起发布的政府网页（排除已知 2024 年前时点）。');
+      if (entry.mnList) {
+        const m = entry.mnList;
+        add(item, 'p', m.note);
+        for (const name of m.names) add(item, 'p', name).lang = 'mn-Mong';
+        sourceLink(item, m.url, m.published + ' ' + m.title + ' ↗');
+      }
+      const farm = entry.farmGroups;
+      if (farm) {
+        add(item, 'p', farm.sourceTown + ' · ' + farm.groups.join('、'));
+        add(item, 'p', farm.coverage + '。' + farm.note);
+        sourceLink(item, farm.attachment, farm.published + ' 河湖长公示附件 ↗');
+      }
+      for (const f of [entry.fullList, ...(entry.otherLists || [])].filter(Boolean)) {
         add(item, 'p', [f.category, f.sourceTown, f.count + ' 项', f.asOf || '名单时点未明'].join(' · '));
         add(item, 'p', f.names.join('、'));
         add(item, 'p', f.note);

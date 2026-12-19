@@ -1,4 +1,80 @@
 {
+  "150102008207": {
+    "query": "哈拉沁村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条为东乌珠穆沁旗博物馆。"
+  },
+  "150102403200": {
+    "query": "沙梁村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条指向土默特左旗。"
+  },
+  "150104002200": {
+    "query": "南茶坊村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条是南茶坊小学，不是村级地名。"
+  },
+  "150104004205": {
+    "query": "碱滩村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条在丰镇市。"
+  },
+  "150104006202": {
+    "query": "前八里庄村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠡᠮᠦᠨ᠎ᠡ ᠪᠠ ᠯᠢ ᠵᠤᠸᠠᠩ ᠲᠣᠰᠬᠤᠨ",
+    "note": "首条地址对应玉泉区，未核到苏木乡镇一级，地图时间未明。",
+    "county": "玉泉区",
+    "form": "含通名"
+  },
+  "150104007201": {
+    "query": "西水磨村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠣᠰᠣᠨ ᠲᠡᠭᠡᠷᠮ᠎ᠡ ᠲᠣᠰᠬᠤᠨ",
+    "note": "首条地址对应玉泉区，未核到苏木乡镇一级，地图时间未明。",
+    "county": "玉泉区",
+    "form": "含通名"
+  },
+  "150123100212": {
+    "query": "哈达呼少村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠬᠠᠳᠠᠨ ᠬᠤᠰᠢᠭᠤ ᠲᠣᠰᠬᠤᠨ",
+    "note": "首条地址对应和林格尔县，未核到苏木乡镇一级，地图时间未明。",
+    "county": "和林格尔县",
+    "form": "含通名"
+  },
   "150203102211": {
     "query": "卜尔汉图嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -31,6 +107,28 @@
     "mn": null,
     "note": "首条为药企，不能当作嘎查名称。另见当地政府蒙古文报道。"
   },
+  "150221500217": {
+    "query": "公山湾村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠭᠦᠩ ᠱᠠᠨ ᠸᠠᠨ ᠲᠣᠰᠬᠤᠨ",
+    "note": "首条地址对应土默特右旗，未核到苏木乡镇一级，地图时间未明。",
+    "county": "土默特右旗",
+    "form": "含通名"
+  },
+  "150223102200": {
+    "query": "巴音哈拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条指向科尔沁左翼后旗。"
+  },
   "150223102201": {
     "query": "额尔登敖包嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -40,6 +138,60 @@
     "status": "不采用",
     "mn": null,
     "note": "首条缺通名，不作为村名依据。"
+  },
+  "150223103202": {
+    "query": "呼和点素嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠬᠥᠬᠡ ᠳᠡᠷᠡᠰᠦ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "首条地址对应达尔罕茂明安联合旗，未核到苏木乡镇一级，地图时间未明。",
+    "county": "达尔罕茂明安联合旗",
+    "form": "含通名"
+  },
+  "150223107200": {
+    "query": "莎茹塔拉嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条在阿鲁科尔沁旗，标注为山名。"
+  },
+  "150223108202": {
+    "query": "吉忽龙图嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条专名相近，地址标为包头市石拐区，未对应达茂旗。"
+  },
+  "150223213201": {
+    "query": "希拉哈达嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "旗县吻合",
+    "mn": "ᠰᠢᠷ᠎ᠠ ᠬᠠᠳᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+    "note": "首条地址对应达尔罕茂明安联合旗，未核到苏木乡镇一级，地图时间未明。",
+    "county": "达尔罕茂明安联合旗",
+    "form": "含通名"
+  },
+  "150421103204": {
+    "query": "扬子嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条专名不符，且未见嘎查通名。"
   },
   "150421103205": {
     "query": "尚欣包冷嘎查",
@@ -53,6 +205,36 @@
     "form": "含通名",
     "county": "阿鲁科尔沁旗"
   },
+  "150421106200": {
+    "query": "查干诺尔嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条指向新巴尔虎左旗。"
+  },
+  "150421202200": {
+    "query": "巴彦呼舒嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条在乌拉特后旗。"
+  },
+  "150421206205": {
+    "query": "吉布图嘎查",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条专名相似，地址为扎鲁特旗。"
+  },
   "150422200205": {
     "query": "东哈达英格嘎查",
     "url": "https://map.onon.cn/home/index",
@@ -64,6 +246,16 @@
     "note": "首条地址对应巴林左旗，含嘎查通名。未确认到乡镇，仅供复核。",
     "form": "含通名",
     "county": "巴林左旗"
+  },
+  "150422404200": {
+    "query": "胜利村",
+    "url": "https://map.onon.cn/home/index",
+    "checkedOn": "2026-12-19",
+    "published": null,
+    "rank": 1,
+    "status": "不采用",
+    "mn": null,
+    "note": "首条指向和林格尔县。"
   },
   "150423101201": {
     "query": "索博日嘎嘎查",

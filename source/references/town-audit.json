@@ -1,51 +1,210 @@
 [
   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_16932086",
+    "title": "最新！呼和浩特市这些区域调整为高风险！",
+    "published": "2022-03-02",
+    "checkedOn": "2026-12-19",
+    "note": "2022年区域公告按成吉思汗大街街道列4村，另查2011年旧表15村。2026年汇编按大青山街街道等列示，不将历史辖区当作调整后的全表。",
     "code": "150102008",
-    "url": "https://www.xzqh.org/show/china/2026/15/150102.html",
-    "title": "呼和浩特市新城区行政区划（2026年）",
-    "checkedOn": "2026-12-19",
-    "published": null,
-    "note": "二手汇编2026年6月已列大青山街街道10个行政村，旧名成吉思汗大街街道未列。代州营等用字和上、下石头新营等长短名待核，不把调整后的名单绑定旧代码。"
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150102.html",
+      "count": 13,
+      "asOf": "2021-10",
+      "sourceTown": "成吉思汗大街街道",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“成吉思汗大街街道”下列13项，不含社区、居委会。沙梁、塔利两村仍在该街道名下，不据此推断调整后的归属。",
+      "sourceId": "150102-4303f952de",
+      "published": null,
+      "title": "呼和浩特市新城区行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150102.html",
+        "count": 13,
+        "asOf": "2019-10",
+        "sourceTown": "成吉思汗大街街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“成吉思汗大街街道”下列13项，不含社区、居委会。沙梁、塔利两村仍在该街道名下，不据此推断调整后的归属。",
+        "sourceId": "150102-6d75ea62af",
+        "published": null,
+        "title": "呼和浩特市新城区行政区划（2019年）"
+      },
+      {
+        "url": "https://www.xzqh.org/html/show/nm/34885.html",
+        "count": 15,
+        "asOf": "2011",
+        "sourceTown": "成吉思汗大街街道",
+        "category": "历史代码表",
+        "note": "2011年二手历史代码表列15村，包括沙梁、塔利等，不作为现行辖区依据。",
+        "sourceId": "150102-01ad5d1581",
+        "published": null,
+        "title": "新城区成吉思汗大街街道"
+      }
+    ]
   },
   {
+    "url": "https://inews.nmgnews.com.cn/system/2023/01/29/013400182.shtml",
+    "title": "新一届内蒙古自治区文明城市、文明村镇、文明单位、文明家庭、文明校园和文明社区（小区）名单公示",
+    "published": "2023-01-29",
+    "checkedOn": "2026-12-19",
+    "note": "2023年公示写成吉思汗街道沙梁村，2026年二手汇编将沙梁与毫沁营列在东河街道下。未取得调整后塔利村归属的正式名册。",
     "code": "150102403",
-    "url": "https://www.xzqh.org/show/china/2026/15/150102.html",
-    "title": "呼和浩特市新城区行政区划（2026年）",
-    "checkedOn": "2026-12-19",
-    "published": null,
-    "note": "2026年6月二手汇编写5社区和沙梁、毫沁营2个行政村。塔利村仅在街界描述出现。调整后的东河街道不宜与历史统计代码自动等同，须核批复附件。"
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2022/15/150102.html",
+      "count": 2,
+      "asOf": "2022-06-01",
+      "sourceTown": "东河区域服务中心",
+      "category": "历史服务范围（二手）",
+      "note": "2022年6月东河区域服务中心揭牌附记列沙梁、塔利2村。保留服务中心称呼与村名简称，不能将其认作调整后东河街道的辖区。",
+      "sourceId": "150102-a6ddcded39",
+      "published": null,
+      "title": "呼和浩特市新城区行政区划（2022年）"
+    }
   },
   {
+    "url": "https://wap.dm.ttdm.cn/neimenggu/yuquanqu_xinglongxiangjiedao.html",
+    "title": "兴隆巷街道--内蒙古呼和浩特市玉泉区兴隆巷街道地名介绍",
+    "published": null,
+    "checkedOn": "2026-12-19",
+    "note": "地名站列南茶坊村，沿用历史区划代码，未标更新日。2024年街镇调整后的归属未获官方全表证实。",
     "code": "150104002",
-    "url": "https://www.xzqh.org/show/china/2026/15/150104.html",
-    "title": "呼和浩特市玉泉区行政区划（2026年）",
-    "checkedOn": "2026-12-19",
-    "published": null,
-    "note": "2026年6月二手汇编列兴隆巷街道，未列下辖行政村。2024年12月玉泉区街镇调整后，旧表中的南茶坊村尚需复核。"
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150104.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "兴隆巷街道",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“兴隆巷街道”下列1项，不含社区、居委会。南茶坊村为该段唯一农村条目，2024年调整后的隶属待核。",
+      "sourceId": "150104-f0b3addadc",
+      "published": null,
+      "title": "呼和浩特市玉泉区行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150104.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "兴隆巷街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“兴隆巷街道”下列1项，不含社区、居委会。南茶坊村为该段唯一农村条目，2024年调整后的隶属待核。",
+        "sourceId": "150104-b9c5a4c697",
+        "published": null,
+        "title": "呼和浩特市玉泉区行政区划（2019年）"
+      }
+    ]
   },
   {
+    "url": "https://hhht.nmgbb.gov.cn/yqq/xzd_yqq_7826/bszn_yqq_7837/djglfw_yqq_7839/202407/t20240709_324191.html",
+    "title": "2023年度报告公示",
+    "published": "2023-07-10",
+    "checkedOn": "2026-12-19",
+    "note": "石东路小学南校区住所写玉泉区碱滩村，校名不能证明所属街道。页面标注日期与网址年月不同，未据此判断调整后隶属。",
     "code": "150104004",
-    "url": "https://www.xzqh.org/show/china/2026/15/150104.html",
-    "title": "呼和浩特市玉泉区行政区划（2026年）",
-    "checkedOn": "2026-12-19",
-    "published": null,
-    "note": "2026年6月二手汇编列石东路街道，未列下辖行政村。2024年12月玉泉区街镇调整后，旧表中的碱滩村尚需复核。"
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150104.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "石东路街道",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“石东路街道”下列1项，不含社区、居委会。碱滩村为该段唯一农村条目，2024年调整后的隶属待核。",
+      "sourceId": "150104-f0b3addadc",
+      "published": null,
+      "title": "呼和浩特市玉泉区行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150104.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "石东路街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“石东路街道”下列1项，不含社区、居委会。碱滩村为该段唯一农村条目，2024年调整后的隶属待核。",
+        "sourceId": "150104-b9c5a4c697",
+        "published": null,
+        "title": "呼和浩特市玉泉区行政区划（2019年）"
+      }
+    ]
   },
   {
+    "url": "https://m.thepaper.cn/newsDetail_forward_10270071",
+    "title": "速看！呼和浩特这里的房屋征收补偿方案公布了…",
+    "published": "2020-12-04",
+    "checkedOn": "2026-12-19",
+    "note": "征收范围中鄂尔多斯路街道办事处列4村，与历史村名逐个一致。未获2024年调整后完整名册。",
     "code": "150104006",
-    "url": "https://www.xzqh.org/show/china/2026/15/150104.html",
-    "title": "呼和浩特市玉泉区行政区划（2026年）",
-    "checkedOn": "2026-12-19",
-    "published": null,
-    "note": "2026年6月二手汇编列鄂尔多斯路街道，未列下辖行政村。2024年12月玉泉区街镇调整后，旧表中的前八里庄村、后八里庄村、当浪土牧村、西瓦窑村尚需复核。"
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150104.html",
+      "count": 4,
+      "asOf": "2021-10",
+      "sourceTown": "鄂尔多斯路街道",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“鄂尔多斯路街道”下列4项，不含社区、居委会。与2020年棚改范围列举的4个村名相同，街镇调整后的范围待核。",
+      "sourceId": "150104-f0b3addadc",
+      "published": null,
+      "title": "呼和浩特市玉泉区行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150104.html",
+        "count": 4,
+        "asOf": "2019-10",
+        "sourceTown": "鄂尔多斯路街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“鄂尔多斯路街道”下列4项，不含社区、居委会。与2020年棚改范围列举的4个村名相同，街镇调整后的范围待核。",
+        "sourceId": "150104-b9c5a4c697",
+        "published": null,
+        "title": "呼和浩特市玉泉区行政区划（2019年）"
+      }
+    ]
   },
   {
-    "code": "150104007",
-    "url": "https://www.xzqh.org/show/china/2026/15/150104.html",
-    "title": "呼和浩特市玉泉区行政区划（2026年）",
+    "url": "https://m.thepaper.cn/newsDetail_forward_10270071",
+    "title": "速看！呼和浩特这里的房屋征收补偿方案公布了…",
+    "published": "2020-12-04",
     "checkedOn": "2026-12-19",
-    "published": null,
-    "note": "2026年6月二手汇编列西菜园街道，未列下辖行政村。2024年12月玉泉区街镇调整后，旧表中的西水磨村、范家营村、辛辛板村、东源村、西源村、南源村、北源村尚需复核。"
+    "note": "征收范围中西菜园街道办事处列7村，与历史村名逐个一致。未获2024年调整后完整名册。",
+    "code": "150104007",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150104.html",
+      "count": 7,
+      "asOf": "2021-10",
+      "sourceTown": "西菜园街道",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“西菜园街道”下列7项，不含社区、居委会。含西水磨、范家营等7村，与2011年8村范围不同。",
+      "sourceId": "150104-f0b3addadc",
+      "published": null,
+      "title": "呼和浩特市玉泉区行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150104.html",
+        "count": 7,
+        "asOf": "2019-10",
+        "sourceTown": "西菜园街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“西菜园街道”下列7项，不含社区、居委会。含西水磨、范家营等7村，与2011年8村范围不同。",
+        "sourceId": "150104-b9c5a4c697",
+        "published": null,
+        "title": "呼和浩特市玉泉区行政区划（2019年）"
+      },
+      {
+        "url": "https://www.xzqh.org/html/show/nm/34869.html",
+        "count": 8,
+        "asOf": "2011",
+        "sourceTown": "西菜园街道",
+        "category": "历史代码表",
+        "note": "2011年历史代码表含碱滩村，不代表当前隶属。",
+        "sourceId": "150104-24faac0cec",
+        "published": null,
+        "title": "玉泉区西菜园街道"
+      }
+    ]
   },
   {
     "code": "150121103",
@@ -72,12 +231,37 @@
     "note": "正文列有黄河湿地管护中心的郝家窑村。农业农村部公报2021年第12期的历史地名用例，未据此推定管护中心现属。"
   },
   {
-    "code": "150123100",
-    "url": "https://www.xzqh.org/show/china/2026/15/150123.html",
-    "title": "和林格尔县行政区划（2026年）",
+    "url": "https://www.gcs66.com/document_detail/74846.html",
+    "title": "和林格尔县农村生活污水治理专项规划（2020-2030年）",
+    "published": "2022-11-30",
     "checkedOn": "2026-12-19",
-    "published": null,
-    "note": "2026年6月二手汇编列城关镇，未列下辖行政村。"
+    "note": "农村生活污水治理规划转载表列20个村名，保留夭、石咀子、哈达少等原写及3个简称。限规划范围，未能证明23村现状。",
+    "code": "150123100",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150123.html",
+      "count": 23,
+      "asOf": "2021-10",
+      "sourceTown": "城关镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“城关镇”下列23项，不含社区、居委会。保留陶家夭、郭家夭、哈达少、石咀子、樊家夭、前大湾、榆西夭等原写。个别名称与2023年有异。",
+      "sourceId": "150123-e813cf3cc8",
+      "published": null,
+      "title": "和林格尔县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150123.html",
+        "count": 23,
+        "asOf": "2019-10",
+        "sourceTown": "城关镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“城关镇”下列23项，不含社区、居委会。保留陶家夭、郭家夭、哈达少、石咀子、樊家夭、前大湾、榆西夭等原写。个别名称与2023年有异。",
+        "sourceId": "150123-49e5276986",
+        "published": null,
+        "title": "和林格尔县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150123103",
@@ -257,12 +441,37 @@
     "note": "正文列有将军尧镇的东哈家素村。仅是有关事项的地名用例，未提供完整村级名录。"
   },
   {
-    "code": "150221500",
-    "url": "https://www.xzqh.org/show/china/2026/15/150221.html",
-    "title": "土默特右旗行政区划（2026年）",
-    "checkedOn": "2026-12-19",
+    "url": "https://www.xzqh.org/show/china/2023/15/150221.html",
+    "title": "土默特右旗行政区划（2023年）",
     "published": null,
-    "note": "2026年6月二手汇编仅列5镇3乡，未单列九峰山生态管理区，不足以据此推断7个历史统计单元的现属。"
+    "checkedOn": "2026-12-19",
+    "note": "2023年汇编列小坤兑至九峰源7村，与历史统计同口径。2026年旗级汇编未单列管理区，未找到逐村列出现属的调整文件。",
+    "code": "150221500",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150221.html",
+      "count": 7,
+      "asOf": "2021-10",
+      "sourceTown": "九峰山生态管理委员会",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“九峰山生态管理委员会”下列7项，不含社区、居委会。原乡级名称为“九峰山生态管理委员会”，未改写为“九峰山生态管理区”。",
+      "sourceId": "150221-2ffcdb3ba1",
+      "published": null,
+      "title": "土默特右旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150221.html",
+        "count": 7,
+        "asOf": "2019-10",
+        "sourceTown": "九峰山生态管理委员会",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“九峰山生态管理委员会”下列7项，不含社区、居委会。原乡级名称为“九峰山生态管理委员会”，未改写为“九峰山生态管理区”。",
+        "sourceId": "150221-6fcbcd91c8",
+        "published": null,
+        "title": "土默特右旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150222107",
@@ -273,20 +482,107 @@
     "note": "正文列有兴顺西镇的哈达合少村。仅是有关事项的地名用例，未提供完整村级名录。"
   },
   {
-    "code": "150223102",
-    "url": "https://hrbcredit.harbin.gov.cn/creditMess.do?conId=e5e9a9bc287a49f48c64b84309fbf573&method=thirdPage",
-    "title": "中央宣传部、国家发展改革委联合发布二〇二四年“诚信之星”",
+    "url": "https://paper.people.com.cn/rmrbhwb/html/2023-12/15/content_26032050.htm",
+    "title": "边陲群众的幸福生活",
+    "published": "2023-12-15",
     "checkedOn": "2026-12-19",
-    "published": "2025-07-04",
-    "note": "正文列有满都拉镇的巴音哈拉嘎查。仅是有关事项的地名用例，未提供完整村级名录。"
+    "note": "报道列2个嘎查，保留原称。中国天气网无日期简介另列腾格淖尔嘎查，两者均不足以判断现行辖区。",
+    "code": "150223102",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150223.html",
+      "count": 2,
+      "asOf": "2021-10",
+      "sourceTown": "满都拉镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“满都拉镇”下列2项，不含社区、居委会。只列巴音哈拉和额尔登敖包两个嘎查，不同于无日期简介的3嘎查。",
+      "sourceId": "150223-16eb41ed2a",
+      "published": null,
+      "title": "达尔罕茂明安联合旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150223.html",
+        "count": 2,
+        "asOf": "2019-10",
+        "sourceTown": "满都拉镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“满都拉镇”下列2项，不含社区、居委会。只列巴音哈拉和额尔登敖包两个嘎查，不同于无日期简介的3嘎查。",
+        "sourceId": "150223-bb92a53f1f",
+        "published": null,
+        "title": "达尔罕茂明安联合旗行政区划（2019年）"
+      },
+      {
+        "url": "https://www.weather.com.cn/cityintro/101080203.shtml",
+        "count": 3,
+        "asOf": null,
+        "sourceTown": "满都拉镇",
+        "category": "未标日期的简介",
+        "note": "未标年份，原文列3嘎查和1移民区，较2023年代码表多出腾格淖尔嘎查。移民区不计入嘎查数。",
+        "sourceId": "150223-babff58795",
+        "published": null,
+        "title": "满都拉·气象数据"
+      }
+    ]
   },
   {
-    "code": "150223103",
-    "url": "https://wlgd.baotou.gov.cn/ztzl/ggwhcphfw/202509/t20250902_534219.html",
-    "title": "文明旅游示范单位名录",
+    "url": "http://mgl.dmlhq.gov.cn//1B093/1B0931/2026/10/9/75020fae8d7c681706f353bf92bdb627.html",
+    "title": "达茂旗政府蒙古文巡察公告（标题意译）",
+    "published": "2026-10-09",
     "checkedOn": "2026-12-19",
-    "published": "2025-09-02",
-    "note": "公示或名录内地点栏列有希拉穆仁镇的呼和点素嘎查。仅是有关事项的地名用例，未提供完整村级名录。"
+    "note": "2026年10月9日旗政府蒙古文巡察公告列全3个嘎查，转写后依次对应白彦淖尔、哈拉乌素、呼和点素。名单截止日未标，未查到同篇中文稿。另列各年汉文历史表，统计原名末有“村”字。",
+    "code": "150223103",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150223.html",
+      "count": 3,
+      "asOf": "2021-10",
+      "sourceTown": "希拉穆仁镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“希拉穆仁镇”下列3项，不含社区、居委会。均用“嘎查”，不据此为嘎查加“村”。",
+      "sourceId": "150223-16eb41ed2a",
+      "published": null,
+      "title": "达尔罕茂明安联合旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150223.html",
+        "count": 3,
+        "asOf": "2019-10",
+        "sourceTown": "希拉穆仁镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“希拉穆仁镇”下列3项，不含社区、居委会。均用“嘎查”，不据此为嘎查加“村”。",
+        "sourceId": "150223-bb92a53f1f",
+        "published": null,
+        "title": "达尔罕茂明安联合旗行政区划（2019年）"
+      },
+      {
+        "url": "https://wap.dm.ttdm.cn/neimenggu/daerhanmaominganlianheqi.html",
+        "count": 3,
+        "asOf": null,
+        "sourceTown": "希拉穆仁镇",
+        "category": "未标日期的二手地名表",
+        "note": "二手地名站有3个嘎查村的链接，未交代更新日期，其他乡镇简介与所列数量有出入。仅作低置信度参考。",
+        "sourceId": "150223-6e6aa0852b",
+        "published": null,
+        "title": "达茂旗--内蒙古包头市达茂旗地名介绍"
+      }
+    ],
+    "mnList": {
+      "title": "达茂旗政府蒙古文巡察公告（标题意译）",
+      "codes": [
+        "150223103200",
+        "150223103201",
+        "150223103202"
+      ],
+      "sourceTown": "希拉穆仁镇",
+      "url": "http://mgl.dmlhq.gov.cn//1B093/1B0931/2026/10/9/75020fae8d7c681706f353bf92bdb627.html",
+      "published": "2026-10-09",
+      "checkedOn": "2026-12-19",
+      "asOf": null,
+      "category": "政府蒙古文公告",
+      "note": "公告在巡察范围列出希拉穆仁镇所辖3个嘎查。依原文顺序保留蒙古文转写，未标专门的名单截止日，中文对应由项目核对。"
+    }
   },
   {
     "code": "150223106",
@@ -297,28 +593,103 @@
     "note": "正文列有乌克忽洞镇的腮忽洞村。仅是有关事项的地名用例，未提供完整村级名录。"
   },
   {
+    "url": "https://szb.nmgnews.com.cn/nmgrb/html/2024-06/17/content_47483_235258.htm",
+    "title": "达茂旗多种模式破解草畜平衡难题",
+    "published": "2024-06-17",
+    "checkedOn": "2026-12-19",
+    "note": "草畜平衡报道列明安镇3个嘎查，未见近期完整名单。另查2017年村寨报道作莎如塔拉，与莎茹塔拉异写待核。",
     "code": "150223107",
-    "url": "https://nmt.nmg.gov.cn/xw/tt/202609/t20260917_2955024.html",
-    "title": "王伟中深入包头市调研-头条",
-    "checkedOn": "2026-12-19",
-    "published": "2026-09-17",
-    "note": "正文列有明安镇的莎茹塔拉嘎查。仅是有关事项的地名用例，未提供完整村级名录。"
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150223.html",
+      "count": 7,
+      "asOf": "2021-10",
+      "sourceTown": "明安镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“明安镇”下列7项，不含社区、居委会。含莎茹塔拉等7嘎查。另列达茂巴润工业园区社区，不计入。",
+      "sourceId": "150223-16eb41ed2a",
+      "published": null,
+      "title": "达尔罕茂明安联合旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150223.html",
+        "count": 7,
+        "asOf": "2019-10",
+        "sourceTown": "明安镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“明安镇”下列7项，不含社区、居委会。含莎茹塔拉等7嘎查。另列达茂巴润工业园区社区，不计入。",
+        "sourceId": "150223-bb92a53f1f",
+        "published": null,
+        "title": "达尔罕茂明安联合旗行政区划（2019年）"
+      }
+    ]
   },
   {
+    "url": "https://www.spp.gov.cn/spp/zdgz/202109/t20210924_530585.shtml",
+    "title": "维护生态安全·检察听证凝聚执法合力|判决8年来，破坏草原行为仍在持续",
+    "published": "2021-09-24",
+    "checkedOn": "2026-12-19",
+    "note": "听证会地点明确为巴音花镇巴音敖包嘎查。2021年区划代码及地名站另列6个嘎查村，均不足以证明现行全辖。",
     "code": "150223108",
-    "url": "https://fgw.baotou.gov.cn/wzgj/wzgj_wzhf/wzhf_zlzhmzgttys/202509/t20250903_399209.html",
-    "title": "手足相亲守望相助 携手共创美好未来——铸牢中华民族共同体意识述评之五",
-    "checkedOn": "2026-12-19",
-    "published": "2024-08-26",
-    "note": "正文列有巴音花镇的吉忽龙图嘎查。仅是有关事项的地名用例，未提供完整村级名录。"
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150223.html",
+      "count": 6,
+      "asOf": "2021-10",
+      "sourceTown": "巴音花镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“巴音花镇”下列6项，不含社区、居委会。含开林河等6嘎查，保留原表通名。",
+      "sourceId": "150223-16eb41ed2a",
+      "published": null,
+      "title": "达尔罕茂明安联合旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150223.html",
+        "count": 6,
+        "asOf": "2019-10",
+        "sourceTown": "巴音花镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“巴音花镇”下列6项，不含社区、居委会。含开林河等6嘎查，保留原表通名。",
+        "sourceId": "150223-bb92a53f1f",
+        "published": null,
+        "title": "达尔罕茂明安联合旗行政区划（2019年）"
+      }
+    ]
   },
   {
-    "code": "150223213",
-    "url": "https://www.forestry.gov.cn/lyj/1/dfdt/20260727/682182.html",
-    "title": "一张“草票”里的生态富民明白账",
+    "url": "https://inews.nmgnews.com.cn/system/2025/05/21/030154091.shtml",
+    "title": "黄金45天：看达茂草原如何演绎“禁牧不歇业”生态经济",
+    "published": "2025-05-21",
     "checkedOn": "2026-12-19",
-    "published": "2026-07-27",
-    "note": "正文列有达尔汗苏木的阿拉腾图格嘎查。仅是有关事项的地名用例，未提供完整村级名录。"
+    "note": "报道明确达尔汗苏木查干敖包嘎查。地名站简介称9嘎查但仅列6个链接，含金旗和金星，不认作全表。",
+    "code": "150223213",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150223.html",
+      "count": 6,
+      "asOf": "2021-10",
+      "sourceTown": "达尔汗苏木",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“达尔汗苏木”下列6项，不含社区、居委会。乡名写“达尔汗苏木”。涉及金旗、金星，与2023年同代码称谓不同，未推定更名。",
+      "sourceId": "150223-16eb41ed2a",
+      "published": null,
+      "title": "达尔罕茂明安联合旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150223.html",
+        "count": 6,
+        "asOf": "2019-10",
+        "sourceTown": "达尔罕苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“达尔罕苏木”下列6项，不含社区、居委会。乡名写“达尔罕苏木”。涉及金旗、金星，与2023年同代码称谓不同，未推定更名。",
+        "sourceId": "150223-bb92a53f1f",
+        "published": null,
+        "title": "达尔罕茂明安联合旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150223214",
@@ -418,19 +789,82 @@
   },
   {
     "code": "150421103",
-    "url": "https://www.chifeng.gov.cn/ztzl/rdzl/ls1571gzbs/jqddqmldhddjs/202606/t20260617_2781648.html",
-    "title": "阿鲁科尔沁旗：振兴路上，驻村更“驻”心",
+    "url": "https://www.ccgp.gov.cn/cggg/dfgg/jzxcs/202609/t20260905_27275000.htm",
+    "title": "阿鲁科尔沁旗坤都镇人民政府坤都镇尚欣宝楞嘎查肉牛育肥基地建设项目竞争性磋商公告",
+    "published": "2026-09-05",
     "checkedOn": "2026-12-19",
-    "note": "正文按乡镇点名乃仁查布嘎查，未列完整所辖嘎查村。",
-    "published": "2026-06-17"
+    "note": "采购公告作尚欣宝楞嘎查，旧代码表作尚欣包冷嘎查村，保留两种原称，未见新整表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150421.html",
+      "count": 10,
+      "asOf": "2021-10",
+      "sourceTown": "坤都镇",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计10项。只列高勒等10个嘎查，不加“村”。",
+      "sourceId": "150421-2a0067fe5a",
+      "published": null,
+      "title": "阿鲁科尔沁旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150421.html",
+        "count": 10,
+        "asOf": "2019-10",
+        "sourceTown": "坤都镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "150421-48d3308b29",
+        "published": null,
+        "title": "阿鲁科尔沁旗行政区划（2019年）"
+      },
+      {
+        "url": "https://tjj.chifeng.gov.cn/tjyw/tjbz/201209/t20120925_456410.html",
+        "count": 10,
+        "asOf": null,
+        "sourceTown": "坤都镇",
+        "category": "历史统计表",
+        "note": "2012年公布的历史代码表中，坤都镇段列10个嘎查村，未标明统计时点。不据此认定现行建制。",
+        "sourceId": "150421-d3f63b722c",
+        "published": "2012-09-25",
+        "title": "赤峰市行政区划代码"
+      }
+    ]
   },
   {
     "code": "150421106",
-    "url": "https://mw.chifeng.gov.cn/zzllms_21983/zzllmstzgg/index_3.html",
-    "title": "关于对赤峰市拟申报第十二批全国民族团结进步示范区示范单位的公示",
+    "url": "https://nmj.chifeng.gov.cn/zwxx/sndt/qxdt/202608/t20260820_2808827.html",
+    "title": "引入华西牛胚胎移植技术阿旗扎嘎斯台镇肉牛良种扩繁实现新突破",
+    "published": "2026-08-20",
     "checkedOn": "2026-12-19",
-    "note": "所附示范名单中有扎嘎斯台镇乌兰哈达嘎查，未列其他嘎查。",
-    "published": "2025-05-26"
+    "note": "试点覆盖三个嘎查。阿格坦花、乌和日楚鲁按原文保留，与阿嘎坦花、乌和尔楚鲁的差别待核。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150421.html",
+      "count": 16,
+      "asOf": "2021-10",
+      "sourceTown": "扎嘎斯台镇",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计16项。查干诺尔至阿嘎坦花16个嘎查依原文录入。",
+      "sourceId": "150421-2a0067fe5a",
+      "published": null,
+      "title": "阿鲁科尔沁旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150421.html",
+        "count": 16,
+        "asOf": "2019-10",
+        "sourceTown": "扎嘎斯台镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "150421-48d3308b29",
+        "published": null,
+        "title": "阿鲁科尔沁旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150421201",
@@ -442,19 +876,93 @@
   },
   {
     "code": "150421202",
-    "url": "https://nmj.chifeng.gov.cn/zwxx/sndt/qxdt/202612/t20261207_2858649.html",
-    "title": "阿旗罕苏木苏木：抓实 “三资” 规范管理 激活集体资产赋能增收",
+    "url": "https://www.kskt.gov.cn/ztzl/ygdzt/ksktq_zyhbdcznmg/202205/t20220506_1780632.html",
+    "title": "中央第三生态环境保护督察组交办赤峰市第二十批12件群众信访举报件办理情况",
+    "published": "2022-04-23",
     "checkedOn": "2026-12-19",
-    "note": "苏木“三资”工作报道提到呼斯图包勒格嘎查，未给出全部辖区名录。",
-    "published": "2026-12-07"
+    "note": "办理情况点名波日和嘎查。另有2012年调整后的七嘎查名单，未发现近期完整名单。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150421.html",
+      "count": 7,
+      "asOf": "2021-10",
+      "sourceTown": "罕苏木苏木",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计7项。保留“罕苏木苏木”原称。7个嘎查不补“村”。",
+      "sourceId": "150421-2a0067fe5a",
+      "published": null,
+      "title": "阿鲁科尔沁旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150421.html",
+        "count": 7,
+        "asOf": "2019-10",
+        "sourceTown": "罕苏木苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。罕苏木苏木段见呼斯图包勒格嘎查，早期沿革另列农场。",
+        "sourceId": "150421-48d3308b29",
+        "published": null,
+        "title": "阿鲁科尔沁旗行政区划（2019年）"
+      },
+      {
+        "url": "https://www.xzqh.org/html/show/nm/35004.html",
+        "count": 7,
+        "asOf": "2012",
+        "sourceTown": "罕苏木苏木",
+        "category": "历史沿革（二手）",
+        "note": "2012年调整后正文明确列出7个嘎查，原文作“农场”，不推定与呼斯图包勒格嘎查同名。",
+        "sourceId": "150421-8c42e1b9a5",
+        "published": null,
+        "title": "阿鲁科尔沁旗罕苏木苏木"
+      }
+    ]
   },
   {
     "code": "150421203",
-    "url": "https://www.chifeng.gov.cn/ztzl/rdzl/cfszf_qfwjsmfzzq/cfszf_cfyw/202605/t20260506_2761338.html",
-    "title": "交出喜人答卷！一季度赤峰市农牧业经济开局良好",
+    "url": "https://www.chifeng.gov.cn/ztzl/ztjj/szf_zyhbdcznmg/202204/t20220411_1770963.html",
+    "title": "中央第三生态环境保护督察组交办赤峰市第八批17件群众信访举报件办理情况",
+    "published": "2022-04-11",
     "checkedOn": "2026-12-19",
-    "note": "正文按乡镇点名陶海嘎查，未列完整所辖嘎查村。",
-    "published": "2026-05-06"
+    "note": "办理情况使用查宾塔拉嘎查，2012年沿革作查巴音塔拉，未据此替换底表的查彬塔拉。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150421.html",
+      "count": 10,
+      "asOf": "2021-10",
+      "sourceTown": "赛罕塔拉苏木",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计10项。原表查巴音塔拉嘎查，与2023年查彬塔拉嘎查村用字有别。",
+      "sourceId": "150421-2a0067fe5a",
+      "published": null,
+      "title": "阿鲁科尔沁旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150421.html",
+        "count": 10,
+        "asOf": "2019-10",
+        "sourceTown": "赛汉塔拉苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。赛汉塔拉苏木和查巴音塔拉嘎查按统计表原样保留。",
+        "sourceId": "150421-48d3308b29",
+        "published": null,
+        "title": "阿鲁科尔沁旗行政区划（2019年）"
+      },
+      {
+        "url": "https://www.xzqh.org/html/show/nm/35003.html",
+        "count": 10,
+        "asOf": "2012",
+        "sourceTown": "赛罕塔拉苏木",
+        "category": "历史沿革（二手）",
+        "note": "2012年调整后正文列10个嘎查。标题作赛汉塔拉，正文作赛罕塔拉，查巴音塔拉不改为查彬塔拉。",
+        "sourceId": "150421-455fa0bd7b",
+        "published": null,
+        "title": "阿鲁科尔沁旗赛汉塔拉苏木"
+      }
+    ]
   },
   {
     "code": "150421204",
@@ -466,11 +974,37 @@
   },
   {
     "code": "150421206",
-    "url": "https://www.chifeng.gov.cn/ztzl/rdzl/ls1571gzbs/jqddqmldhddjs/202606/t20260617_2781648.html",
-    "title": "阿鲁科尔沁旗：振兴路上，驻村更“驻”心",
+    "url": "https://szb.northnews.cn/bfxb/html/2026-07/08/content_57305_283435.htm",
+    "title": "牛犊坐皮卡快递进草原：千年转场藏着新变化",
+    "published": "2026-07-08",
     "checkedOn": "2026-12-19",
-    "note": "正文按乡镇点名玛尼图嘎查，未列完整所辖嘎查村。",
-    "published": "2026-06-17"
+    "note": "转场报道提及沙日包特嘎查，另有司法局、文明网等个案，未见覆盖全苏木的近期名单。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150421.html",
+      "count": 23,
+      "asOf": "2021-10",
+      "sourceTown": "巴彦温都尔苏木",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计23项。保留嘎查原称，不推定为嘎查村民委员会。",
+      "sourceId": "150421-2a0067fe5a",
+      "published": null,
+      "title": "阿鲁科尔沁旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150421.html",
+        "count": 23,
+        "asOf": "2019-10",
+        "sourceTown": "巴彦温都尔苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "150421-48d3308b29",
+        "published": null,
+        "title": "阿鲁科尔沁旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150422101",
@@ -522,19 +1056,93 @@
   },
   {
     "code": "150422403",
-    "url": "https://www.blzq.gov.cn/jczwgk/jczwgk_qbj/jczwgk_ylfw/jczwgk_ylfw_ssqk/202607/t20260713_2792001.html",
-    "title": "截止2026年7月份巴林左旗可收住经济困难失能老年人养老机构公示",
+    "url": "https://www.blzq.gov.cn/zfzx/smxzdt/202408/t20240820_2394487.html",
+    "title": "西城街道：打好防汛“主动仗”筑牢生命“安全堤”",
+    "published": "2024-08-20",
     "checkedOn": "2026-12-19",
-    "note": "养老机构公示地址原作“巴林左旗林东西城区西城街道西郊村”。保留“西城街道”原写，不强制映射到“林东西城街道”，不能证明全辖。",
-    "published": "2026-07-13"
+    "note": "防汛报道写西城街道、西郊村。与2012年代码表的林东西城街道办事处、西郊村村委会分别保留。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150422.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "林东西城街道",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计1项。西郊村为本段唯一2开头的条目。",
+      "sourceId": "150422-5960fe9859",
+      "published": null,
+      "title": "巴林左旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150422.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "林东西城街道办事处",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "150422-0da6bb4af6",
+        "published": null,
+        "title": "巴林左旗行政区划（2019年）"
+      },
+      {
+        "url": "https://tjj.chifeng.gov.cn/tjyw/tjbz/201209/t20120925_456410.html",
+        "count": 1,
+        "asOf": null,
+        "sourceTown": "林东西城街道办事处",
+        "category": "历史统计表",
+        "note": "2012年公布的历史代码表里，林东西城街道办事处段只有西郊村村委会一条村级农村记录，不计社区。",
+        "sourceId": "150422-d3f63b722c",
+        "published": "2012-09-25",
+        "title": "赤峰市行政区划代码"
+      }
+    ]
   },
   {
     "code": "150422404",
-    "url": "https://www.blzq.gov.cn/zfzx/jrzq/202506/t20250619_2605373.html",
-    "title": "十六届旗委第十一轮巡察完成反馈",
+    "url": "https://www.xzqh.org/show/china/2019/15/150422.html",
+    "title": "巴林左旗行政区划（2019年）",
+    "published": null,
     "checkedOn": "2026-12-19",
-    "note": "巡察反馈写到林东东城街道及所辖嘎查村（社区）干部，未分列具体村名。",
-    "published": "2025-06-19"
+    "note": "2019年10月编制的统计代码表在林东东城街道办事处下列胜利村，另有2012年市统计局表中的胜利村委会。两份历史表无法确认当前隶属。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150422.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "林东东城街道",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计1项。胜利村为本段唯一2开头的条目。",
+      "sourceId": "150422-5960fe9859",
+      "published": null,
+      "title": "巴林左旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150422.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "林东东城街道办事处",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "150422-0da6bb4af6",
+        "published": null,
+        "title": "巴林左旗行政区划（2019年）"
+      },
+      {
+        "url": "https://tjj.chifeng.gov.cn/tjyw/tjbz/201209/t20120925_456410.html",
+        "count": 1,
+        "asOf": null,
+        "sourceTown": "林东东城街道办事处",
+        "category": "历史统计表",
+        "note": "林东东城街道办事处段仅列胜利村委会一条农村记录，另有社区居委会。2012年代码表不能确认目前隶属。",
+        "sourceId": "150422-d3f63b722c",
+        "published": "2012-09-25",
+        "title": "赤峰市行政区划代码"
+      }
+    ]
   },
   {
     "code": "150424105",
@@ -701,11 +1309,24 @@
   },
   {
     "code": "150430405",
-    "url": "https://www.chifeng.gov.cn/ywdt/qxdt/ahdt/202603/t20260311_2740845.html",
-    "title": "敖汉旗：“链”上聚力解锁集体经济发展密码",
+    "url": "https://www.ahq.gov.cn/xwzx/xzdt/202607/t20260720_2794504.html",
+    "title": "惠州街道：四点发力 构建生态农业发展新格局",
+    "published": "2026-07-20",
     "checkedOn": "2026-12-19",
-    "note": "正文按乡镇点名喇嘛蒿村，未列完整所辖嘎查村。",
-    "published": "2026-03-11"
+    "note": "生态农业报道再次提到喇嘛蒿村，未说明村数或完整范围，不补写村委会名称。2021年历史表在惠州街道下列该村一项。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150430.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "敖汉旗惠州街道",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计1项。仅列喇嘛蒿村，不计其他8个社区或居委会。2019年同村见新惠镇，后期归属不据旧表推定。",
+      "sourceId": "150430-95ac97ac7c",
+      "published": null,
+      "title": "敖汉旗行政区划（2021年）"
+    }
   },
   {
     "code": "150502011",
@@ -896,11 +1517,37 @@
   },
   {
     "code": "150524201",
-    "url": "https://zwfw.tongliao.gov.cn/xwzx/tzgg/202603/t20260309_1036879.html?slb=true",
-    "title": "关于通辽市库伦旗2026年农村牧区供水保障工程实施方案（先进苏木上赵怀子嘎查）的批复公告",
+    "url": "https://sthjj.tongliao.gov.cn/xwzx/hbdt1/bmdt/202405/t20240513_785444.html",
+    "title": "【建设我国北方重要生态安全屏障】—通辽市库伦旗：跟水土流失“说再见”与金山银山“撞满怀”",
+    "published": "2024-05-13",
     "checkedOn": "2026-12-19",
-    "note": "供水工程批复用“上赵怀子嘎查”，底表“赵怀子嘎查”前无“上”，不自动对应，仍缺全苏木名录。",
-    "published": "2026-03-09"
+    "note": "生态治理报道作库力吐村，农田批复作库力图嘎查。不据读音合并，未查到近期全苏木名录。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150524.html",
+      "count": 16,
+      "asOf": "2021-10",
+      "sourceTown": "先进苏木",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计16项。龙王庙西等11个嘎查、苏木图等5个村照录。",
+      "sourceId": "150524-74592ada4a",
+      "published": null,
+      "title": "库伦旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150524.html",
+        "count": 16,
+        "asOf": "2019-10",
+        "sourceTown": "先进苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "150524-75688f2376",
+        "published": null,
+        "title": "库伦旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150524202",
@@ -991,12 +1638,37 @@
     "note": "呼和木独镇相关设施地址可查地名。另核2024年旗政府地灾应急预案附件3所列村嘎查，均属局部列名，不能据此判断辖区全表。"
   },
   {
-    "code": "150625200",
-    "url": "http://www.hjq.gov.cn/zwgk2023/xxgk/fdzdgk/ghjh/zxgh/202605/t20260526_1846629.html",
-    "title": "杭锦旗殡葬设施建设专项规划（2026-2035年）",
+    "url": "https://szb.nmgnews.com.cn/nmgrb/resfile/2025-11-07/07/nmgrb2025110707.pdf#page=1",
+    "title": "沙漠披绿又生金",
+    "published": "2025-11-07",
     "checkedOn": "2026-12-19",
-    "published": "2026-05-26",
-    "note": "伊和乌素苏木相关设施地址可查地名。另核2024年旗政府地灾应急预案附件3所列村嘎查，均属局部列名，不能据此判断辖区全表。"
+    "note": "内蒙古日报写伊和乌素苏木乌日更嘎查，与统计底表乌日根嘎查村的用字和通名均不同。已收录的2026年设施规划与2024年地灾预案亦限特定事项，未见新整表。",
+    "code": "150625200",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150625.html",
+      "count": 12,
+      "asOf": "2021-10",
+      "sourceTown": "伊和乌素苏木",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“伊和乌素苏木”下列12项，不含社区、居委会。保留“乌日更嘎查”。与2023年“乌日根嘎查村”有别。",
+      "sourceId": "150625-6e5ffd6de2",
+      "published": null,
+      "title": "杭锦旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150625.html",
+        "count": 12,
+        "asOf": "2019-10",
+        "sourceTown": "伊和乌素苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“伊和乌素苏木”下列12项，不含社区、居委会。保留“乌日更嘎查”。与2023年“乌日根嘎查村”有别。",
+        "sourceId": "150625-2117714158",
+        "published": null,
+        "title": "杭锦旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150627100",
@@ -1095,12 +1767,37 @@
     "published": "2020-11-30"
   },
   {
-    "code": "150721200",
-    "url": "https://www.cneb.gov.cn/2018/07/09/ARTI1531121694211492.shtml",
-    "title": "内蒙古呼伦贝尔洪涝致百余人受灾 9日至11日阴雨持续_国家应急广播网",
+    "url": "https://www.xzqh.org/show/china/2023/15/150721.html",
+    "title": "阿荣旗行政区划（2023年）",
+    "published": null,
     "checkedOn": "2026-12-19",
-    "note": "农业开发工程灌渠受灾段落可查得力其尔乡的杜代沟村，未见全辖区逐村清单。",
-    "published": "2018-07-09"
+    "note": "2023年代码表列1社区和忠诚堡至马河猎民9村，仅复现历史口径。未见标明调整时点的新版全乡名册。",
+    "code": "150721200",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150721.html",
+      "count": 9,
+      "asOf": "2021-10",
+      "sourceTown": "得力其尔鄂温克民族乡",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“得力其尔鄂温克民族乡”下列9项，不含社区、居委会。含民族村，2023年同代码为马河猎民村。尚未取得更名文件。",
+      "sourceId": "150721-55cd686f69",
+      "published": null,
+      "title": "阿荣旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150721.html",
+        "count": 9,
+        "asOf": "2019-10",
+        "sourceTown": "得力其尔鄂温克民族乡",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“得力其尔鄂温克民族乡”下列9项，不含社区、居委会。含民族村，2023年同代码为马河猎民村。尚未取得更名文件。",
+        "sourceId": "150721-0aae6b5f83",
+        "published": null,
+        "title": "阿荣旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150721201",
@@ -1151,12 +1848,37 @@
     "published": "2026-08-27"
   },
   {
-    "code": "150727101",
-    "url": "https://www.xlgl.gov.cn/xlgl/zx/qnyw/2026070116453352050/index.html",
-    "title": "内蒙古自治区党委关于表彰内蒙古自治区优秀共产党员、优秀党务工作者和先进基层党组织的决定_锡林郭勒盟行政公署",
+    "url": "https://js.119.gov.cn/202506/jsxfww-menu-xfyw_c_4cb5e57ce7264101abe3.html",
+    "title": "应急管理部公布2024年度全国成功避险避灾典型案例",
+    "published": "2025-06-06",
     "checkedOn": "2026-12-19",
-    "note": "自治区表彰决定所列基层单位可查阿日哈沙特镇的白音乌拉嘎查，未见全辖区逐村清单。",
-    "published": "2026-07-01"
+    "note": "官方避险案例明确阿日哈沙特镇阿敦础鲁嘎查，属于2024年事件地点，并非全镇5嘎查名录。",
+    "code": "150727101",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150727.html",
+      "count": 5,
+      "asOf": "2021-10",
+      "sourceTown": "阿日哈沙特镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“阿日哈沙特镇”下列5项，不含社区、居委会。含巴音乌拉嘎查，与另见“白音乌拉”用字不同。",
+      "sourceId": "150727-b2b89228bc",
+      "published": null,
+      "title": "新巴尔虎右旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150727.html",
+        "count": 5,
+        "asOf": "2019-10",
+        "sourceTown": "阿日哈沙特镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“阿日哈沙特镇”下列5项，不含社区、居委会。含巴音乌拉嘎查，与另见“白音乌拉”用字不同。",
+        "sourceId": "150727-fe41a87bb9",
+        "published": null,
+        "title": "新巴尔虎右旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150727102",
@@ -1199,12 +1921,37 @@
     "published": "2025-08-27"
   },
   {
-    "code": "150782106",
-    "url": "https://www.yks.gov.cn/OpennessContent/show/558789.html",
-    "title": "2026年政府工作报告-牙克石市人民政府",
+    "url": "https://nmg.huatu.com/2023/0921/1857525.html",
+    "title": "2023呼伦贝尔牙克石市“一村一名大学生” 引进14名人才公告",
+    "published": "2023-09-21",
     "checkedOn": "2026-12-19",
-    "note": "报告提到伊列克得村，另在旅游发展轴线中提到乌奴耳镇，未明确两者隶属或全镇名单。",
-    "published": "2026-03-17"
+    "note": "2023年岗位表按乌奴耳镇人民政府列伊列克得村。2026年政府工作报告亦提该村，均未声明全镇仅1村。",
+    "code": "150782106",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150782.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "乌奴耳镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“乌奴耳镇”下列1项，不含社区、居委会。伊列克得村为本段唯一行政村，不据此认定当前数量。",
+      "sourceId": "150782-1ddb4c4631",
+      "published": null,
+      "title": "牙克石市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150782.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "乌奴耳镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“乌奴耳镇”下列1项，不含社区、居委会。伊列克得村为本段唯一行政村，不据此认定当前数量。",
+        "sourceId": "150782-dfe91d7d78",
+        "published": null,
+        "title": "牙克石市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150783004",
@@ -1223,12 +1970,37 @@
     "published": "2022-08-11"
   },
   {
-    "code": "150783007",
-    "url": "https://zhalantun.gov.cn/News/show/1417633.html",
-    "title": "扎兰屯市人民政府关于2026年草畜平衡和禁牧休牧公告-扎兰屯市人民政府",
+    "url": "https://www.arrbid.com/biddetail/2026-AAA9FBAA47534EDEA0551109DF448B8C.html",
+    "title": "扎兰屯市河西办事处河西街道回民村农业收割机械项目询价公告",
+    "published": "2026-12-16",
     "checkedOn": "2026-12-19",
-    "note": "公告列有河西街道综合行政执法队，未明示回民村隶属关系或全街道村名。",
-    "published": "2026-03-20"
+    "note": "2026年12月询价公告标题明确河西街道回民村。采购地点不能证明街道仅辖1村。",
+    "code": "150783007",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150783.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "河西街道",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“河西街道”下列1项，不含社区、居委会。仅列回民村，另有南市、新城和振兴三个居委会。",
+      "sourceId": "150783-89e1149849",
+      "published": null,
+      "title": "扎兰屯市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150783.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "河西街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“河西街道”下列1项，不含社区、居委会。仅列回民村，另有南市、新城和振兴三个居委会。",
+        "sourceId": "150783-5034bb40d9",
+        "published": null,
+        "title": "扎兰屯市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150783105",
@@ -1255,23 +2027,48 @@
     "published": "2023-09-28"
   },
   {
-    "code": "150783201",
     "url": "https://www.zhalantun.gov.cn/News/show/1184147.html",
     "title": "南木鄂伦春民族乡-扎兰屯市人民政府",
-    "checkedOn": "2026-12-19",
-    "note": "原文写“南木鄂伦春民族乡”，全乡下辖8个行政村、2个社区，8村与统计乡名“鄂伦春民族乡”名下8村逐名相同。不自动改写乡名。",
     "published": "2026-02-28",
+    "checkedOn": "2026-12-19",
+    "note": "2026年乡情简介以南木鄂伦春民族乡列8行政村、2社区。8个村名逐一吻合，但乡名存在“南木”差别，保留原文，不替换历史乡名。",
+    "code": "150783201",
+    "rechecked": "2.4.0",
     "fullList": {
       "url": "https://www.zhalantun.gov.cn/News/show/1184147.html",
       "count": 8,
       "asOf": null,
-      "note": "官网乡情“全乡共下辖”列出8个行政村，另列2个社区不计。官网原称南木鄂伦春民族乡，与2023统计乡名有差异，8村逐名一致。",
       "sourceTown": "南木鄂伦春民族乡",
-      "category": "政府简介",
+      "category": "政府乡情简介",
+      "note": "既有市政府乡情简介列8个行政村、2社区。8村与历史表逐名相同，乡名前多“南木”，保留来源乡名，未标统计时点。",
       "sourceId": "150783-3759d333df",
       "published": "2026-02-28",
       "title": "南木鄂伦春民族乡"
-    }
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2021/15/150783.html",
+        "count": 8,
+        "asOf": "2021-10",
+        "sourceTown": "鄂伦春民族乡",
+        "category": "历史统计表（二手）",
+        "note": "2021年10月历史表在“鄂伦春民族乡”下列8项，不含社区、居委会。乡名未带“南木”。8个村名与2026年南木鄂伦春民族乡简介逐一相同。",
+        "sourceId": "150783-89e1149849",
+        "published": null,
+        "title": "扎兰屯市行政区划（2021年）"
+      },
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150783.html",
+        "count": 8,
+        "asOf": "2019-10",
+        "sourceTown": "鄂伦春民族乡",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“鄂伦春民族乡”下列8项，不含社区、居委会。乡名未带“南木”。8个村名与2026年南木鄂伦春民族乡简介逐一相同。",
+        "sourceId": "150783-5034bb40d9",
+        "published": null,
+        "title": "扎兰屯市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150784001",
@@ -1325,17 +2122,67 @@
     "code": "150802400",
     "url": "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261124_619313.html",
     "title": "临河区2026年粮油规模种植主体单产提升项目拟奖补主体及奖补资金情况公示",
-    "checkedOn": "2026-12-19",
     "published": "2026-11-24",
-    "note": "项目拟奖补公示·地名列有狼山农场的七分场、九分场。仅取项目公示中镇村或农场分场明确连写的用字，保留分场原称。未列全辖区，不含种植主体和人员信息。"
+    "checkedOn": "2026-12-19",
+    "note": "2026年11月24日公示用“狼山农场”简称，列七分场、九分场。另查市农灌井典型井分布表第30项有十分场。未见十一分场完整建制表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150802.html",
+      "count": 11,
+      "asOf": "2021-10",
+      "sourceTown": "狼山农场",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“狼山农场”下列11项，不含社区、居委会。原称狼山农场，非农牧业发展有限公司全称。",
+      "sourceId": "150802-30214d0466",
+      "published": null,
+      "title": "巴彦淖尔市临河区行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150802.html",
+        "count": 11,
+        "asOf": "2019-10",
+        "sourceTown": "狼山农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“狼山农场”下列11项，不含社区、居委会。原称狼山农场，非农牧业发展有限公司全称。",
+        "sourceId": "150802-8cbd7029c2",
+        "published": null,
+        "title": "巴彦淖尔市临河区行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150802401",
-    "url": "https://www.linhe.gov.cn/zwgk/fdzdgknr/zcwj/202610/t20261020_611372.html",
-    "title": "临河区人民政府办公室 关于印发《巴彦淖尔市临河区美丽乡村建设实施方案》的通知",
+    "url": "https://bynr.gov.cn/zfxxgk/fdzdgk/cxjs/202608/t20260811_507553.html",
+    "title": "临河农场供水管网改造工程提速",
+    "published": "2026-08-11",
     "checkedOn": "2026-12-19",
-    "published": "2026-10-20",
-    "note": "临河区美丽乡村实施方案列临农农牧业发展有限公司为相关单位，未列下属分场。"
+    "note": "2026年8月11日市政府报道写“临河农场十分场、十一分场”，另有农灌井第32项八分场。原文农场名未写公司全称，建制和全表仍需核实。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150802.html",
+      "count": 11,
+      "asOf": "2021-10",
+      "sourceTown": "临河农场",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“临河农场”下列11项，不含社区、居委会。原称临河农场，不能仅凭名称推定与临农农牧业发展有限公司的建制关系。",
+      "sourceId": "150802-30214d0466",
+      "published": null,
+      "title": "巴彦淖尔市临河区行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150802.html",
+        "count": 11,
+        "asOf": "2019-10",
+        "sourceTown": "临河农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“临河农场”下列11项，不含社区、居委会。原称临河农场，不能仅凭名称推定与临农农牧业发展有限公司的建制关系。",
+        "sourceId": "150802-8cbd7029c2",
+        "published": null,
+        "title": "巴彦淖尔市临河区行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150821102",
@@ -1371,11 +2218,12 @@
   },
   {
     "code": "150821402",
-    "url": "https://www.lg.gov.cn/bmzz/csgxj/zwdt/ynyw/content/post_10393188.html",
-    "title": "民生连民心 点滴皆用情——2022年自然资源工作系列述评之服务民生篇",
-    "published": "2023-01-20",
+    "url": "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150801/gpx-tender/2024/9/13/402881cc9125c4040191ea92ec1e46f2.pdf",
+    "title": "巴彦淖尔市农灌井“以电折水系数率定项目”典型机电井基础信息分布表",
+    "published": null,
     "checkedOn": "2026-12-19",
-    "note": "2022年8月24日发证段落。原文为五原县荣丰办事处义丰村，与统计底表五原县隆兴昌镇荣丰办事处称谓不同，仅作县内候选。"
+    "note": "机电井分布表第7项写“五原县荣丰办事处”“迎丰村”，此前另见义丰村。保留荣丰办事处简称，未核到六村现行全表。另查到荣义村、永星村，加上迎丰村、义丰村共4个办事处简称用例。未将旧荣丰乡或隆兴昌镇名单当作现办事处整表。",
+    "rechecked": "2.4.0"
   },
   {
     "code": "150822200",
@@ -1387,67 +2235,397 @@
   },
   {
     "code": "150822400",
-    "url": "https://www.bynr.gov.cn/ywdt/tpxw/202602/t20260225_4951.html",
-    "title": "贺伟华深入磴口县调研指导黄河防凌、春耕备耕和高标准农田建设工作",
+    "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+    "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+    "published": "2026-11-11",
     "checkedOn": "2026-12-19",
-    "published": "2026-02-25",
-    "note": "正文列有乌兰布和农场的五分场。采用正文的农场简称和分场名，不能由单一分场推定农场法人现名或其余分场序列。"
+    "note": "2026年11月11日县政府河湖长公示用“乌兰布和农场公司”。按一至八分场分列8项，数量与2023年分场数相同。仅能确认附件第三节的分场级责任范围，不能证明分场建制全表。",
+    "rechecked": "2.4.0",
+    "farmGroups": {
+      "code": "150822400",
+      "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+      "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+      "published": "2026-11-11",
+      "checkedOn": "2026-12-19",
+      "attachment": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+      "sourceTown": "乌兰布和农场公司",
+      "groups": [
+        "一分场",
+        "二分场",
+        "三分场",
+        "四分场",
+        "五分场",
+        "六分场",
+        "七分场",
+        "八分场"
+      ],
+      "coverage": "河湖长公示第三节分场级责任范围逐项列全，分场建制完整性未确认",
+      "note": "按一至八分场分列8项，数量与2023年分场数相同。"
+    },
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150822.html",
+      "count": 8,
+      "asOf": "2021-10",
+      "sourceTown": "磴口县农垦乌兰布和农场有限责任公司",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“磴口县农垦乌兰布和农场有限责任公司”下列8项，不含社区、居委会。列一至八分场，保留原表的分场称谓。",
+      "sourceId": "150822-2992f6a51b",
+      "published": null,
+      "title": "磴口县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150822.html",
+        "count": 8,
+        "asOf": "2019-10",
+        "sourceTown": "乌兰布和农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“乌兰布和农场”下列8项，不含社区、居委会。列一至八分场，保留原表的分场称谓。",
+        "sourceId": "150822-f38f7a2a4b",
+        "published": null,
+        "title": "磴口县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150822401",
-    "url": "https://www.cneb.gov.cn/yjxx/csyj/20260722/t20260722_527723976.html",
-    "title": "内蒙古巴彦淖尔市磴口县发布高温橙色预警",
+    "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+    "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+    "published": "2026-11-11",
     "checkedOn": "2026-12-19",
-    "published": "2026-07-22",
-    "note": "磴口县预警将巴彦套海农场列作地名，未分列下属分场。"
+    "note": "2026年11月11日县政府河湖长公示用“巴彦套海农场公司”。原列5组，含“三分场、机械队”和“四、八分场”。底表另有机械生产队和九分场，分组和称谓均有差异。仅能确认附件第三节的分场级责任范围，不能证明分场建制全表。",
+    "rechecked": "2.4.0",
+    "farmGroups": {
+      "code": "150822401",
+      "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+      "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+      "published": "2026-11-11",
+      "checkedOn": "2026-12-19",
+      "attachment": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+      "sourceTown": "巴彦套海农场公司",
+      "groups": [
+        "一二分场",
+        "三分场、机械队",
+        "四、八分场",
+        "五、七分场",
+        "六分场"
+      ],
+      "coverage": "河湖长公示第三节分场级责任范围逐项列全，分场建制完整性未确认",
+      "note": "原列5组，含“三分场、机械队”和“四、八分场”。底表另有机械生产队和九分场，分组和称谓均有差异。"
+    },
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150822.html",
+      "count": 8,
+      "asOf": "2021-10",
+      "sourceTown": "磴口县农垦巴彦套海农场有限责任公司",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“磴口县农垦巴彦套海农场有限责任公司”下列8项，不含社区、居委会。包括机械生产队和九分场。未将生产队计作行政村。",
+      "sourceId": "150822-2992f6a51b",
+      "published": null,
+      "title": "磴口县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150822.html",
+        "count": 8,
+        "asOf": "2019-10",
+        "sourceTown": "巴彦套海农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“巴彦套海农场”下列8项，不含社区、居委会。包括机械生产队和九分场。未将生产队计作行政村。",
+        "sourceId": "150822-f38f7a2a4b",
+        "published": null,
+        "title": "磴口县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150822402",
-    "url": "https://www.bynr.gov.cn/ywdt/zwdt/202611/t20261106_615060.html",
-    "title": "贺伟华深入磴口县宣讲党的二十届五中全会精神 调研督导重点工作推进情况",
+    "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+    "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+    "published": "2026-11-11",
     "checkedOn": "2026-12-19",
-    "published": "2026-11-06",
-    "note": "正文列有哈腾套海农场的九分场。采用正文的农场简称和分场名，不能由单一分场推定农场法人现名或其余分场序列。"
+    "note": "2026年11月11日县政府河湖长公示用“哈腾套海农场公司”。8组涉及一至十分场，原文把一与四、七与九分别合列。仅能确认附件第三节的分场级责任范围，不能证明分场建制全表。",
+    "rechecked": "2.4.0",
+    "farmGroups": {
+      "code": "150822402",
+      "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+      "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+      "published": "2026-11-11",
+      "checkedOn": "2026-12-19",
+      "attachment": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+      "sourceTown": "哈腾套海农场公司",
+      "groups": [
+        "一、四分场",
+        "二分场",
+        "三分场",
+        "五分场",
+        "六分场",
+        "七、九分场",
+        "八分场",
+        "十分场"
+      ],
+      "coverage": "河湖长公示第三节分场级责任范围逐项列全，分场建制完整性未确认",
+      "note": "8组涉及一至十分场，原文把一与四、七与九分别合列。"
+    },
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150822.html",
+      "count": 11,
+      "asOf": "2021-10",
+      "sourceTown": "磴口县农垦哈腾套海农场有限责任公司",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“磴口县农垦哈腾套海农场有限责任公司”下列11项，不含社区、居委会。含十一分场，2023年仅见10项，不凭数量推断撤并。",
+      "sourceId": "150822-2992f6a51b",
+      "published": null,
+      "title": "磴口县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150822.html",
+        "count": 11,
+        "asOf": "2019-10",
+        "sourceTown": "哈腾套海农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“哈腾套海农场”下列11项，不含社区、居委会。含十一分场，2023年仅见10项，不凭数量推断撤并。",
+        "sourceId": "150822-f38f7a2a4b",
+        "published": null,
+        "title": "磴口县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150822403",
-    "url": "https://www.bynr.gov.cn/ywdt/qxqdt/202607/t20260731_492369.html",
-    "title": "磴口县：沃土兴农绘丰景 产业富民谱新篇",
+    "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+    "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+    "published": "2026-11-11",
     "checkedOn": "2026-12-19",
-    "published": "2026-07-31",
-    "note": "磴口县报道只称包尔盖农场，不足以复核分场序列。"
+    "note": "2026年11月11日县政府河湖长公示用“包尔盖农场公司”。列7组，未在分场级标题中见七分场，不能据此推定撤并。仅能确认附件第三节的分场级责任范围，不能证明分场建制全表。",
+    "rechecked": "2.4.0",
+    "farmGroups": {
+      "code": "150822403",
+      "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+      "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+      "published": "2026-11-11",
+      "checkedOn": "2026-12-19",
+      "attachment": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+      "sourceTown": "包尔盖农场公司",
+      "groups": [
+        "一分场",
+        "二分场",
+        "三分场",
+        "四、八分场",
+        "五、九分场",
+        "六分场",
+        "十分场"
+      ],
+      "coverage": "河湖长公示第三节分场级责任范围逐项列全，分场建制完整性未确认",
+      "note": "列7组，未在分场级标题中见七分场，不能据此推定撤并。"
+    },
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150822.html",
+      "count": 10,
+      "asOf": "2021-10",
+      "sourceTown": "磴口县农垦包尔盖农场有限责任公司",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“磴口县农垦包尔盖农场有限责任公司”下列10项，不含社区、居委会。原表列一至十分场，不能按河湖长责任范围合并地名。",
+      "sourceId": "150822-2992f6a51b",
+      "published": null,
+      "title": "磴口县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150822.html",
+        "count": 10,
+        "asOf": "2019-10",
+        "sourceTown": "包尔盖农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“包尔盖农场”下列10项，不含社区、居委会。原表列一至十分场，不能按河湖长责任范围合并地名。",
+        "sourceId": "150822-f38f7a2a4b",
+        "published": null,
+        "title": "磴口县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150822404",
-    "url": "https://wlgdj.bynr.gov.cn/zwfw/ggfw/202310/t20231016_327020.html",
-    "title": "内蒙古自治区星级家庭旅游接待户名录",
+    "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+    "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+    "published": "2026-11-11",
     "checkedOn": "2026-12-19",
-    "published": "2023-04-19",
-    "note": "公示或名录内地点栏列有纳林套海农场的五分场。采用正文的农场简称和分场名，不能由单一分场推定农场法人现名或其余分场序列。"
+    "note": "2026年11月11日县政府河湖长公示用“纳林套海农场公司”。原列4组，未在分场级标题中见十一分场，不推断建制调整。仅能确认附件第三节的分场级责任范围，不能证明分场建制全表。",
+    "rechecked": "2.4.0",
+    "farmGroups": {
+      "code": "150822404",
+      "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+      "url": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+      "published": "2026-11-11",
+      "checkedOn": "2026-12-19",
+      "attachment": "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+      "sourceTown": "纳林套海农场公司",
+      "groups": [
+        "一二分场",
+        "三、九分场",
+        "四五分场",
+        "六七分场"
+      ],
+      "coverage": "河湖长公示第三节分场级责任范围逐项列全，分场建制完整性未确认",
+      "note": "原列4组，未在分场级标题中见十一分场，不推断建制调整。"
+    },
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150822.html",
+      "count": 9,
+      "asOf": "2021-10",
+      "sourceTown": "磴口县农垦纳林套海农场有限责任公司",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“磴口县农垦纳林套海农场有限责任公司”下列9项，不含社区、居委会。包括九分场、十一分场，不按序号补八、十分场。",
+      "sourceId": "150822-2992f6a51b",
+      "published": null,
+      "title": "磴口县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150822.html",
+        "count": 9,
+        "asOf": "2019-10",
+        "sourceTown": "纳林套海农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“纳林套海农场”下列9项，不含社区、居委会。包括九分场、十一分场，不按序号补八、十分场。",
+        "sourceId": "150822-f38f7a2a4b",
+        "published": null,
+        "title": "磴口县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150822405",
-    "url": "https://www.forestry.gov.cn/c/www/gkzbgg/515684.jhtml",
-    "title": "中国林业科学研究院沙漠林业实验中心沙棘国家林木种质资源库建设项目专用仪器购置竞争性磋商公告",
+    "url": "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+    "title": "绿进沙退 科技助力",
+    "published": "2023-07-24",
     "checkedOn": "2026-12-19",
-    "published": "2023-08-04",
-    "note": "林木种质库介绍只涉及沙漠林业实验中心，未列所属村级统计单元。"
+    "note": "国家林草局2023年报道明确中心下辖四个实验场，逐一可定位。原称为第一至第四实验场，底表为一至四实验场村委会，不能自动视为同一建制。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+      "count": 4,
+      "asOf": null,
+      "sourceTown": "中国林业科学研究院沙漠林业实验中心",
+      "category": "政府报道（实验场）",
+      "note": "原文明确下辖4个实验场，正文分别出现第一、第二、第三、第四实验场。只列科研实验场，不作为行政村建制表。",
+      "sourceId": "150822-9149ced2db",
+      "published": "2023-07-24",
+      "title": "绿进沙退 科技助力"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2021/15/150822.html",
+        "count": 4,
+        "asOf": "2021-10",
+        "sourceTown": "沙漠林业实验中心农场",
+        "category": "历史统计表（二手）",
+        "note": "2021年10月历史表在“沙漠林业实验中心农场”下列4项，不含社区、居委会。原乡级名为沙漠林业实验中心农场，不以实验场名推定村委会名。",
+        "sourceId": "150822-2992f6a51b",
+        "published": null,
+        "title": "磴口县行政区划（2021年）"
+      },
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150822.html",
+        "count": 4,
+        "asOf": "2019-10",
+        "sourceTown": "沙漠林业实验中心农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“沙漠林业实验中心农场”下列4项，不含社区、居委会。原乡级名为沙漠林业实验中心农场，不以实验场名推定村委会名。",
+        "sourceId": "150822-f38f7a2a4b",
+        "published": null,
+        "title": "磴口县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150823200",
-    "url": "https://www.bynr.gov.cn/zfxxgk/fdzdgk/zdlyxx/zdxm/202504/t20250422_23457.html",
-    "title": "我市一批项目向“绿”奔跑",
+    "url": "https://www.wltqq.gov.cn/zjqq/xzqh/",
+    "title": "行政区划 · 额尔登布拉格苏木",
+    "published": null,
     "checkedOn": "2026-12-19",
-    "published": "2025-04-22",
-    "note": "项目涉及的灌溉管网列有额尔登布拉格苏木的阿日齐嘎查、赛忽洞嘎查、白彦花嘎查、阿力奔嘎查、公忽洞嘎查、西羊场嘎查。工程涉及六个嘎查，保留原文用字，不推定覆盖全苏木。"
+    "note": "旗政府简介载辖7个嘎查。公开规划“镇村体系规划”分级合计亦为7，索引正文写公忽同嘎查，历史材料写公忽洞嘎查。新名单用字待核。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150823.html",
+      "count": 7,
+      "asOf": "2021-10",
+      "sourceTown": "额尔登布拉格苏木",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“额尔登布拉格苏木”下列7项，不含社区、居委会。保留7个嘎查原写，不补“村”。",
+      "sourceId": "150823-69297250ad",
+      "published": null,
+      "title": "乌拉特前旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150823.html",
+        "count": 7,
+        "asOf": "2019-10",
+        "sourceTown": "额尔登布拉格苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“额尔登布拉格苏木”下列7项，不含社区、居委会。保留7个嘎查原写，不补“村”。",
+        "sourceId": "150823-744ebf7097",
+        "published": null,
+        "title": "乌拉特前旗行政区划（2019年）"
+      },
+      {
+        "url": "https://www.xzqh.org/html/show/nm/35264.html",
+        "count": 7,
+        "asOf": "2012",
+        "sourceTown": "额尔登布拉格苏木",
+        "category": "二手历史资料",
+        "note": "仅为2012年二手历史整表。旗政府后续乡情简介称辖7个嘎查但未逐名列出，规划文本中“公忽同”与“公忽洞”存异。",
+        "sourceId": "150823-f64267c80b",
+        "published": null,
+        "title": "乌拉特前旗额尔登布拉格苏木 · 2012年代码及城乡分类"
+      }
+    ]
   },
   {
     "code": "150823201",
-    "url": "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202611/t20261117_617082.html",
-    "title": "关于处置沙德格苏木金矿尾渣堆的公告",
+    "url": "https://www.wltqq.gov.cn/zjqq/xzqh/202512/t20251210_212794.html",
+    "title": "沙德格苏木",
+    "published": "2026-07-15",
     "checkedOn": "2026-12-19",
-    "published": "2026-11-16",
-    "note": "正文列有沙德格苏木的呼和温都尔嘎查。仅是有关事项的地名用例，未提供完整村级名录。"
+    "note": "2026年7月15日旗政府行政区划页明示全苏木4个嘎查并按从东至西顺序列全。统计底表多“村”字，保留通名差异。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.wltqq.gov.cn/zjqq/xzqh/202512/t20251210_212794.html",
+      "count": 4,
+      "asOf": null,
+      "sourceTown": "沙德格苏木",
+      "category": "政府简介",
+      "note": "旗政府网站行政区划栏目“下辖四个嘎查”后从东至西列出毕克梯、呼和温都尔、沙德格、海流斯太四个嘎查。原文无名单统计截止日。",
+      "sourceId": "150823-1df5f53cc1",
+      "published": "2026-07-15",
+      "title": "沙德格苏木"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2021/15/150823.html",
+        "count": 4,
+        "asOf": "2021-10",
+        "sourceTown": "沙德格苏木",
+        "category": "历史统计表（二手）",
+        "note": "2021年10月历史表在“沙德格苏木”下列4项，不含社区、居委会。保留海流斯太、毕克梯等嘎查原写，不据此归并异名。",
+        "sourceId": "150823-69297250ad",
+        "published": null,
+        "title": "乌拉特前旗行政区划（2021年）"
+      },
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150823.html",
+        "count": 4,
+        "asOf": "2019-10",
+        "sourceTown": "沙德格苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“沙德格苏木”下列4项，不含社区、居委会。保留海流斯太、毕克梯等嘎查原写，不据此归并异名。",
+        "sourceId": "150823-744ebf7097",
+        "published": null,
+        "title": "乌拉特前旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150825102",
@@ -1493,17 +2671,67 @@
     "code": "150826500",
     "url": "https://www.bynr.gov.cn/ywdt/qxqdt/202611/t20261112_616218.html",
     "title": "杭后举办森林草原防灭火能力提升专题培训与实战演练",
-    "checkedOn": "2026-12-19",
     "published": "2026-11-12",
-    "note": "正文列有太阳庙农场的一分场。采用正文的农场简称和分场名，不能由单一分场推定农场法人现名或其余分场序列。"
+    "checkedOn": "2026-12-19",
+    "note": "市政府2026年11月报道见太阳庙农场一分场。另查2026年4月黄河灌区生态治理报道只到农场级，未见完整分场名单。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150826.html",
+      "count": 8,
+      "asOf": "2021-10",
+      "sourceTown": "太阳庙农场",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“太阳庙农场”下列8项，不含社区、居委会。原表只列一、三、四、五、六、七、八、九分场，不按序号补二分场。",
+      "sourceId": "150826-c1a9aa27d2",
+      "published": null,
+      "title": "杭锦后旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150826.html",
+        "count": 11,
+        "asOf": "2019-10",
+        "sourceTown": "太阳庙农场",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“太阳庙农场”下列11项，不含社区、居委会。含二分场村、十分场村、渔场村，后续年份范围不同。",
+        "sourceId": "150826-891d3c91ec",
+        "published": null,
+        "title": "杭锦后旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150921210",
-    "url": "https://wlcb.nmgbb.gov.cn/zzx/xzd_zzx/zxdt_zzx/tzgg_zzx/201904/t20190401_178511.html",
-    "title": "2018年度卓资县事业单位法人年度报告公示",
+    "url": "https://www.lvga.com/fagui/jjl/yxbx/1191830.shtml",
+    "title": "乌兰察布市人民政府办公厅关于进一步推进全市农村牧区银行卡助农取款服务网点建设的意见",
+    "published": "2026-05-31",
     "checkedOn": "2026-12-19",
-    "note": "事业单位住所栏可查大榆树乡的宿麻湾村、大榆树行政村、后房子行政村、麻地卜子行政村，未见全辖区逐村清单。",
-    "published": "2019-04-01"
+    "note": "转载于2026年5月31日的2013年助农取款服务文件，附件3-6。历史表载全乡16个，乡镇级以下15个，表内按服务范围列出15项。未见可核定当前名单的完整建制表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150921.html",
+      "count": 16,
+      "asOf": "2021-10",
+      "sourceTown": "大榆树乡",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“大榆树乡”下列16项，不含社区、居委会。末项作马连坝村，与2023年马莲坝村用字不同。",
+      "sourceId": "150921-cd11ddcc84",
+      "published": null,
+      "title": "卓资县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150921.html",
+        "count": 16,
+        "asOf": "2019-10",
+        "sourceTown": "大榆树乡",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“大榆树乡”下列16项，不含社区、居委会。末项作马连坝村，与2023年马莲坝村用字不同。",
+        "sourceId": "150921-4eebf02855",
+        "published": null,
+        "title": "卓资县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150921211",
@@ -1515,19 +2743,69 @@
   },
   {
     "code": "150921212",
-    "url": "https://wlcb.nmgbb.gov.cn/zzx/xzd_zzx/zxdt_zzx/tzgg_zzx/201904/t20190401_178511.html",
-    "title": "2018年度卓资县事业单位法人年度报告公示",
+    "url": "https://huhehaote.pbc.gov.cn/huhehaote/129797/129815/129818/5483001/2025080511174375237/2020102618010621193.pdf#page=3",
+    "title": "行政许可信息公示表（2020年10月26日）",
+    "published": null,
     "checkedOn": "2026-12-19",
-    "note": "事业单位住所栏可查复兴乡的隆胜德行政村，未见全辖区逐村清单。",
-    "published": "2019-04-01"
+    "note": "取被许可人名称中的村民委员会原称。表头日期2020年10月26日，仅作历史用例。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150921.html",
+      "count": 8,
+      "asOf": "2021-10",
+      "sourceTown": "复兴乡",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“复兴乡”下列8项，不含社区、居委会。上高台、圪塔等8村逐列，未确认现行建制。",
+      "sourceId": "150921-cd11ddcc84",
+      "published": null,
+      "title": "卓资县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150921.html",
+        "count": 8,
+        "asOf": "2019-10",
+        "sourceTown": "复兴乡",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“复兴乡”下列8项，不含社区、居委会。上高台、圪塔等8村逐列，未确认现行建制。",
+        "sourceId": "150921-4eebf02855",
+        "published": null,
+        "title": "卓资县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150922105",
-    "url": "https://www.bjdch.gov.cn/ywdt/jddt/202610/t20261010_4895798.html",
-    "title": "东四街道党政商代表团深入化德县朝阳镇开展对口支援工作_街道动态_北京市东城区人民政府网站",
+    "url": "https://www.lvga.com/fagui/jjl/yxbx/1191830.shtml",
+    "title": "乌兰察布市人民政府办公厅关于进一步推进全市农村牧区银行卡助农取款服务网点建设的意见",
+    "published": "2026-05-31",
     "checkedOn": "2026-12-19",
-    "note": "协作考察报道列七号镇河谷农业发展有限公司，未列全镇行政村。",
-    "published": "2026-09-01"
+    "note": "转载于2026年5月31日的2013年助农取款服务文件，附件3-10。原表列全镇14个，乡镇级以下13项。仅为2013年服务范围。保留小公乌素村、黑沙图村、林场等原称。未见可核定当前名单的完整建制表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150922.html",
+      "count": 13,
+      "asOf": "2021-10",
+      "sourceTown": "七号镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“七号镇”下列13项，不含社区、居委会。苏计、林场等13村逐列，未确认现行建制。",
+      "sourceId": "150922-3ff510b478",
+      "published": null,
+      "title": "化德县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150922.html",
+        "count": 13,
+        "asOf": "2019-10",
+        "sourceTown": "七号镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“七号镇”下列13项，不含社区、居委会。苏计、林场等13村逐列，未确认现行建制。",
+        "sourceId": "150922-ee117634d7",
+        "published": null,
+        "title": "化德县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150922218",
@@ -1659,11 +2937,36 @@
   },
   {
     "code": "150925220",
-    "url": "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150925/gpx-template/2022/6/14/402881cd8140d59d01816173e90f2719.pdf",
-    "title": "凉城县天成乡规模化沙棘种植作业设计",
+    "url": "https://www.lvga.com/fagui/jjl/yxbx/1191830.shtml",
+    "title": "乌兰察布市人民政府办公厅关于进一步推进全市农村牧区银行卡助农取款服务网点建设的意见",
+    "published": "2026-05-31",
     "checkedOn": "2026-12-19",
-    "note": "2022年作业设计在河流概况中写“曹碾乡九号村”，不是完整村表。保留原文简称，不改写乡名。",
-    "published": null
+    "note": "转载于2026年5月31日的2013年助农取款服务文件，附件3-7。历史表载全乡4个，乡镇级以下3个，与2023年统计名单范围差异大。未见可核定当前名单的完整建制表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150925.html",
+      "count": 21,
+      "asOf": "2021-10",
+      "sourceTown": "曹碾满族乡",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“曹碾满族乡”下列21项，不含社区、居委会。曹碾、周泉等21村逐列，未确认现行建制。",
+      "sourceId": "150925-0faceedde2",
+      "published": null,
+      "title": "凉城县行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150925.html",
+        "count": 21,
+        "asOf": "2019-10",
+        "sourceTown": "曹碾满族乡",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“曹碾满族乡”下列21项，不含社区、居委会。曹碾、周泉等21村逐列，未确认现行建制。",
+        "sourceId": "150925-ead44fc9ad",
+        "published": null,
+        "title": "凉城县行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150926105",
@@ -1707,11 +3010,36 @@
   },
   {
     "code": "150926212",
-    "url": "https://www.wlcbnews.com.cn/pages/2026/11/06/a552a6c11b77498ba8f89a257a16cf16.html",
-    "title": "乌兰察布市驻嘎查村第一书记和工作队能力素质提升培训班举办",
+    "url": "https://szb.northnews.cn/nmgrb/html/2023-06/27/content_42721_210339.htm",
+    "title": "“群众的事就是我的自家事！”",
+    "published": "2023-06-27",
     "checkedOn": "2026-12-19",
-    "note": "驻村工作队培训报道可查老圈沟乡的察汉贲贲村，未见全辖区逐村清单。",
-    "published": "2026-11-06"
+    "note": "作者署名及文中到村任职段落均写老圈沟乡富河村。仅一处地名，未确认乡级全表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/150926.html",
+      "count": 8,
+      "asOf": "2021-10",
+      "sourceTown": "老圈沟乡",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“老圈沟乡”下列8项，不含社区、居委会。含庙沟村，2023年同段7项，不推断具体撤并关系。",
+      "sourceId": "150926-88b5395dfe",
+      "published": null,
+      "title": "察哈尔右翼前旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/150926.html",
+        "count": 11,
+        "asOf": "2019-10",
+        "sourceTown": "老圈沟乡",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“老圈沟乡”下列11项，不含社区、居委会。含民生、三股泉、毛虎沟、大卜子等村，2021年8项、2023年7项，不推断撤并。",
+        "sourceId": "150926-98bfd61eef",
+        "published": null,
+        "title": "察哈尔右翼前旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150927218",
@@ -1827,19 +3155,69 @@
   },
   {
     "code": "150981109",
-    "url": "https://www.nm.jcy.gov.cn/xwzx/mtbd2/202409/t20240909_6643875.shtml",
-    "title": "内蒙古法制报：建立协同保护机制共护中华历史文脉",
+    "url": "https://huhehaote.pbc.gov.cn/huhehaote/129797/129815/129818/5483001/2025080511174688790/2023082917425050148.pdf#page=4",
+    "title": "行政许可信息公示表（2021年11月5日）",
+    "published": null,
     "checkedOn": "2026-12-19",
-    "note": "丰镇市明长城大边西端地理位置可查红砂坝镇的小山村，未见全辖区逐村清单。",
-    "published": "2024-09-09"
+    "note": "第4页第32至34项股份经济合作社名称中出现红砂坝镇3个村名。合作社与村委会分开处理。表头日期为2021年11月5日。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150981.html",
+      "count": 9,
+      "asOf": "2021-10",
+      "sourceTown": "红砂坝镇",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“红砂坝镇”下列9项，不含社区、居委会。含九龙湾村，与2019年石庄沟村的列法不同。",
+      "sourceId": "150981-e7ec87a2ca",
+      "published": null,
+      "title": "丰镇市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150981.html",
+        "count": 9,
+        "asOf": "2019-10",
+        "sourceTown": "红砂坝镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“红砂坝镇”下列9项，不含社区、居委会。含石庄沟村，后表出现九龙湾村，不推断更名关系。",
+        "sourceId": "150981-7407fbd2c5",
+        "published": null,
+        "title": "丰镇市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150981207",
-    "url": "https://www.wlcbnews.com.cn/pages/2026/11/19/e0126d8fa52c496ba4ee0a6d112e96c9.html",
-    "title": "清家底 堵漏洞 立规矩——丰镇市浑源窑乡“三资”整治见实效",
+    "url": "https://www.lvga.com/fagui/jjl/yxbx/1191830.shtml",
+    "title": "乌兰察布市人民政府办公厅关于进一步推进全市农村牧区银行卡助农取款服务网点建设的意见",
+    "published": "2026-05-31",
     "checkedOn": "2026-12-19",
-    "note": "当地媒体报道全乡7个行政村均开展自查，未在报道中逐村列名。",
-    "published": "2026-11-19"
+    "note": "转载于2026年5月31日的2013年助农取款服务文件，附件3-1。转载表载全乡7个，乡镇级以下6个。旗杆梁村与底表棋杆梁村用字不同。未见可核定当前名单的完整建制表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/150981.html",
+      "count": 7,
+      "asOf": "2021-10",
+      "sourceTown": "浑源窑乡",
+      "category": "历史统计表（二手）",
+      "note": "2021年10月历史表在“浑源窑乡”下列7项，不含社区、居委会。浑源窑、棋杆梁等7村逐列，未确认现行建制。",
+      "sourceId": "150981-e7ec87a2ca",
+      "published": null,
+      "title": "丰镇市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/150981.html",
+        "count": 7,
+        "asOf": "2019-10",
+        "sourceTown": "浑源窑乡",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月历史表在“浑源窑乡”下列7项，不含社区、居委会。浑源窑、棋杆梁等7村逐列，未确认现行建制。",
+        "sourceId": "150981-7407fbd2c5",
+        "published": null,
+        "title": "丰镇市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "150981208",
@@ -1851,11 +3229,37 @@
   },
   {
     "code": "152201008",
-    "url": "https://www.xam.gov.cn/xamagri/2026-04/21/article_2026042116461895218.html",
-    "title": "兴安盟土壤地温监测简报 （2026年第4期）",
+    "url": "https://www.xam.gov.cn/xam/2020-12/17/article_2024041412153394492.html",
+    "title": "兴安盟“散乱污”工业企业综合整治清单",
+    "published": "2020-12-17",
     "checkedOn": "2026-12-19",
-    "note": "“乌市”组监测点原称“城郊办事处红星村”。2023底表乡级名为城郊街道，保留两种写法，不自动认定等同。",
-    "published": "2026-04-16"
+    "note": "整治清单中乡镇作城郊乡办事处，地点为永联嘎查东山。只能佐证旧地名，街道隶属及现行名单仍待核实。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/152201.html",
+      "count": 6,
+      "asOf": "2021-10",
+      "sourceTown": "城郊街道",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计6项。永联嘎查和红光等5个村逐项列出。",
+      "sourceId": "152201-8b28f23949",
+      "published": null,
+      "title": "乌兰浩特市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152201.html",
+        "count": 6,
+        "asOf": "2019-10",
+        "sourceTown": "城郊街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "152201-8810f26955",
+        "published": null,
+        "title": "乌兰浩特市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "152201009",
@@ -1979,19 +3383,71 @@
   },
   {
     "code": "152223404",
-    "url": "https://www.xam.gov.cn/xam/2023-06/25/article_2024041412142049762.html",
-    "title": "兴安盟构建四通八达“新坐标”：振兴乡村致富路",
+    "url": "https://xzqh.org/show/china/2019/15/152223.html",
+    "title": "扎赉特旗行政区划（2019年）",
+    "published": null,
     "checkedOn": "2026-12-19",
-    "note": "交通报道提到白音化嘎查。另有独立材料提到塔西、西胡日台，均写“种畜繁育中心”。未据此认定等同于统计口径的“种畜场”。",
-    "published": "2023-02-16"
+    "note": "2019年资料按种畜场列三个嘎查，与2023年底表的嘎查委会名称不同。近年地方材料作种畜繁育中心，未找到可说明两者关系的整表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/152223.html",
+      "count": 3,
+      "asOf": "2021-10",
+      "sourceTown": "种畜场",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计3项。保留种畜场原称及3个嘎查，不推定与现有机构同一。",
+      "sourceId": "152223-dd9c975137",
+      "published": null,
+      "title": "扎赉特旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://xzqh.org/show/china/2019/15/152223.html",
+        "count": 3,
+        "asOf": "2019-10",
+        "sourceTown": "种畜场",
+        "category": "历史统计表（二手）",
+        "note": "2019年资料按种畜场列三个嘎查，与2023年底表的嘎查委会名称不同。近年地方材料作种畜繁育中心，未找到可说明两者关系的整表。",
+        "sourceId": "152223-3bd28caae3",
+        "published": null,
+        "title": "扎赉特旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "152502001",
-    "url": "https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/zdlyxxgk/ywjy/2025082214222378912/index.html",
-    "title": "〖招生方案、范围〗2025年秋季公办幼儿园适龄幼儿入园工作实施方案_锡林浩特市人民政府",
+    "url": "https://www.xilinhaote.gov.cn/credit/news/MS0tLw",
+    "title": "【锡林浩特：志愿暖冰雪 文化进社区】",
+    "published": "2026-12-10",
     "checkedOn": "2026-12-19",
-    "note": "振兴幼儿园招生范围写希日塔拉街道办事处一棵树社区，不能等同于一棵树村。",
-    "published": "2025-08-22"
+    "note": "志愿服务报道写希日塔拉街道一棵树社区，不能据此将一棵树村委会改名。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/152502.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "希日塔拉街道",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计1项。仅列一棵树村，不含其他社区及居委会。",
+      "sourceId": "152502-7a6835d429",
+      "published": null,
+      "title": "锡林浩特市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152502.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "希日塔拉街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "152502-d4bdd9b005",
+        "published": null,
+        "title": "锡林浩特市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "152502003",
@@ -2003,27 +3459,106 @@
   },
   {
     "code": "152502004",
-    "url": "https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/zdlyxxgk/ylfw/2025111116293265584/index.html",
-    "title": "锡林浩特市安康服务站：助推精康融合_锡林浩特市人民政府",
+    "url": "https://www.xilinhaote.gov.cn/xilinhaote/xwzx/bmdt/2026092809195166281/index.html",
+    "title": "楚古兰街道“街坊共治·实事记”之人居环境焕新篇：聚力环境综合整治绘就宜居生活画卷",
+    "published": "2026-09-28",
     "checkedOn": "2026-12-19",
-    "note": "报道明确写楚古兰街道奶牛新村社区，不将社区拆作奶牛新村。",
-    "published": "2025-11-14"
+    "note": "街道整治报道用奶牛新村社区，2025年招生文件用奶牛新村居委会。两者均不能确认奶牛新村村委会现状。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/152502.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "楚古兰街道",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计1项。仅列奶牛新村，不含其他社区及居委会。",
+      "sourceId": "152502-7a6835d429",
+      "published": null,
+      "title": "锡林浩特市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152502.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "楚古兰街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "152502-d4bdd9b005",
+        "published": null,
+        "title": "锡林浩特市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "152502005",
-    "url": "https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/zdlyxxgk/ywjy/2025082214222378912/index.html",
-    "title": "〖招生方案、范围〗2025年秋季公办幼儿园适龄幼儿入园工作实施方案_锡林浩特市人民政府",
+    "url": "https://sthjj.xlgl.gov.cn/eportal/ui?articleKey=c5cf69c8c209496fb868b2450a9838cc&columnId=b5c41993a99742278106f6046bec54d7&pageId=d0852b6bbaaa4031b97493c643f1e6a0",
+    "title": "锡林浩特市额尔敦街道打造“童享邻里家”儿童友好品牌",
+    "published": "2026-04-22",
     "checkedOn": "2026-12-19",
-    "note": "幼儿园招生划片列额尔敦街道办事处新兴社区，不能据此认定为新兴村。",
-    "published": "2025-08-22"
+    "note": "儿童友好服务报道提到新兴社区，未交代新兴村委会沿革或农村部分是否完整。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/152502.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "额尔敦街道",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计1项。仅列新兴村，不含其他社区及居委会。",
+      "sourceId": "152502-7a6835d429",
+      "published": null,
+      "title": "锡林浩特市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152502.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "额尔敦街道",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "152502-d4bdd9b005",
+        "published": null,
+        "title": "锡林浩特市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "152502502",
-    "url": "https://www.xilinhaote.gov.cn/xilinhaote/zwgk/zfxxgkzl/fdzdgknr/zdlyxxgk/ywjy/2026082611543559332/index.html",
-    "title": "〖招生方案、范围〗锡林浩特市2026年秋季小学一年级新生划片方案_锡林浩特市人民政府",
+    "url": "https://www.xilinhaote.gov.cn/xilinhaote/xwzx/xsyw/2024072410124294076/index.html",
+    "title": "锡林浩特市：草原枫桥“综治乌日特”平安志愿助力源头防控",
+    "published": "2024-07-24",
     "checkedOn": "2026-12-19",
-    "note": "招生政策单列毛登牧场，不含“毛登牧场嘎查”全称或嘎查名录。",
-    "published": "2026-08-26"
+    "note": "综治志愿服务报道提到毛登牧场，未分列嘎查。2017年督查报道出现的是毛登牧场居民委员会，无法确认嘎查全称。2019年代码表称毛登牧场嘎查，2021年同代码作毛登牧场。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/152502.html",
+      "count": 1,
+      "asOf": "2021-10",
+      "sourceTown": "毛登牧场",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计1项。原表152502502200仅写“毛登牧场”，不补“嘎查”。一分场和二分场尾号为500、501，另列在本次统计范围之外。",
+      "sourceId": "152502-7a6835d429",
+      "published": null,
+      "title": "锡林浩特市行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152502.html",
+        "count": 1,
+        "asOf": "2019-10",
+        "sourceTown": "毛登牧场",
+        "statisticalSection": true,
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制，按村级代码末三位以2开头的条目计1项。152502502200原文“毛登牧场嘎查”。另有一分场生活区、二分场生活区，尾号500、501，不计在嘎查内。",
+        "sourceId": "152502-d4bdd9b005",
+        "published": null,
+        "title": "锡林浩特市行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "152522200",
@@ -2067,19 +3602,72 @@
   },
   {
     "code": "152524100",
-    "url": "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025120317141182614/index.html",
-    "title": "内蒙古锡林郭勒盟苏尼特右旗赛汉塔拉镇查干胡舒嘎查以工代赋乡村道路建设项目社会稳定风险评估公示_苏尼特右旗人民政府",
+    "url": "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026071716382772378/index.html",
+    "title": "内蒙古自治区锡林郭勒盟苏尼特右旗马产业农文旅综合体项目社会稳定风险评估公示",
+    "published": "2026-07-17",
     "checkedOn": "2026-12-19",
-    "note": "以工代赈项目名称可查赛汉塔拉镇的查干胡舒嘎查，未见全辖区逐村清单。",
-    "published": "2025-12-03"
+    "note": "项目公示提到都呼木、查干呼舒两个嘎查。查干呼舒与底表查干胡舒有异文，未列全镇。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/152524.html",
+      "count": 8,
+      "asOf": "2021-10",
+      "sourceTown": "赛汉塔拉镇",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计8项。原称有7条带“(社区)”，另1条为“脑敏塔拉嘎查(村)(居委会)”。括注照录，不据此推断机构名称。",
+      "sourceId": "152524-a06cc04848",
+      "published": null,
+      "title": "苏尼特右旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152524.html",
+        "count": 8,
+        "asOf": "2019-10",
+        "sourceTown": "赛汉塔拉镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。",
+        "sourceId": "152524-c4ebc46715",
+        "published": null,
+        "title": "苏尼特右旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "152524101",
-    "url": "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026090115571637047/index.html",
-    "title": "苏尼特右旗现代农牧业（苏尼特双峰驼）产业园建设项目建设内容及补贴扶持对象公示（第三批）_苏尼特右旗人民政府",
+    "url": "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026010717042049737/index.html",
+    "title": "内蒙古锡林郭勒盟苏尼特右旗朱日和镇五个行政村集中供水工程提档升级项目社会稳定风险评估公示",
+    "published": "2026-01-08",
     "checkedOn": "2026-12-19",
-    "note": "双峰驼产业园建设公示可查朱日和镇的敦达乌苏嘎查，未见全辖区逐村清单。",
-    "published": "2026-08-24"
+    "note": "供水工程公示逐一列了5个行政村。旗政府苏尼特羊产业方案另提到10个嘎查，故不计为全镇嘎查村整表。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/152524.html",
+      "count": 15,
+      "asOf": "2021-10",
+      "sourceTown": "朱日和镇",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计15项。原表5个村名、10个嘎查名均有“(社区)”括注，保留原文。",
+      "sourceId": "152524-a06cc04848",
+      "published": null,
+      "title": "苏尼特右旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152524.html",
+        "count": 15,
+        "asOf": "2019-10",
+        "sourceTown": "朱日和镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。朱日和镇下乌兰村社区、榆树村社区保留原称。",
+        "sourceId": "152524-c4ebc46715",
+        "published": null,
+        "title": "苏尼特右旗行政区划（2019年）",
+        "statisticalSection": true
+      }
+    ]
   },
   {
     "code": "152524102",
@@ -2091,11 +3679,38 @@
   },
   {
     "code": "152525103",
-    "url": "https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/zdlyxx/spaq/2023092815160889730/index.html",
-    "title": "〖置顶〗食品生产加工小作坊基本信息_东乌珠穆沁旗人民政府",
+    "url": "https://www.dwq.gov.cn/dwq/zwgk/zfxxgkzl/fdzdgknr/zdlyxx/snbt/b2a6195c124649e39c5a4d45d10fe2bc/index.html",
+    "title": "内蒙古自治区2022年度东乌珠穆沁旗补贴小型清粪装载机机具结算明细表",
+    "published": "2022-10-20",
     "checkedOn": "2026-12-19",
-    "note": "旗市监局加工场所栏写“满都胡宝拉格镇满都宝力格嘎查”，乡级与2023统计名“满都呼宝拉格镇”用字有异，未找到完整嘎查表。",
-    "published": "2024-09-26"
+    "note": "农机补贴结算明细表含满都胡宝拉格镇和满都宝力格镇两种写法。仅取嘎查名，不能合并成全镇现行名单。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://xzqh.org/show/china/2021/15/152525.html",
+      "count": 5,
+      "asOf": "2021-10",
+      "sourceTown": "满都胡宝拉格镇",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计5项。原乡名及嘎查名用“胡”，与2023年“呼”有别。含208宝格达乌拉农村牧区社区，只计代码项数，不视作嘎查。",
+      "sourceId": "152525-a8cf7db8a5",
+      "published": null,
+      "title": "东乌珠穆沁旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152525.html",
+        "count": 5,
+        "asOf": "2019-10",
+        "sourceTown": "满都胡宝拉格镇",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。满都胡宝拉格镇段含宝格达乌拉农村牧区社区，列入历史代码项数，不能将其当作嘎查。",
+        "sourceId": "152525-330a5f81da",
+        "published": null,
+        "title": "东乌珠穆沁旗行政区划（2019年）",
+        "statisticalSection": true
+      }
+    ]
   },
   {
     "code": "152525104",
@@ -2107,11 +3722,37 @@
   },
   {
     "code": "152528201",
-    "url": "https://www.nmxhq.gov.cn/nmxhq/ywdt/tzgg/2026090712322114003/index.html",
-    "title": "关于2026年度扶持察哈尔羊产业发展项目实施后的公告_镶黄旗人民政府",
+    "url": "https://www.ccgp.gov.cn/cggg/dfgg/qtgg/202608/t20260818_27151497.htm",
+    "title": "镶黄旗农牧水利科技局宝格达音高勒苏木宝日达布苏嘎查购置察哈尔基础母羊项目（镶黄旗翁贡乌拉苏木伊和乌拉嘎查发展集体经济项目）(三次)废标公告",
+    "published": "2026-08-18",
     "checkedOn": "2026-12-19",
-    "note": "察哈尔羊产业项目地点可查宝格达音高勒苏木的宝力图嘎查，未见全辖区逐村清单。",
-    "published": "2026-09-03"
+    "note": "采购公告使用宝格达音高勒苏木宝日达布苏嘎查，原文作“高”。另查补贴表可核16个嘎查，但两者均不能确认全苏木清单。",
+    "rechecked": "2.4.0",
+    "fullList": {
+      "url": "https://www.xzqh.org/show/china/2021/15/152528.html",
+      "count": 21,
+      "asOf": "2021-10",
+      "sourceTown": "宝格达音髙勒苏木",
+      "statisticalSection": true,
+      "category": "历史统计表（二手）",
+      "note": "截至2021年10月，按村级代码末三位以2开头的条目计21项。保留乡级名的“髙”和哈音淖尔嘎查原文，不与2023年的哈日淖尔嘎查自动归并。",
+      "sourceId": "152528-30f4363a3c",
+      "published": null,
+      "title": "镶黄旗行政区划（2021年）"
+    },
+    "otherLists": [
+      {
+        "url": "https://www.xzqh.org/show/china/2019/15/152528.html",
+        "count": 21,
+        "asOf": "2019-10",
+        "sourceTown": "宝格达音髙勒苏木",
+        "category": "历史统计表（二手）",
+        "note": "2019年10月编制的历史统计代码表，按乡级下代码尾号2开头的条目逐一保留，不代表现行建制。表中用“髙”并列哈音淖尔嘎查，与2023年哈日淖尔嘎查有异文。",
+        "sourceId": "152528-4cca00668a",
+        "published": null,
+        "title": "镶黄旗行政区划（2019年）"
+      }
+    ]
   },
   {
     "code": "152530202",
