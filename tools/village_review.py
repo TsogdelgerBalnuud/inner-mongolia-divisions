@@ -51,12 +51,16 @@ def compare(item, candidates, clue=False):
     return ('同名待分辨' if candidates else '未对应'), None, None
 
 
+def valid_url(url, url_host):
+    host = url_host(url)
+    return url.startswith('https://') or (url.startswith('http://') and
+           (host.endswith('.gov.cn') or host in {'ydyl.china.com.cn', 'nm.people.com.cn'}))
+
+
 def validate_source(doc, url_host):
     code = doc['code']
     require(doc['scope'] in SCOPES and doc['title'] and doc['agency'] and doc['note'], f'{code} 来源信息不全')
-    host = url_host(doc['url'])
-    require(doc['url'].startswith('https://') or (doc['url'].startswith('http://')
-            and host.endswith('.gov.cn')), f'{code} 资料地址异常')
+    require(valid_url(doc['url'], url_host), f'{code} 资料地址异常')
     if doc.get('alternateUrl'):
         require(url_host(doc['alternateUrl']) and doc['alternateUrl'].startswith('https://'), f'{code} 补充链接异常')
     checked = date.fromisoformat(doc['checkedOn'])
@@ -190,7 +194,58 @@ def town_summary(names, records, in_county=True):
     return towns, missing
 
 
-def review(rows, regular, docs, audit, url_host):
+TOWN_FIELDS = ['县级代码','盟市','旗县区','2023统计乡级代码','2023统计乡级名称','2023嘎查村数',
+               '同乡同名数','尚无同乡同名数','有蒙古文参考数','有机构原称用例数','统计范围']
+AUDIT_FIELDS = ['复查结果','复查资料','复查网址','网页发布日期','查阅日','复查说明','整表来源类型',
+                '整表原文乡名','整表列名数','整表资料时点','整表发布日期','整表网址','整表范围说明','整表逐名原称']
+
+
+def town_audit(towns, others, counties, checks, url_host):
+    """Track an immutable cohort independently of current exact matches."""
+    entries = {r['code']: r for r in checks}
+    require(len(entries) == len(checks) and entries.keys() <= {t[3] for t in towns}, '复查乡级代码重复或超出旗县')
+    by_county = {r['code']: r for r in counties}
+    sources = {d['id']: d for row in counties for d in row['docs']}
+    reviewed, rows, progress = [], [], []
+    for base in towns + others:
+        county, area, name, code, town, total, hits, _, mn, orgs, _ = base
+        if code not in entries:
+            progress.append(base + [None] * len(AUDIT_FIELDS))
+            continue
+        a = entries[code].copy()
+        checked = date.fromisoformat(a['checkedOn'])
+        require(a['title'] and a['note'] and valid_url(a['url'], url_host)
+                and (not a['published'] or date.fromisoformat(a['published']) <= checked), f'{code} 复查信息异常')
+        full = a.get('fullList', {})
+        state = '有同乡同名' if hits else '尚无同乡同名'
+        if a.get('clueOnly'):
+            state += '（复查入口仅见摘要）'
+        if full:
+            doc = sources[full['sourceId']]
+            require(doc['code'] == county and not doc.get('clueOnly') and full['note'] and full['category']
+                    and all(doc[k] == full[k] for k in ('url','title','published','asOf')), f'{code} 整表来源不符')
+            names = [n['name'] for n in doc['names'] if n['town'] == full['sourceTown']
+                     and not n['name'].endswith(('社区','居委会','居民委员会'))]
+            require(len(names) == len(set(names)) == full['count'] > 0, f'{code} 整表数量或原文乡名不符')
+            full['names'] = names
+            state = '来源列全 · ' + state
+        a.update(prefecture=area, county=name, town=town, baseCount=total, matchedCount=hits,
+                 mnCount=mn, committeeCount=orgs, result=state)
+        reviewed.append(a)
+        by_county[county].setdefault('townAudits', []).append(a)
+        row = base + [state, a['title'], a['url'], a['published'], a['checkedOn'], a['note'],
+                      *(full.get(k) for k in ('category','sourceTown','count','asOf','published','url','note')),
+                      '、'.join(full.get('names', []))]
+        rows.append(row)
+        progress.append(row)
+    stats = dict(checked=len(rows), rural=sum(r[5] for r in rows), matchedTowns=sum(bool(r[6]) for r in rows),
+                 matchedRural=sum(r[6] for r in rows), stillZero=sum(not r[6] for r in rows),
+                 mnCount=sum(r[8] for r in rows), snippets=sum(bool(r.get('clueOnly')) for r in reviewed),
+                 fullLists=sum('fullList' in r for r in reviewed), checkedOn=max(r['checkedOn'] for r in reviewed))
+    return reviewed, stats, csv_data(TOWN_FIELDS + AUDIT_FIELDS, rows), csv_data(TOWN_FIELDS + AUDIT_FIELDS, progress)
+
+
+def review(rows, regular, docs, audit, checks, url_host):
     counties = {r['code']: r for r in rows if r['level'] == '县级'}
     require({d['code'] for d in docs} == counties.keys(), '旗县资料未逐一覆盖')
     revisits = {entry['code']: entry for entry in audit}
@@ -239,6 +294,13 @@ def review(rows, regular, docs, audit, url_host):
                     _, proposed, _ = compare(item, expanded)
                     if proposed:
                         state, candidate = '同乡简称待核', proposed
+                if state == '未对应' and (place or item['name']).endswith('嘎查'):
+                    # A source saying 嘎查 does not prove the extra 村 or 社区 in the statistical label.
+                    options = [r for suffix in ('村', '社区')
+                               for r in by_name[code, (place or item['name']) + suffix] if r['kind'] == '嘎查']
+                    _, proposed, _ = compare(item, options)
+                    if proposed:
+                        state, candidate = '同乡通名待核', proposed
                 status[state] += 1
                 item.update(status=state, matchedCode=match, candidateCode=candidate,
                             placeName=place or item['name'], committeeName=committee)
@@ -285,14 +347,14 @@ def review(rows, regular, docs, audit, url_host):
                 matchedRural=sum(g['matchedCount'] for g in output),
                 matchedRegular=sum(bool(r['zhEvidence']) for r in regular),
                 checkedOn=max(d['checkedOn'] for d in docs))
-    return output, info, {
+    cohort, info['townAudit'], subset, progress = town_audit(towns, other_towns, output, checks, url_host)
+    return output, info, cohort, {
         'data/county-review.csv': csv_data(
             ['县级代码','盟市','旗县区','最广资料范围','2023嘎查村条数','同乡同名嘎查村数','资料组数','列名次数',
              '代表资料','原文','网页发布日期','资料时点','查阅日','范围与限制','整表类型','含嘎查村的统计乡级数',
              '有同乡同名的统计乡级数','尚无同乡同名的统计乡级','复查资料','复查网址','复查日','复查结论'], summary),
-        'data/town-review.csv': csv_data(
-            ['县级代码','盟市','旗县区','2023统计乡级代码','2023统计乡级名称','2023嘎查村数',
-             '同乡同名数','尚无同乡同名数','有蒙古文参考数','有机构原称用例数','统计范围'], towns + other_towns),
+        'data/town-review.csv': progress,
+        'data/town-audit.csv': subset,
         'data/village-bilingual.csv': csv_data(
             ['2023统计代码','盟市','旗县区','苏木乡镇','地名或检索名','底表机构原称','蒙古文参考','通名情况',
              '对照方式','蒙古文来源','蒙古文网址','蒙古文发布日期','蒙古文查阅日','文字编码','规范间隔前的词组',

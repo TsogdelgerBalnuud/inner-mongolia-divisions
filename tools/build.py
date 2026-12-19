@@ -13,9 +13,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn, village_review
+    from . import villages, village_mn, village_review, batch
 else:
-    import villages, village_mn, village_review
+    import villages, village_mn, village_review, batch
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -157,7 +157,7 @@ def render(doc):
 def fill_template(template, entries):
     for key in entries:
         require(template.count(f'@@{key}@@') == 1, f'网页占位符异常 {key}')
-    return re.sub(r'@@([A-Z]+)@@', lambda m: entries[m[1]], template).encode()
+    return re.sub(r'@@([A-Z_]+)@@', lambda m: entries[m[1]], template).encode()
 
 
 def homonyms(rows):
@@ -283,7 +283,9 @@ def village_products(meta, rows):
     village_review.enrich(regular, refs, local, checks, url_host)
     documents = json.loads(read('source/references/county-rosters.json'))
     audit = json.loads(read('source/references/county-audit.json'))
-    counties, stats, exports = village_review.review(rows, regular, documents, audit, url_host)
+    township_checks = json.loads(read('source/references/town-audit.json'))
+    counties, stats, cohort, exports = village_review.review(rows, regular, documents, audit, township_checks, url_host)
+    exports['data/town-audit.json'] = encode(cohort)
     keys = (*villages.FIELDS, 'kind', 'townMatch', 'townCandidateCode')
     header = ['asOf', *keys, 'mnReference', 'form', 'sourceKind', 'sourceUrl', 'revision', 'sourceDate',
               'placeName', 'committeeName', 'nameMethod', 'zhEvidence', 'retrieved', 'encoding',
@@ -309,10 +311,15 @@ def village_products(meta, rows):
                    VILLAGES=script_json(records), PARENTS=script_json({r['code']: r['mn'] for r in rows}))
     return summary, {
         **exports,
+        'docs/batch.html': fill_template(read('tools/batch-viewer.html'), {
+            **shared_entries(meta), 'MATCH': read('batch.js'),
+            'DATA': script_json(dict(version=meta['version'],
+                                     records=batch.records(meta, rows, regular, counties, villages.AS_OF))),
+        }),
         'data/county-review.json': encode(counties),
         'docs/review.html': fill_template(read('tools/review-viewer.html'),
                                           dict(REPO=entries['REPO'], RAW=entries['RAW'], RAW_TOWNS=entries['RAW'],
-                                               RAW_PAIRS=entries['RAW'], REVIEW=script_json(counties))),
+                                               RAW_PAIRS=entries['RAW'], RAW_AUDIT=entries['RAW'], REVIEW=script_json(counties))),
         'data/villages.json': encode(regular),
         'data/villages.csv': village_review.csv_data(header, cells),
         'data/statistical-other.json': encode(extra),

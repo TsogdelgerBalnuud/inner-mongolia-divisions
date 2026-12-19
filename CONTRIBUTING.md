@@ -75,6 +75,7 @@ python3 tools/monitor.py --sample 6 > monitor.json
 1. 优先查政府公布的最新行政区划、建制调整批复、苏木乡镇名录和现行村居公告。按六位县级代码和资料来源，在 [county-rosters.json](source/references/county-rosters.json) 追加资料。每条来源使用固定的 `县级代码-网址 SHA-256 前十位` 编号。同一网址有新版本时保留旧版，另加日期区分编号。保留网页日期、文件时点、查阅日期、定位和覆盖说明。乡镇未列出时用空字符串。仅检索摘要时注明 `clueOnly: true`。原文没有机构名时不要自行扩写。请勿提交个人、银行账号、联系方式等无关内容。
    - 在 [county-audit.json](source/references/county-audit.json) 同步每个旗县最新一次复查的入口、标题、查阅日和待核事项。原始来源保留在来源表中。`listType` 只用于整县名单，标出政府整表的时点是否明确，年代早于底表的文件标历史整表，转载或民间整理标二手整表。
    - 表头明确类别而行内省去通名时，可在该项填写 `shortSuffix` 为“村”或“嘎查”，原称不变。同乡唯一对应只作候选。如核实同一报道有两种文字版本，可在中文来源附 `parallelMnUrl`，必须与蒙古文证据原页网址一致。仅有相同地名或事件时不用该字段。
+   - [town-audit.json](source/references/town-audit.json) 按 2023 九位统计代码保留 v2.2.0 的 280 个复查对象。找到新来源时更新主入口并保留原资料。仅在来源明确列举辖区全部嘎查村时填写 `fullList`，同时填写原文乡名、范围、数量、时点、类型及对应县级来源编号。明示数量和逐名计数须一致。简称、异写、仅县内同名和通名差异均不算精确匹配。
 2. 属地政府蒙古文证据在 [local-mn.json](source/references/local-mn.json)，同时检查[待核线索](source/references/local-mn-pending.json)。保存 HTML 原始字节的 SHA-256，录入原页公示日期、上级、编码、通名情况和判定理由。对旧字形按 [SOURCES.md](SOURCES.md) 所列版本转写后复核。地图核对进入 [onon-checks.json](source/references/onon-checks.json)，有异写保留出处。
 3. 在仓库根目录运行 `python3 tools/build.py`，检查逐名差异及村级统计，更新文档、测试与 `upstream.json`。运行 `python3 tools/build.py --check`、`python3 -m unittest discover -s tools` 和 `node tools/test.js`。离线核对页测试用 `node tools/test-review-viewer.mjs docs/review.html`。上游月度检查不自动采纳任何村级更名。
 

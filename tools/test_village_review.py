@@ -1,5 +1,6 @@
 """Regression checks for name splitting and dated evidence links."""
 import csv
+import hashlib
 import io
 import json
 import unittest
@@ -13,10 +14,37 @@ class ReviewTests(unittest.TestCase):
     def setUpClass(cls):
         files = build.products()
         cls.tables = {name: list(csv.DictReader(io.StringIO(files[f'data/{name}.csv'].decode('utf-8-sig'))))
-                      for name in ('village-bilingual', 'town-review')}
+                      for name in ('village-bilingual', 'town-review', 'town-audit')}
+        cls.cohort = json.loads(files['data/town-audit.json'])
         cls.counties = json.loads(files['data/county-review.json'])
         cls.villages = {r['code']: r for r in json.loads(files['data/villages.json'])}
         cls.summary = json.loads(files['data/manifest.json'])['villages']['review']
+
+    def test_town_cohort(self):
+        # Sorted codes with zero matches in v2.2.0's county subset of town-review.csv.
+        codes = [r['code'] for r in self.cohort]
+        self.assertEqual(hashlib.sha256(''.join(sorted(codes)).encode()).hexdigest(),
+                         '5f425f1eb32a40c97780bf8f887e05135f1b2a37eed216339c0fbf50775706e5')
+        self.assertEqual(len(codes), 280)
+        self.assertEqual(sum(r['baseCount'] for r in self.cohort), 3203)
+        self.assertEqual(codes, [r['2023统计乡级代码'] for r in self.tables['town-audit']])
+        self.assertEqual(self.tables['town-audit'], [r for r in self.tables['town-review'] if r['复查结果']])
+        info = self.summary['townAudit']
+        self.assertEqual(info['stillZero'] + info['matchedTowns'], len(codes))
+        self.assertEqual(info['matchedTowns'] + 528, self.summary['matchedTowns'])
+        self.assertEqual(info['fullLists'], sum('fullList' in r for r in self.cohort))
+        for row in self.cohort:
+            if 'fullList' in row:
+                f = row['fullList']
+                self.assertEqual(f['count'], len(set(f['names'])))
+        example = next(r for r in self.cohort if r['code'] == '150429203')
+        self.assertEqual(example['fullList']['count'], 14)
+        self.assertLess(example['matchedCount'], 14)
+        source = next(d for c in self.counties for d in c['docs'] if d['id'] == example['fullList']['sourceId'])
+        self.assertEqual({n['status'] for n in source['names']}, {'同乡简称待核'})
+        check = self.villages['152923202200']
+        self.assertEqual(check['mapReview']['rank'], 2)
+        self.assertNotEqual(check['mapReview']['mn'], check['mnReference']['mn'])
 
     def test_committee_splitting(self):
         for raw, expected in [('一家村村民委员会', '一家村'), ('公主府社区居委会', '公主府社区'),
@@ -57,6 +85,10 @@ class ReviewTests(unittest.TestCase):
                         self.assertIn(n['shortSuffix'], ('村', '嘎查'))
                         self.assertEqual(n['name'] + n['shortSuffix'], item['placeName'])
                         self.assertFalse(n['matchedCode'])
+                    elif n['status'] == '同乡通名待核':
+                        self.assertNotIn(key, item['zhEvidence'])
+                        self.assertEqual(vr.town_key(n['town']), vr.town_key(item['town']))
+                        self.assertIn(item['placeName'], [n['placeName'] + e for e in ('村', '社区')])
                     else:
                         self.assertEqual(n['placeName'], item['placeName'])
                     field = 'zhEvidence' if n['matchedCode'] else 'zhCandidates'
@@ -82,7 +114,7 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(row['mapReview']['status'], '不采用')
         self.assertEqual(row['mnReference']['kind'], '地方政府蒙古文用例')
         self.assertIsNone(row['committeeName'])
-        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 85)
+        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 96)
         old = json.loads(build.read('source/references/village-mn.json'))
         self.assertEqual(len(old), 551)
         for code, ref in old.items():

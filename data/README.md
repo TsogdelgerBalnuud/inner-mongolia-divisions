@@ -60,9 +60,12 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 | [county-review.json](county-review.json) | 各旗县的全部来源，包括只报数量、历史和未找到名单的检索记录 |
 | [village-evidence.csv](village-evidence.csv) | 逐条原称、地名、机构、对照状态、原文位置、日期和网址。一次列名一行，同一村可能重复出现 |
 | [town-review.csv](town-review.csv) | 2023 年有嘎查村记录的 816 个乡级统计单位。分列同乡同名、有蒙古文参考、有机构原称用例的记录数。单列统计分组的 8 行未做旗县匹配，相关单元格为空 |
-| [village-bilingual.csv](village-bilingual.csv) | 266 条有政府蒙古文出处的地名。按“对照方式”筛选原文蒙汉对照、同一报道两版、不同政府资料对照或仅与统计底表对照。中文资料优先列同篇，其余按发布日期和资料时点选一份，全部证据见逐名表 |
+| [town-audit.csv](town-audit.csv) · [JSON](town-audit.json) | v2.2.0 中缺少同乡同名记录的 280 个乡级单位。复查原文与整表原文可以不同，整表原乡名和完整列名见 `fullList.sourceTown` 与 `fullList.names`。缺少此对象表示未核实完整列举 |
+| [village-bilingual.csv](village-bilingual.csv) | 398 条有政府蒙古文出处的地名。按“对照方式”筛选原文蒙汉对照、同一报道两版、不同政府资料对照或仅与统计底表对照。中文资料优先列同篇，其余按发布日期和资料时点选一份，全部证据见逐名表 |
 
 `audit` 记录本轮逐县复查，`listType` 标明整表依据。历史整表按文件所属年代或适用期划分，二手整理与未标时点的政府原文另列。`townCount` 和 `missingTowns` 仅涉及 2023 年辖有嘎查村类记录的统计乡级单位，后者列出尚无同乡同名用例的单位。没有乡镇缺口也不能推断每个村都已核到。
+
+`townAudits` 按县列出上述 280 项。进度表前 11 列仍为原字段，其后附复查和整表证据，未纳入这批复查的行留空。“同乡通名待核”只提示原文“嘎查”与底表“嘎查村”或“嘎查社区”的唯一同乡候选，不算精确对应。机构原称累计列出 193 次，其中 181 次同乡同名。
 
 村级 JSON 保留原字段。地名检索使用 `placeName`，从机构名拆出时查看 `nameMethod`。`committeeName` 仅保留底表明确写出的机构称谓，包括简称。`observedCommittees` 是能对应的其他公开资料原称和日期，不选定唯一现名。CSV 将多项用 `|` 分隔，完整出处见逐名表。`zhEvidence` 是同乡同名的资料索引，`zhCandidates` 是仅县内同名或同乡简称待核的索引，格式为 `来源编号:从 1 开始的序号`，对应 `docs[].id` 和 `docs[].names[序号 - 1]`。不在底表的名称只列在核对资料中，不编造统计代码。
 

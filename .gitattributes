@@ -7,3 +7,4 @@ data/*.csv whitespace=cr-at-eol
 docs/villages.html linguist-generated=true
 source/villages-2023.csv text eol=lf
 docs/review.html linguist-generated=true
+docs/batch.html linguist-generated=true

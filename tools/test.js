@@ -62,7 +62,7 @@ for (const q of ['图牧吉镇乌雅嘎查', uya.code, uya.mnReference.mn.replac
 }
 assert.deepEqual(villages.search(' '), [])
 assert.ok(Object.isFrozen(uya.mnReference))
-assert.equal(villages.records.filter(r => r.mnReference).length, 816)
+assert.equal(villages.records.filter(r => r.mnReference).length, 948)
 const example = villages.get('150425104208')
 assert.equal(example.placeName, '关东车村')
 assert.equal(example.committeeName, '关东车村委会')
@@ -72,3 +72,18 @@ assert.ok(Object.isFrozen(example.observedCommittees[0]))
 assert.ok(Object.isFrozen(example.zhEvidence))
 assert.ok(Object.isFrozen(villages.get('150207202201').mapReview))
 assert.ok(villages.get('150303104240').zhCandidates.length > 0)
+
+const {indexNames, parseTable, formatRows} = require('../batch')
+const resolve = indexNames([
+  {code:'1', county:'甲旗', town:'北镇', name:'和平村委会', placeName:'和平村', mn:'ᠠᠪ᠎ᠠ'},
+  {code:'2', county:'乙旗', town:'南镇', name:'和平村', placeName:'和平村'}
+])
+assert.equal(resolve('和平村').match, null)
+assert.equal(resolve('和平村').candidates.length, 2)
+assert.equal(resolve('甲旗和平村').match.name, '和平村委会')
+assert.equal(resolve('南镇和平村').match.code, '2')
+assert.equal(resolve('ᠠᠪ ᠠ').match.mn, 'ᠠᠪ᠎ᠠ')
+assert.equal(resolve('和平').status, '未匹配')
+assert.deepEqual(parseTable('\ufeff旗,村\r\n甲旗,"村,1"'), [['旗','村'],['甲旗','村,1']])
+assert.throws(() => parseTable('"不闭合'))
+assert.deepEqual(parseTable(formatRows([['=1','@x','一般村']])), [["'=1","'@x",'一般村']])

@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>批量核对地名 · 内蒙古蒙汉地名库</title>
+<style>
+@font-face { font-family:DimingMongol;src:url(data:font/ttf;base64,@@FONT@@) format("truetype");font-display:swap }
+:root { --ink:#143f3c;--pine:#126550;--soft:#eff6f0;--border:#d2dfd7;--muted:#4e6763;--warm:#85420c }
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+body { margin:0;background:#f3f5f1;color:var(--ink);font:14px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif }
+a { color:var(--pine);text-underline-offset:3px }
+header,main,footer { width:min(95%,1440px);margin:auto }
+header,nav,.line,.tools,.stats,.tabs,footer { display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px }
+header,footer,.line { justify-content:space-between }
+header { padding:24px 0 18px }
+header p,footer,.muted,small { color:var(--muted);font-size:13px }
+h1,h2,h3,p { margin:0 }
+h1 { font:600 clamp(23px,3vw,32px)/1.5 "Songti SC",serif;letter-spacing:.04em }
+h2 { font-size:17px }
+nav { font-weight:550 }
+main { display:grid;grid-template-columns:minmax(276px,29%) minmax(0,1fr);gap:16px;align-items:start }
+section,aside { background:white;border:1px solid var(--border);border-radius:12px;overflow:hidden }
+aside { padding:18px }
+.symbol { font-size:12px;letter-spacing:.08em;font-weight:600;color:var(--pine);background:var(--soft);border-radius:4px;padding:3px 7px }
+button,select,.upload { background:white;color:var(--ink);border:1px solid #bcd0c5;padding:7px 12px;border-radius:6px;font:inherit;cursor:pointer }
+button:disabled { opacity:.48;cursor:default }
+button:enabled:hover,.upload:hover,select:hover { background:var(--soft) }
+:focus-visible { outline:3px solid #c07c32;outline-offset:2px }
+.primary { background:var(--pine);border-color:var(--pine);color:white;font-weight:600 }
+.primary:enabled:hover { background:#084d3b }
+textarea { display:block;width:100%;resize:vertical;min-height:190px;height:30vh;padding:11px;font-family:inherit;line-height:1.7;font-size:15px;border:1px solid #b5cbbf;border-radius:8px;color:inherit;background:#fbfcfb;margin:10px 0 }
+aside p { margin:9px 0 }
+#run { width:100%;margin:12px 0;padding:10px }
+#cols { display:flex;flex-wrap:wrap;gap:6px 10px }
+#cols label { overflow-wrap:anywhere }
+input { accent-color:var(--pine) }
+#setup { padding:10px;border:1px solid var(--border);border-radius:6px;margin:10px 0 }
+#notice { color:var(--warm);font-size:13px }
+.stats { padding:18px 20px;background:#eaf3ed;gap:18px 32px }
+.stat { display:grid;font-size:13px;line-height:1.4 }
+.stat b { font-size:26px;font-weight:550;font-variant-numeric:tabular-nums }
+.stat:nth-child(3) b,.stat:nth-child(4) b { color:var(--warm) }
+.tools { margin-left:auto;gap:7px }
+.tabs { padding:12px 18px;border-bottom:1px solid var(--border);justify-content:space-between }
+#empty { text-align:center;padding:70px 20px 76px }
+#empty h2 { font:600 23px/1.5 "Songti SC",serif }
+#empty p { margin:8px auto 20px;max-width:410px }
+#empty svg { display:block;margin:0 auto 22px }
+.table { overflow:auto;max-height:65vh }
+table { border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed }
+td,th { text-align:left;padding:12px 14px;vertical-align:top;border-bottom:1px solid #e4ebe6;overflow-wrap:anywhere }
+th { font-size:12px;color:var(--muted);background:#f6f9f6;position:sticky;top:0;z-index:2 }
+th:first-child { width:23% } th:nth-child(2){width:30%} th:nth-child(3){width:23%}
+td small,td a { display:block;font-size:12px;margin-top:4px }
+td b { font-size:15px }
+td select { width:100%;max-width:100%;margin-top:5px }
+.tag { display:inline-block;padding:1px 6px;font-size:12px;background:#dcf1e6;color:#0f5e4a;border-radius:4px }
+.warn { color:var(--warm);background:#fff0d9 }
+.mn { font:23px/1.6 DimingMongol,"Mongolian Baiti",sans-serif;writing-mode:vertical-lr;text-orientation:sideways;max-height:205px;max-width:100%;overflow:auto;color:#0c5847;letter-spacing:normal;word-break:keep-all }
+td button { padding:2px 6px;margin-top:6px;font-size:12px }
+#page { padding:10px 18px }
+footer { padding:16px 0 }
+pre { white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px }
+@media(max-width:1060px) { .tools { margin:0 } .stats { gap:12px 22px } }
+@media(max-width:850px) {
+  main { grid-template-columns:1fr } header { padding:12px 0 } aside { padding:14px } textarea { min-height:112px;height:16vh;font-size:16px }
+  #empty { padding:38px 16px } .table { max-height:none } nav { font-size:13px }
+}
+@media(max-width:600px) {
+  table,tbody,td { display:block } thead { display:none }
+  tr { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid var(--border);padding:8px }
+  td { border:0;padding:6px 8px } td:first-child,td:last-child { grid-column:1/-1 }
+  td:first-child { background:#f5f8f5 } td:first-child small { display:inline-block;margin-right:8px }
+  .stats { justify-content:space-between;padding:14px;gap:10px } .tools { flex-basis:100% }
+  .tools button { flex:1 } .stat b { font-size:23px } .tabs { padding:10px 14px }
+}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>批量核对地名</h1><p>内蒙古蒙汉地名库 · <span id="version"></span> · 乡级以上 2026-06-30 · 村居 2023-06-30</p></div>
+  <nav><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./review.html">旗县资料</a><a href="@@RAW@@/docs/batch.html" download>下载离线版 ↓</a></nav>
+</header>
+<main>
+  <aside>
+    <div class="line"><h2>粘贴名单</h2><span class="symbol">仅在本机处理</span></div>
+    <p class="muted">每行一个地名、机构原称或代码。可直接从表格复制多列，按盟市、旗县、乡镇、村居的顺序排列。</p>
+    <textarea id="input" aria-label="待核对名单" placeholder="扎赉特旗&#9;图牧吉镇&#9;乌雅嘎查&#10;关东车村委会&#10;和平村&#10;150100" spellcheck="false" autocomplete="off"></textarea>
+    <div class="line">
+      <input id="file" type="file" accept=".csv,.tsv,.txt" hidden>
+      <button id="load">导入 CSV / TXT</button><button id="example">填入示例</button><button id="clear">清空</button>
+    </div>
+    <div id="setup" hidden>
+      <label><input id="skip" type="checkbox">首行为表头</label>
+      <p class="muted">勾选参与匹配的地名列，或只选代码列。</p>
+      <div id="cols"></div>
+    </div>
+    <button class="primary" id="run">开始核对</button>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <p class="muted">重名时请按归属选择。没有依据的蒙古文留空。仅有专名的写法会单独标明。</p>
+    <p class="muted">全称匹配基于本版名录。历史代码和乡级以上代码分开查询，核实现状请查看来源。</p>
+  </aside>
+  <section aria-label="核对结果">
+    <div class="stats">
+      <span class="stat">总行数<b id="total">0</b></span>
+      <span class="stat">已匹配<b id="found">0</b></span>
+      <span class="stat">重名待选<b id="many">0</b></span>
+      <span class="stat">未匹配<b id="miss">0</b></span>
+      <div class="tools"><button id="copy" disabled>复制表格</button><button id="save" class="primary" disabled>导出 CSV ↓</button></div>
+    </div>
+    <div class="tabs" hidden id="filterbar"><select id="filter" aria-label="筛选匹配结果"><option>全部结果</option><option>重名待选</option><option>未匹配</option><option>已匹配</option><option>有蒙古文</option><option>待补蒙古文</option></select><span id="info" class="muted"></span></div>
+    <div id="empty">
+      <svg width="130" height="90" viewBox="0 0 130 90" aria-hidden="true" fill="none" stroke="#377766" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="12" y="12" width="80" height="60" rx="6" fill="#eff7ef"/><path d="M12 29h80M12 44h80M12 58h46M32 12v60M59 12v60" stroke="#8eb7a5"/><rect x="12" y="12" width="80" height="60" rx="6"/>
+        <circle cx="86" cy="48" r="22" fill="white"/><path d="m102 64 16 16" stroke-width="6"/><path d="m75 47 8 8 15-16" stroke-width="3.6"/>
+      </svg>
+      <h2>一次查完一列地名</h2>
+      <p class="muted">按原顺序返回所属地区、代码和蒙古文出处。重名和未匹配项可单独筛选，导出时保留原始列。</p>
+      <button id="demo" class="primary">试用示例名单</button>
+    </div>
+    <div class="table" id="table" hidden>
+      <table><thead><tr><th>原始输入</th><th>地名及归属</th><th>蒙古文</th><th>依据与日期</th></tr></thead><tbody id="body"></tbody></table>
+    </div>
+    <div id="page" class="line" hidden><button id="prev">上一页</button><span id="range"></span><button id="next">下一页</button></div>
+  </section>
+</main>
+<footer>
+  <span>地名与委员会名称分列 · 结果含历史记录及项目选用稿 · <a href="@@REPO@@/blob/main/VILLAGES.md">来源说明</a></span>
+  <span>地图数据 © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors · ODbL</a> · Wikidata · 政府公开资料</span>
+  <details><summary>蒙古文字体许可</summary><pre>@@OFL@@</pre></details>
+</footer>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+@@MATCH@@
+</script>
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const data = JSON.parse($('data').textContent)
+$('version').textContent = 'v' + data.version
+const resolve = indexNames(data.records)
+const sample = '扎赉特旗图牧吉镇乌雅嘎查\n关东车村委会\n150100\n和平村\n请核实村名'
+let entries = [], width = 0, headings = [], page = 0, timer, current = []
+const size = 25
+function add(parent, type, text, cls) {
+  const node = document.createElement(type)
+  if (text != null) node.textContent = text
+  if (cls) node.className = cls
+  parent.append(node)
+  return node
+}
+function link(parent, href, name) {
+  const node = add(parent, 'a', name)
+  node.href = href
+  node.rel = 'noopener noreferrer'
+  node.target = '_blank'
+}
+function invalidate() {
+  entries = []; current = []; page = 0
+  $('filter').selectedIndex = 0
+  $('notice').textContent = ''
+  draw()
+}
+function setup() {
+  clearTimeout(timer); timer = null
+  invalidate()
+  $('setup').hidden = true
+  $('cols').replaceChildren()
+  $('skip').checked = false
+  try {
+    const rows = parseTable($('input').value)
+    const first = rows[0]
+    if (!first) return
+    const columns = rows.reduce((w, r) => Math.max(w, r.length), 0)
+    if (columns > 100) throw new Error('请只粘贴待核对列，每次最多 100 列。')
+    const known = /^(?:盟市|地市|县|市|旗县|区县|旗县区|乡镇|苏木乡镇|村居|村名|嘎查村|地名|地名或检索名|中文名|名称|name|placeName|county|town|prefecture)$/i
+    const hasNames = first.some(t => known.test(t.trim()))
+    const code = /^(?:code|代码|区划代码|统计代码|行政区划代码)$/i
+    $('skip').checked = hasNames || first.some(t => code.test(t.trim()))
+    $('setup').hidden = false
+    Array.from({length:columns}, (_, i) => first[i] || '').forEach((value, i) => {
+      const label = add($('cols'),'label')
+      const box = add(label,'input')
+      box.type = 'checkbox'; box.value = String(i)
+      box.checked = !$('skip').checked || (hasNames ? known : code).test(value.trim())
+      label.append(' 第' + (i+1) + '列 ' + value.slice(0,12))
+    })
+  } catch (e) { $('notice').textContent = e.message }
+}
+function run() {
+  if (timer) { clearTimeout(timer); timer = null; setup() }
+  invalidate()
+  try {
+    const rows = parseTable($('input').value)
+    if (!rows.length) throw new Error('请先粘贴名单或导入文件。')
+    width = rows.reduce((w,r) => Math.max(w,r.length),0)
+    if (width > 100) throw new Error('请只粘贴待核对列，每次最多 100 列。')
+    const indices = [...$('cols').querySelectorAll(':checked')].map(box => Number(box.value))
+    if (!indices.length) throw new Error('请先选择要核对的列。')
+    const skip = $('skip').checked
+    if (rows.length > 20000 + Number(skip)) throw new Error('请分批核对，每批最多 20,000 行。')
+    headings = skip ? rows.shift() : []
+    if (!rows.length) throw new Error('未找到数据行，请检查首行设置。')
+    entries = rows.map((cells,i) => {
+      const chosen = indices.map(n => (cells[n] || '').trim())
+      // A missing leaf must not silently turn a village lookup into a parent lookup.
+      const input = chosen.at(-1) ? chosen.join('') : ''
+      return {...resolve(input), cells, i:i+1}
+    })
+    draw()
+  } catch(e) { $('notice').textContent = e.message }
+}
+function chosen(item) {
+  const row = item.match
+  return row ? [row.prefecture,row.county,row.town,row.placeName || row.name].filter(Boolean).join(' / ') : ''
+}
+function draw() {
+  const mode = $('filter').value
+  current = entries.filter(e => mode==='全部结果' || e.status===mode ||
+    (mode==='已匹配' && e.match) || (mode==='有蒙古文' && e.match?.mn) ||
+    (mode==='待补蒙古文' && e.match && !e.match.mn))
+  $('total').textContent = entries.length
+  $('found').textContent = entries.filter(e=>e.match).length
+  $('many').textContent = entries.filter(e=>e.status==='重名待选').length
+  $('miss').textContent = entries.filter(e=>e.status==='未匹配').length
+  $('empty').hidden = !!entries.length
+  $('filterbar').hidden = !entries.length
+  $('table').hidden = !current.length
+  $('page').hidden = current.length <= size
+  $('save').disabled = $('copy').disabled = !current.length
+  $('info').textContent = '当前 ' + current.length + ' 行 · 仅导出筛选结果'
+  page = Math.max(0,Math.min(page,Math.ceil(current.length/size)-1))
+  $('prev').disabled = page===0
+  $('next').disabled = (page+1)*size >= current.length
+  $('range').textContent = (page+1)+' / '+Math.ceil(current.length/size)
+  $('body').replaceChildren()
+  for (const item of current.slice(page*size,(page+1)*size)) {
+    const tr = add($('body'),'tr')
+    const input = add(tr,'td')
+    add(input,'small','第 '+item.i+' 行')
+    add(input,'div',item.input || '末列为空')
+    add(input,'span',item.status,'tag'+(item.match ? '' : ' warn'))
+    const result = add(tr,'td'), mn = add(tr,'td'), basis = add(tr,'td')
+    if (item.candidates.length>1) {
+      const select = add(result,'select')
+      select.setAttribute('aria-label','第 '+item.i+' 行重名候选')
+      select.add(new Option(item.candidates.length+' 个同名，请选择',''))
+      for (const r of item.candidates) select.add(new Option(chosen({match:r})+' · '+r.code,r.code))
+      select.value = item.match?.code || ''
+      select.onchange = () => {
+        item.match = item.candidates.find(c=>c.code===select.value) || null
+        item.status = item.match ? '手动选择' : '重名待选'
+        draw()
+      }
+    }
+    const r = item.match
+    if (!r) {
+      if (!item.candidates.length) add(result,'small','请核实全称或拆分输入列')
+      continue
+    }
+    add(result,'b',r.placeName || r.name)
+    add(result,'small',[r.prefecture,r.county,r.town].filter(Boolean).join(' / '))
+    if (r.committee) add(result,'small','底表机构 · '+r.committee)
+    link(result,(r.level==='村级'?'./villages.html':'./index.html')+'#code='+r.code,r.code+' ↗')
+    if (r.mn) {
+      add(mn,'div',r.mn,'mn').lang='mn-Mong'
+      add(mn,'small',r.form)
+      add(mn,'button','复制蒙古文').onclick = () => copyText(r.mn)
+    } else add(mn,'small','待补')
+    add(basis,'small',r.level+' · '+r.asOf)
+    if (r.url) link(basis,r.url,(r.kind || '蒙古文出处')+' ↗')
+    else if (r.kind) add(basis,'small',r.kind)
+    if (r.published) add(basis,'small',r.published)
+    if (r.warning) add(basis,'small',r.warning.includes('旧字形')?'旧字形转写，需核字':'详见原记录的校订说明')
+    if (r.evidenceUrl) link(basis,r.evidenceUrl,'中文用例 '+(r.evidenceDate||r.evidenceAsOf||'日期未标')+' ↗')
+  }
+}
+function exportText(separator) {
+  const fields = ['序号','匹配结果','候选数','代码','层级','底表时点','所属地区及地名','地名','底表机构原称','公开机构用例','蒙古文','写法类型','蒙古文来源','蒙古文网址','蒙古文来源日期','中文用例网址','用例发布日期','用例资料时点','说明']
+  const used = new Set(fields)
+  const header = Array.from({length:width}, (_,i) => {
+    let name = headings[i]?.trim() || '原始列'+(i+1)
+    while (used.has(name)) name = '原始·' + name
+    used.add(name)
+    return name
+  })
+  const rows = [[...header, ...fields]]
+  for (const e of current) {
+    const r = e.match || {}
+    rows.push([...Array.from({length:width},(_,i)=>e.cells[i]),e.i,e.status,e.candidates.length,
+      r.code,r.level,r.asOf,chosen(e),r.placeName,r.committee,r.organizations?.join(' | '),r.mn,r.form,
+      r.kind,r.url,r.published,r.evidenceUrl,r.evidenceDate,r.evidenceAsOf,r.warning])
+  }
+  return formatRows(rows,separator)
+}
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text)
+    $('notice').textContent = '已复制，可以粘贴到表格。'
+  } catch {
+    const area = add(document.body,'textarea')
+    area.value = text; area.select()
+    const ok = document.execCommand('copy')
+    area.remove()
+    $('notice').textContent = ok ? '已复制。' : '浏览器未允许复制，请使用导出 CSV。'
+  }
+}
+$('load').onclick = () => $('file').click()
+$('file').onchange = async () => {
+  const file = $('file').files[0]
+  if (!file) return
+  $('file').value = ''
+  try {
+    const value = new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer())
+    if (value.includes('\0')) throw new Error()
+    $('input').value = value; setup()
+  } catch { invalidate(); $('notice').textContent = '请另存为 UTF-8 编码的 CSV 或制表符文本再导入。' }
+}
+$('input').oninput = () => { invalidate(); clearTimeout(timer); timer = setTimeout(()=>{ timer = null; setup() },180) }
+$('setup').onchange = invalidate
+$('example').onclick = $('demo').onclick = () => { $('input').value = sample;setup();run() }
+$('clear').onclick = () => { $('input').value = ''; setup(); $('input').focus() }
+$('run').onclick = run
+$('filter').onchange = () => { page=0; draw() }
+$('prev').onclick = () => { --page;draw();$('table').scrollTop=0 }
+$('next').onclick = () => { ++page;draw();$('table').scrollTop=0 }
+$('copy').onclick = () => copyText(exportText('\t'))
+$('save').onclick = () => {
+  const href = URL.createObjectURL(new Blob(['\ufeff',exportText(',')],{type:'text/csv;charset=utf-8'}))
+  const node = add(document.body,'a')
+  node.href=href; node.download='内蒙古地名核对-'+data.version+'.csv';node.click();node.remove()
+  setTimeout(()=>URL.revokeObjectURL(href),1000)
+}
+</script>
+</body>
+</html>

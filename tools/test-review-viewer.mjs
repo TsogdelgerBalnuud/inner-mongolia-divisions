@@ -8,7 +8,7 @@ import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright';
 
 const [input = 'docs/review.html', output] = process.argv.slice(2);
-assert.doesNotMatch(await readFile(input, 'utf8'), /@@(?:REVIEW|RAW|REPO)@@/);
+assert.doesNotMatch(await readFile(input, 'utf8'), /@@[A-Z_]+@@/);
 if (output) await mkdir(output, {recursive:true});
 const target = pathToFileURL(resolve(input)).href;
 const chrome = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
@@ -58,6 +58,13 @@ try {
   await page.click('.row[data-code="150403"]');
   await selected(sample);
   assert.equal(new URL(page.url()).hash, '#code=150403');
+  await reset();
+  await page.fill('#q', '150429203');
+  const town = page.locator('#audit details[open] details[open]');
+  assert.equal(await town.count(),1);
+  assert.match(await town.innerText(), /存金沟乡/);
+  assert.match(await town.innerText(), /程家营子、陶家营子/);
+  assert.ok((await town.locator('a').first().getAttribute('href')).startsWith('https://www.ningchengxian.gov.cn/'));
   await reset();
   await page.fill('#q','No-results-000');
   await count(0);

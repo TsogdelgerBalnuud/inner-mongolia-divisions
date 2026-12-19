@@ -167,8 +167,10 @@
     <div class="links">
       <a href="./index.html">乡级以上区划</a>
       <a href="./villages.html">村级统计名录</a>
+      <a href="./batch.html">批量核对地名 →</a>
       <a href="@@RAW@@/data/village-evidence.csv" id="download">逐名对照 CSV</a>
       <a href="@@RAW_TOWNS@@/data/town-review.csv">乡镇进度 CSV</a>
+      <a href="@@RAW_AUDIT@@/data/town-audit.csv">280 个乡级复查 CSV</a>
       <a href="@@RAW_PAIRS@@/data/village-bilingual.csv">蒙汉对照 CSV</a>
       <a href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
     </div>
@@ -240,7 +242,7 @@ function sourceLink(parent, address, label = '查看原文 ↗') {
   if (!address) return;
   let url;
   try { url = new URL(address); } catch { return; }
-  const legacy = url.protocol === 'http:' && url.hostname.endsWith('.gov.cn');
+  const legacy = url.protocol === 'http:' && (url.hostname.endsWith('.gov.cn') || ['ydyl.china.com.cn', 'nm.people.com.cn'].includes(url.hostname));
   if ((!legacy && url.protocol !== 'https:') || url.username || url.password || url.port) return;
   const a = add(parent, 'a', label);
   if (legacy) a.textContent += ' (HTTP)';
@@ -329,7 +331,7 @@ function select(code, writeHash = true) {
     add(el('sources'), 'p', '试试较短的地名，或重置筛选条件。', 'empty');
     return;
   }
-  const {row, docs, filtered} = result;
+  const {row, docs, filtered, foundTowns} = result;
   el('path').textContent = row.prefecture + '  /  ' + row.code;
   el('name').textContent = row.county;
   el('badge').textContent = row.scope;
@@ -341,6 +343,26 @@ function select(code, writeHash = true) {
   add(audit, 'b', (row.listType || row.scope) + ' · ' + row.audit.checkedOn + ' 复查');
   add(audit, 'p', row.audit.note);
   sourceLink(audit, row.audit.url, row.audit.title + ' ↗');
+  if (row.townAudits?.length) {
+    const group = add(audit, 'details');
+    group.open = foundTowns.length > 0;
+    add(group, 'summary', '上版缺少同乡同名依据的 ' + row.townAudits.length + ' 个乡级单位 · 逐乡复查');
+    for (const entry of row.townAudits) {
+      const item = add(group, 'details');
+      item.open = foundTowns.includes(entry);
+      add(item, 'summary', entry.town + ' · ' + entry.result + ' ' + entry.matchedCount + ' / ' + entry.baseCount);
+      add(item, 'p', entry.note);
+      add(item, 'p', (entry.published || '发布日期未明') + ' · ' + entry.checkedOn + ' 查阅');
+      sourceLink(item, entry.url, entry.title + ' ↗');
+      const f = entry.fullList;
+      if (f) {
+        add(item, 'p', [f.category, f.sourceTown, f.count + ' 项', f.asOf || '名单时点未明'].join(' · '));
+        add(item, 'p', f.names.join('、'));
+        add(item, 'p', f.note);
+        if (f.url !== entry.url) sourceLink(item, f.url, f.title + ' ↗');
+      }
+    }
+  }
   const missing = row.missingTowns;
   if (row.townCount && missing.length) {
     const details = add(audit, 'details');
@@ -356,7 +378,7 @@ function select(code, writeHash = true) {
     el('selection').textContent = '已筛出 ' + fmt(count) + ' 条原文记录 · 上方为全县汇总' +
       (el('unmatched').checked ? '。未匹配指原文名称尚无法与统计名录按同乡同名对应。' : '');
   }
-  if (!docs.length) add(el('sources'), 'p', '暂未收录可核对的公开资料。', 'empty');
+  if (!docs.length) add(el('sources'), 'p', '没有对应的逐名记录，乡级复查见上方。', 'empty');
   for (const entry of docs) documentView(entry, filtered || docs.length === 1);
 }
 function filter(preferred = '', writeHash = true) {
@@ -376,8 +398,11 @@ function filter(preferred = '', writeHash = true) {
         (!onlyCommittee || item.committeeName) && (!onlyUnmatched || !item.matchedCode) && remaining.every(term => keys[i].includes(term))) : doc.names;
       if (!filtered || names.length) views.push({doc, names});
     }
-    if (filtered && !views.length) continue;
-    results.push({row, docs:views, filtered});
+    const foundTowns = remaining.length && !onlyCommittee && !onlyUnmatched
+      ? (row.townAudits || []).filter(t => remaining.every(term =>
+        t.code === term || norm(row.county + t.town).includes(term))) : [];
+    if (filtered && !views.length && !foundTowns.length) continue;
+    results.push({row, docs:views, filtered, foundTowns});
     const button = add(el('list'), 'button', '', 'row');
     button.dataset.code = row.code;
     const title = add(button, 'span');
@@ -395,7 +420,7 @@ function reset(fromHash = false) {
   el('unmatched').checked = false;
   const code = fromHash ? new URLSearchParams(location.hash.slice(1)).get('code') : '';
   const record = fromHash ? new URLSearchParams(location.hash.slice(1)).get('record') : '';
-  if (record && /^15\d{10}$/.test(record) && code === record.slice(0, 6)) el('q').value = record;
+  if (record && /^15(?:\d{7}|\d{10})$/.test(record) && code === record.slice(0, 6)) el('q').value = record;
   filter(code, !fromHash);
 }
 for (const area of new Set(rows.map(row => row.prefecture))) el('area').add(new Option(area, area));
