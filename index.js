@@ -19,17 +19,11 @@ function path(code) {
   return result
 }
 
-// Loose matching is for search only. The original Mongolian spelling stays intact.
-function key(value) {
-  return String(value).replace(/[\s\u180b-\u180f\u200b-\u200d]/g, '')
-}
+const find = require('./search').placeIndex(records)
 
 function search(query, parentCode) {
-  const q = key(query ?? '')
-  if (!q) return []
-  return records.filter(r =>
-    (parentCode == null || r.parentCode === String(parentCode)) &&
-    (r.code.startsWith(q) || r.name.includes(q) || key(r.mn).includes(q)))
+  return find(query).map(hit => hit.record).filter(r =>
+    parentCode == null || r.parentCode === String(parentCode))
 }
 
 module.exports = { records, get, children, path, search, version: manifest.version, asOf: manifest.asOf }

@@ -2,7 +2,7 @@
 
 [在线查地名](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/) · [表格 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/raw/main/data/names.csv) · [精简 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/names.json) · [逐条出处 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/full.json) · [离线网页版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/raw/main/docs/index.html) · [提交纠错](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/issues/new)
 
-按中文、传统蒙古文或区划代码查找地名，复制蒙古文全称，查看上下级和每条写法的取舍依据。下载离线网页后，用浏览器打开即可，字体和全部数据都在同一个文件里。
+输入中文、传统蒙古文、完整路径（如“林西县新林镇”）或区划代码查找地名，复制蒙古文全称，查看上下级和每条写法的取舍依据。下载离线网页后，用浏览器打开即可，字体和全部数据都在同一个文件里。
 
 **1,149 条**，包括自治区、12 个盟市、103 个旗县市区、1,033 个苏木乡镇和街道。区划截至 **2026-06-30**，蒙古文校订于 **2026-12-19**。不含村、嘎查和社区。
 
@@ -13,9 +13,11 @@
 | 150421105 | 绍根镇 | ᠱᠤᠤ ᠪᠠᠯᠭᠠᠰᠤ | 赤峰市阿鲁科尔沁旗 |
 | 150923101 | 十八顷镇 | ᠠᠷᠪᠠᠨ ᠨᠠᠢ᠍ᠮᠠᠨ ᠴᠢᠩ ᠪᠠᠯᠭᠠᠰᠤ | 乌兰察布市商都县 |
 
+**检索说明**　默认只检索选用名、代码和地名路径。勾选“查异写”可查未排除的对照文字。核对[同名地名](data/homonyms.json)时请同时看辖区与代码。
+
 ## 上游地址与更新时间
 
-**本版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布**。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
+**首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布**。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
 
 | 资料 | 上游地址 | 本版对应时间 |
 | --- | --- | --- |
@@ -31,7 +33,7 @@
 ### 如何跟进更新
 
 - **跟随稳定版**　查看[最新发布](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)，或读取[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)的 `tag_name` 和 `published_at`（UTC）。从同一版本下载[校验清单](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest/download/manifest.json)与数据，按 SHA-256 验证。
-- **固定本版**　下载 [v1.0.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
+- **固定首版**　下载 [v1.0.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
 - **核对上游**　打开[上游地址与时间清单](upstream.json)或[直接读取 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/upstream.json)。`manifest.json` 中的 `asOf` 是区划截止日，`published` 是民政厅发布日期，`reviewDate` 是蒙古文校订日。
 
 ## 选择数据

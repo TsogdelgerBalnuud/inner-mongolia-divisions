@@ -129,6 +129,7 @@ def render(doc):
     template = read('tools/viewer.html')
     repo = doc['source']['repository']
     entries = {
+        'SEARCH': read('search.js'),
         'REPO': 'https://github.com/' + repo,
         'RAW': 'https://raw.githubusercontent.com/' + repo + '/main',
         'FONT': base64.b64encode((ROOT / 'assets/NotoSansMongolian-Regular.ttf').read_bytes()).decode(),
@@ -138,6 +139,20 @@ def render(doc):
     for key in entries:
         require(template.count(f'@@{key}@@') == 1, f'网页占位符异常 {key}')
     return re.sub(r'@@([A-Z]+)@@', lambda m: entries[m[1]], template).encode()
+
+
+def homonyms(rows):
+    report = {}
+    for field in ('name', 'mn'):
+        groups = {}
+        for r in rows:
+            groups.setdefault(r[field], []).append(r)
+        report[field] = [
+            {'name': value, 'codes': [r['code'] for r in group],
+             'differentSpelling': len({re.sub(r'[\s\u180b-\u180f]', '', r['mn']) for r in group}) > 1,
+             'sameParent': len({r['parentCode'] for r in group}) < len(group)}
+            for value, group in groups.items() if len(group) > 1]
+    return report
 
 
 def products():
@@ -152,6 +167,7 @@ def products():
         writer.writerow([*(r[k] for k in FIELDS), r['basis'], s['kind'], s['url'], r['reviewReason']])
     files = {
         'data/names.json': encode(simple),
+        'data/homonyms.json': encode(homonyms(rows)),
         'data/names.csv': buf.getvalue().encode('utf-8-sig'),
         'data/full.json': encode(doc),
         'docs/index.html': render(doc),

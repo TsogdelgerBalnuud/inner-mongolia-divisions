@@ -58,6 +58,8 @@
     cursor: pointer;
   }
   input { flex: 1 0 195px; cursor: text; }
+  nav label { font-size: 13px; white-space: nowrap; }
+  nav label input { vertical-align: middle; accent-color: var(--accent); }
   button:hover, select:hover { background: #e9f4ef; }
   button:disabled { opacity: .45; cursor: default; }
   :focus-visible { outline: 2px solid #438a76; outline-offset: 2px; }
@@ -194,6 +196,7 @@
   <select id="level" aria-label="行政层级"><option value="">全部层级</option></select>
   <select id="status" aria-label="核对状态"><option value="">全部状态</option></select>
   <select id="type" aria-label="资料来源"><option value="">全部出处</option></select>
+  <label title="仅查询未被排除的来源"><input type="checkbox" id="variants"> 查异写</label>
   <button id="reset">全部</button>
   <button id="confirmed" hidden>人工确认</button>
 </nav>
@@ -215,7 +218,7 @@
       <summary>蒙古文间隔、出处与异写</summary>
       <p id="spacing-note">选用稿用一个普通空格分隔独立词。分写的属格后缀和词尾元音前保留蒙古文分隔符 U+180E，随词干换列。复制时保留原字符。</p>
       <p>“名录及门户”和“政务用例”表示政府网页中出现了对应全称。“整理选用”包括参考公开资料、旧字库转写、校订拼写和补全通名。“人工确认”表示经人工核对后选定。项目选用结果不代表官方审定。</p>
-      <p>展开“核对各来源原文”可查看原始写法、链接和差异。来源保留摘录时的用字和间隔，部分地名已去掉句中的附加成分。“项目审阅”来自未公开的项目内部校对资料。</p>
+      <p>勾选“查异写”可检索其他来源写法及西里尔蒙古文。已排除的条目仅供对照。展开“核对各来源原文”可查看原始写法、链接和差异。来源保留摘录时的用字和间隔，部分地名已去掉句中的附加成分。“项目审阅”来自未公开的项目内部校对资料。</p>
       <p>页面内含蒙古文字体和名录，可离线检索与复制。下载数据或打开来源链接需联网。</p>
       <details><summary>Noto Sans Mongolian 字体许可</summary><pre lang="en">@@OFL@@</pre></details>
     </details>
@@ -223,6 +226,7 @@
 </main>
 <footer id="foot"><div id="credits"></div><a href="#title">回到顶部 ↑</a></footer>
 <noscript>请启用浏览器的 JavaScript 以查看名录。</noscript>
+<script>@@SEARCH@@</script>
 <script id="data" type="application/json">@@DATA@@</script>
 <script>
 'use strict';
@@ -319,10 +323,15 @@ function renderFilters() {
 function letters(text) {
   return text.replace(/[\s\u180b-\u180f\u200b-\u200d]/g, '');
 }
-const searchable = records.map(r => letters([
-  r.code, r.name, r.county, r.prefecture, r.mn, r.mnCyrillic,
-  ...r.sources.map(s => s.mn)
-].join('/')).toLowerCase());
+const find = placeIndex(records);
+const peers = new Map();
+for (const r of records) {
+  for (const key of [r.name, r.mn]) {
+    if (!peers.has(key)) peers.set(key, []);
+    peers.get(key).push(r);
+  }
+}
+let matchReasons = new Map();
 
 async function copyText(button, value) {
   let copied = false;
@@ -465,6 +474,13 @@ function show(index) {
   el('path').textContent = [hierarchy(record), record.level, record.type, record.code].filter(Boolean).join('　');
   el('name').append(record.name + ' ');
   badge(el('name'), record);
+  const flags = [];
+  if (matchReasons.get(record.code) === '来源异写') flags.push('通过来源异写匹配，复制前请核对选用稿。');
+  for (const [field, label] of [['name', '中文'], ['mn', '蒙古文']]) {
+    const group = peers.get(record[field]);
+    if (group.length > 1) flags.push(label + '同名 ' + group.length + ' 条，请核对上级和代码。');
+  }
+  el('reason').textContent = flags.join(' ');
   renderCard(el('sources'), record, record.sourceIndex, true);
   renderNotes(el('sources'), record);
   el('others').querySelector('summary').textContent = '核对各来源原文（' + record.sources.length + ' 条记录）';
@@ -472,13 +488,14 @@ function show(index) {
 }
 
 function filterRecords() {
-  const query = letters(el('q').value).toLowerCase();
+  const query = el('q').value.trim();
+  matchReasons = new Map(query ? find(query, el('variants').checked).map(hit => [hit.record.code, hit.match]) : []);
   const area = el('area').value;
   const level = el('level').value;
   const status = el('status').value;
   const basis = el('type').value;
   matches = records.filter((record, index) => {
-    if (query && !searchable[index].includes(query)) return false;
+    if (query && !matchReasons.has(record.code)) return false;
     if (area && record.prefecture !== area && !(record.level === '地级' && record.name === area)) return false;
     if (level && record.level !== level) return false;
     if (basis && record.basis !== basis) return false;
@@ -492,6 +509,7 @@ function filterRecords() {
     const text = add(row, 'span');
     add(text, 'b', record.name);
     add(text, 'small', [record.code, hierarchy(record)].filter(Boolean).join('　'));
+    if (matchReasons.get(record.code) === '来源异写') add(text, 'small', '命中来源异写');
     badge(row, record);
     row.onclick = () => show(index);
   }
@@ -503,7 +521,10 @@ function filterRecords() {
 }
 
 function reset(status = '') {
-  for (const control of controls) control.value = '';
+  for (const control of controls) {
+    if (control.type === 'checkbox') control.checked = false;
+    else control.value = '';
+  }
   el('status').value = status;
   filterRecords();
 }

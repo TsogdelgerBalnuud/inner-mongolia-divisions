@@ -26,4 +26,18 @@ for (const r of records) {
   for (const field of Object.keys(compact)) assert.equal(compact[field], r[field])
   assert.equal(api.path(r.code)[0].code, '150000')
 }
+
+const {placeIndex} = require('../search')
+const find = placeIndex(records)
+assert.deepEqual(api.search('林西县新林镇').map(r => r.code), ['150424102'])
+assert.deepEqual(api.search('通辽市科尔沁区清河镇').map(r => r.code), ['150502108'])
+assert.deepEqual(api.search('ᠴᠢᠩ ᠾᠧ ᠪᠠᠯᠭᠠᠰᠤ').map(r => r.code), ['150502108','150502113'])
+const wrong = records.find(r => r.code === '150102009').sources.find(s => s.excluded).mn
+for (const include of [false,true]) assert.deepEqual(find(wrong,include), [])
+assert.equal(find(records[0].mnCyrillic, true)[0].match, '来源异写')
+assert.deepEqual(find(records[0].mnCyrillic), [])
+assert.equal(find('᠎').length, 0)
+const fixtures = require('./spacing.json')
+for (const [code, mn] of Object.entries(fixtures)) assert.equal(api.get(code).mn, mn, code)
+assert.deepEqual(Object.keys(fixtures).sort(), [...source.spacing.adjustedCodes].sort())
 console.log('OK:', api.version, api.records.length)

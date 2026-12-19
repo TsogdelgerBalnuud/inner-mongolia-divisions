@@ -20,3 +20,7 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 可选字段有 `background`（沿革及背景链接）、`confirmedOn`（人工确认日期）、`mnCyrillic`（自治区全称的西里尔蒙古文对照）。`manifest.json` 的 SHA-256 按原始字节计算。`schemaVersion` 用于识别数据结构，`version` 对应发布标签去掉前缀 v。
 
 [维护方法](../CONTRIBUTING.md) · [署名及许可](../LICENSE)
+
+## 同名核对
+
+[homonyms.json](homonyms.json) 的 `name`、`mn` 分别按中文、蒙古文选用全称逐字符分组，列出重名的 `codes`。其中 `sameParent` 表示至少两条同属一个上级，`differentSpelling` 表示忽略间隔与变体选择符后仍存在蒙古文字母差异。同名地点须靠区划代码区分。
