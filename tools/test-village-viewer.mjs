@@ -114,7 +114,7 @@ try {
   await shot('government');
   await page.goto(target+'#onon');
   await page.waitForFunction(() => document.querySelector('#mn').value === 'onon');
-  await count(57);
+  await count(regular.filter(r => r.mapReview).length);
   await open('150207202201');
   assert.match(await page.textContent('.brief'), /首条为药企/);
   await open('150425104208');

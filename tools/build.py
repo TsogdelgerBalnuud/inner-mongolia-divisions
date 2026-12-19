@@ -282,7 +282,8 @@ def village_products(meta, rows):
                     f'{code} 待核记录缺出处')
     village_review.enrich(regular, refs, local, checks, url_host)
     documents = json.loads(read('source/references/county-rosters.json'))
-    counties, stats, exports = village_review.review(rows, regular, documents, url_host)
+    audit = json.loads(read('source/references/county-audit.json'))
+    counties, stats, exports = village_review.review(rows, regular, documents, audit, url_host)
     keys = (*villages.FIELDS, 'kind', 'townMatch', 'townCandidateCode')
     header = ['asOf', *keys, 'mnReference', 'form', 'sourceKind', 'sourceUrl', 'revision', 'sourceDate',
               'placeName', 'committeeName', 'nameMethod', 'zhEvidence', 'retrieved', 'encoding',
@@ -310,7 +311,8 @@ def village_products(meta, rows):
         **exports,
         'data/county-review.json': encode(counties),
         'docs/review.html': fill_template(read('tools/review-viewer.html'),
-                                          dict(REPO=entries['REPO'], RAW=entries['RAW'], REVIEW=script_json(counties))),
+                                          dict(REPO=entries['REPO'], RAW=entries['RAW'], RAW_TOWNS=entries['RAW'],
+                                               RAW_PAIRS=entries['RAW'], REVIEW=script_json(counties))),
         'data/villages.json': encode(regular),
         'data/villages.csv': village_review.csv_data(header, cells),
         'data/statistical-other.json': encode(extra),

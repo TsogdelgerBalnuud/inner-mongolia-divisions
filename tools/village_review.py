@@ -11,6 +11,7 @@ else:
     import village_mn
 
 SCOPES = ('整县名单', '局部名单', '数量', '沿革', '未找到')
+LIST_TYPES = ('政府整表（时点明确）', '政府整表（时点未明）', '历史整表', '二手整表')
 SUFFIX = re.compile(r'(?<=嘎查)(?:村民|村|人民)?(?:委员会|委会)$|(?<=社区)委员会$|居民委员会$|居民委会$|居委会$|村民委员会$|村民委会$|村委会$|村委$')
 
 
@@ -53,7 +54,9 @@ def compare(item, candidates, clue=False):
 def validate_source(doc, url_host):
     code = doc['code']
     require(doc['scope'] in SCOPES and doc['title'] and doc['agency'] and doc['note'], f'{code} 来源信息不全')
-    require(url_host(doc['url']) and doc['url'].startswith('https://'), f'{code} 资料地址异常')
+    host = url_host(doc['url'])
+    require(doc['url'].startswith('https://') or (doc['url'].startswith('http://')
+            and host.endswith('.gov.cn')), f'{code} 资料地址异常')
     if doc.get('alternateUrl'):
         require(url_host(doc['alternateUrl']) and doc['alternateUrl'].startswith('https://'), f'{code} 补充链接异常')
     checked = date.fromisoformat(doc['checkedOn'])
@@ -67,6 +70,14 @@ def validate_source(doc, url_host):
     require(bool(names) == (doc['scope'] in SCOPES[:2]), f'{code} 名单范围不符')
     if doc['scope'] == SCOPES[0]:
         require(len(names) == doc['count'], f'{code} 整表数量不符')
+        require(doc.get('listType') in LIST_TYPES, f'{code} 未说明整表时点或来源')
+        if doc['listType'] in LIST_TYPES[:2]:
+            require(url_host(doc['url']).endswith('.gov.cn')
+                    and bool(doc['asOf']) == (doc['listType'] == LIST_TYPES[0]),
+                    f'{code} 政府整表缺依据或时点分类不符')
+    if doc.get('parallelMnUrl'):
+        require(url_host(doc['parallelMnUrl']).endswith('.gov.cn') and names
+                and url_host(doc['url']).endswith('.gov.cn'), f'{code} 对照报道缺原文')
     for item in names:
         require(item['name'].strip() and item['locator'] and isinstance(item['town'], str), f'{code} 缺地名定位')
 
@@ -100,7 +111,7 @@ def enrich(regular, refs, local, checks, url_host):
                     f'{c} 缺少原文属格形式')
         generic = re.sub('[\u180b-\u180f]', '', ref['mn'].split(' ')[-1])
         require(ref['form'] == '专名参考' or (' ' in ref['mn'] and generic in
-                ({'ᠭᠠᠴᠠᠭᠠ'} if r['kind'] == '嘎查' else {'ᠲᠣᠰᠬᠣᠨ', 'ᠲᠣᠰᠬᠤᠨ', 'ᠲᠣᠰᠭᠣᠨ'})),
+                ({'ᠭᠠᠴᠠᠭᠠ'} if r['kind'] == '嘎查' else {'ᠲᠣᠰᠬᠣᠨ', 'ᠲᠣᠰᠬᠤᠨ', 'ᠲᠣᠰᠭᠣᠨ', 'ᠲᠣᠰᠭᠤᠨ'})),
                 f'{c} 蒙古文或通名异常')
         refs[c] = ref
         r['mnReference'] = ref
@@ -126,9 +137,67 @@ def csv_data(fields, rows):
     return buf.getvalue().encode('utf-8-sig')
 
 
-def review(rows, regular, docs, url_host):
+def bilingual_rows(regular, sources, url_host):
+    """Pair first-party examples without treating project matches as official translations."""
+    result = []
+    for r in regular:
+        mn = r['mnReference']
+        if not mn or mn['kind'] not in ('地方政府蒙古文用例', '内蒙古自治区民政厅'):
+            continue
+        candidates = []
+        for key in r['zhEvidence']:
+            doc_id, ordinal = key.rsplit(':', 1)
+            doc = sources[doc_id]
+            if url_host(doc['url']).endswith('.gov.cn'):
+                candidates.append((doc, int(ordinal), key))
+        doc, n, evidence = max(candidates, key=lambda item: (
+            item[0].get('parallelMnUrl') == mn['url'], item[0]['published'] or '',
+            item[0]['asOf'] or '', item[2]), default=({}, 0, ''))
+        if mn['field'] == '蒙汉地名对照':
+            kind = '原文蒙汉对照'
+        elif doc.get('parallelMnUrl') == mn['url']:
+            kind = '同一报道两版'
+        elif doc:
+            kind = '不同政府资料对照'
+        else:
+            kind = '仅与统计底表对照'
+        result.append([r['code'], r['prefecture'], r['county'], r['town'], r['placeName'], r['committeeName'],
+                       mn['mn'], mn['form'], kind, mn['kind'], mn['url'], mn['published'], mn['retrieved'],
+                       mn['encoding'], mn.get('attested') or mn.get('original') or mn['mn'], evidence,
+                       doc['names'][n-1]['name'] if doc else '', doc.get('url'), doc.get('published'),
+                       doc.get('asOf'), doc.get('checkedOn'), mn['note']])
+    return result
+
+
+def town_summary(names, records, in_county=True):
+    towns = []
+    # Both sides of this grouping use the 2023 statistical hierarchy only.
+    town_rows = defaultdict(list)
+    for r in records:
+        town_rows[r['code'][:9]].append(r)
+    missing = []
+    for town_code, villages in sorted(town_rows.items()):
+        town = villages[0]['town']
+        require(all(r['town'] == town for r in villages), f'{town_code} 统计乡级名称不一致')
+        hits = sum(bool(r['zhEvidence']) for r in villages)
+        if not hits:
+            missing.append(town)
+        towns.append([*names, town_code, town, len(villages), hits if in_county else None,
+                      len(villages)-hits if in_county else None,
+                      sum(bool(r['mnReference']) for r in villages),
+                      sum(bool(r['observedCommittees']) for r in villages) if in_county else None,
+                      '旗县' if in_county else '单列统计分组'])
+    return towns, missing
+
+
+def review(rows, regular, docs, audit, url_host):
     counties = {r['code']: r for r in rows if r['level'] == '县级'}
     require({d['code'] for d in docs} == counties.keys(), '旗县资料未逐一覆盖')
+    revisits = {entry['code']: entry for entry in audit}
+    require(revisits.keys() == counties.keys() and len(audit) == len(counties), '复查记录须每县一条')
+    for a in audit:
+        require(a['title'] and a['note'] and date.fromisoformat(a['checkedOn'])
+                and url_host(a['url']) and a['url'].startswith('https://'), '复查记录缺日期、链接或说明')
     by_code = {r['code']: r for r in regular}
     by_name = defaultdict(list)
     base = defaultdict(list)
@@ -144,6 +213,7 @@ def review(rows, regular, docs, url_host):
     flat = []
     summary = []
     output = []
+    towns = []
     for doc in docs:
         validate_source(doc, url_host)
         require(doc['id'] not in ids and doc['id'].startswith(doc['code'] + '-'), '来源编号异常')
@@ -151,13 +221,24 @@ def review(rows, regular, docs, url_host):
         sources[doc['code']].append(doc)
     for code, county in counties.items():
         group = sources[code]
-        group.sort(key=lambda d: (SCOPES.index(d['scope']), -int((d['published'] or '0').replace('-', '')), d['id']))
+        group.sort(key=lambda d: (SCOPES.index(d['scope']),
+                   LIST_TYPES.index(d['listType']) if d.get('listType') else 0,
+                   -int((d['published'] or '0').replace('-', '')), d['id']))
         names = [code, county['prefecture'], county['name']]
         for doc in group:
             for n, item in enumerate(doc['names'], 1):
                 place, committee, _ = split_name(item['name'])
                 options = by_name[code, place or item['name']]
                 state, match, candidate = compare(item, options, doc.get('clueOnly'))
+                # Some tables supply a generic only in a column heading.
+                # Keep the literal name and never count an expanded string as a hit.
+                if state == '未对应' and not place and item.get('shortSuffix'):
+                    suffix = item['shortSuffix']
+                    kind = {'村': '村委会', '嘎查': '嘎查'}[suffix]
+                    expanded = [r for r in by_name[code, item['name'] + suffix] if r['kind'] == kind]
+                    _, proposed, _ = compare(item, expanded)
+                    if proposed:
+                        state, candidate = '同乡简称待核', proposed
                 status[state] += 1
                 item.update(status=state, matchedCode=match, candidateCode=candidate,
                             placeName=place or item['name'], committeeName=committee)
@@ -174,12 +255,30 @@ def review(rows, regular, docs, url_host):
                              ('scope', 'agency', 'title', 'url', 'published', 'asOf', 'checkedOn', 'note'))])
         matched = sum(bool(r['zhEvidence']) for r in base[code])
         scope = group[0]['scope']
-        output.append(dict(code=code, county=county['name'], prefecture=county['prefecture'], scope=scope,
-                           baseCount=len(base[code]), matchedCount=matched, docs=group))
+        town_rows, missing = town_summary(names, base[code])
+        towns.extend(town_rows)
+        a = revisits[code]
         best = group[0]
+        output.append(dict(code=code, county=county['name'], prefecture=county['prefecture'], scope=scope,
+                           baseCount=len(base[code]), matchedCount=matched, townCount=len(town_rows),
+                           missingTowns=missing, listType=best.get('listType'), audit=a, docs=group))
         summary.append([*names, scope, len(base[code]), matched, len(group), sum(len(d['names']) for d in group),
-                        *(best[k] for k in ('title','url','published','asOf','checkedOn','note'))])
+                        *(best[k] for k in ('title','url','published','asOf','checkedOn','note')),
+                        best.get('listType'), len(town_rows), len(town_rows)-len(missing), '、'.join(missing),
+                        *(a[k] for k in ('title','url','checkedOn','note'))])
+    # Development zones are separate statistical groups, not additional counties.
+    other_towns = []
+    for code in sorted(base.keys() - counties.keys()):
+        items = base[code]
+        names = [code, items[0]['prefecture'], items[0]['county']]
+        extra, _ = town_summary(names, items, in_county=False)
+        other_towns.extend(extra)
+    pairs = bilingual_rows(regular, {d['id']: d for d in docs}, url_host)
     info = dict(counties=len(output), scope=dict(Counter(g['scope'] for g in output)), sources=len(docs),
+                listTypes=dict(Counter(g['listType'] for g in output if g['listType'])),
+                outsideCountyTowns=len(other_towns), outsideCountyRural=sum(t[5] for t in other_towns),
+                ruralTowns=len(towns), matchedTowns=sum(bool(t[6]) for t in towns),
+                bilingual=dict(Counter(item[8] for item in pairs)),
                 urls=len({d['url'] for d in docs}), items=len(flat), status=dict(status),
                 committeeMentions=sum(bool(n['committeeName']) for d in docs for n in d['names']),
                 committeeMatches=sum(len(r['observedCommittees']) for r in regular),
@@ -189,7 +288,15 @@ def review(rows, regular, docs, url_host):
     return output, info, {
         'data/county-review.csv': csv_data(
             ['县级代码','盟市','旗县区','最广资料范围','2023嘎查村条数','同乡同名嘎查村数','资料组数','列名次数',
-             '代表资料','原文','网页发布日期','资料时点','查阅日','范围与限制'], summary),
+             '代表资料','原文','网页发布日期','资料时点','查阅日','范围与限制','整表类型','含嘎查村的统计乡级数',
+             '有同乡同名的统计乡级数','尚无同乡同名的统计乡级','复查资料','复查网址','复查日','复查结论'], summary),
+        'data/town-review.csv': csv_data(
+            ['县级代码','盟市','旗县区','2023统计乡级代码','2023统计乡级名称','2023嘎查村数',
+             '同乡同名数','尚无同乡同名数','有蒙古文参考数','有机构原称用例数','统计范围'], towns + other_towns),
+        'data/village-bilingual.csv': csv_data(
+            ['2023统计代码','盟市','旗县区','苏木乡镇','地名或检索名','底表机构原称','蒙古文参考','通名情况',
+             '对照方式','蒙古文来源','蒙古文网址','蒙古文发布日期','蒙古文查阅日','文字编码','规范间隔前的词组',
+             '中文证据编号','中文资料原称','中文网址','中文发布日期','中文资料时点','中文查阅日','说明'], pairs),
         'data/village-evidence.csv': csv_data(
             ['县级代码','盟市','旗县区','来源编号','序号','来源乡级名称','来源原称','地名或检索名','原载委员会名称',
              '比对结果','同乡同名统计代码','待核统计代码','原文定位','范围','发布方','标题','网址','网页发布日期',

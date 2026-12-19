@@ -37,6 +37,13 @@ try {
   assert.ok(sample);
   await count(rows.length);
   await selected(rows[0]);
+  assert.ok((await page.textContent('#audit')).includes(rows[0].audit.note));
+  for (const type of new Set(rows.map(row => row.listType).filter(Boolean))) {
+    await page.selectOption('#scope',type);
+    await count(rows.filter(row => row.listType === type).length);
+    assert.ok((await page.textContent('#audit')).includes(type));
+  }
+  await reset();
   assert.ok(await page.locator('a[href="./index.html"]').count());
   assert.ok(await page.locator('a[href="./villages.html"]').count());
   for (const scope of new Set(rows.map(row => row.scope))) {

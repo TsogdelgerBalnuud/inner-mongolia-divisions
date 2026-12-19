@@ -62,7 +62,7 @@ for (const q of ['图牧吉镇乌雅嘎查', uya.code, uya.mnReference.mn.replac
 }
 assert.deepEqual(villages.search(' '), [])
 assert.ok(Object.isFrozen(uya.mnReference))
-assert.equal(villages.records.filter(r => r.mnReference).length, 680)
+assert.equal(villages.records.filter(r => r.mnReference).length, 816)
 const example = villages.get('150425104208')
 assert.equal(example.placeName, '关东车村')
 assert.equal(example.committeeName, '关东车村委会')

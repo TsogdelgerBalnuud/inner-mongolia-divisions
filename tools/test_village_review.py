@@ -1,4 +1,6 @@
 """Regression checks for name splitting and dated evidence links."""
+import csv
+import io
 import json
 import unittest
 from collections import Counter
@@ -10,6 +12,8 @@ class ReviewTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         files = build.products()
+        cls.tables = {name: list(csv.DictReader(io.StringIO(files[f'data/{name}.csv'].decode('utf-8-sig'))))
+                      for name in ('village-bilingual', 'town-review')}
         cls.counties = json.loads(files['data/county-review.json'])
         cls.villages = {r['code']: r for r in json.loads(files['data/villages.json'])}
         cls.summary = json.loads(files['data/manifest.json'])['villages']['review']
@@ -49,7 +53,12 @@ class ReviewTests(unittest.TestCase):
                         continue
                     item = self.villages[code]
                     self.assertEqual(code[:6], county['code'])
-                    self.assertEqual(n['placeName'], item['placeName'])
+                    if n['status'] == '同乡简称待核':
+                        self.assertIn(n['shortSuffix'], ('村', '嘎查'))
+                        self.assertEqual(n['name'] + n['shortSuffix'], item['placeName'])
+                        self.assertFalse(n['matchedCode'])
+                    else:
+                        self.assertEqual(n['placeName'], item['placeName'])
                     field = 'zhEvidence' if n['matchedCode'] else 'zhCandidates'
                     self.assertIn(key, item[field])
                     reverse.add(key)
@@ -73,10 +82,50 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(row['mapReview']['status'], '不采用')
         self.assertEqual(row['mnReference']['kind'], '地方政府蒙古文用例')
         self.assertIsNone(row['committeeName'])
-        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 57)
+        self.assertEqual(sum(bool(r['mapReview']) for r in self.villages.values()), 85)
         old = json.loads(build.read('source/references/village-mn.json'))
         self.assertEqual(len(old), 551)
         for code, ref in old.items():
             self.assertEqual(self.villages[code]['mnReference'], ref)
         for code in json.loads(build.read('source/references/local-mn-pending.json')):
             self.assertIsNone(self.villages[code]['mnReference'])
+
+    def test_county_audit_and_towns(self):
+        all_towns = self.tables['town-review']
+        self.assertEqual(sum(int(t['2023嘎查村数']) for t in all_towns), 11112)
+        outside = [t for t in all_towns if t['统计范围'] == '单列统计分组']
+        self.assertEqual(sum(int(t['2023嘎查村数']) for t in outside), 71)
+        self.assertTrue(all(not t['同乡同名数'] for t in outside))
+        towns = [t for t in all_towns if t['统计范围'] == '旗县']
+        self.assertEqual(len(towns), self.summary['ruralTowns'])
+        self.assertEqual(sum(int(t['同乡同名数']) > 0 for t in towns), self.summary['matchedTowns'])
+        self.assertEqual(len({t['2023统计乡级代码'] for t in towns}), len(towns))
+        for county in self.counties:
+            self.assertEqual(county['audit']['code'], county['code'])
+            group = [t for t in towns if t['县级代码'] == county['code']]
+            self.assertEqual(len(group), county['townCount'])
+            self.assertEqual(sum(int(t['同乡同名数']) for t in group), county['matchedCount'])
+            self.assertEqual([t['2023统计乡级名称'] for t in group if t['同乡同名数'] == '0'],
+                             county['missingTowns'])
+            self.assertEqual(bool(county['listType']), county['scope'] == '整县名单')
+        new_left = next(c for c in self.counties if c['code'] == '150726')
+        self.assertEqual(new_left['listType'], '历史整表')
+        self.assertEqual(new_left['docs'][0]['published'], '2026-03-09')
+        self.assertEqual(new_left['docs'][0]['asOf'], '2020-08')
+        self.assertEqual(len(new_left['docs'][0]['names']), 55)
+
+    def test_bilingual_evidence(self):
+        pairs = self.tables['village-bilingual']
+        self.assertEqual(len({p['2023统计代码'] for p in pairs}), len(pairs))
+        self.assertEqual(Counter(p['对照方式'] for p in pairs), self.summary['bilingual'])
+        for p in pairs:
+            r = self.villages[p['2023统计代码']]
+            self.assertEqual(r['mnReference']['mn'], p['蒙古文参考'])
+            self.assertEqual(r['placeName'], p['地名或检索名'])
+            self.assertEqual(r['committeeName'] or '', p['底表机构原称'])
+            self.assertNotIn('onon.cn', p['蒙古文网址'])
+            if p['中文证据编号']:
+                self.assertIn(p['中文证据编号'], r['zhEvidence'])
+            else:
+                self.assertIn(p['对照方式'], ('仅与统计底表对照', '原文蒙汉对照'))
+        self.assertTrue({'石窑沟村','安定壕村'} <= {p['地名或检索名'] for p in pairs if p['对照方式'] == '同一报道两版'})

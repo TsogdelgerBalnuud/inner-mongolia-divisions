@@ -91,6 +91,10 @@
   .meta { gap: 2px 18px; }
   .meta span { display: inline-block; }
   .note { margin-top: 8px; font-size: 13px; }
+  #audit:not(:empty) { font-size: 13px; padding: 11px 14px; margin: 11px 0; border-left: 3px solid var(--accent); background: #f4f9f6; }
+  #audit p { margin: 5px 0; }
+  #audit summary { padding: 6px 0; }
+  #audit details { margin-top: 8px; }
   details { border-top: 1px solid var(--line); font-size: 13px; }
   summary { padding: 10px 16px; font-weight: 600; background: #f5f9f6; border-radius: 0 0 7px 7px; }
   details[open] summary { border-radius: 0; }
@@ -164,6 +168,8 @@
       <a href="./index.html">乡级以上区划</a>
       <a href="./villages.html">村级统计名录</a>
       <a href="@@RAW@@/data/village-evidence.csv" id="download">逐名对照 CSV</a>
+      <a href="@@RAW_TOWNS@@/data/town-review.csv">乡镇进度 CSV</a>
+      <a href="@@RAW_PAIRS@@/data/village-bilingual.csv">蒙汉对照 CSV</a>
       <a href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
     </div>
     <div id="stats"></div>
@@ -175,6 +181,7 @@
   <select id="scope" aria-label="旗县资料范围">
     <option value="">全部资料范围</option>
     <option>整县名单</option><option>局部名单</option><option>数量</option><option>沿革</option><option>未找到</option>
+    <optgroup label="按整表依据筛选" id="listTypes"></optgroup>
   </select>
   <label class="check"><input type="checkbox" id="committee">只看机构原称</label>
   <label class="check"><input type="checkbox" id="unmatched">只看未匹配</label>
@@ -194,6 +201,7 @@
       <div><dt>核对资料</dt><dd id="total"></dd></div>
     </dl>
     <p id="explain">基准名录只统计嘎查和村委会。命中数按同乡同名的村级代码去重。整县名单只说明来源覆盖范围，现名、存续和隶属仍需核实。</p>
+    <div id="audit"></div>
     <div id="selection" role="status"></div>
     <div id="sources"></div>
   </section>
@@ -228,12 +236,14 @@ function add(parent, tag, text = '', className = '') {
   parent.append(node);
   return node;
 }
-function sourceLink(parent, address) {
+function sourceLink(parent, address, label = '查看原文 ↗') {
   if (!address) return;
   let url;
   try { url = new URL(address); } catch { return; }
-  if (url.protocol !== 'https:' || url.username || url.password || url.port) return;
-  const a = add(parent, 'a', '查看原文 ↗');
+  const legacy = url.protocol === 'http:' && url.hostname.endsWith('.gov.cn');
+  if ((!legacy && url.protocol !== 'https:') || url.username || url.password || url.port) return;
+  const a = add(parent, 'a', label);
+  if (legacy) a.textContent += ' (HTTP)';
   a.href = url.href;
   a.target = '_blank';
   a.rel = 'noopener noreferrer';
@@ -273,6 +283,8 @@ function documentView({doc, names}, open) {
   add(meta, 'span', '资料截至 ' + date(doc.asOf));
   add(meta, 'span', '检索 ' + date(doc.checkedOn));
   if (doc.count != null) add(meta, 'span', '原文数量 ' + fmt(doc.count));
+  if (doc.listType) add(meta, 'b', doc.listType);
+  if (doc.alternateUrl) sourceLink(meta, doc.alternateUrl, '补充原文 ↗');
   if (doc.clueOnly) add(body, 'p', '检索线索，未核到原公告全文。', 'note');
   if (doc.note) add(body, 'p', doc.note, 'note');
   if (!names.length) return;
@@ -305,6 +317,7 @@ function select(code, writeHash = true) {
   for (const button of el('list').children) button.setAttribute('aria-current', String(button.dataset.code === selected));
   revealSelection();
   el('sources').replaceChildren();
+  el('audit').replaceChildren();
   el('metrics').hidden = el('explain').hidden = !result;
   el('selection').textContent = '';
   el('badge').className = '';
@@ -324,6 +337,20 @@ function select(code, writeHash = true) {
   el('base').textContent = fmt(row.baseCount);
   el('matches').textContent = fmt(row.matchedCount);
   el('total').textContent = fmt(row.docs.length);
+  const audit = el('audit');
+  add(audit, 'b', (row.listType || row.scope) + ' · ' + row.audit.checkedOn + ' 复查');
+  add(audit, 'p', row.audit.note);
+  sourceLink(audit, row.audit.url, row.audit.title + ' ↗');
+  const missing = row.missingTowns;
+  if (row.townCount && missing.length) {
+    const details = add(audit, 'details');
+    add(details, 'summary', '2023 年有嘎查村的 ' + row.townCount + ' 个乡级统计单位中，' +
+        missing.length + ' 个尚无同乡同名记录');
+    add(details, 'p', missing.join('、'));
+  } else {
+    add(audit, 'p', row.townCount ? '2023 年有嘎查村的 ' + row.townCount +
+        ' 个乡级统计单位均有同乡同名记录，仍需逐村核实。' : '2023 年底表未单列嘎查或村委会，现状需另核。');
+  }
   if (filtered) {
     const count = docs.reduce((n, d) => n + d.names.length, 0);
     el('selection').textContent = '已筛出 ' + fmt(count) + ' 条原文记录 · 上方为全县汇总' +
@@ -340,7 +367,7 @@ function filter(preferred = '', writeHash = true) {
   results = [];
   el('list').replaceChildren();
   for (const {row, region, docs} of index) {
-    if ((area && area !== row.prefecture) || (scope && scope !== row.scope)) continue;
+    if ((area && area !== row.prefecture) || (scope && scope !== row.scope && scope !== row.listType)) continue;
     const remaining = terms.filter(term => !region.includes(term));
     const filtered = onlyCommittee || onlyUnmatched || remaining.length > 0;
     const views = [];
@@ -372,6 +399,7 @@ function reset(fromHash = false) {
   filter(code, !fromHash);
 }
 for (const area of new Set(rows.map(row => row.prefecture))) el('area').add(new Option(area, area));
+for (const type of new Set(rows.map(row => row.listType).filter(Boolean))) el('listTypes').append(new Option(type, type));
 const docs = rows.flatMap(row => row.docs);
 const checks = [...new Set(docs.map(doc => doc.checkedOn).filter(Boolean))].sort();
 const range = checks.length > 1 ? checks[0] + ' 至 ' + checks.at(-1) : date(checks[0]);

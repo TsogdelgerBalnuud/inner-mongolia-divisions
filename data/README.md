@@ -56,12 +56,16 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 
 | 文件 | 使用方式 |
 | --- | --- |
-| [county-review.csv](county-review.csv) | 103 行，含每个旗县的资料覆盖范围、统计底数、去重后同乡同名数和代表来源 |
+| [county-review.csv](county-review.csv) | 103 行，含每个旗县的资料覆盖范围、统计底数、去重后同乡同名数、代表来源、整表类型、复查入口和未命中的乡级统计单位 |
 | [county-review.json](county-review.json) | 各旗县的全部来源，包括只报数量、历史和未找到名单的检索记录 |
 | [village-evidence.csv](village-evidence.csv) | 逐条原称、地名、机构、对照状态、原文位置、日期和网址。一次列名一行，同一村可能重复出现 |
+| [town-review.csv](town-review.csv) | 2023 年有嘎查村记录的 816 个乡级统计单位。分列同乡同名、有蒙古文参考、有机构原称用例的记录数。单列统计分组的 8 行未做旗县匹配，相关单元格为空 |
+| [village-bilingual.csv](village-bilingual.csv) | 266 条有政府蒙古文出处的地名。按“对照方式”筛选原文蒙汉对照、同一报道两版、不同政府资料对照或仅与统计底表对照。中文资料优先列同篇，其余按发布日期和资料时点选一份，全部证据见逐名表 |
 
-村级 JSON 保留原字段。地名检索使用 `placeName`，从机构名拆出时查看 `nameMethod`。`committeeName` 仅保留底表明确写出的机构称谓，包括简称。`observedCommittees` 是能对应的其他公开资料原称和日期，不选定唯一现名。CSV 将多项用 `|` 分隔，完整出处见逐名表。`zhEvidence` 是同乡同名的资料索引，`zhCandidates` 是仅县内同名的索引，格式为 `来源编号:从 1 开始的序号`，对应 `docs[].id` 和 `docs[].names[序号 - 1]`。不在底表的名称只列在核对资料中，不编造统计代码。
+`audit` 记录本轮逐县复查，`listType` 标明整表依据。历史整表按文件所属年代或适用期划分，二手整理与未标时点的政府原文另列。`townCount` 和 `missingTowns` 仅涉及 2023 年辖有嘎查村类记录的统计乡级单位，后者列出尚无同乡同名用例的单位。没有乡镇缺口也不能推断每个村都已核到。
 
-每县 `scope` 取所查资料中覆盖范围最广的一类，不能用来判断是否最新。`baseCount` 与 `matchedCount` 只计嘎查、其他村委会两个历史统计类别。每份资料 `published` 为网页标注发布日期，`asOf` 为资料时点或文件落款，详见 `note`，精度可到年、月或日。`checkedOn` 为项目查阅日。未见日期用 null，CSV 留空。`count` 表示原文数量，取值口径见该条说明。`clueOnly` 为真时，即使名称一致也不作命中。每次列名的 `matchedCode` 为同乡同名历史代码，`candidateCode` 仅提供县内同名线索，二者互斥。
+村级 JSON 保留原字段。地名检索使用 `placeName`，从机构名拆出时查看 `nameMethod`。`committeeName` 仅保留底表明确写出的机构称谓，包括简称。`observedCommittees` 是能对应的其他公开资料原称和日期，不选定唯一现名。CSV 将多项用 `|` 分隔，完整出处见逐名表。`zhEvidence` 是同乡同名的资料索引，`zhCandidates` 是仅县内同名或同乡简称待核的索引，格式为 `来源编号:从 1 开始的序号`，对应 `docs[].id` 和 `docs[].names[序号 - 1]`。不在底表的名称只列在核对资料中，不编造统计代码。
+
+每县 `scope` 取所查资料中覆盖范围最广的一类，不能用来判断是否最新。`baseCount` 与 `matchedCount` 只计嘎查、其他村委会两个历史统计类别。每份资料 `published` 为网页标注发布日期，`asOf` 为资料时点或文件落款，详见 `note`，精度可到年、月或日。`checkedOn` 为项目查阅日。未见日期用 null，CSV 留空。`count` 表示原文数量，取值口径见该条说明。`clueOnly` 为真时，即使名称一致也不作命中。每次列名的 `matchedCode` 为同乡同名历史代码，`candidateCode` 仅提供县内同名或同乡简称线索，二者互斥。
 
 蒙古文参考中的 `attested` 保留属格词组用于回查。`mapReview` 单列 ONON 搜索结果，包括未采用原因。地图候选与机构名称均独立于 `mnReference`。参见[来源、比较规则和例外](../VILLAGES.md)。
