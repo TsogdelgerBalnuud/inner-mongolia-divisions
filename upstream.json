@@ -2,14 +2,16 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Shanghai",
   "release": {
-    "tag": "v1.0.0",
-    "publishedAt": "2026-12-18T17:46:22Z",
-    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0",
-    "commit": "1b737e779d3029bfe68d60814208d66f09fad9d5",
-    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/manifest.json",
-    "manifestSha256": "80ab8c6122124e440c7168c0fa88cbaf189c9cbd45f1b4c148bd8adce2490beb",
-    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/full.json",
-    "mongolianReviewDate": "2026-12-19"
+    "tag": "v2.0.0",
+    "publishedAt": null,
+    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.0.0",
+    "commit": null,
+    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.0.0/manifest.json",
+    "manifestSha256": "e18d23fdb94f9eb16efc3675712852f5ab6fcdb56db3894b61bc125441e43495",
+    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.0.0/full.json",
+    "mongolianReviewDate": "2026-12-19",
+    "apiUrl": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.0.0",
+    "note": "标签内无法预填自身提交及发布时间。请读取发布接口的 published_at，或核对发布后的 main 分支记录。"
   },
   "updates": {
     "repository": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions",
@@ -92,5 +94,58 @@
     "individualRetrievalTimes": null,
     "note": "按 code 查记录。sourceIndex 指向主要依据，reviewReason 解释取舍。新增来源提供 checkedOn，能核到发布日期时另附 published。"
   },
-  "snapshotVersion": "1.2.0"
+  "snapshotVersion": "2.0.0",
+  "villages": {
+    "asOf": "2023-06-30",
+    "published": "2023-09-11",
+    "checkedOn": "2026-12-19",
+    "origin": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/c49d495b40ac73eb1a66f6eeae5f8fd10696f035/dist/villages.csv",
+    "commit": "c49d495b40ac73eb1a66f6eeae5f8fd10696f035",
+    "filesSha256": {
+      "cities": "a9c818e8a5120189173668b40882ce8bf59a7ec2b057c49d7a724a04bec727f2",
+      "areas": "169b8d99654c28cbd285e771e00688837f77af8d50c2b703592146388d2a99ab",
+      "streets": "831dc1c483079cee166717118e57f4b69ef6212c699dbd4bff868b59513ac14b",
+      "villages": "31a824829aeef7b472fced6a3f9f8321cbd9fb26661052be98904f9763ec88ce"
+    },
+    "baseSha256": "9d66474379ef5664e08ef3237bc4d701ca661cf9707fe39030d9fee2ffe7b23f",
+    "crosscheckUrl": "https://raw.githubusercontent.com/adyliu/china_area/eea7df71f46367de0bb8031d76a00b778c704cd6/area_code_2024.csv.gz",
+    "crosscheckSha256": "4a978f5ebfcb3e023fa6188f57bd8115e95b9800fdbb58bb9041efba84fbb608",
+    "coverageNote": "历史统计快照。常规村居和类似、虚拟统计记录分别导出。蒙古文对照见 mnReference，未核到的留空。",
+    "government": {
+      "encoding": "蒙科立转写",
+      "field": "蒙汉地名对照",
+      "form": "含通名",
+      "kind": "内蒙古自治区民政厅",
+      "mn": "ᠤᠶᠠᠭ᠎ᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+      "note": "民政厅《兴安盟地名》明确列出乌雅嘎查，括注为扎赉特旗图牧吉镇。2023 统计名为乌雅嘎查委会，机构后缀仅用于比对。旧字形转写后反向转换一致，字母仍待复核。",
+      "pageSha256": "08fbdfa9be9458a92a9af06bf311d29fefa81e159abde7b5731e0ea37bbde939",
+      "published": "2026-11-24",
+      "retrieved": "2026-12-19",
+      "town": "图牧吉镇",
+      "url": "https://mgl.nmg.gov.cn/mzt/1B364/1B3643/2026/12/2/aeed840049194339bdf71ccf6c4019b8.html",
+      "zh": "乌雅嘎查"
+    },
+    "openStreetMap": {
+      "extractUrl": "https://download.openstreetmap.fr/extracts/asia/china/inner_mongolia.osm.pbf",
+      "replicationTimestamp": "2026-12-19T00:42:34Z",
+      "sequenceNumber": 7421153,
+      "extractSha256": "d50dade1f9d541c7d1fcd203fbbb1ad8a16d06f6eada451cd421f1fcd5505a21",
+      "entries": 547
+    },
+    "wikidata": {
+      "queryEndpoint": "https://query.wikidata.org/sparql",
+      "entries": 3,
+      "queryResultSha256": "e015930252aa1efafc5931c121806df65f5c451110e47478043adfa188977ecd"
+    }
+  },
+  "initialRelease": {
+    "tag": "v1.0.0",
+    "publishedAt": "2026-12-18T17:46:22Z",
+    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0",
+    "commit": "1b737e779d3029bfe68d60814208d66f09fad9d5",
+    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/manifest.json",
+    "manifestSha256": "80ab8c6122124e440c7168c0fa88cbaf189c9cbd45f1b4c148bd8adce2490beb",
+    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v1.0.0/full.json",
+    "mongolianReviewDate": "2026-12-19"
+  }
 }

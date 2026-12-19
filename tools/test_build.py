@@ -83,6 +83,30 @@ class BuildTests(unittest.TestCase):
         for a in refs:
             self.assertIn(a, self.rows[a['code']]['aliases'])
 
+    def test_historical_villages(self):
+        main = json.loads(self.files['data/villages.json'])
+        extra = json.loads(self.files['data/statistical-other.json'])
+        page = self.files['docs/villages.html'].decode()
+        embedded = re.search(r'<script type="application/json" id="data">(.*?)</script>', page, re.S)
+        self.assertEqual(json.loads(embedded[1]), sorted(main + extra, key=lambda r: r['code']))
+        self.assertEqual(len({r['code'] for r in main + extra}), 14592)
+        csv_rows = list(csv.DictReader(io.StringIO(self.files['data/villages.csv'].decode('utf-8-sig'))))
+        self.assertEqual(len(csv_rows), len(main))
+        for r, flat in zip(main, csv_rows):
+            self.assertEqual(flat['code'], r['code'])
+            self.assertEqual(flat['mnReference'], (r['mnReference'] or {}).get('mn', ''))
+            if r['townCandidateCode']:
+                town = self.rows[r['townCandidateCode']]
+                self.assertEqual((town['prefecture'], town['county'], town['name']),
+                                 (r['prefecture'], r['county'], r['town'].removesuffix('办事处')))
+        info = json.loads(self.files['data/manifest.json'])['villages']
+        self.assertEqual(info['count'], len(main))
+        self.assertEqual(info['statisticalOther'], len(extra))
+        self.assertEqual(info['forms'], {'专名参考': 505, '含通名': 46})
+        self.assertTrue(all(r['mnReference'] is None for r in extra))
+        self.assertEqual(sum(bool((r['mnReference'] or {}).get('original')) for r in main), 19)
+        self.assertEqual(build.script_json('</script>'), '"\\u003c/script>"')
+
     def test_evidence(self):
         self.assertEqual(self.rows['150104009']['governmentMatchIndex'], 0)
         self.assertIsNone(self.rows['150621111']['governmentMatchIndex'])

@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>内蒙古嘎查、村与社区 · 2023 年统计名录</title>
+<style>
+  @font-face {
+    font-family: DimingMongol;
+    src: url(data:font/ttf;base64,@@FONT@@) format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+  }
+  :root {
+    --ink: #173e3c;
+    --muted: #506963;
+    --accent: #106857;
+    --line: #d8e2dc;
+    --mint: #f2f9f5;
+    --mongolian: DimingMongol, "Noto Sans Mongolian", "Mongolian Baiti", "Mongolian White", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body {
+    margin: 0;
+    background: #f3f5f1;
+    color: var(--ink);
+    font: 14px/1.55 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  header, nav, main, footer { width: min(96%, 1540px); margin: auto; }
+  header, nav, .bar, .row, .line, .caption, footer, .pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 9px;
+  }
+  header { padding: 20px 0 16px; }
+  h1, h2, p { margin: 0; }
+  h1 { font: 600 clamp(20px, 2.2vw, 28px)/1.4 "Songti SC", "STSong", serif; letter-spacing: .04em; text-wrap: balance; }
+  header p, small, footer { font-size: 12px; color: var(--muted); }
+  header p { margin-top: 4px; }
+  #metadata, #stats, #downloads, #credits { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  #stats, #downloads { justify-content: flex-end; font-size: 13px; }
+  #downloads { margin-bottom: 6px; }
+  #downloads a { font-weight: 600; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  nav { justify-content: flex-start; padding-bottom: 14px; flex-wrap: wrap; }
+  input, select, button {
+    font: inherit;
+    color: inherit;
+    border: 1px solid #cddad3;
+    border-radius: 6px;
+    background: white;
+    padding: 7px 11px;
+    min-width: 0;
+    cursor: pointer;
+  }
+  input { flex: 1 0 210px; cursor: text; font-family: var(--mongolian); }
+  nav select { max-width:100%; }
+  button:hover, select:hover { background: #e9f4ef; }
+  button:disabled { opacity: .45; cursor: default; }
+  :focus-visible { outline: 2px solid #438a76; outline-offset: 2px; }
+  #with-mn { background: #14594d; color: white; border-color: #14594d; }
+  #with-mn:hover { background: #103e35; }
+
+  /* Keep the list and the selected entry independently scrollable on wide screens. */
+  main {
+    display: grid;
+    grid-template-columns: clamp(316px, 30%, 414px) minmax(0, 1fr);
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    height: max(574px, calc(100dvh - 215px));
+    overflow: hidden;
+  }
+  aside { display: flex; flex-direction: column; overflow: hidden; background: #fbfcfa; border-right: 1px solid var(--line); }
+  .bar { padding: 11px 16px; font-size: 12px; letter-spacing: .04em; background: #f0f5f2; }
+  #list { overflow: auto; flex: 1; position: relative; }
+  .row {
+    width: 100%;
+    border: 0;
+    border-radius: 0;
+    border-bottom: 1px solid #e4ebe6;
+    text-align: left;
+    padding: 12px 15px;
+    line-height: 1.45;
+    background: transparent;
+  }
+  .row span { min-width:0; overflow-wrap:anywhere; }
+  .row small { display: block; font-variant-numeric: tabular-nums; font-size: 11px; margin-top: 2px; }
+  .row[aria-current=true] { background: #e3f2ec; box-shadow: inset 4px 0 #137b69; }
+  .row:hover { background: #eef5f1; }
+  .row:focus-visible { outline-offset: -3px; }
+  .row .tag { flex-shrink:0; }
+  .tag { font-size: 12px; padding: 3px 8px; border-radius: 5px; white-space: nowrap; background: #e7edf1; color: #344f61; }
+  .tag.known { background: #d9f2e6; color: #0d624e; }
+  .tag.special { background: #f9f0df; color: #7f5409; }
+  .pager { padding: 9px; font-size: 13px; border-top: 1px solid var(--line); }
+  .pager input { max-width: 4.2em; text-align: center; font-family: inherit; appearance: textfield; }
+  .pager input::-webkit-inner-spin-button { appearance: none; }
+  .pager input, .pager button { padding: 5px 8px; }
+  .pager label { white-space: nowrap; }
+  section { overflow: auto; padding: 22px clamp(14px, 2vw, 32px); overflow-wrap: anywhere; }
+  #path { font-size: 13px; color: var(--muted); }
+  .line, .caption { flex-wrap: wrap; }
+  .line button, .caption button, #extras button { padding: 5px 10px; font-size: 13px; }
+  .line > div:last-child { white-space: nowrap; }
+  h2 { font-size: 26px; margin: 9px 0 4px; }
+  h2 .tag { font-weight: normal; vertical-align: middle; }
+  #identity { font-variant-numeric: tabular-nums; }
+  #reason { border-left: 3px solid #b27d32; background: #fcf6e9; color: #634617; padding: 7px 12px; font-size: 13px; margin-top: 12px; }
+  #reason:empty, #extras:empty { display: none; }
+  #extras { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; margin-top: 15px; font-size: 13px; }
+  #sources { display: grid; gap: 12px; grid-template-columns: minmax(210px, 1fr) minmax(0, 2fr); margin-top: 14px; }
+  article, .brief { border-radius: 6px; padding: 13px; min-width: 0; }
+  article { background: var(--mint); border: 1px solid #81b8a4; }
+  article.empty { background: #f4f7f4; border: 1px solid var(--line); }
+  .empty p { font-size: 13px; margin: 10px 0 18px; }
+  .caption button, #with-mn { font-size: 13px; }
+  .brief { padding-top: 8px; line-height: 1.7; }
+  .brief p, .brief div { margin-top: 5px; }
+  .brief h3 { margin: 16px 0 1px; font-size: 15px; }
+  .brief h3:first-child { margin-top: 0; }
+  .brief small { display: block; margin-top: 4px; }
+  .mong {
+    writing-mode: vertical-lr;
+    text-orientation: mixed;
+    font: 28px/1.45 var(--mongolian);
+    margin: 14px auto;
+    height: clamp(325px, 38dvh, 465px);
+    max-width: 100%;
+    padding-block: .21em;
+    overflow: auto;
+    white-space: pre-wrap;
+    text-wrap: balance;
+    word-spacing: .08em;
+    letter-spacing: normal;
+    word-break: normal;
+    overflow-wrap: normal;
+    hyphens: none;
+  }
+  #notice { margin: 18px 0 2px; border-top: 1px solid var(--line); padding-top: 12px; }
+  #notice pre { white-space: pre-wrap; overflow-wrap: anywhere; font: 12px/1.5 system-ui; }
+  summary { cursor: pointer; }
+  details { font-size: 13px; color: var(--muted); }
+  details p, details details, article details { margin-top: 8px; }
+  footer { padding: 12px 0 16px; flex-wrap: wrap; }
+  @media (max-width: 650px), (min-width: 801px) and (max-width: 940px) {
+    #sources { grid-template-columns: 1fr; }
+    .brief { padding: 4px; }
+  }
+  @media (max-width: 800px) {
+    header { align-items: flex-start; flex-direction: column; padding-top: 12px; }
+    #stats, #downloads { justify-content: flex-start; }
+    main { height: auto; display: block; }
+    aside { max-height: min(36dvh, 252px); border-bottom: 1px solid var(--line); }
+    #list { flex: 0 1 auto; }
+    section { padding: 15px; }
+    nav > * { flex-grow: 1; }
+    nav input { font-size: 16px; }
+    .mong { font-size: 25px; }
+  }
+  @media (max-width: 450px) {
+    nav { gap: 6px; }
+    nav select, nav button { padding: 7px; font-size: 13px; }
+    header { gap: 6px; padding-bottom: 10px; }
+    #downloads { font-size: 12px; margin-bottom: 3px; }
+    #stats { font-size: 12px; }
+    #q { flex-basis: 100%; }
+    #county { flex-basis: 100%; }
+    h2 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="title">内蒙古嘎查、村与社区</h1>
+    <p id="metadata">统计名录截至 2023-06-30。现名、隶属及存续情况请查当地最新公告。</p>
+  </div>
+  <div>
+    <div id="downloads" data-root="@@RAW@@">
+      <a href="./index.html">← 乡级以上区划</a>
+      <a id="repo" href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
+    </div>
+    <div id="stats"></div>
+  </div>
+</header>
+<nav aria-label="村级检索与筛选">
+  <input type="search" id="q" aria-label="搜索中文、蒙古文、上级路径或统计代码" placeholder="中文、蒙古文、上级路径或统计代码">
+  <select id="scope" aria-label="统计范围"></select>
+  <select id="area" aria-label="所属盟市"><option value="">全部盟市</option></select>
+  <select id="county" aria-label="所属旗县或统计分组"></select>
+  <select id="kind" aria-label="村级类型"></select>
+  <select id="mn" aria-label="蒙古文参考">
+    <option value="">蒙古文不限</option>
+    <option value="has">有蒙古文</option>
+    <option value="gov">政务来源</option>
+    <option value="open">开放数据来源</option>
+    <option value="none">暂无参考</option>
+  </select>
+  <button id="reset">重置</button>
+</nav>
+<main>
+  <aside>
+    <div class="bar"><b id="count" aria-live="polite"></b><span>2023 年统计用区划代码</span></div>
+    <div id="list" aria-label="匹配的地名"></div>
+    <div class="pager">
+      <button id="back">上一页</button>
+      <label><input type="number" min="1" id="page" value="1" aria-label="跳至页码"> / <span id="pages"></span> 页</label>
+      <button id="forward">下一页</button>
+    </div>
+  </aside>
+  <section aria-labelledby="name">
+    <div class="line">
+      <div id="path"></div>
+      <div><button id="prev">上一条</button> <button id="next">下一条</button></div>
+    </div>
+    <h2 id="name" aria-live="polite"></h2>
+    <p id="identity"></p>
+    <p id="reason"></p>
+    <div id="sources"></div>
+    <div id="extras"></div>
+    <details id="notice">
+      <summary>统计口径、参考写法与检索说明</summary>
+      <p>村级代码为 12 位历史统计用区划代码。常规村居包括居委会和村委会，检索时将村委会中名称含“嘎查”的条目单列。另有类似单位与虚拟记录，可切换统计范围查询。</p>
+      <p>上级关联只选取同一盟市、旗县代码和名称相同、乡名唯一相符的候选。对照时将“街道办事处”简写为“街道”。两期代码体系不同，乡名相同仍需核实归属。</p>
+      <p>蒙古文仅供查考，保留专名与含通名写法之别。没有可靠来源时留空。检索忽略空白、蒙古文元音分隔符和变体符，复制保留对应文本字符。</p>
+      <p>蒙古文上级路径使用 2026 年同名乡级候选，仅辅助检索。可用空格分开多个检索词。页面内含数据和字体，离线可查可复制。打开来源、下载、分享链接和提交纠错需要联网。</p>
+      <details><summary>Noto Sans Mongolian 字体许可</summary><pre lang="en">@@OFL@@</pre></details>
+    </details>
+  </section>
+</main>
+<footer>
+  <div id="credits">
+    <a href="https://github.com/modood/Administrative-divisions-of-China/tree/c49d495b40ac73eb1a66f6eeae5f8fd10696f035" target="_blank" rel="noopener noreferrer">中文统计归档 · modood</a>
+    <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors（ODbL）</a>
+    <a href="https://www.wikidata.org/wiki/Wikidata:Introduction/zh" target="_blank" rel="noopener noreferrer">Wikidata（CC0）</a>
+  </div>
+  <a href="#title">回到顶部 ↑</a>
+</footer>
+<noscript>请启用浏览器的 JavaScript 以查看名录。</noscript>
+<script type="application/json" id="data">@@VILLAGES@@</script>
+<script type="application/json" id="parents">@@PARENTS@@</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const records = JSON.parse(el('data').textContent);
+const parents = JSON.parse(el('parents').textContent);
+const repo = el('repo').href.replace(/\/$/, '');
+const [, owner, project] = new URL(repo).pathname.split('/');
+const base = 'https://' + owner.toLowerCase() + '.github.io/' + project + '/villages.html';
+const size = 50;
+const standard = r => ['村委会','嘎查','居委会'].includes(r.kind);
+const scope = (r, group) => group === 'all' || standard(r) === (group === 'regular');
+const hierarchy = r => [r.prefecture, r.county, r.town];
+const full = r => ['内蒙古自治区', ...hierarchy(r), r.name].join('');
+const number = n => n.toLocaleString('en-US');
+const provider = ref => !ref ? 'none' : ['OpenStreetMap', 'Wikidata'].includes(ref.kind) ? 'open' : 'gov';
+const kindLabel = ref => provider(ref) === 'open' ? '开放数据' : '政务来源';
+const byCode = new Map(records.map(r => [r.code, r]));
+const regularCount = records.filter(standard).length;
+const mnCount = records.filter(r => r.mnReference).length;
+const names = new Map();
+for (const r of records) names.set(r.name, (names.get(r.name) || 0) + 1);
+
+function add(parent, tag, text = '', className = '') {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  node.className = className;
+  parent.append(node);
+  return node;
+}
+
+function link(parent, label, address) {
+  if (!address) return null;
+  let url;
+  try { url = new URL(address); } catch { return null; }
+  if (url.protocol !== 'https:' || url.username || url.password || url.port ||
+      !(url.hostname.endsWith('.gov.cn') || ['www.openstreetmap.org','www.wikidata.org',
+        'github.com','raw.githubusercontent.com','map.onon.cn'].includes(url.hostname))) return null;
+  const a = add(parent, 'a', label);
+  a.href = url.href;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  return a;
+}
+
+function copyButton(parent, label, value) {
+  const button = add(parent, 'button', label);
+  button.onclick = async () => {
+    let copied = false;
+    try {
+      await navigator.clipboard.writeText(value);
+      copied = true;
+    } catch {
+      const temp = add(document.body, 'textarea', value);
+      temp.style.position = 'fixed';
+      temp.style.top = '0';
+      temp.select();
+      try { copied = Boolean(document.execCommand?.('copy')); }
+      catch { copied = false; }
+      finally { temp.remove(); button.focus({ preventScroll: true }); }
+    }
+    button.textContent = copied ? '已复制' : '请手动复制';
+    setTimeout(() => { button.textContent = label; }, 1300);
+  };
+}
+
+function header() {
+  const downloads = el('downloads');
+  for (const [file, label] of [['villages.json','村居 JSON'], ['villages.csv','村居 CSV'],
+                              ['statistical-other.json','其他统计项 JSON']]) {
+    const a = link(downloads, label, downloads.dataset.root + '/data/' + file);
+    if (a) a.download = file;
+  }
+  link(el('credits'), '上游、更新与分类说明', repo + '/blob/main/VILLAGES.md');
+  const total = records.length;
+  const groups = [['regular','常规村居',regularCount], ['other','类似及虚拟',total-regularCount], ['all','全部统计项',total]];
+  for (const [key, label, count] of groups) {
+    el('scope').add(new Option(label + ' · ' + number(count), key));
+  }
+  add(el('stats'),'span','全表 ' + number(total) + ' 条');
+  add(el('stats'),'span','蒙古文参考 ' + number(mnCount) + ' 条');
+  const areas = new Set(records.map(r => r.prefecture));
+  for (const area of areas) el('area').add(new Option(area, area));
+}
+
+function counties() {
+  const area = el('area').value;
+  const seen = new Set();
+  el('county').replaceChildren(new Option('全部旗县',''));
+  for (const r of records) {
+    const id = r.code.slice(0, 6);
+    if ((area && r.prefecture !== area) || seen.has(id)) continue;
+    el('county').add(new Option(r.county, id));
+    seen.add(id);
+  }
+}
+
+function kinds() {
+  const rows = records.filter(r => scope(r, el('scope').value));
+  el('kind').replaceChildren(new Option('全部类型',''));
+  for (const k of new Set(rows.map(r => r.kind))) el('kind').add(new Option(k, k));
+}
+
+// The two vintages of township codes cannot be joined by prefix.
+// Restrict the Mongolian hierarchy to uniquely matched township candidates.
+function normalize(value) {
+  return value.normalize('NFC').replace(/[\s\u180b-\u180f\u200b-\u200d/·>＞›、→,，]+/gu, '');
+}
+
+const index = records.map(r => {
+  const ref = r.mnReference;
+  const mnPath = r.townCandidateCode
+    ? ['150000', r.code.slice(0,4)+'00', r.code.slice(0,6), r.townCandidateCode].map(c => parents[c]).join('')
+    : '';
+  return [full(r), full(r).replace('街道办事处', '街道'), r.code, mnPath + (ref?.mn || ''),
+          ref?.zh, ref?.original].filter(Boolean).map(normalize).join('|');
+});
+
+function reference(parent, ref) {
+  const card = add(parent, 'article');
+  if (!ref) {
+    card.classList.add('empty');
+    add(card, 'b', '暂无蒙古文参考');
+    add(card, 'p', '这条记录尚缺可核对的蒙古文写法。欢迎附上公开出处和原文。');
+    const more = add(card, 'button', '查看全区有蒙古文的条目');
+    more.id = 'with-mn';
+    more.onclick = () => { clearLink(); reset('has'); };
+    return;
+  }
+  const caption = add(card,'div','','caption');
+  add(caption, 'b', '蒙古文参考');
+  copyButton(caption, '复制蒙古文', ref.mn);
+  add(card, 'small', kindLabel(ref) + ' · ' + ref.form);
+  add(card, 'div', ref.mn, 'mong').lang = 'mn-Mong';
+  if (ref.original && ref.original !== ref.mn) {
+    const details = add(card, 'details');
+    add(details, 'summary', '查看来源原文与间隔');
+    add(details, 'div', ref.original, 'mong').lang = 'mn-Mong';
+    copyButton(details, '复制原文', ref.original);
+  }
+}
+
+function evidence(parent, r) {
+  const notes = add(parent, 'div', '', 'brief');
+  const ref = r.mnReference;
+  if (ref) {
+    add(notes, 'h3', '蒙古文依据');
+    link(notes, ref.kind + ' · ' + ref.zh + ' ↗', ref.url);
+    if (ref.townUrl) {
+      notes.append('　');
+      link(notes, '核对上级 · ' + ref.town + ' ↗', ref.townUrl);
+    }
+    const meta = [ref.field, ref.encoding, ref.revision && '修订 ' + ref.revision,
+                  ref.modifiedAt && '更新于 ' + ref.modifiedAt.slice(0, 10),
+                  ref.published && '发布于 ' + ref.published, ref.retrieved && '查阅于 ' + ref.retrieved];
+    add(notes, 'small', meta.filter(Boolean).join(' · '));
+    add(notes, 'p', ref.form === '专名参考'
+      ? '仅供核对专名，不能直接当作村居或机构全称。'
+      : '写法含地名通名，供核对地名使用，机构全称仍需另查。');
+    if (ref.note) add(notes, 'p', ref.note);
+    if (ref.original) add(notes, 'small', '参考写法已统一间隔，展开原文可核对来源字符。');
+    if (ref.kind === 'OpenStreetMap') link(notes, '© OpenStreetMap contributors · ODbL', 'https://www.openstreetmap.org/copyright');
+  }
+  add(notes, 'h3', '2023 年统计归属');
+  add(notes, 'p', hierarchy(r).join(' › '));
+  add(notes, 'small', '乡级统计代码 ' + r.code.slice(0, 9) + ' · 统计截至 2023-06-30');
+  link(notes, '核查中文基表和分类 ↗', repo + '/blob/main/VILLAGES.md');
+  add(notes, 'h3', '对照 2026-06-30 乡级名录');
+  if (r.townCandidateCode && /^15\d{7}$/.test(r.townCandidateCode)) {
+    const candidate = add(notes, 'a', r.town + ' · ' + r.townCandidateCode + ' ↗');
+    candidate.href = './index.html#code=' + r.townCandidateCode;
+    add(notes, 'small', r.townMatch + ' · 候选关联');
+    add(notes, 'p', '同一盟市和旗县下，乡名唯一相符。村居是否仍存续、归属是否有变，需另查公告。');
+  } else {
+    add(notes, 'p', '未找到唯一同名乡级候选。请核实当年统计口径及后续区划变更。');
+  }
+}
+
+function actions(parent, r) {
+  const url = base + '#code=' + r.code;
+  copyButton(parent, '复制中文', r.name);
+  copyButton(parent, '复制完整路径', full(r));
+  copyButton(parent, '复制统计代码', r.code);
+  copyButton(parent, '复制链接', url);
+  const body = [full(r), '2023 年统计代码 ' + r.code, url, '蒙古文参考 ' + (r.mnReference?.mn || '待补'),
+                '建议修改内容 ', '公开来源链接、发布日期及原文 ', '修改依据 '].join('\n\n');
+  link(parent, '提交纠错 ↗', repo + '/issues/new?title=' +
+       encodeURIComponent('[村级] ' + r.name + ' ' + r.code) + '&body=' + encodeURIComponent(body));
+  link(parent, 'ONON 地图核对 ↗', 'https://map.onon.cn/home/index');
+}
+
+let matches = [];
+let position = -1;
+
+function list(page) {
+  const start = page * size;
+  const fragment = document.createDocumentFragment();
+  for (let i = start; i < Math.min(start + size, matches.length); i++) {
+    const r = matches[i];
+    const row = add(fragment, 'button', '', 'row');
+    const text = add(row, 'span');
+    add(text, 'b', r.name);
+    add(text, 'small', hierarchy(r).join(' · '));
+    add(text, 'small', r.code + '　' + r.kind);
+    if (r.mnReference) add(row, 'span', kindLabel(r.mnReference), 'tag known');
+    else if (!standard(r)) add(row, 'span', '统计项', 'tag special');
+    row.onclick = () => show(i);
+  }
+  el('list').replaceChildren(fragment);
+  el('list').scrollTop = 0;
+  const pages = Math.ceil(matches.length / size);
+  el('page').disabled = !pages;
+  el('page').max = String(pages);
+  el('page').value = pages ? page + 1 : '';
+  el('pages').textContent = pages;
+  document.querySelector('.pager').hidden = pages <= 1;
+  el('back').disabled = !page;
+  el('forward').disabled = page + 1 >= pages;
+}
+
+function show(index) {
+  const r = matches[index];
+  if (position < 0 || Math.floor(position / size) !== Math.floor(index / size)) list(Math.floor(index / size));
+  position = index;
+  el('prev').disabled = index <= 0;
+  el('next').disabled = index >= matches.length - 1;
+  for (const id of ['name','path','identity','reason','sources','extras']) el(id).replaceChildren();
+  el('notice').open = false;
+  document.querySelector('section').scrollTop = 0;
+  if (!r) {
+    el('name').textContent = '没有匹配的地名';
+    el('reason').textContent = '可尝试缩短关键词、切换统计范围或重置筛选。';
+    return;
+  }
+  const box = el('list');
+  box.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  const active = box.children[index % size];
+  active.setAttribute('aria-current', 'true');
+  if (active.offsetTop < box.scrollTop || active.offsetTop + active.offsetHeight > box.scrollTop + box.clientHeight) {
+    box.scrollTop = active.offsetTop;
+  }
+  el('name').append(r.name + ' ');
+  add(el('name'), 'span', r.kind, standard(r) ? 'tag' : 'tag special');
+  el('path').textContent = hierarchy(r).join(' › ');
+  el('identity').textContent = '2023 年统计用区划代码　' + r.code;
+  const warnings = [];
+  if (!standard(r)) warnings.push(r.kind.startsWith('虚拟') ? '虚拟记录仅为统计占位。' : '类似单位仅作统计参考，请勿当作常规村居。');
+  if (names.get(r.name) > 1) warnings.push('全表同名 ' + names.get(r.name) + ' 条，请核对上级和代码。');
+  el('reason').textContent = warnings.join(' ');
+  reference(el('sources'), r.mnReference);
+  evidence(el('sources'), r);
+  actions(el('extras'), r);
+}
+
+function filter() {
+  const text = el('q').value.trim();
+  const exact = normalize(text);
+  const terms = text.split(/\s+/u).map(normalize).filter(Boolean);
+  const [group, area, county, kind, mn] = ['scope','area','county','kind','mn'].map(id => el(id).value);
+  matches = records.filter((r, i) => {
+    if (!scope(r, group) || (area && r.prefecture !== area) || (county && !r.code.startsWith(county))) return false;
+    if ((kind && r.kind !== kind) || (mn === 'has' ? !r.mnReference : mn && mn !== provider(r.mnReference))) return false;
+    return !exact || index[i].includes(exact) || (terms.length > 1 && terms.every(term => index[i].includes(term)));
+  });
+  el('count').textContent = number(matches.length) + ' 条';
+  position = -1;
+  show(0);
+}
+
+function reset(mn = '', code = '') {
+  el('scope').value = byCode.has(code) && !standard(byCode.get(code)) ? 'other' : 'regular';
+  el('q').value = code;
+  el('mn').value = mn;
+  el('area').value = '';
+  counties();
+  kinds();
+  filter();
+}
+
+function openHash() {
+  const code = location.hash.match(/^#code=(15\d{10})$/);
+  if (code) reset('', code[1]);
+  else if (location.hash === '#mn') reset('has');
+  else if (location.hash !== '#title' || position < 0) reset();
+}
+
+function clearLink() {
+  if (location.hash) history.replaceState(null, '', location.href.split('#')[0]);
+}
+
+header();
+for (const control of document.querySelectorAll('nav input, nav select')) {
+  control.addEventListener('input', () => {
+    clearLink();
+    if (control.id === 'area') counties();
+    if (control.id === 'scope') kinds();
+    filter();
+  });
+}
+el('reset').onclick = () => { clearLink(); reset(); };
+el('prev').onclick = () => show(position - 1);
+el('next').onclick = () => show(position + 1);
+el('back').onclick = () => show((Math.floor(position / size) - 1) * size);
+el('forward').onclick = () => show((Math.floor(position / size) + 1) * size);
+el('page').onchange = () => {
+  const n = el('page').valueAsNumber;
+  if (Number.isInteger(n) && n >= 1 && n <= Number(el('page').max)) show((n - 1) * size);
+  else el('page').value = Math.floor(position / size) + 1;
+};
+el('page').onkeydown = event => { if (event.key === 'Enter') el('page').blur(); };
+window.addEventListener('hashchange', openHash);
+openHash();
+</script>
+</body>
+</html>

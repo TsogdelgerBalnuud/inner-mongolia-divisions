@@ -47,3 +47,19 @@ for (const alias of require('../data/aliases.json')) {
 }
 assert.equal(api.search('达茂旗')[0].name, '达尔罕茂明安联合旗')
 assert.equal(api.search('归绥市')[0].name, '呼和浩特市')
+
+const villages = require('../villages')
+assert.equal(villages.asOf, '2023-06-30')
+assert.equal(villages.records.length, 13905)
+const uya = villages.get('152223106201')
+assert.equal(api.get(uya.code), undefined)
+assert.equal(villages.get('152223106'), undefined)
+assert.equal(uya.townCandidateCode, '152223107')
+assert.equal(api.get(uya.townCandidateCode).name, uya.town)
+assert.equal(uya.mnReference.form, '含通名')
+for (const q of ['图牧吉镇乌雅嘎查', uya.code, uya.mnReference.mn.replaceAll('\u180e','\u202f')]) {
+  assert.ok(villages.search(q).includes(uya))
+}
+assert.deepEqual(villages.search(' '), [])
+assert.ok(Object.isFrozen(uya.mnReference))
+assert.equal(villages.records.filter(r => r.mnReference).length, 551)

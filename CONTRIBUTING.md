@@ -61,3 +61,9 @@ python3 tools/monitor.py --sample 6 > monitor.json
 `checks` 是成功核对的项目，`changes` 是新版或差异线索，`unavailable` 是下载或解析失败的项目。退出码 0 表示本次检查无异常，1 表示发现差异，2 表示至少一项无法核对（仍须同时查看差异）。用 `--sample 0` 可单查四处政府来源。链接抽样只查可达性。正文摘要有变化时，核对原件后再更新脚本中的公告和蒙古文摘要。工具不会改写数据。
 
 为别名补证时维护 `source/references/aliases.json`，保留原始链接和日期。首版比较基准由标签 v1.0.0 的完整数据按代码保留地名、归属、选用类别与来源条数生成。发布前核对 `changes.json` 中涉及的每个字段及 `upstream.json` 的快照版本和时间。
+
+## 村级资料
+
+村级数据与乡级以上数据独立维护，详见 [VILLAGES.md](VILLAGES.md)。保留历史统计名称和代码，新增参考名请以 12 位代码作为 `source/references/village-mn.json` 的键，附村居与乡级的出处及版本。对照 [98 项暂缓采用的线索](source/references/village-skipped.json)避免重复引入错配。官方、社区原文分开标明，专名不自动补通名。切换统计年份时保留旧表及分类规则，重新核对归属。
+
+构建命令会同步生成两张离线网页。修改模板后可用安装了 Playwright 和 Chromium 的环境运行 `node tools/test-viewer.mjs docs/index.html`。村级浏览器测试执行 `node tools/test-village-viewer.mjs docs/villages.html`。如需指定浏览器，用环境变量 `CHROME_PATH` 设置路径。

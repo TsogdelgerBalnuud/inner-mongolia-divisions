@@ -4,3 +4,5 @@ data/*.csv -text
 data/*.json linguist-generated=true
 docs/index.html linguist-generated=true
 data/*.csv whitespace=cr-at-eol
+docs/villages.html linguist-generated=true
+source/villages-2023.csv text eol=lf

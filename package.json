@@ -1,6 +1,6 @@
 {
   "name": "inner-mongolia-divisions",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "private": true,
   "description": "Inner Mongolia administrative divisions in Chinese and traditional Mongolian, with codes and provenance",
   "main": "index.js",
@@ -12,7 +12,13 @@
     "data/",
     "LICENSE",
     "LICENSE-MIT",
-    "SOURCES.md"
+    "SOURCES.md",
+    "villages.js",
+    "villages.d.ts",
+    "VILLAGES.md",
+    "REFERENCES.md",
+    "HOMONYMS.md",
+    "upstream.json"
   ],
   "license": "SEE LICENSE IN LICENSE",
   "repository": {

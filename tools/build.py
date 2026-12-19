@@ -12,6 +12,11 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
+if __package__:
+    from . import villages, village_mn
+else:
+    import villages, village_mn
+
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
 LEVELS = ('省级', '地级', '县级', '乡级')
@@ -129,17 +134,27 @@ def encode(obj):
     return (json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '\n').encode()
 
 
-def render(doc):
-    template = read('tools/viewer.html')
-    repo = doc['source']['repository']
-    entries = {
-        'SEARCH': read('search.js'),
+def script_json(doc):
+    return encode(doc).decode().strip().replace('<', r'\u003c')
+
+
+def shared_entries(meta):
+    repo = meta['repository']
+    return {
         'REPO': 'https://github.com/' + repo,
         'RAW': 'https://raw.githubusercontent.com/' + repo + '/main',
         'FONT': base64.b64encode((ROOT / 'assets/NotoSansMongolian-Regular.ttf').read_bytes()).decode(),
         'OFL': html.escape(read('assets/OFL.txt')),
-        'DATA': encode(doc).decode().strip().replace('<', r'\u003c'),
     }
+
+
+def render(doc):
+    entries = shared_entries(doc['source'])
+    entries.update(SEARCH=read('search.js'), DATA=script_json(doc))
+    return fill_template(read('tools/viewer.html'), entries)
+
+
+def fill_template(template, entries):
     for key in entries:
         require(template.count(f'@@{key}@@') == 1, f'网页占位符异常 {key}')
     return re.sub(r'@@([A-Z]+)@@', lambda m: entries[m[1]], template).encode()
@@ -227,6 +242,57 @@ def tree(simple):
     return roots
 
 
+def village_products(meta, rows):
+    records = villages.records(rows)
+    by_code = {r['code']: r for r in records}
+    refs = json.loads(read('source/references/village-mn.json'))
+    require(refs.keys() <= by_code.keys(), '村级对照含未知代码')
+    urls = set()
+    for c, ref in refs.items():
+        raw = {**ref, 'mn': ref.get('original', ref['mn'])}
+        error = village_mn.validate(c, raw, by_code)
+        require(not error and raw == ref and ' ' not in ref['mn'], f'{c} 村级对照或分隔符错误 {error or ""}')
+        host = url_host(ref['url'])
+        require(villages.is_standard(by_code[c]) and ref['url'] not in urls, f'{c} 非常规或重复村级证据')
+        urls.add(ref['url'])
+        expected = {'OpenStreetMap': 'www.openstreetmap.org', 'Wikidata': 'www.wikidata.org',
+                    '内蒙古自治区民政厅': 'mgl.nmg.gov.cn'}
+        require(expected.get(ref['kind']) == host and ref['field'], f'{c} 来源或字段有误')
+        if host == 'mgl.nmg.gov.cn':
+            require(date.fromisoformat(ref['published']) <= date.fromisoformat(ref['retrieved'])
+                    and ref['note'] and ref['encoding'], f'{c} 政府出处日期或注释缺失')
+        else:
+            require(url_host(ref['townUrl']) == host and ref['revision'] and ref['townRevision']
+                    and ref['modifiedAt'], f'{c} 缺上级证据或修订版')
+            require(c not in village_mn.REVIEW_HOLD, f'{c} 标为存疑，请先复查')
+    for r in records:
+        r['mnReference'] = refs.get(r['code'])
+    regular = [r for r in records if villages.is_standard(r)]
+    extra = [r for r in records if not villages.is_standard(r)]
+    buf = io.StringIO(newline='')
+    writer = csv.writer(buf, lineterminator='\r\n')
+    keys = (*villages.FIELDS, 'kind', 'townMatch', 'townCandidateCode')
+    writer.writerow(['asOf', *keys, 'mnReference', 'form', 'sourceKind', 'sourceUrl', 'revision', 'sourceDate'])
+    for r in regular:
+        s = r['mnReference'] or {}
+        cells = [villages.AS_OF, *(r[k] for k in keys), *(s.get(k) for k in ('mn', 'form', 'kind', 'url', 'revision')),
+                 s.get('published') or s.get('modifiedAt')]
+        require(not any(str(v).lstrip().startswith(('=', '+', '-', '@')) for v in cells), f"{r['code']} CSV 字段")
+        writer.writerow(cells)
+    summary = dict(asOf=villages.AS_OF, count=len(regular), statisticalOther=len(extra),
+                   withReference=len(refs), forms=dict(Counter(r['form'] for r in refs.values())),
+                   kinds=dict(Counter(r['kind'] for r in regular)))
+    template = read('tools/village-viewer.html')
+    entries = shared_entries(meta)
+    entries.update(VILLAGES=script_json(records), PARENTS=script_json({r['code']: r['mn'] for r in rows}))
+    return summary, {
+        'data/villages.json': encode(regular),
+        'data/villages.csv': buf.getvalue().encode('utf-8-sig'),
+        'data/statistical-other.json': encode(extra),
+        'docs/villages.html': fill_template(template, entries),
+    }
+
+
 def products():
     meta, rows = load()
     aliases, changes = reference_data(meta, rows)
@@ -256,7 +322,10 @@ def products():
         'docs/index.html': render(doc),
     }
     refs = [s for r in rows for s in r['sources']]
+    village_summary, village_files = village_products(meta, rows)
+    files.update(village_files)
     files['data/manifest.json'] = encode({
+        'villages': village_summary,
         **{k: meta[k] for k in ('schemaVersion', 'version', 'asOf', 'published', 'reviewDate', 'levels', 'credit')},
         'count': len(rows), 'sources': len(refs), 'urls': len({s['url'] for s in refs if s['url']}),
         'status': dict(Counter(r['status'] for r in rows)),

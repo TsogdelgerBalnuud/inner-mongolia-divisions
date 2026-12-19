@@ -1,0 +1,1671 @@
+[
+  {
+    "code": "152526100211",
+    "reason": "代码已结束、已撤销或与条目修订不一致",
+    "source": {
+      "zh": "新高勒嘎查",
+      "mn": "ᠰᠢᠨ᠎ᠡ ᠭᠣᠣᠯ ᠭᠠᠴᠠᠭ᠎ᠠ",
+      "kind": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q14246695",
+      "field": "P1448",
+      "revision": 2529184619,
+      "modifiedAt": "2026-08-09T11:32:16Z"
+    }
+  },
+  {
+    "code": "152921110210",
+    "reason": "上级乡镇缺少独立代码记录或名称不唯一",
+    "source": {
+      "zh": "巴彦霍德嘎查",
+      "mn": "ᠪᠠᠶᠠᠨᠬᠣᠲᠠ ᠭᠠᠴᠠᠭ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7027028245",
+      "field": "name:mn-Mong",
+      "revision": 4,
+      "modifiedAt": "2024-05-02T12:14:56Z"
+    }
+  },
+  {
+    "code": "150825100205",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "那仁乌拉嘎查",
+      "mn": "ᠨᠠᠶᠠᠬᠭᠤᠯᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7030837193",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2024-05-02T12:14:56Z",
+      "town": "巴音宝力格镇",
+      "townUrl": "https://www.openstreetmap.org/node/4761330563",
+      "townRevision": 8,
+      "form": "专名参考",
+      "reviewNote": "同旗一组蒙古文标签疑有转码错字，缺少独立对照"
+    }
+  },
+  {
+    "code": "150825201207",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "阿布日勒图嘎查",
+      "mn": "ᠠᠪᠤᠷᠠᠯᠲᠣ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7030837199",
+      "field": "name:mn",
+      "revision": 3,
+      "modifiedAt": "2024-05-02T12:14:56Z",
+      "town": "巴音前达门苏木",
+      "townUrl": "https://www.openstreetmap.org/node/5183178630",
+      "townRevision": 7,
+      "form": "专名参考",
+      "reviewNote": "同旗一组蒙古文标签疑有转码错字，缺少独立对照"
+    }
+  },
+  {
+    "code": "150825201205",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "巴音高勒嘎查",
+      "mn": "ᠪᠠᠶᠠᠠᠭᠣᠣᠯ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7030837201",
+      "field": "name:mn",
+      "revision": 3,
+      "modifiedAt": "2024-05-02T12:14:56Z",
+      "town": "巴音前达门苏木",
+      "townUrl": "https://www.openstreetmap.org/node/5183178630",
+      "townRevision": 7,
+      "form": "专名参考",
+      "reviewNote": "同旗一组蒙古文标签疑有转码错字，缺少独立对照"
+    }
+  },
+  {
+    "code": "150825201204",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "巴音哈少嘎查",
+      "mn": "ᠪᠠᠶᠠᠠᠴᠣᠰᠢᠭᠣ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7030837202",
+      "field": "name:mn",
+      "revision": 3,
+      "modifiedAt": "2024-05-02T12:14:56Z",
+      "town": "巴音前达门苏木",
+      "townUrl": "https://www.openstreetmap.org/node/5183178630",
+      "townRevision": 7
+    }
+  },
+  {
+    "code": "150825201203",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "哈拉图嘎查",
+      "mn": "ᠺᠠᠷᠠᠭᠠᠲᠣ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7030837203",
+      "field": "name:mn",
+      "revision": 3,
+      "modifiedAt": "2024-05-02T12:14:56Z",
+      "town": "巴音前达门苏木",
+      "townUrl": "https://www.openstreetmap.org/node/5183178630",
+      "townRevision": 7,
+      "form": "专名参考",
+      "reviewNote": "同旗一组蒙古文标签疑有转码错字，缺少独立对照"
+    }
+  },
+  {
+    "code": "150825102201",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "宝日布嘎查",
+      "mn": "ᠪᠣᠶᠪᠧ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7030837210",
+      "field": "name:mn",
+      "revision": 3,
+      "modifiedAt": "2024-05-02T12:14:56Z",
+      "town": "潮格温都尔镇",
+      "townUrl": "https://www.openstreetmap.org/node/5235530610",
+      "townRevision": 7,
+      "form": "专名参考",
+      "reviewNote": "同旗一组蒙古文标签疑有转码错字，缺少独立对照"
+    }
+  },
+  {
+    "code": "150825102200",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "希日淖尔嘎查",
+      "mn": "ᠰᠢᠶᠠᠨᠠᠭᠤᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7030837211",
+      "field": "name:mn",
+      "revision": 3,
+      "modifiedAt": "2024-05-02T12:14:56Z",
+      "town": "潮格温都尔镇",
+      "townUrl": "https://www.openstreetmap.org/node/5235530610",
+      "townRevision": 7
+    }
+  },
+  {
+    "code": "150825102202",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "哈日朝鲁嘎查",
+      "mn": "ᠺᠠᠨᠷᠠᠴᠢᠯᠠᠭᠣ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/7030837212",
+      "field": "name:mn",
+      "revision": 3,
+      "modifiedAt": "2024-05-02T12:14:56Z",
+      "town": "潮格温都尔镇",
+      "townUrl": "https://www.openstreetmap.org/node/5235530610",
+      "townRevision": 7,
+      "form": "专名参考",
+      "reviewNote": "同旗一组蒙古文标签疑有转码错字，缺少独立对照"
+    }
+  },
+  {
+    "code": "150426202205",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "巴彦舒海嘎查",
+      "mn": "ᠪᠠᠶᠠᠨ ᠱᠮᠤᠭᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333158204",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "新苏莫苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8333159430",
+      "townRevision": 7,
+      "form": "专名参考",
+      "reviewNote": "蒙古文辅音连写疑误，需核对原件"
+    }
+  },
+  {
+    "code": "150426205204",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "呼鲁斯太嘎查",
+      "mn": "ᠬᠤᠯᠤᠰᠤᠲᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333158395",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "格日僧苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8333159322",
+      "townRevision": 6
+    }
+  },
+  {
+    "code": "150426202203",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "白音诺尔嘎查",
+      "mn": "ᠪᠠᠶᠠᠨ ᠣᠨᠲᠣᠣᠷᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333158412",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "新苏莫苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8333159430",
+      "townRevision": 7,
+      "form": "专名参考",
+      "reviewNote": "与同苏木白音文都嘎查 150426202207 蒙文相同，英文分别为 Bayan Nûûr 和 Bayan Ontor"
+    }
+  },
+  {
+    "code": "150426403506",
+    "reason": "上级乡镇缺少独立代码记录或名称不唯一",
+    "source": {
+      "zh": "乌兰板村",
+      "mn": "ᠤᠯᠠᠭᠠᠨᠪᠠᠨ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333158837",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z"
+    }
+  },
+  {
+    "code": "150426402507",
+    "reason": "上级乡镇缺少独立代码记录或名称不唯一",
+    "source": {
+      "zh": "德日苏嘎查",
+      "mn": "ᠳᠡᠷᠡᠰᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333158847",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z"
+    }
+  },
+  {
+    "code": "150426106201",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "海拉苏嘎查",
+      "mn": "ᠰᠠᠨᠳᠠᠭ ᠭᠠᠴᠠᠭ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333159104",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "海拉苏镇",
+      "townUrl": "https://www.openstreetmap.org/node/8333158659",
+      "townRevision": 6,
+      "form": "含通名",
+      "reviewNote": "专名与同镇散达嘎嘎查 150426106203 一致，英文却为 Hailas"
+    }
+  },
+  {
+    "code": "150426106203",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "散达嘎嘎查",
+      "mn": "ᠰᠠᠨᠳᠠᠭ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333159255",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "海拉苏镇",
+      "townUrl": "https://www.openstreetmap.org/node/8333158659",
+      "townRevision": 6,
+      "form": "专名参考",
+      "reviewNote": "同镇海拉苏嘎查 150426106201 的蒙古文也写作此专名，需查本地来源"
+    }
+  },
+  {
+    "code": "150426100232",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "呼日哈嘎查",
+      "mn": "ᠬᠠᠳᠠᠲᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333159318",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "乌丹镇",
+      "townUrl": "https://www.openstreetmap.org/node/8333158967",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "英文 Hadat 与中文呼日哈对应存疑"
+    }
+  },
+  {
+    "code": "150426100227",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "巴彦罕嘎查",
+      "mn": "ᠪᠠᠶᠠᠨᠬᠠᠨ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333159332",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "乌丹镇",
+      "townUrl": "https://www.openstreetmap.org/node/8333158967",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "同节点 name 或 nat_name 与 name:zh 标注不同，排除含歧义记录"
+    }
+  },
+  {
+    "code": "150426202207",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "白音文都嘎查",
+      "mn": "ᠪᠠᠶᠠᠨ ᠣᠨᠲᠣᠣᠷᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333159413",
+      "field": "name:mn",
+      "revision": 6,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "新苏莫苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8333159430",
+      "townRevision": 7,
+      "form": "专名参考",
+      "reviewNote": "同苏木白音诺尔嘎查 150426202203 蒙古文完全相同，需查本地来源"
+    }
+  },
+  {
+    "code": "150426205212",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "额仁茫和嘎查",
+      "mn": "ᠡᠷᠢᠶᠡᠨ ᠮᠠᠩᠬ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8333159441",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-12T20:00:06Z",
+      "town": "格日僧苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8333159322",
+      "townRevision": 6
+    }
+  },
+  {
+    "code": "150525203204",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "前乌兰额日格嘎查",
+      "mn": "ᠭᠠᠷᠤᠨ ᠡᠮᠦᠨᠡᠲᠦ ᠤᠯᠠᠭᠠᠨ ᠡᠷᠭᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354090915",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-29T19:34:52Z",
+      "town": "黄花塔拉苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8354090971",
+      "townRevision": 6,
+      "form": "专名参考",
+      "reviewNote": "蒙古文较中英文多出首词 ᠭᠠᠷᠤᠨ，需核对来源"
+    }
+  },
+  {
+    "code": "150525100230",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "章古台嘎查",
+      "mn": "ᠵᠠᠩᠭᠭᠭᠤᠲᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354090972",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-28T13:28:21Z",
+      "town": "大沁他拉镇",
+      "townUrl": "https://www.openstreetmap.org/node/8354090754",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "蒙古文出现连续三个相同字母，需核对原件"
+    }
+  },
+  {
+    "code": "150525105225",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "阿都乌素嘎查",
+      "mn": "ᠠᠳᠤᠭᠤᠨᠤ᠋ᠰᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354091033",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-29T19:34:52Z",
+      "town": "东明镇",
+      "townUrl": "https://www.openstreetmap.org/node/8354091192",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150525104220",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "查干浩来村",
+      "mn": "ᠴᠠᠭᠠᠨ ᠬᠣᠭᠣᠯᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354091165",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-29T19:34:52Z",
+      "town": "治安镇",
+      "townUrl": "https://www.openstreetmap.org/node/8354091222",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150525101242",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "满楚克庙村",
+      "mn": "ᠮᠣᠨᠴᠣᠭ ᠤᠨ ᠰᠤᠮᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354091241",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-28T13:28:21Z",
+      "town": "八仙筒镇",
+      "townUrl": "https://www.openstreetmap.org/node/8354091613",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150525100215",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "尧勒甸子村",
+      "mn": "ᠶᠣᠣᠣᠯ᠎ᠤᠨ ᠳ᠋ᠢᠶᠠᠨ ᠽᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354091335",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-28T13:28:21Z",
+      "town": "大沁他拉镇",
+      "townUrl": "https://www.openstreetmap.org/node/8354090754",
+      "townRevision": 5,
+      "original": "ᠶᠣᠣᠣᠯ ᠤᠨ ᠳ᠋ᠢᠶᠠᠨ ᠽᠢ",
+      "form": "专名参考",
+      "reviewNote": "蒙古文出现连续三个相同字母，需核对原件"
+    }
+  },
+  {
+    "code": "150525100219",
+    "reason": "传统蒙古文标签缺失、夹杂其他文字或分隔符异常",
+    "source": {
+      "zh": "奈林塔拉嘎查",
+      "mn": "ᠨᠠᠷᠢᠨ ᠲᠠᠯ᠎ᠠ a",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354091351",
+      "field": "name:mn",
+      "revision": 6,
+      "modifiedAt": "2023-08-28T13:28:21Z",
+      "town": "大沁他拉镇",
+      "townUrl": "https://www.openstreetmap.org/node/8354090754",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "150525201208",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "多日奔敖包嘎查",
+      "mn": "ᠳᠥᠷᠪᠡᠳᠨᠣ᠋ᠪᠣᠭ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354091361",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-29T19:34:52Z",
+      "town": "白音他拉苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8354090751",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "蒙文词界或词尾疑有缺字、多字，需回看地名原件"
+    }
+  },
+  {
+    "code": "150525203221",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "塔班乌素嘎查",
+      "mn": "ᠲᠣᠭᠣᠷᠢᠭ ᠬᠠᠢᠯᠠᠰᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8354091586",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-29T19:34:52Z",
+      "town": "黄花塔拉苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8354090971",
+      "townRevision": 6,
+      "form": "专名参考",
+      "reviewNote": "英文 Togrog Hailas 与中文塔班乌素指向存疑"
+    }
+  },
+  {
+    "code": "150421105207",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "爱根苏木村",
+      "mn": "ᠠᠭᠠᠠ᠎ᠶᠢᠨ ᠰᠣᠮᠣ ᠲᠣᠰᠬᠣᠨ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8366344903",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-30T22:32:41Z",
+      "town": "绍根镇",
+      "townUrl": "https://www.openstreetmap.org/node/8366345001",
+      "townRevision": 4,
+      "original": "ᠠᠭᠠᠠ ᠶᠢᠨ ᠰᠣᠮᠣ ᠲᠣᠰᠬᠣᠨ",
+      "form": "含通名",
+      "reviewNote": "蒙文词干出现连写双元音，接后缀处需核对"
+    }
+  },
+  {
+    "code": "150421100218",
+    "reason": "传统蒙古文标签缺失、夹杂其他文字或分隔符异常",
+    "source": {
+      "zh": "道尔其格村",
+      "mn": null,
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8366344982",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-30T22:32:41Z",
+      "town": "天山镇",
+      "townUrl": "https://www.openstreetmap.org/node/8366344895",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150421203201",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "查巴音塔拉嘎查",
+      "mn": "ᠴᠠᠪᠢᠨᠲᠠᠯ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8366345007",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-31T20:51:40Z",
+      "town": "赛罕塔拉苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8366345062",
+      "townRevision": 6
+    }
+  },
+  {
+    "code": "150421206210",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "阿拉坦温都尔嘎查",
+      "mn": "ᠠᠯᠲᠠᠨᠠᠥᠨᠳᠥᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8366345137",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-31T20:51:40Z",
+      "town": "巴彦温都尔苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8366345180",
+      "townRevision": 6,
+      "form": "专名参考",
+      "reviewNote": "蒙文词界或词尾疑有缺字、多字，需回看地名原件"
+    }
+  },
+  {
+    "code": "150421206207",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "毛浩尔嘎查",
+      "mn": "ᠮᠣᠬᠣᠭ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8366345184",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-31T20:51:40Z",
+      "town": "巴彦温都尔苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8366345180",
+      "townRevision": 6,
+      "form": "专名参考",
+      "reviewNote": "蒙文末字母及英文对读需复核"
+    }
+  },
+  {
+    "code": "150421103205",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "尚欣包冷嘎查",
+      "mn": "ᠱᠠᠩ ᠰᠢᠨ ᠪᠤᠯᠠᠭ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8366345238",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-30T22:32:41Z",
+      "town": "坤都镇",
+      "townUrl": "https://www.openstreetmap.org/node/8366345160",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "英文标注 Bûlang、中文包冷，蒙文尾词标作 ᠪᠤᠯᠠᠭ，需核对本地写法"
+    }
+  },
+  {
+    "code": "150421206204",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "塔林花嘎查",
+      "mn": "ᠳᠠᠯᠠᠩ ᠬᠤᠸᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8366345411",
+      "field": "name:mn",
+      "revision": 6,
+      "modifiedAt": "2023-08-31T20:51:40Z",
+      "town": "巴彦温都尔苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8366345180",
+      "townRevision": 6,
+      "form": "专名参考",
+      "reviewNote": "与达兰花嘎查 150421204202 蒙文完全相同，英文分别为 Talin Hûa 和 Dalan Hûa"
+    }
+  },
+  {
+    "code": "150422103219",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "土木富州村",
+      "mn": "ᠲᠡᠮᠡᠭᠡᠨ ᠦᠵᠦᠭᠦᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8383024885",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-07T17:35:00Z",
+      "town": "碧流台镇",
+      "townUrl": "https://www.openstreetmap.org/node/8383024812",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙文与英文拉丁转写的词组不同，需核验当地名称"
+    }
+  },
+  {
+    "code": "150422200200",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "乌兰格日勒嘎查",
+      "mn": "ᠤᠯᠠᠭᠠ ᠭᠡᠷᠡᠯ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8383024898",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-07T17:35:00Z",
+      "town": "查干哈达苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8383024913",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "蒙文末字母及英文对读需复核"
+    }
+  },
+  {
+    "code": "150422201203",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "浩尔吐嘎查",
+      "mn": "ᠬᠣᠭᠣᠯᠲᠤ᠎ᠶᠢᠨ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8383025131",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-07T17:35:00Z",
+      "town": "乌兰达坝苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8383025137",
+      "townRevision": 5,
+      "original": "ᠬᠣᠭᠣᠯᠲᠤ ᠶᠢᠨ",
+      "form": "专名参考",
+      "reviewNote": "蒙古文以属格后缀结尾，暂无法确认词组是否完整"
+    }
+  },
+  {
+    "code": "150423105206",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "下要日吐村",
+      "mn": "ᠳᠣᠣᠳᠣ ᠳᠣᠣᠳᠣ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8386271652",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-08T21:49:03Z",
+      "town": "巴彦琥硕镇",
+      "townUrl": "https://www.openstreetmap.org/node/8386271680",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文两词均为 ᠳᠣᠣᠳᠣ，疑重复而漏写专名"
+    }
+  },
+  {
+    "code": "150423101201",
+    "reason": "中蒙通名不一致",
+    "source": {
+      "zh": "索博日嘎嘎查",
+      "mn": "ᠰᠤᠪᠤᠷᠠᠭ᠎ᠠ ᠲᠣᠰᠬᠣᠨ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8386271653",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-08T21:49:03Z",
+      "town": "索博日嘎镇",
+      "townUrl": "https://www.openstreetmap.org/node/8386271876",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150423100201",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "巴罕宝拉格村",
+      "mn": "ᠪᠠᠬᠨᠪᠤᠯᠠᠭ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8386271712",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2024-04-03T14:21:39Z",
+      "town": "大板镇",
+      "townUrl": "https://www.openstreetmap.org/node/8386271578",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "蒙文词界或词尾疑有缺字、多字，需回看地名原件"
+    }
+  },
+  {
+    "code": "150423200208",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "沙布嘎嘎查",
+      "mn": "ᠰᠢᠠᠪᠠᠭ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8386271795",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-08T21:49:03Z",
+      "town": "西拉沐沦苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8386271718",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "蒙文词界或词尾疑有缺字、多字，需回看地名原件"
+    }
+  },
+  {
+    "code": "150423203206",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "毛敦敦达嘎查",
+      "mn": "ᠮᠥᠷᠡᠨ ᠳᠤᠮᠳᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8386271833",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-08T21:49:03Z",
+      "town": "查干沐沦苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8386271849",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "蒙古文首词与中英文对读存疑，需核验本地写法"
+    }
+  },
+  {
+    "code": "150423100208",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "伊逊毛都嘎查",
+      "mn": "ᠶᠠᠰᠠᠨ ᠮᠣᠳᠣ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8386271953",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-09-08T03:14:15Z",
+      "town": "大板镇",
+      "townUrl": "https://www.openstreetmap.org/node/8386271578",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "中文伊逊、英文 Yisen 与蒙古文首词读法不一致"
+    }
+  },
+  {
+    "code": "152530201203",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "葫芦斯台嘎查",
+      "mn": "ᠬᠤᠯᠤᠰᠤᠲᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448030172",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "那日图苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448030177",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200210",
+    "reason": "上级乡镇名不同",
+    "source": {
+      "zh": "高格斯台嘎查",
+      "mn": "ᠭᠣᠭᠣᠰᠲᠣᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448030181",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530102212",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "南胡鲁斯台村",
+      "mn": "ᠡᠮᠦᠨ᠎ᠡ ᠬᠤᠯᠤᠰᠤᠲᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448030182",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "哈毕日嘎镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042774",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530202206",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "巴彦胡舒嘎查",
+      "mn": "ᠪᠠᠶᠠᠨᠬᠣᠰᠢᠭᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448030187",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "赛音呼都嘎苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042117",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200204",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "努德盖嘎查",
+      "mn": "ᠨᠡᠭᠦᠳᠡᠭᠡᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448030193",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530101213",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "乌日图音敖包嘎查",
+      "mn": "ᠦᠷ᠎ᠡ ᠲᠠ᠎ᠶᠢᠨᠣ᠋ᠪᠣᠭ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448041934",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "桑根达来镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448041958",
+      "townRevision": 4,
+      "original": "ᠦᠷ᠎ᠡ ᠲᠠ ᠶᠢᠨᠣ᠋ᠪᠣᠭ᠎ᠠ",
+      "form": "专名参考",
+      "reviewNote": "后缀、词界和蒙古文词干对读存疑"
+    }
+  },
+  {
+    "code": "152530200205",
+    "reason": "上级乡镇名不同",
+    "source": {
+      "zh": "哈拉盖图嘎查",
+      "mn": "ᠬᠠᠯᠠᠭᠠᠢᠲᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448041971",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200212",
+    "reason": "上级乡镇名不同",
+    "source": {
+      "zh": "恩格尔嘎查",
+      "mn": "ᠡᠩᠭᠡᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448041991",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530102201",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "乌兰霍图勒村",
+      "mn": "ᠤᠯᠠᠭᠠᠨ ᠬᠣᠲᠣᠯ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448041999",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "哈毕日嘎镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042774",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530202204",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "舒尔根台嘎查",
+      "mn": "ᠬᠦᠦᠷᠭᠡᠨ ᠲᠡᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042002",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "赛音呼都嘎苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042117",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530202205",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "道仁乃图嘎查",
+      "mn": "ᠳᠦᠷᠨᠠᠢᠲᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042011",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "赛音呼都嘎苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042117",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200213",
+    "reason": "上级乡镇名不同",
+    "source": {
+      "zh": "查干淖尔嘎查",
+      "mn": "ᠴᠠᠭᠠᠨᠨᠠᠭᠤᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042047",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530101201",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "岗根塔拉嘎查",
+      "mn": "ᠭᠠᠩᠭᠠᠩ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042090",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "桑根达来镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448041958",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文未见中英文所列塔拉一词"
+    }
+  },
+  {
+    "code": "152530200214",
+    "reason": "上级乡镇名不同",
+    "source": {
+      "zh": "满都拉图嘎查",
+      "mn": "ᠮᠠᠨᠳᠠᠯᠲᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042122",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200200",
+    "reason": "上级乡镇名不同",
+    "source": {
+      "zh": "夏日淖尔嘎查",
+      "mn": "ᠰᠢᠷᠠᠨᠠᠭᠤᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042124",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530102202",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "其木德村",
+      "mn": "ᠴᠢᠮᠳᠡ ᠶᠢᠨ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042141",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "哈毕日嘎镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042774",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200211",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "和日木图嘎查",
+      "mn": "ᠬᠡᠷᠡᠮᠲᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042194",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200206",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "苏莫特音高勒嘎查",
+      "mn": "ᠰᠤᠮᠡᠲᠦ ᠶᠢᠨ ᠭᠣᠣᠯ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042206",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530201208",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "乌日图塔拉嘎查",
+      "mn": "ᠤᠷᠲᠡ᠎ᠶᠢᠨ ᠲᠠᠯ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042210",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "那日图苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448030177",
+      "townRevision": 5,
+      "original": "ᠤᠷᠲᠡ ᠶᠢᠨ ᠲᠠᠯ᠎ᠠ",
+      "form": "专名参考",
+      "reviewNote": "后缀、词界和蒙古文词干对读存疑"
+    }
+  },
+  {
+    "code": "152530200207",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "赛罕塔拉嘎查",
+      "mn": "ᠰᠠᠢᠬᠠᠨᠲᠠᠯ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042317",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200208",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "辉斯音高勒嘎查",
+      "mn": "ᠬᠦᠢᠰ ᠦᠨ ᠭᠣᠣᠯ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042357",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200202",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "安班夏日嘎查",
+      "mn": "ᠠᠮᠪᠠᠨ ᠰᠢᠷ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042396",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200215",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "登吉嘎查",
+      "mn": "ᠳᠡᠨᠵᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042426",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530200201",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "巴彦宝拉格嘎查",
+      "mn": "ᠪᠠᠶᠠᠨᠪᠤᠯᠠᠭ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042503",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530100201",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "黄旗嘎查",
+      "mn": "ᠬᠥᠬᠡ ᠬᠣᠰᠢᠭᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042515",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "上都镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042038",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "中文黄旗、英文 Huangqi，蒙文首词 ᠬᠥᠬᠡ 表蓝色，需核实当地异名"
+    }
+  },
+  {
+    "code": "152530102211",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "北胡鲁斯台村",
+      "mn": "ᠬᠣᠢᠲᠤ ᠬᠤᠯᠤᠰᠤᠲᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042531",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "哈毕日嘎镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042774",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530102208",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "辉斯高村",
+      "mn": "ᠬᠤᠢ ᠰᠢᠨ ᠭᠣᠣᠯ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042694",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "哈毕日嘎镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042774",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "后缀、词界和蒙古文词干对读存疑"
+    }
+  },
+  {
+    "code": "152530201211",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "古日图塔拉嘎查",
+      "mn": "ᠭᠤᠷᠲᠲᠠᠯ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042706",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "那日图苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448030177",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "蒙文词界或词尾疑有缺字、多字，需回看地名原件"
+    }
+  },
+  {
+    "code": "152530100212",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "敖伦毛都嘎查",
+      "mn": "ᠶᠣᠯᠣᠨᠮᠣᠳᠣ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042768",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "上都镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042038",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙文词界或词尾疑有缺字、多字，需回看地名原件"
+    }
+  },
+  {
+    "code": "152530200209",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "乃仁淖尔嘎查",
+      "mn": "ᠨᠠᠷᠢᠨᠨᠠᠭᠤᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042804",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "宝绍代苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8448042015",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530102219",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "道楞呼都嘎村",
+      "mn": "ᠳᠣᠯᠣᠭᠠᠨᠬᠤᠳᠳᠤᠭ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042824",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "哈毕日嘎镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042774",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530102210",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "单井呼都嘎村",
+      "mn": "ᠳᠠᠨᠵᠢᠨ ᠬᠤᠳᠳᠤᠭ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042825",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "哈毕日嘎镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042774",
+      "townRevision": 5
+    }
+  },
+  {
+    "code": "152530100500",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "阿尔善图牧场",
+      "mn": "ᠷᠠᠰᠢᠶᠠᠨᠲᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8448042826",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-20T07:19:23Z",
+      "town": "上都镇",
+      "townUrl": "https://www.openstreetmap.org/node/8448042038",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "152527201201",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "五旗敖包村",
+      "mn": "ᠦᠵᠦᠮᠦᠴᠢᠨ ᠣᠪᠣᠭ᠎ᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8451903516",
+      "field": "name:mn",
+      "revision": 5,
+      "modifiedAt": "2023-08-21T21:00:20Z",
+      "town": "贡宝拉格苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8451903614",
+      "townRevision": 5,
+      "form": "专名参考",
+      "reviewNote": "中文五旗、英文 Wuqi 与蒙古文首词乌珠穆沁不一致"
+    }
+  },
+  {
+    "code": "152529100204",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "呼和陶勒盖嘎查",
+      "mn": "ᠬᠣᠬ᠎ᠠ ᠲᠣᠯᠣᠭᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460285463",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "明安图镇",
+      "townUrl": "https://www.openstreetmap.org/node/8460295615",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文首词与中英文对读存疑，需核验本地写法"
+    }
+  },
+  {
+    "code": "152529201201",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "敖伦淖尔嘎查",
+      "mn": "ᠣᠯᠠᠨᠨᠠᠭᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460295283",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "乌兰查布苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8460285452",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙文末字母及英文对读需复核"
+    }
+  },
+  {
+    "code": "152529200215",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "舒日嘎嘎查",
+      "mn": "ᠬᠤᠷᠭᠠᠭᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460295291",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "伊和淖尔苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8460295359",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文首词与中英文对读存疑，需核验本地写法"
+    }
+  },
+  {
+    "code": "152529201206",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "浩雅尔胡都嘎嘎查",
+      "mn": "ᠨᠭᠡᠷ ᠬᠤᠳᠳᠤᠭ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460295312",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "乌兰查布苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8460285452",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文首词与中英文对读存疑，需核验本地写法"
+    }
+  },
+  {
+    "code": "152529201202",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "赛音宝拉格嘎查",
+      "mn": "ᠰᠠᠢᠨᠪᠠᠯᠭᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460295341",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "乌兰查布苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8460285452",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文末段与英文 Balag 对应存疑"
+    }
+  },
+  {
+    "code": "152529100208",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "塔林艾力嘎查",
+      "mn": "ᠲᠠᠯᠢᠨ ᠠᠯᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460295571",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "明安图镇",
+      "townUrl": "https://www.openstreetmap.org/node/8460295615",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文后词字母顺序与英文 Ail 不符"
+    }
+  },
+  {
+    "code": "152529200205",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "哈日毛都嘎查",
+      "mn": "ᠮᠣᠳᠣ ᠬᠠᠷᠠ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460295760",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "伊和淖尔苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8460295359",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文词序与中文及英文 Har Môd 相反"
+    }
+  },
+  {
+    "code": "152529201204",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "夏日嘎淖尔嘎查",
+      "mn": "ᠬᠢᠷᠭᠠ ᠨᠠᠭᠤᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460295900",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "乌兰查布苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8460285452",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文首词与中英文对读存疑，需核验本地写法"
+    }
+  },
+  {
+    "code": "152529200200",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "宝日陶勒盖嘎查",
+      "mn": "ᠪᠣᠷᠣᠲᠣᠯᠣᠭᠠᠢ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8460295995",
+      "field": "name:mn",
+      "revision": 2,
+      "modifiedAt": "2023-08-18T20:49:47Z",
+      "town": "伊和淖尔苏木",
+      "townUrl": "https://www.openstreetmap.org/node/8460295359",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "同节点 name 或 nat_name 与 name:zh 标注不同，排除含歧义记录"
+    }
+  },
+  {
+    "code": "150524102208",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "少荣稿嘎查",
+      "mn": "ᠬᠣᠪᠣᠷ ᠭᠤᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490751658",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "白音花镇",
+      "townUrl": "https://www.openstreetmap.org/node/8490752226",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文首词与中英文对读存疑，需核验本地写法"
+    }
+  },
+  {
+    "code": "150524103204",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "西胡金稿村",
+      "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠵᠡᠭᠡᠯᠢ᠎ᠦᠨ ᠭᠣᠣᠯ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490751721",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "六家子镇",
+      "townUrl": "https://www.openstreetmap.org/node/8490752217",
+      "townRevision": 4,
+      "original": "ᠪᠠᠷᠠᠭᠤᠨ ᠵᠡᠭᠡᠯᠢ ᠦᠨ ᠭᠣᠣᠯ",
+      "form": "专名参考",
+      "reviewNote": "蒙文与英文拉丁转写的词组不同，需核验当地名称"
+    }
+  },
+  {
+    "code": "150524202221",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "图力稿嘎查",
+      "mn": "ᠲᠤᠭᠤᠯ᠎ᠤᠨ ᠭᠣᠣ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490751726",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "水泉乡",
+      "townUrl": "https://www.openstreetmap.org/node/8490751698",
+      "townRevision": 5,
+      "original": "ᠲᠤᠭᠤᠯ ᠤᠨ ᠭᠣᠣ",
+      "form": "专名参考",
+      "reviewNote": "同节点 name 或 nat_name 与 name:zh 标注不同，排除含歧义记录"
+    }
+  },
+  {
+    "code": "150524100217",
+    "reason": "传统蒙古文标签缺失、夹杂其他文字或分隔符异常",
+    "source": {
+      "zh": "哈图塔拉嘎查",
+      "mn": "ᠬᠠᠲᠠᠭᠤᠲᠠᠯ᠎",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490751745",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "库伦镇",
+      "townUrl": "https://www.openstreetmap.org/node/8490752276",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150524102216",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "下库力图嘎查",
+      "mn": "ᠰᠢᠶᠠ ᠬᠦᠷᠢᠶᠡᠲᠦ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490751820",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "白音花镇",
+      "townUrl": "https://www.openstreetmap.org/node/8490752226",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150524100212",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "察哈仁稿勒嘎查",
+      "mn": "ᠴᠠᠬᠠᠷᠢ ᠶᠢᠨ ᠭᠣᠣᠯ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490752008",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "库伦镇",
+      "townUrl": "https://www.openstreetmap.org/node/8490752276",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150524100228",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "宰曾图嘎查",
+      "mn": "ᠠᠩᠲᠤ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490752084",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "库伦镇",
+      "townUrl": "https://www.openstreetmap.org/node/8490752276",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文仅有短词尾，英文 Jaisangt 对应疑缺字"
+    }
+  },
+  {
+    "code": "150524100208",
+    "reason": "中文名称未精确对应",
+    "source": {
+      "zh": "塔本格尔嘎查",
+      "mn": "ᠲᠠᠪᠤᠩᠡᠷ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490752088",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "库伦镇",
+      "townUrl": "https://www.openstreetmap.org/node/8490752276",
+      "townRevision": 4
+    }
+  },
+  {
+    "code": "150524100215",
+    "reason": "蒙古文或标签存疑",
+    "source": {
+      "zh": "西皂户沁嘎查",
+      "mn": "ᠪᠠᠷᠠᠭᠤᠨ ᠵᠤᠤᠤᠬᠠᠴᠢᠨ",
+      "kind": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/node/8490752212",
+      "field": "name:mn",
+      "revision": 4,
+      "modifiedAt": "2023-08-25T07:44:45Z",
+      "town": "库伦镇",
+      "townUrl": "https://www.openstreetmap.org/node/8490752276",
+      "townRevision": 4,
+      "form": "专名参考",
+      "reviewNote": "蒙古文出现连续三个相同字母，需核对原件"
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "count": 550,
+  "provider": {
+    "OpenStreetMap": 547,
+    "Wikidata": 3
+  },
+  "forms": {
+    "专名参考": 505,
+    "含通名": 45
+  },
+  "converted": 19,
+  "excluded": {
+    "代码已结束、已撤销或与条目修订不一致": 1,
+    "上级乡镇缺少独立代码记录或名称不唯一": 3,
+    "蒙古文或标签存疑": 53,
+    "中文名称未精确对应": 31,
+    "传统蒙古文标签缺失、夹杂其他文字或分隔符异常": 3,
+    "中蒙通名不一致": 1,
+    "上级乡镇名不同": 6
+  },
+  "osmSha256": "d50dade1f9d541c7d1fcd203fbbb1ad8a16d06f6eada451cd421f1fcd5505a21",
+  "osmReplicationTimestamp": "2026-12-19T00:42:34Z",
+  "osmReplicationSequence": "7421153",
+  "wikidataQueryResultSha256": "e015930252aa1efafc5931c121806df65f5c451110e47478043adfa188977ecd"
+}
