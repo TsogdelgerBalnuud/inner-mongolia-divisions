@@ -55,6 +55,10 @@ try {
   assert.match(await page.locator('#path').innerText(), /150421105/);
   await page.click('#extras button');
   assert.ok((await page.evaluate(()=>window.copied)).endsWith('#code=150421105'));
+  await reset();
+  await page.fill('#q','归绥市');
+  await count(1);
+  assert.match(await page.locator('#reason').innerText(), /1954/);
   await page.goto(target+'#review');
   await count(records.filter(r=>r.reviewFlags.length).length);
   await reset();

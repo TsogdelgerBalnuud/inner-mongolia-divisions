@@ -181,8 +181,55 @@ def review_flags(rows, homonyms):
         r['reviewFlags'] = flags
 
 
+def reference_data(meta, rows):
+    # Fixed public baseline allows offline diffs even in a source archive without .git.
+    baseline = json.loads(read('source/history/v1.0.0.json'))
+    before = baseline['records']
+    current = {r['code']: r for r in rows}
+    changes = []
+    for c in sorted(before.keys() | current.keys()):
+        old, new = before.get(c), current.get(c)
+        if old is None or new is None:
+            changes.append(dict(code=c, action='added' if new else 'removed',
+                                name=(new or old)['name']))
+            continue
+        fields = {}
+        for key, value in old.items():
+            now = len(new['sources']) if key == 'sourceCount' else new[key]
+            if now != value:
+                fields[key] = {'before': value, 'after': now}
+        if fields:
+            changes.append(dict(code=c, action='modified', fields=fields, name=new['name']))
+    aliases = json.loads(read('source/references/aliases.json'))
+    seen = set()
+    for a in aliases:
+        c = a['code']
+        key = (c, a['name'])
+        require(c in current and key not in seen and a['name'].strip() and a['name'] != current[c]['name']
+                and a['type'] in ('简称', '历史名称') and a['note'].strip()
+                and url_host(a['url']).endswith('.gov.cn'), f'{c} 别名或依据不符')
+        require(date.fromisoformat(a.get('published', a['checkedOn'])) <= date.fromisoformat(a['checkedOn']),
+                f'{c} 别名日期顺序异常')
+        current[c].setdefault('aliases', []).append(a)
+        seen.add(key)
+    return aliases, dict(base=baseline['version'], baseCommit=baseline['commit'],
+                         version=meta['version'], records=changes)
+
+
+def tree(simple):
+    nodes = {r['code']: dict(r, children=[]) for r in simple}
+    roots = []
+    for r in nodes.values():
+        if r['parentCode'] is None:
+            roots.append(r)
+        else:
+            nodes[r['parentCode']]['children'].append(r)
+    return roots
+
+
 def products():
     meta, rows = load()
+    aliases, changes = reference_data(meta, rows)
     groups = homonyms(rows)
     review_flags(rows, groups)
     queue = [{k: r[k] for k in ('code', 'name', 'mn', 'prefecture', 'county', 'reviewFlags', 'reviewReason')}
@@ -199,6 +246,10 @@ def products():
     files = {
         'data/names.json': encode(simple),
         'data/homonyms.json': encode(groups),
+        'data/aliases.json': encode(aliases),
+        'data/changes.json': encode(changes),
+        'data/code-map.json': encode({r['code']: r for r in simple}),
+        'data/tree.json': encode(tree(simple)),
         'data/review.json': encode(queue),
         'data/names.csv': buf.getvalue().encode('utf-8-sig'),
         'data/full.json': encode(doc),

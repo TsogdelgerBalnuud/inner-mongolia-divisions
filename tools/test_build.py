@@ -60,6 +60,29 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(r['sources'][r['governmentIndex']]['published'], '2026-07-02')
         self.assertTrue(any(s['kind'] == 'ONON 地图' for s in r['sources']))
 
+    def test_tree_and_versions(self):
+        records = json.loads(self.files['data/names.json'])
+        index = json.loads(self.files['data/code-map.json'])
+        self.assertEqual(index, {r['code']: r for r in records})
+        queue = json.loads(self.files['data/tree.json'])
+        self.assertEqual([r['code'] for r in queue], ['150000'])
+        seen = set()
+        while queue:
+            r = queue.pop()
+            children = r.pop('children')
+            self.assertTrue(all(ch['parentCode'] == r['code'] for ch in children))
+            self.assertNotIn(r['code'], seen)
+            self.assertEqual(index[r['code']], r)
+            seen.add(r['code'])
+            queue.extend(children)
+        self.assertEqual(seen, index.keys())
+        delta = json.loads(self.files['data/changes.json'])
+        self.assertEqual(delta['version'], self.meta['version'])
+        self.assertTrue(any(d['code'] == '150403102' and 'mn' in d['fields'] for d in delta['records']))
+        refs = json.loads(self.files['data/aliases.json'])
+        for a in refs:
+            self.assertIn(a, self.rows[a['code']]['aliases'])
+
     def test_evidence(self):
         self.assertEqual(self.rows['150104009']['governmentMatchIndex'], 0)
         self.assertIsNone(self.rows['150621111']['governmentMatchIndex'])

@@ -49,3 +49,15 @@ python3 tools/check_official.py --html new-roster.html
 `tools/viewer.html` 是网页模板，`assets/` 含内嵌字体和许可。Fork 后请将 `source/meta.json` 的 `repository` 改为自己的 GitHub 仓库，调整文档链接并重新生成网页。静态站点从 `main` 分支的 `/docs` 目录发布。数据下载指向主分支，固定版本可从对应标签下载。
 
 提交改动时，请确保有权按[项目许可](LICENSE)分享你提供的材料。公开材料请保留原始出处与适用的署名要求。
+
+## 上游监测与资料更新
+
+[每月检查](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/actions/workflows/monitor.yml)计划在每月 1 日 10:17（北京时间）执行，也可手动启动。任务只有读权限。查看任务摘要和 JSON 报告，按链接回查民政厅名录栏目、名录正文、变更公告、蒙古文区划正文和轮换抽查的出处。访问失败和资料有变都会提示复查。若 GitHub 停用计划任务，请到 Actions 检查启用状态。
+
+```sh
+python3 tools/monitor.py --sample 6 > monitor.json
+```
+
+`checks` 是成功核对的项目，`changes` 是新版或差异线索，`unavailable` 是下载或解析失败的项目。退出码 0 表示本次检查无异常，1 表示发现差异，2 表示至少一项无法核对（仍须同时查看差异）。用 `--sample 0` 可单查四处政府来源。链接抽样只查可达性。正文摘要有变化时，核对原件后再更新脚本中的公告和蒙古文摘要。工具不会改写数据。
+
+为别名补证时维护 `source/references/aliases.json`，保留原始链接和日期。首版比较基准由标签 v1.0.0 的完整数据按代码保留地名、归属、选用类别与来源条数生成。发布前核对 `changes.json` 中涉及的每个字段及 `upstream.json` 的快照版本和时间。

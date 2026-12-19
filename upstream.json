@@ -17,8 +17,10 @@
     "latestReleaseApi": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest",
     "mainManifestUrl": "https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/manifest.json",
     "mode": "manual-review",
-    "schedule": null,
-    "note": "按公告和纠错线索复核，发布前执行校验。没有自动同步或固定发版周期。"
+    "schedule": "17 2 1 * *",
+    "note": "每月 1 日北京时间 10:17 计划检查上游，运行记录见 Actions。按公告和纠错线索人工核实后发布。",
+    "scheduleTimeZone": "UTC",
+    "monitorUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/actions/workflows/monitor.yml"
   },
   "chineseRoster": {
     "agency": "内蒙古自治区民政厅区划处",
@@ -90,5 +92,5 @@
     "individualRetrievalTimes": null,
     "note": "按 code 查记录。sourceIndex 指向主要依据，reviewReason 解释取舍。新增来源提供 checkedOn，能核到发布日期时另附 published。"
   },
-  "snapshotVersion": "1.1.0"
+  "snapshotVersion": "1.2.0"
 }

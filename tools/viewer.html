@@ -195,7 +195,7 @@
   </div>
 </header>
 <nav aria-label="地名检索与筛选">
-  <input type="search" id="q" aria-label="搜索中文、蒙古文或区划代码" placeholder="中文、蒙古文或区划代码">
+  <input type="search" id="q" aria-label="搜索中文、蒙古文或区划代码" placeholder="中文、简称、蒙古文或代码">
   <select id="area" aria-label="所属盟市"><option value="">全部盟市</option></select>
   <select id="county" aria-label="所属旗县"><option value="">全部旗县</option></select>
   <select id="level" aria-label="行政层级"><option value="">全部层级</option></select>
@@ -513,6 +513,13 @@ function show(index) {
   const repo = el('downloads').querySelector('a').href.replace(/\/$/, '');
   const url = 'https://' + source.repository.split('/')[0].toLowerCase() + '.github.io/' +
     source.repository.split('/')[1] + '/#code=' + record.code;
+  for (const a of record.aliases || []) {
+    const ref = link(el('extras'), a.type + ' · ' + a.name + ' ↗', a.url);
+    ref.title = a.note;
+    if (matchReasons.get(record.code) === a.type && a.name === el('q').value.trim()) {
+      el('reason').textContent = a.note + ' ' + el('reason').textContent;
+    }
+  }
   const copy = add(el('extras'), 'button', '复制链接');
   copy.onclick = () => copyText(copy, url, '复制链接');
   const body = [hierarchy(record) + ' ' + record.name + ' ' + record.code, url,

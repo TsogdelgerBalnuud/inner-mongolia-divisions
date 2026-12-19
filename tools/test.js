@@ -41,3 +41,9 @@ const fixtures = require('./spacing.json')
 for (const [code, mn] of Object.entries(fixtures)) assert.equal(api.get(code).mn, mn, code)
 assert.deepEqual(Object.keys(fixtures).sort(), [...source.spacing.adjustedCodes].sort())
 console.log('OK:', api.version, api.records.length)
+
+for (const alias of require('../data/aliases.json')) {
+  assert.ok(api.search(alias.name).some(r => r.code === alias.code))
+}
+assert.equal(api.search('达茂旗')[0].name, '达尔罕茂明安联合旗')
+assert.equal(api.search('归绥市')[0].name, '呼和浩特市')

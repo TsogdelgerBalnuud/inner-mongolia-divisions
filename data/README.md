@@ -30,3 +30,10 @@ CSV 另含 `basis`、`sourceKind`、`sourceUrl`、`reviewReason`。后两类来�
 [review.json](review.json) 只列出带核对提示的记录。完整记录的 `reviewFlags` 可有多项。政府出处异写、同名异写、主要依据为内部审阅或仅一项维基数据仅表示值得复查。缺公开全称表示排除不适用的对象后没有公开链接。尚无政府逐字匹配与完全没有公开材料应分别统计。
 
 有日期的出处分别用 `published` 表示材料标注的发布日期，`checkedOn` 表示项目实际查阅日。未记录的时间保持缺省。更多实例见[同名异写](../HOMONYMS.md)与[查证入口](../REFERENCES.md)。
+
+## 程序接入与比较版本
+
+- [tree.json](tree.json) 从含自治区的单元素数组开始。每个节点含全部精简字段和 `children`。乡级节点的子数组为空。
+- [code-map.json](code-map.json) 用字符串代码做键，值等同精简记录。
+- [aliases.json](aliases.json) 收录有据的简称及历史名称，字段为 `code`、`name`（别名）、`type`、`url`、`note`、`checkedOn` 和可选的 `published`。完整记录的 `aliases` 仅在有资料时出现。精确输入别名可检索现名，历史范围需另查。
+- [changes.json](changes.json) 按代码对照[首版基准](../source/history/v1.0.0.json)。`baseCommit` 对应 v1.0.0 的提交，`version` 对应当前数据。每个变动单元含 `action`（added、removed 或 modified）。`fields` 按字段记录 before 和 after，仅比较中蒙名、上级、层级、类型、选用状态、依据类别和出处条数。其余说明及链接变化请查 Git 记录。同码的改动可能只是校字，增删也不直接认定为建制变更。

@@ -19,7 +19,7 @@ function path(code) {
   return result
 }
 
-const find = require('./search').placeIndex(records)
+const find = require('./search').placeIndex(records, require('./data/aliases.json'))
 
 function search(query, parentCode) {
   return find(query).map(hit => hit.record).filter(r =>
