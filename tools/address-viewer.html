@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>旧地址对照 · 内蒙古地名库</title>
+<style>
+*{box-sizing:border-box}body{max-width:980px;margin:auto;padding:22px;background:#f5f6ef;color:#193a34;font:16px/1.65 system-ui,sans-serif}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid #cad9d1;padding-bottom:18px}a{color:#076451;text-underline-offset:4px}h1{letter-spacing:-.03em;margin-bottom:6px}p{margin:7px 0 13px}
+small,.muted{color:#526963}main,article{background:white;padding:20px;border:1px solid #d4dfd9;border-radius:14px;margin:14px 0;overflow-wrap:anywhere}
+button,select,input,textarea{font:inherit;color:inherit;max-width:100%}button,select{background:white;cursor:pointer;border:1px solid #aac7bc;padding:7px 13px;border-radius:8px}button:hover{border-color:#096b57}
+#run{background:#086854;color:white;border-color:#086854}textarea{width:100%;padding:10px;resize:vertical;border:1px solid #aac7bc;border-radius:9px;margin:14px 0}input[type=file]{font-size:14px;max-width:215px}button:disabled{opacity:.55;cursor:default}
+b{color:#00624b}h2{font-size:18px}article a{font-size:14px;margin-right:12px}article p{margin:5px 0}.badge{font-size:14px;background:#fff1d9;padding:3px 9px;border-radius:6px;color:#744917}.ok{background:#ddf3eb;color:#00624b}
+@media(max-width:500px){body{padding:15px}main,article{padding:14px}button,select{font-size:14px}}
+</style>
+<header><b>内蒙古地名库　v@@VERSION@@</b><a href="./history.html">历年名录与公告 ↗</a></header>
+<h1>旧地址转现址参考</h1>
+<p>按证据给出建议，保留原地址、原码和门牌。2018 至 2026 年民政名录核到乡级，村居底表截至 2023-06-30。</p>
+<main>
+<div class="row"><label>原地址年份　<select id="year"><option value="">自动查找</option></select></label><button id="examples">试用示例</button></div>
+<textarea id="input" rows="5" aria-label="旧地址" placeholder="每行一条中文地址或原代码，可从乡镇街道开始"></textarea>
+<div class="row"><input type="file" id="file" aria-label="导入地址" accept=".txt,.csv,.tsv"><label>地址列 <input type="number" id="column" value="1" min="1" max="128" style="width:60px"></label><label><input id="header" type="checkbox">文件首行为表头</label><button id="run">开始对照</button></div>
+<small>可粘贴多行或导入 UTF-8 文件，最多 5,000 条、2 MB。导入文件时先选列与表头。结果只在本机处理，请先移除姓名和电话。</small>
+</main>
+<div class="row"><h2 id="summary" aria-live="polite">等待输入</h2><label><input type="checkbox" id="pending">只看待核</label><button disabled id="save">下载 CSV</button></div>
+<div id="list"></div><button id="more" hidden>再显示 25 条</button>
+<p class="muted">自动模式对同码同名取最近收录时点。存在多个地点时请补充上级或指定年份。直接转换仅限公告明确更名，另列新城区三村的有据建议。请在用于寄递、档案或登记之前核实。</p>
+<script>
+const timeline=@@TIMELINE@@, villages=@@VILLAGES@@, evidence=@@EVIDENCE@@
+@@BATCH@@
+@@ENGINE@@
+@@APP@@
+</script></html>

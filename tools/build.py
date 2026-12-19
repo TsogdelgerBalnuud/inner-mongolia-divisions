@@ -388,6 +388,12 @@ def products():
     files['docs/history.html'] = fill_template(read('tools/history-viewer.html'), {
         **shared_entries(meta), 'HISTORY': script_json(dict(timeline, edits=changes)),
         'HISTORY_APP': read('tools/history-app.js')})
+    address_rows = [[r['code'], r['prefecture'], r['county'], r['town'], r['placeName']]
+                    for r in json.loads(files['data/villages.json'])]
+    files['docs/address.html'] = fill_template(read('tools/address-viewer.html'), {
+        'VERSION': meta['version'], 'TIMELINE': script_json(timeline), 'VILLAGES': script_json(address_rows),
+        'EVIDENCE': script_json(json.loads(files['data/variants.json'])), 'BATCH': read('batch.js'),
+        'ENGINE': read('address-history.js'), 'APP': read('tools/address-app.js')})
     files['docs/spacing.html'] = fill_template(read('tools/spacing-viewer.html'), {
         **shared_entries(meta), 'SPACING': read('tools/spacing.js')})
     files['data/manifest.json'] = encode({

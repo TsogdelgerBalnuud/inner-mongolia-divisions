@@ -1,17 +1,18 @@
-# 内蒙古地名工具 · v2.9.0
+# 内蒙古地名工具 · v2.10.0
 
 | 要做的事 | 在线使用 | 下载后本地使用 |
 | --- | --- | --- |
-| 蒙汉地名别名与异写搜索 | [在线使用](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/variants.html) · [使用说明](VARIANTS.md) | [下载页面](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/variants.html) |
-| 查蒙古文间隔和不可见字符 | [在线检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/spacing.html) | [单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/spacing.html) |
-| 查旧名、原码和批复 | [历年名录](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html) · [公告摘要](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html#notices) | [离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/history.html) · [使用说明](HISTORY.md) |
-| 分地区下载 Excel、批量纠错 | [选地区](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html) · [检查回填](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#check) · [填表说明](LOCAL.md) | [local.html](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/local.html) |
-| 识别一条地址、选地区、查输入法按键 | [单条解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#address) · [地区选择器](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#picker) · [词库查询](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#ime) | [toolkit.html](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/toolkit.html) |
-| 从一列完整地址批量识别地名，保留街巷门牌 | [批量地址解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses) | [workbench.html](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/workbench.html) |
-| 按代码或已拆列的盟市、旗县、乡镇、村居查名称及出处 | [分列地名核对](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/batch.html) | [batch.html](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/batch.html) |
+| 蒙汉地名别名与异写搜索 | [在线使用](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/variants.html) · [使用说明](VARIANTS.md) | [下载页面](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/variants.html) |
+| 旧地址转现址参考 | [在线使用](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/address.html) · [使用说明](ADDRESS.md) | [下载页面](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/address.html) |
+| 查蒙古文间隔和不可见字符 | [在线检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/spacing.html) | [单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/spacing.html) |
+| 查旧名、原码和批复 | [历年名录](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html) · [公告摘要](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html#notices) | [离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/history.html) · [使用说明](HISTORY.md) |
+| 分地区下载 Excel、批量纠错 | [选地区](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html) · [检查回填](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#check) · [填表说明](LOCAL.md) | [local.html](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/local.html) |
+| 识别一条地址、选地区、查输入法按键 | [单条解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#address) · [地区选择器](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#picker) · [词库查询](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#ime) | [toolkit.html](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/toolkit.html) |
+| 从一列完整地址批量识别地名，保留街巷门牌 | [批量地址解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses) | [workbench.html](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/workbench.html) |
+| 按代码或已拆列的盟市、旗县、乡镇、村居查名称及出处 | [分列地名核对](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/batch.html) | [batch.html](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/batch.html) |
 | 补充蒙古文、改字或核对间隔 | [纠错投稿](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#contribute) | 打开同一份 workbench.html，切到“蒙古文地名纠错投稿” |
 
-每张网页都能单独下载，用浏览器打开后断网使用。需要从工具页跳到本地查询页时，将同版 index.html、villages.html 等放在同一目录。在线页面会随主分支更新，复现结果请保留[本版附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.9.0)和[清单](data/manifest.json)。
+每张网页都能单独下载，用浏览器打开后断网使用。需要从工具页跳到本地查询页时，将同版 index.html、villages.html 等放在同一目录。在线页面会随主分支更新，复现结果请保留[本版附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.10.0)和[清单](data/manifest.json)。
 
 ## 两套名录
 
@@ -66,7 +67,7 @@ console.log(d.parseAddress('152223107', 'history').match.name) // 好力保镇
 
 ## 网页地区选择器
 
-[下载 diming.js](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/diming.js) 放在 HTML 旁边。该文件自带两套数据，不加载网络服务。导出对象和方法参数见 [TypeScript 声明](regions.d.ts)。
+[下载 diming.js](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/diming.js) 放在 HTML 旁边。该文件自带两套数据，不加载网络服务。导出对象和方法参数见 [TypeScript 声明](regions.d.ts)。
 
 ```html
 <div id="region"></div>
@@ -88,7 +89,7 @@ console.log(d.parseAddress('152223107', 'history').match.name) // 好力保镇
 
 ## 微信小程序原生组件
 
-[下载 diming-picker.zip](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/diming-picker.zip) · [安装、示例页与事件字段](miniprogram/README.md) · [本地复测](tools/README.md#picker)
+[下载 diming-picker.zip](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/diming-picker.zip) · [安装、示例页与事件字段](miniprogram/README.md) · [本地复测](tools/README.md#picker)
 
 将压缩包内的 `components/diming-picker` 目录复制到小程序根目录，在页面 JSON 的 `usingComponents` 中注册 `diming-picker`，路径为 `/components/diming-picker/index`。按[示例页](miniprogram/pages/example)添加事件处理函数。
 
@@ -101,7 +102,7 @@ console.log(d.parseAddress('152223107', 'history').match.name) // 好力保镇
 
 ## 输入法词库
 
-[下载 Rime 包](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/diming-rime.zip) · [下载按地名排列的 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.9.0/ime.csv) · [安装与卸载说明](tools/rime.txt) · [Rime 配置指南](https://github.com/rime/home/wiki/CustomizationGuide)
+[下载 Rime 包](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/diming-rime.zip) · [下载按地名排列的 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/ime.csv) · [安装与卸载说明](tools/rime.txt) · [Rime 配置指南](https://github.com/rime/home/wiki/CustomizationGuide)
 
 1. 先在词库查询页试 `wuyagacha`、`wygc` 或 `乌雅嘎查`，也可以调用 `Diming.lookup('wygc', 30)`。同名按代码分行，方便看上级。
 2. 备份 Rime 用户文件夹，解压并放入四个 YAML 文件。按包内 README.txt 把需要的方案追加到方案选单，保留自己的配置。重新部署，切换到“内蒙古地名·中文”或“内蒙古地名·蒙古文”。
