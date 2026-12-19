@@ -94,7 +94,7 @@
     "individualRetrievalTimes": null,
     "note": "按 code 查记录。sourceIndex 指向主要依据，reviewReason 解释取舍。新增来源提供 checkedOn，能核到发布日期时另附 published。"
   },
-  "snapshotVersion": "2.8.0",
+  "snapshotVersion": "3.0.0",
   "villages": {
     "asOf": "2023-06-30",
     "published": "2023-09-11",
@@ -274,12 +274,12 @@
       }
     },
     "localGovernment": {
-      "checkedOn": "2026-12-19",
-      "entries": 621,
-      "pages": 453,
-      "sourcesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/local-mn.json",
-      "pending": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/local-mn-pending.json",
-      "bilingualUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/village-bilingual.csv",
+      "checkedOn": "2026-12-20",
+      "entries": 627,
+      "pages": 455,
+      "sourcesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/source/references/local-mn.json",
+      "pending": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/source/references/local-mn-pending.json",
+      "bilingualUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/data/village-bilingual.csv",
       "firstPublished": "2017-06-06",
       "lastPublished": "2026-12-18"
     },
@@ -305,6 +305,17 @@
         "checkedOn": "2026-12-19",
         "published": null
       }
+    },
+    "research30": {
+      "baseline": "2.8.0",
+      "checkedOn": "2026-12-20",
+      "records": 106,
+      "referenceAdded": 2,
+      "additionalOutside": 4,
+      "remaining": 104,
+      "method": "DeepSeek 逐名检索，原文核实后收录为地方报道或历史用例。原始地图检索日另列。",
+      "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/data/research-106.json",
+      "books": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/BOOKS.md"
     }
   },
   "initialRelease": {
@@ -602,28 +613,40 @@
     }
   },
   "toolkit": {
-    "updatedOn": "2026-12-19",
-    "guide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/TOOLKIT.md",
-    "js": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/diming.js",
-    "ime": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/ime.csv",
-    "rime": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/diming-rime.zip",
+    "updatedOn": "2026-12-20",
+    "guide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/TOOLKIT.md",
+    "js": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/diming.js",
+    "ime": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/ime.csv",
+    "rime": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/diming-rime.zip",
     "pinyin": "https://pypi.org/project/pypinyin/0.55.0/",
-    "spellingTable": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/ime-pinyin.tsv",
+    "spellingTable": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/source/references/ime-pinyin.tsv",
     "entries": 15053,
     "withMongolianOutput": 1697,
-    "workbench": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/workbench.html",
-    "miniProgram": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/diming-picker.zip",
-    "miniProgramGuide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/miniprogram/README.md",
+    "workbench": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/workbench.html",
+    "miniProgram": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/diming-picker.zip",
+    "miniProgramGuide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/miniprogram/README.md",
     "contribute": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#contribute",
     "parseAddresses": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses",
     "regionalExcel": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html",
-    "localPage": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/local.html",
+    "localPage": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/local.html",
     "bulkCorrections": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#check",
-    "regionalGuide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/LOCAL.md",
+    "regionalGuide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/LOCAL.md",
     "spacing": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/spacing.html",
-    "spacingOffline": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/spacing.html",
+    "spacingOffline": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/spacing.html",
     "history": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html",
-    "historyOffline": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.html"
+    "historyOffline": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/history.html",
+    "proof": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/proof.html",
+    "variants": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/variants.html",
+    "signs": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/signs.html",
+    "offline": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/offline.html",
+    "address": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/address.html",
+    "tools": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/tools.html",
+    "toolsPage": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/tools.html",
+    "variantsPage": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/variants.html",
+    "addressPage": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/address.html",
+    "proofPage": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/proof.html",
+    "signsPage": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/signs.html",
+    "offlinePage": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/offline.html"
   },
   "administrativeHistory": {
     "checkedOn": "2026-12-19",
@@ -634,10 +657,10 @@
     "agency": "内蒙古自治区民政厅",
     "index": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/",
     "noticeIndex": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/",
-    "tables": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/history/tables.json",
-    "events": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/history/notices.json",
-    "data": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.json",
-    "csv": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.csv",
-    "method": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/HISTORY.md"
+    "tables": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/source/history/tables.json",
+    "events": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/source/history/notices.json",
+    "data": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/history.json",
+    "csv": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v3.0.0/history.csv",
+    "method": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v3.0.0/HISTORY.md"
   }
 }

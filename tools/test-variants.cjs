@@ -17,4 +17,5 @@ for(const row of Object.values(require('../data/variants.json').records)){
  if(row.type==='variant')assert.equal(search(name,{near:false}).some(x=>x.record.code===row.code),false)
 }
 assert.equal(search('万通路街道塔利村')[0].record.town,'东河街道')
-assert.equal(search('万通路街道塔利村',{mongolianOnly:true}).length,0)
+assert.equal(search('万通路街道塔利村',{mongolianOnly:true})[0].record.code,'150102403201')
+assert.equal(search('独贵塔拉镇隆茂营村')[0].record.code,'150625103211')

@@ -1,6 +1,8 @@
 # 112 条逐名核查和 24 个单位复查 · v2.8.0
 
-[逐条查看](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#trace) · [只看 106 条待补](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#unresolved) · [本批已补 6 条](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#resolved) · [下载 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/trace-112.csv) · [JSON](data/trace-112.json)
+[逐条查看](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#trace) · [查看目前待补项](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#unresolved) · [查看累计补入项](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#resolved) · [下载 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/trace-112.csv) · [JSON](data/trace-112.json)
+
+[v3.0.0 对余下 106 条的复查](RESEARCH.md)另有更新。本页数字保留 v2.8.0 口径，在线工具显示最新结果。
 
 **查阅日为 2026-12-19。** 复查范围按 [v2.7.0 的 207 条记录](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/places-revisit.csv)固定。24 个乡级统计单位中有 19 个仍缺蒙古文，涉及 112 条。现在 207 条中有 101 条具备蒙古文参考，含通名 41 条，仅专名 54 条，分场名 6 条。统计底表截至 2023-06-30，行政村现状、委员会称谓、地图地名分别核实。
 

@@ -24,3 +24,5 @@ docs/offline.html linguist-generated=true
 docs/offline/*.sqlite binary
 docs/offline/* linguist-generated=true
 source/history/*.json.gz binary
+docs/signs.html linguist-generated=true
+docs/tools.html linguist-generated=true

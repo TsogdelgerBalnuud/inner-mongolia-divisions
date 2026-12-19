@@ -14,9 +14,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, offline, proof
+    from . import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, research, signs, offline, proof
 else:
-    import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, offline, proof
+    import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, research, signs, offline, proof
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -398,6 +398,9 @@ def products():
         **shared_entries(meta), 'SPACING': read('tools/spacing.js')})
     files['docs/proof.html'] = proof.render(ROOT, meta['version'], doc, json.loads(files['data/villages.json']))
     files.update(offline.products(ROOT, files))
+    files['docs/signs.html'] = signs.render(ROOT, meta['version'], rows, json.loads(files['data/villages.json']))
+    files.update(research.products(ROOT, json.loads(files['data/villages.json']), encode, village_review.csv_data))
+    files['docs/tools.html'] = fill_template(read('tools/tools-viewer.html'), {'VERSION': meta['version']})
     files['data/manifest.json'] = encode({
         'villages': village_summary,
         **{k: meta[k] for k in ('schemaVersion', 'version', 'asOf', 'published', 'reviewDate', 'levels', 'credit')},

@@ -74,7 +74,7 @@ class ToolkitTests(unittest.TestCase):
                          '6dc426a6a7c0bac23a29e5905ccf5ea63470614974d6f088ee3a7522564e8bd6')
         self.assertEqual(codes, [r['2023统计乡级代码'] for r in self.csv('town-revisit')])
         self.assertTrue(all(t['review27'] == '2.7.0' for t in towns))
-        self.assertEqual(sum(t['mnCount'] for t in towns), 101)
+        self.assertEqual(sum(t['mnCount'] for t in towns), 103)
         ma = next(r['mnList'] for r in towns if r['code'] == '150223107')
         self.assertEqual((ma['count'], len(ma['attestedNames'])), (7, 8))
         self.assertEqual(len(self.csv('onon-revisit')), 92)
@@ -103,7 +103,7 @@ class ToolkitTests(unittest.TestCase):
                          '8363159a569f841e5c728b99ae026826016eb5658f04f449375ce2f689b66211')
         by_code = {r['code']: r for r in json.loads(self.files['data/villages.json'])}
         self.assertEqual(set(codes), {c for c, r in by_code.items() if r.get('trace28')})
-        self.assertEqual(sum(bool(r['mnReference']) for r in items), 6)
+        self.assertEqual(sum(bool(r['mnReference']) for r in items), 8)
         self.assertEqual({r['code'] for r in items if r['mapMn']},
                          {'150822404200', '150822404202', '150822404205'})
         for r, row in zip(items, flat):

@@ -23,14 +23,17 @@
         "新城区 毫沁营村 沙梁村 塔利村 万通路街道 2026 村委会 名册",
         "\"塔利村\" \"万通路街道\" 呼和浩特 2026 site:gov.cn"
       ],
-      "note": "采摘与番茄报道均指万通路，东河旧码未据此调整，街道蒙文不可代村名。",
+      "note": "2026-12-20 复查。新城区政府蒙古文页与汉文报道均依次写草莓种植技术、内蒙古最大蝴蝶兰种植基地、敕勒川草原及24个行政村，汉文在基地处点名塔利村。内蒙古新闻网另明确新城区万通路街道塔利村。项目据此交叉对应。前两词首字母均按蒙文页的 ᠳ 保留，不套用车站名，不认定标准拼写。东河街道为2023年底表归属。",
       "urls": [
         "https://finance.sina.com.cn/roll/2026-07-08/doc-inihattv1494047.shtml",
         "https://szb.northnews.cn/nmgrb/html/2025-10/06/content_53834_266628.htm",
         "http://mgl.xinchengqu.gov.cn//1211/12115/2024/11/11/3a5a5e3dc6507b623af35e1cc6b8a642.html",
-        "https://www.nmgnews.com.cn/doc/003/005/622/00300562259_b9ad1d97.pdf#page=40"
+        "https://www.nmgnews.com.cn/doc/003/005/622/00300562259_b9ad1d97.pdf#page=40",
+        "http://mgl.xinchengqu.gov.cn/1211/12111/2026/6/8/75c02c9edc49a15d330e5ffb475478c2.html",
+        "https://www.sohu.com/a/1028464855_121106854",
+        "https://inews.nmgnews.com.cn/system/2026/01/16/030296846.shtml"
       ],
-      "checkedOn": "2026-12-19",
+      "checkedOn": "2026-12-20",
       "mapQuery": "塔利村",
       "mapNote": "前两项指向新城区，带委员会等机构称谓，未直接截取为地名。",
       "mapMn": null
@@ -446,14 +449,19 @@
         "杭锦旗 \"巴音嘎查\" \"浩绕柴达木\" 苏木 合并 拆分 2005 \"伊和乌素\"",
         "杭锦旗 \"浩绕柴达木苏木\" \"巴音嘎查\" 2005 阿日善 敖楞布拉格 调整"
       ],
-      "note": "原辖列表及敖包专文均有巴音嘎查。现伊和乌素苏木设备表第44项写巴音嘎查，尚缺明确划转链条。",
+      "note": "2026-12-20 复查。杭锦旗政府蒙古文原辖六嘎查中的历史写法，只含“嘎查”通名。另篇伊和乌素苏木蒙古文沿革的划转段未点名巴音。方舆论坛民间汇编逐名列出巴音划入伊和乌素，市档案史志馆《杭锦旗志》摘录记该苏木巴音嘎查原建制和管辖范围不变，另列巴音乌素和巴音孟和。旗政府2024年应急预案附件3第44至47项亦列伊和乌素苏木巴音嘎查。项目据此对应历史用例，未取得划转批复或现行标准译名，暂不进输入法。",
       "urls": [
         "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/b07e7cf8f593b3287f4c0b0534e3d8e3.html",
         "http://www.hjq.gov.cn/zwgk2023/xxgk/zfgb/2024n/zfgbdwq_160141/202412/t20241213_1851144.html",
         "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/0f15c4b022a9d809dbc2fec93575bb42.html",
-        "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/ee8eea3f4b35aa2834d487580eb9b906.html"
+        "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/ee8eea3f4b35aa2834d487580eb9b906.html",
+        "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/3222fb69a821a98874f68c8822e05d73.html",
+        "https://ordos.nmgqq.com.cn/eedsyx/csjs/2020-09-18/5506.html",
+        "https://ordos.nmgqq.com.cn/eedsyx/csjs/2021-05-21/6268.html",
+        "https://www.bdditu.com/eerduosiditu/hangjinqi.html",
+        "https://www.xzqh.org/html/show/nm/3917.html"
       ],
-      "checkedOn": "2026-12-19",
+      "checkedOn": "2026-12-20",
       "mapQuery": "巴音嘎查",
       "mapNote": "首项为东乌珠穆沁旗，不能套用到杭锦旗。",
       "mapMn": null
@@ -3001,6 +3009,46 @@
       "title": "东乌珠穆沁旗行政区划（2021年）",
       "published": null,
       "asOf": "2021-10"
+    },
+    "http://mgl.xinchengqu.gov.cn/1211/12111/2026/6/8/75c02c9edc49a15d330e5ffb475478c2.html": {
+      "title": "新城区的新变化（蒙古文题意）",
+      "published": "2026-06-08",
+      "asOf": null
+    },
+    "https://www.sohu.com/a/1028464855_121106854": {
+      "title": "呼和浩特新城区持续推进生态治理与城乡融合 生态脆弱地区也能打造美丽乡村",
+      "published": "2026-05-27",
+      "asOf": null
+    },
+    "https://inews.nmgnews.com.cn/system/2026/01/16/030296846.shtml": {
+      "title": "竞相绽放！内蒙古最大兰花基地迎销售旺季",
+      "published": "2026-01-16",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/3222fb69a821a98874f68c8822e05d73.html": {
+      "title": "杭锦旗人民政府蒙古文网 · 原浩绕柴达木苏木范围内的敖包（题意）",
+      "published": "2021-01-27",
+      "asOf": null
+    },
+    "https://ordos.nmgqq.com.cn/eedsyx/csjs/2020-09-18/5506.html": {
+      "title": "鄂尔多斯市档案史志馆 · 伊克乌素苏木",
+      "published": "2020-06-12",
+      "asOf": null
+    },
+    "https://ordos.nmgqq.com.cn/eedsyx/csjs/2021-05-21/6268.html": {
+      "title": "鄂尔多斯市档案史志馆 · 伊和乌素苏木",
+      "published": "2021-05-21",
+      "asOf": null
+    },
+    "https://www.bdditu.com/eerduosiditu/hangjinqi.html": {
+      "title": "北斗地图 · 杭锦旗历史沿革",
+      "published": null,
+      "asOf": null
+    },
+    "https://www.xzqh.org/html/show/nm/3917.html": {
+      "title": "行政区划网 · 杭锦旗历史沿革",
+      "published": null,
+      "asOf": null
     }
   }
 }

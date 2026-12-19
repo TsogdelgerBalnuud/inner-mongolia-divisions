@@ -22,6 +22,8 @@ try {
   await p.click('#clear')
   await p.fill('#q','阿拉腾宝拉格')
   assert.match(await p.locator('.extra a').getAttribute('href'),/pdf#page=14$/)
+  await p.fill('#q','独贵塔拉镇隆茂营村')
+  assert.match(await p.locator('.extra a').innerText(),/牌匾整改/)
   await p.fill('#q','万通路街道塔利村')
   assert.match(await p.locator('article').innerText(),/东河街道[\s\S]+万通路街道/)
   await p.fill('#q','ᠪᠠᠶᠠᠨ ᠬᠠᠩᠭᠠᠢ')

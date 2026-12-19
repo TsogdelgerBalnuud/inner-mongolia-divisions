@@ -1,4 +1,4 @@
-# 生成与核对 · v2.12.0
+# 生成与核对 · v3.0.0
 
 [工具使用指南](../TOOLKIT.md) · [数据索引](../data/README.md) · [24 个单位与荣丰六村](../RECHECK27.md) · [25 个乡级单位复查](../FOLLOWUP.md) · [维护与发布](../CONTRIBUTING.md)
 
@@ -19,6 +19,9 @@ node tools/test.js
 
 | 任务 | 修改或复查的位置 |
 | --- | --- |
+| 工具目录 | [页面和筛选](tools-viewer.html) · [浏览器测试](test-tools-viewer.mjs) |
+| 蒙汉标牌 | [允许排版条件](signs.py) · [字形轮廓提取](sign-outlines.py) · [SVG 和 PDF](sign-vectors.js) · [更新字体与字形](../SIGNS.md) |
+| 106 条逐名复查 | [按代码生成 CSV 和 JSON](research.py) · [公开核查记录](../source/references/research-106.json) · [范围和来源检查](test_research.py) |
 | 乡级以上数据与查询页 | [viewer.html](viewer.html) 为网页模板。另用 `python3 tools/check_official.py` 联网比对民政厅中文名录，只报告差异 |
 | 村级底表与地方资料 | [villages.py](villages.py) 处理底表，[village_review.py](village_review.py) 区分地名和机构原称，[followup.py](followup.py) 生成 214 条逐村对照。另由 `village_review.trace_products` 合成[固定 112 条核查明细](../TRACE28.md)。[check_village_sources.py](check_village_sources.py) 联网复查政府蒙古文页面摘要 |
 | 地址、地区和词库 JavaScript API | [region-kit.js](region-kit.js) 提供逻辑，[toolkit.py](toolkit.py) 内嵌数据生成 [diming.js](../docs/diming.js)，[regions.js](../regions.js) 从 Node 引用同一文件。改接口时同步 [类型声明](../regions.d.ts) |
@@ -37,6 +40,12 @@ node tools/test.js
 以下附加测试需安装 Playwright 和 Chromium，已有浏览器可用 `CHROME_PATH` 指定可执行文件。测试读取本地 HTML。工作台测试会拦截剪贴板写入和 GitHub 投稿跳转，检查导入、选列、歧义选择、导出、草稿预览和页面请求，不提交议题。
 
 ```sh
+node tools/test-tools-viewer.mjs docs/tools.html
+node tools/test-variants-viewer.mjs docs/variants.html
+node tools/test-address-viewer.mjs docs/address.html
+node tools/test-proof-viewer.mjs docs/proof.html
+node tools/test-offline-viewer.mjs docs/offline.html
+node tools/test-signs-viewer.mjs docs/signs.html
 node tools/test-history-viewer.mjs docs/history.html
 node tools/test-spacing-viewer.mjs docs/spacing.html
 node tools/test-viewer.mjs docs/index.html

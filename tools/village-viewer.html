@@ -190,7 +190,7 @@
       <a href="./index.html">← 乡级以上区划</a>
       <a href="./review.html">逐旗县核对 →</a>
       <a href="./workbench.html#addresses">批量地址解析 →</a>
-      <a href="./proof.html">蒙古文校对</a><a href="./offline.html">离线数据库</a><a href="./variants.html">异写搜索</a><a href="./address.html">旧地址对照</a><a href="./history.html">历年对照</a><a href="./spacing.html">间隔检查</a><a href="./local.html">地区 Excel · 回填</a><a href="./toolkit.html">地址 · 选区 · 词库 →</a>
+      <a href="./tools.html">全部工具 →</a><a href="./proof.html">蒙古文校对</a><a href="./variants.html">异写搜索</a><a href="./address.html">旧地址对照</a><a href="./signs.html">标牌</a><a href="./offline.html">离线数据库</a>
       <a href="./batch.html">批量核对地名 →</a>
       <a id="repo" href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
     </div>
@@ -303,7 +303,7 @@ const traceHosts = new Set([
   'xmdq.nmgqq.com.cn', 'inews.nmgnews.com.cn', 'www.nmgnews.com.cn',
   'www.baotounews.com.cn', 'nxw.org.cn', 'www.geodoi.ac.cn', 'www.sohu.com',
   'finance.sina.com.cn', 'www.eiacloud.com', '150822.bidcenter.com.cn',
-  'www.yfbzb.com', 'neimenggu.jianyu360.cn'
+  'ordos.nmgqq.com.cn', 'www.bdditu.com', 'www.yfbzb.com', 'neimenggu.jianyu360.cn'
 ]);
 
 function link(parent, label, address, traceSource = false) {
@@ -427,7 +427,7 @@ function traceEvidence(parent, r) {
   const t = r.trace28;
   const box = add(parent, 'div', '', 'trace');
   add(box, 'h3', '逐名核查 · ' + (r.mnReference ? '已补蒙古文参考' : '待补蒙古文'));
-  add(box, 'small', '查阅 ' + t.checkedOn + ' · 地图条目更新日未标明');
+  add(box, 'small', '查阅 ' + t.checkedOn + ' · ONON 检索于 2026-12-19，地图条目更新日未标明');
   add(box, 'p', t.note);
   const queries = add(box, 'details');
   add(queries, 'summary', '查看检索词（' + t.queries.length + '）');
