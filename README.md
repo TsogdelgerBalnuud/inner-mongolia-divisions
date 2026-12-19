@@ -31,7 +31,7 @@
 
 ## 上游地址与更新时间
 
-**[v2.1.0 版本信息与发布时间](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.1.0)** 可按 `published_at` 核对。首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
+**[v2.1.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.1.0) 于北京时间 2026-12-19 14:03:24 发布**。[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.1.0)提供 UTC 时间。首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
 
 | 资料 | 上游地址 | 本版对应时间 |
 | --- | --- | --- |
