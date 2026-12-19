@@ -125,6 +125,10 @@
   .brief h3 { margin: 16px 0 1px; font-size: 15px; }
   .brief h3:first-child { margin-top: 0; }
   .brief small { display: block; margin-top: 4px; }
+  .trace { margin: 14px 0; padding: 12px; background: #f4f7f4; border-radius: 6px; }
+  .trace ul { padding-left: 1.3em; margin: 6px 0; }
+  .trace .links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; }
+  .trace .map { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
   .mong {
     writing-mode: vertical-lr;
     text-orientation: mixed;
@@ -201,6 +205,9 @@
   <select id="kind" aria-label="村级类型"></select>
   <select id="mn" aria-label="蒙古文参考">
     <option value="">蒙古文不限</option>
+    <option value="trace">本批逐名核查</option>
+    <option value="unresolved">本批待补蒙古文</option>
+    <option value="resolved">本批已补蒙古文</option>
     <option value="has">有蒙古文参考</option>
     <option value="onon">ONON 核对记录</option>
     <option value="gov">政务来源</option>
@@ -270,6 +277,14 @@ const countyScopes = @@COUNTIES@@;
 const byCode = new Map(records.map(r => [r.code, r]));
 const regularCount = records.filter(standard).length;
 const mnCount = records.filter(r => r.mnReference).length;
+const traceSources = @@TRACE_SOURCES@@;
+const traced = records.filter(r => r.trace28);
+const resolvedCount = traced.filter(r => r.mnReference).length;
+const traceFilters = [
+  ['trace', '逐名核查', traced.length],
+  ['unresolved', '本批待补', traced.length - resolvedCount],
+  ['resolved', '本批已补', resolvedCount]
+];
 const names = new Map();
 for (const r of records) names.set(r.name, (names.get(r.name) || 0) + 1);
 
@@ -281,13 +296,24 @@ function add(parent, tag, text = '', className = '') {
   return node;
 }
 
-function link(parent, label, address) {
+// Includes local reporting and secondary lists used to disambiguate names.
+const traceHosts = new Set([
+  'xzqh.org', 'www.xzqh.org', 'www.bynesrmtzx.cn', 'bynerb.bynesrmtzx.cn',
+  'szb.northnews.cn', 'paper.people.com.cn', 'nm.cnr.cn', 'www.nmgqq.com.cn',
+  'xmdq.nmgqq.com.cn', 'inews.nmgnews.com.cn', 'www.nmgnews.com.cn',
+  'www.baotounews.com.cn', 'nxw.org.cn', 'www.geodoi.ac.cn', 'www.sohu.com',
+  'finance.sina.com.cn', 'www.eiacloud.com', '150822.bidcenter.com.cn',
+  'www.yfbzb.com', 'neimenggu.jianyu360.cn'
+]);
+
+function link(parent, label, address, traceSource = false) {
   if (!address) return null;
   let url;
   try { url = new URL(address); } catch { return null; }
   const govHTTP = url.protocol === 'http:' && url.hostname.endsWith('.gov.cn');
   if ((!govHTTP && url.protocol !== 'https:') || url.username || url.password || url.port ||
-      !(url.hostname.endsWith('.gov.cn') || ['www.openstreetmap.org','www.wikidata.org',
+      !(url.hostname.endsWith('.gov.cn') || (traceSource && traceHosts.has(url.hostname)) ||
+        ['www.openstreetmap.org','www.wikidata.org',
         'github.com','raw.githubusercontent.com','map.onon.cn'].includes(url.hostname))) return null;
   const a = add(parent, 'a', label);
   a.href = url.href;
@@ -320,6 +346,7 @@ function copyButton(parent, label, value) {
 function header() {
   const downloads = el('downloads');
   for (const [file, label] of [['villages.json','村居 JSON'], ['villages.csv','村居 CSV'],
+                              ['trace-112.csv','逐名核查 CSV'],
                               ['statistical-other.json','其他统计项 JSON']]) {
     const a = link(downloads, label, downloads.dataset.root + '/data/' + file);
     if (a) a.download = file;
@@ -332,6 +359,9 @@ function header() {
   }
   add(el('stats'),'span','全表 ' + number(total) + ' 条');
   add(el('stats'),'span','蒙古文参考 ' + number(mnCount) + ' 条');
+  for (const [key, label, count] of traceFilters) {
+    add(el('stats'), 'a', label + ' ' + number(count) + ' 条').href = '#' + key;
+  }
   const areas = new Set(records.map(r => r.prefecture));
   for (const area of areas) el('area').add(new Option(area, area));
 }
@@ -366,7 +396,7 @@ const index = records.map(r => {
     ? ['150000', r.code.slice(0,4)+'00', r.code.slice(0,6), r.townCandidateCode].map(c => parents[c]).join('')
     : '';
   return [full(r), full(r).replace('街道办事处', '街道'), r.code, mnPath + (ref?.mn || ''),
-          r.placeName, r.committeeName, ...(r.observedCommittees || []).map(x => x.name), ref?.zh, ref?.original, r.mapReview?.mn].filter(Boolean).map(normalize).join('|');
+          r.placeName, r.committeeName, ...(r.observedCommittees || []).map(x => x.name), ref?.zh, ref?.original, r.mapReview?.mn, r.trace28?.mapMn].filter(Boolean).map(normalize).join('|');
 });
 
 function reference(parent, ref) {
@@ -390,6 +420,36 @@ function reference(parent, ref) {
     add(details, 'summary', '查看来源原文与间隔');
     add(details, 'div', ref.original, 'mong').lang = 'mn-Mong';
     copyButton(details, '复制原文', ref.original);
+  }
+}
+
+function traceEvidence(parent, r) {
+  const t = r.trace28;
+  const box = add(parent, 'div', '', 'trace');
+  add(box, 'h3', '逐名核查 · ' + (r.mnReference ? '已补蒙古文参考' : '待补蒙古文'));
+  add(box, 'small', '查阅 ' + t.checkedOn + ' · 地图条目更新日未标明');
+  add(box, 'p', t.note);
+  const queries = add(box, 'details');
+  add(queries, 'summary', '查看检索词（' + t.queries.length + '）');
+  const list = add(queries, 'ul');
+  for (const q of t.queries) add(list, 'li', q);
+  const sources = add(box, 'div', '', 'links');
+  for (const [i, address] of t.urls.entries()) {
+    const a = link(sources, '', address, true);
+    if (!a) continue;
+    const host = a.hostname;
+    a.textContent = (i + 1) + '. ' + (host.endsWith('.gov.cn') ? '政务' : '其他资料') + ' · ' + host + ' ↗';
+    const source = traceSources[address];
+    a.textContent += ' ' + (source.published || '发布日期未明');
+    a.title = source.title + ' · ' + a.href;
+  }
+  const map = add(box, 'div', '', 'map');
+  link(map, 'ONON 地图 · 检索「' + t.mapQuery + '」 ↗', 'https://map.onon.cn/home/index');
+  add(map, 'p', t.mapNote);
+  if (t.mapMn) {
+    const detail = add(map, 'details');
+    add(detail, 'summary', '查看地图标注（仅作核查线索）');
+    add(detail, 'div', t.mapMn, 'mong').lang = 'mn-Mong';
   }
 }
 
@@ -424,6 +484,7 @@ function evidence(parent, r) {
           ' 处，资料时点及原文请见旗县核对页。' : '暂无同乡同名佐证，不能据此推断撤销或更名。');
     } else add(notes, 'small', '单列的统计分组，未自动并入现行旗县。');
   }
+  if (r.trace28) traceEvidence(notes, r);
   if (ref) {
     add(notes, 'h3', '蒙古文依据');
     link(notes, ref.kind + ' · ' + ref.zh + ' ↗', ref.url);
@@ -441,7 +502,7 @@ function evidence(parent, r) {
     if (ref.note) add(notes, 'p', ref.note);
     if (ref.attested) {
       const detail = add(notes, 'details');
-      add(detail, 'summary', ref.form === '分场名参考' ? '核对原文农场名与分场称谓' : '核对报道中的属格形式');
+      add(detail, 'summary', ref.form === '分场名参考' ? '核对原文农场名与分场称谓' : '核对来源中的完整写法');
       add(detail, 'div', ref.attested, 'mong').lang = 'mn-Mong';
     }
     if (ref.original) add(notes, 'small', '参考写法已统一间隔，展开原文可核对来源字符。');
@@ -455,7 +516,7 @@ function evidence(parent, r) {
     add(notes, 'p', m.note);
     if (r.mapSearches?.length) {
       const log = add(notes, 'details');
-      add(log, 'summary', '本轮地图复查 · ' + r.mapSearches.length + ' 次检索');
+      add(log, 'summary', '补充地图核查 · ' + r.mapSearches.length + ' 次检索');
       for (const item of r.mapSearches) {
         add(log, 'small', item.checkedOn + ' · 检索词「' + item.query + '」');
         add(log, 'p', item.result);
@@ -508,6 +569,7 @@ function list(page) {
     add(text, 'small', hierarchy(r).join(' · '));
     add(text, 'small', r.code + '　' + r.kind);
     if (r.mnReference) add(row, 'span', kindLabel(r.mnReference), 'tag known');
+    else if (r.trace28) add(row, 'span', '待补蒙古文', 'tag');
     else if (!standard(r)) add(row, 'span', '统计项', 'tag special');
     row.onclick = () => show(i);
   }
@@ -557,6 +619,18 @@ function show(index) {
   actions(el('extras'), r);
 }
 
+function matchesReference(r, mn) {
+  switch (mn) {
+    case '': return true;
+    case 'trace': return !!r.trace28;
+    case 'unresolved': return r.trace28 && !r.mnReference;
+    case 'resolved': return r.trace28 && r.mnReference;
+    case 'has': return !!r.mnReference;
+    case 'onon': return !!r.mapReview;
+    default: return mn === provider(r.mnReference);
+  }
+}
+
 function filter() {
   const text = el('q').value.trim();
   const exact = normalize(text);
@@ -564,7 +638,7 @@ function filter() {
   const [group, area, county, kind, mn] = ['scope','area','county','kind','mn'].map(id => el(id).value);
   matches = records.filter((r, i) => {
     if (!scope(r, group) || (area && r.prefecture !== area) || (county && !r.code.startsWith(county))) return false;
-    if ((kind && r.kind !== kind) || (mn === 'has' ? !r.mnReference : mn === 'onon' ? !r.mapReview : mn && mn !== provider(r.mnReference))) return false;
+    if ((kind && r.kind !== kind) || !matchesReference(r, mn)) return false;
     return !exact || index[i].includes(exact) || (terms.length > 1 && terms.every(term => index[i].includes(term)));
   });
   el('count').textContent = number(matches.length) + ' 条';
@@ -585,6 +659,7 @@ function reset(mn = '', code = '') {
 function openHash() {
   const code = location.hash.match(/^#code=(15\d{10})$/);
   if (code) reset('', code[1]);
+  else if (traceFilters.some(([key]) => location.hash === '#' + key)) reset(location.hash.slice(1));
   else if (location.hash === '#onon') reset('onon');
   else if (location.hash === '#mn') reset('has');
   else if (location.hash !== '#title' || position < 0) reset();

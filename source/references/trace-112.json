@@ -1,0 +1,3006 @@
+{
+  "items": {
+    "150102403200": {
+      "queries": [
+        "呼和浩特 东河街道 沙梁村 塔利村 2025 2026 街道 社区 行政村 最新 调整 site:gov.cn",
+        "新城区 毫沁营村 沙梁村 塔利村 万通路街道 2026 村委会 名册",
+        "呼和浩特 沙梁村 村委会 东河街道 迁址更名 村社",
+        "\"呼和浩特市新城区\" \"沙梁村\" 2026街道办事处 2025城中村 site:gov.cn"
+      ],
+      "note": "文明村资料有沙梁村。新城区蒙文资料仅能核对街道，缺同村蒙汉对照。",
+      "urls": [
+        "https://inews.nmgnews.com.cn/system/2023/01/29/013400182.shtml",
+        "http://mgl.xinchengqu.gov.cn//1211/12115/2024/11/11/3a5a5e3dc6507b623af35e1cc6b8a642.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "沙梁村",
+      "mapNote": "首项在土默特左旗，与呼和浩特市新城区不符。",
+      "mapMn": null
+    },
+    "150102403201": {
+      "queries": [
+        "呼和浩特 东河街道 沙梁村 塔利村 2025 2026 街道 社区 行政村 最新 调整 site:gov.cn",
+        "新城区 毫沁营村 沙梁村 塔利村 万通路街道 2026 村委会 名册",
+        "\"塔利村\" \"万通路街道\" 呼和浩特 2026 site:gov.cn"
+      ],
+      "note": "采摘与番茄报道均指万通路，东河旧码未据此调整，街道蒙文不可代村名。",
+      "urls": [
+        "https://finance.sina.com.cn/roll/2026-07-08/doc-inihattv1494047.shtml",
+        "https://szb.northnews.cn/nmgrb/html/2025-10/06/content_53834_266628.htm",
+        "http://mgl.xinchengqu.gov.cn//1211/12115/2024/11/11/3a5a5e3dc6507b623af35e1cc6b8a642.html",
+        "https://www.nmgnews.com.cn/doc/003/005/622/00300562259_b9ad1d97.pdf#page=40"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "塔利村",
+      "mapNote": "前两项指向新城区，带委员会等机构称谓，未直接截取为地名。",
+      "mapMn": null
+    },
+    "150221500201": {
+      "queries": [
+        "土右旗 九峰山生态管理区 小坤兑村 老窝铺村 耳沁尧村 公山湾村 石人塔村 香桂铺村 九峰源村 7个行政村 2026",
+        "\"小坤兑村\" \"九峰山\" site:gov.cn 土右旗 2026"
+      ],
+      "note": "煤炭物流服务资料列小坤兑。管理站蒙文材料未能对应村级专名。",
+      "urls": [
+        "https://www.yfbzb.com/inviteBid/detail/20260716_614501563.html",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "小坤兑村",
+      "mapNote": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "mapMn": null
+    },
+    "150221500202": {
+      "queries": [
+        "土右旗 九峰山生态管理区 小坤兑村 老窝铺村 耳沁尧村 公山湾村 石人塔村 香桂铺村 九峰源村 7个行政村 2026",
+        "site:gov.cn \"耳沁尧村\" 九峰山 老窝铺村 2025",
+        "\"老窝铺村\" \"九峰山\" site:gov.cn 土右旗"
+      ],
+      "note": "赛事资料列老窝铺村，东沟门等下属地点不能充当全村对照。",
+      "urls": [
+        "https://nm.cnr.cn/hlnmg/20260420/t20260420_527592876.shtml",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "老窝铺村",
+      "mapNote": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "mapMn": null
+    },
+    "150221500216": {
+      "queries": [
+        "土右旗 九峰山生态管理区 小坤兑村 老窝铺村 耳沁尧村 公山湾村 石人塔村 香桂铺村 九峰源村 7个行政村 2026",
+        "site:gov.cn \"耳沁尧村\" 九峰山 老窝铺村 2025",
+        "\"耳沁尧村\" \"土右旗\" 村庄 生态"
+      ],
+      "note": "赛事沿途资料列耳沁尧村，未取得当地蒙文村名。",
+      "urls": [
+        "https://nm.cnr.cn/hlnmg/20260420/t20260420_527592876.shtml",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "耳沁尧村",
+      "mapNote": "首项在土默特右旗，ᠸᠴᠢᠷ 与耳沁尧的对应仍需核实。",
+      "mapMn": null
+    },
+    "150221500217": {
+      "queries": [
+        "土右旗 九峰山生态管理区 小坤兑村 老窝铺村 耳沁尧村 公山湾村 石人塔村 香桂铺村 九峰源村 7个行政村 2026",
+        "\"香桂铺村\" \"公山湾村\" \"土右旗\" 2026年 site:gov.cn"
+      ],
+      "note": "防洪通告列公山湾村，蒙文管理站消息未取得同村对照。",
+      "urls": [
+        "https://fgw.chifeng.gov.cn/xycf/news/MDAvNzE",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "公山湾村",
+      "mapNote": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "mapMn": null
+    },
+    "150221500219": {
+      "queries": [
+        "土右旗 九峰山生态管理区 小坤兑村 老窝铺村 耳沁尧村 公山湾村 石人塔村 香桂铺村 九峰源村 7个行政村 2026",
+        "\"石人塔村\" \"土默特右旗\" site:gov.cn"
+      ],
+      "note": "旧区划名录有石人塔村，防洪通告涉及范围不能覆盖七村，未找到蒙文村名依据。",
+      "urls": [
+        "https://www.xzqh.org/show/china/2021/15/150221.html",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "石人塔村",
+      "mapNote": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "mapMn": null
+    },
+    "150221500220": {
+      "queries": [
+        "土右旗 九峰山生态管理区 小坤兑村 老窝铺村 耳沁尧村 公山湾村 石人塔村 香桂铺村 九峰源村 7个行政村 2026",
+        "\"香桂铺村\" \"公山湾村\" \"土右旗\" 2026年 site:gov.cn"
+      ],
+      "note": "防洪通告列香桂铺村，未获得村级蒙文拼写。",
+      "urls": [
+        "https://fgw.chifeng.gov.cn/xycf/news/MDAvNzE",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "香桂铺村",
+      "mapNote": "首项含村通名，地址到土默特右旗，尚未核到乡级。",
+      "mapMn": null
+    },
+    "150221500221": {
+      "queries": [
+        "土右旗 九峰山生态管理区 小坤兑村 老窝铺村 耳沁尧村 公山湾村 石人塔村 香桂铺村 九峰源村 7个行政村 2026",
+        "\"九峰源村\" \"九峰山\" 土右旗 2026 供暖 以工代赈"
+      ],
+      "note": "公告明确九峰源村村民委员会，蒙古文报道中的九峰山管理站与村级机构不同。",
+      "urls": [
+        "https://www.yfbzb.com/inviteBid/detail/20261214_657159565.html",
+        "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "九峰源村",
+      "mapNote": "首项指向土默特左旗山名，不能对应九峰源村。",
+      "mapMn": null
+    },
+    "150223108200": {
+      "queries": [
+        "达茂旗 巴音花镇 嘎查名单 开林河嘎查 敖龙忽洞嘎查 乌兰宝力格嘎查 巴音敖包嘎查 书记 2026",
+        "\"巴音花镇\" \"开林河嘎查\" 达茂旗 2025 2026 site:gov.cn"
+      ],
+      "note": "旧区划资料列开林河嘎查，巴音花镇简介未找到对应蒙文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150223.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/4018873d5b733aeb32133903b142134d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "开林河嘎查",
+      "mapNote": "首项为达茂旗内地名，尚未核到乡级。",
+      "mapMn": null
+    },
+    "150223108203": {
+      "queries": [
+        "达茂旗 巴音花镇 嘎查名单 开林河嘎查 敖龙忽洞嘎查 乌兰宝力格嘎查 巴音敖包嘎查 书记 2026",
+        "达茂旗 \"敖龙忽洞嘎查\" 巴音花镇 自然保护区 2026 site:gov.cn"
+      ],
+      "note": "生态报道明确敖龙忽洞嘎查，镇情材料未见逐村蒙文对照。",
+      "urls": [
+        "https://www.baotounews.com.cn/443516/2025/06/39643429.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/4018873d5b733aeb32133903b142134d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "敖龙忽洞嘎查",
+      "mapNote": "前两项在达茂旗，只有专名，缺嘎查通名。",
+      "mapMn": null
+    },
+    "150223108204": {
+      "queries": [
+        "达茂旗 巴音花镇 嘎查名单 开林河嘎查 敖龙忽洞嘎查 乌兰宝力格嘎查 巴音敖包嘎查 书记 2026",
+        "site:gov.cn 巴音花镇 \"巴音敖包嘎查\" 2025 2026"
+      ],
+      "note": "旧报道写白彦敖包，另见巴音敖包。蒙文同名苏木不能套入嘎查。",
+      "urls": [
+        "https://www.nm.jcy.gov.cn/dwjs1/ztjy/xpzrtzxx/mtbd1/201603/t20160317_1766140.shtml",
+        "https://www.spp.gov.cn/spp/zdgz/202109/t20210924_530585.shtml",
+        "http://mgl.dmlhq.gov.cn//1B092/1B0923/2026/5/11/91eaea2f6b547950bcb854f9187efc89.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴音敖包嘎查",
+      "mapNote": "达茂旗内第七项专名不符。",
+      "mapMn": null
+    },
+    "150223108205": {
+      "queries": [
+        "达茂旗 巴音花镇 嘎查名单 开林河嘎查 敖龙忽洞嘎查 乌兰宝力格嘎查 巴音敖包嘎查 书记 2026",
+        "达茂旗 \"乌兰宝力格嘎查\" site:gov.cn 巴音花镇 2025 2026"
+      ],
+      "note": "矿业材料出现乌兰宝力格，未取得本镇同嘎查的蒙古文。",
+      "urls": [
+        "https://www.eiacloud.com/gs/detail/1?id=60119SkNFM",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/4018873d5b733aeb32133903b142134d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰宝力格嘎查",
+      "mapNote": "首项指向新巴尔虎左旗，首屏未确认达茂旗对应项。",
+      "mapMn": null
+    },
+    "150223213201": {
+      "queries": [
+        "达茂旗 \"希拉哈达嘎查\" 达尔汗苏木 2026 site:gov.cn"
+      ],
+      "note": "旧区划有希拉哈达，达尔汗苏木简介未能落实该嘎查蒙文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150223.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/b8c31c11feec26194137f213f82dc438.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "希拉哈达嘎查",
+      "mapNote": "首项为达茂旗内地名，第五项有村通名，需核对所指。",
+      "mapMn": null
+    },
+    "150223213202": {
+      "queries": [
+        "\"阿拉腾图格嘎查\" 达茂旗 2026 site:gov.cn"
+      ],
+      "note": "两篇草票报道可核中文阿拉腾图格。蒙文检索另见阿拉腾敖都，后半名不同。",
+      "urls": [
+        "https://www.forestry.gov.cn/lyj/1/cybhdt/20260727/682275.html",
+        "https://www.forestry.gov.cn/c/www/ggzyxx/630709.jhtml",
+        "http://mgl.dmlhq.gov.cn/1B096/1B0961/2026/9/24/ae099e813fc9122bac1a68520a2917ee.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "阿拉腾图格嘎查",
+      "mapNote": "达茂旗内第二、第七项的专名均与图格不符。",
+      "mapMn": null
+    },
+    "150223213207": {
+      "queries": [
+        "达尔汗苏木 \"哈沙图嘎查\" 2026 巴音 site:gov.cn"
+      ],
+      "note": "按达尔汗苏木查哈沙图，未见指向该嘎查的双语原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150223.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/b8c31c11feec26194137f213f82dc438.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈沙图嘎查",
+      "mapNote": "同旗第五项多出查干，暂不合并。",
+      "mapMn": null
+    },
+    "150223213208": {
+      "queries": [
+        "达尔汗苏木 \"额尔登嘎查\" 2026 达茂旗 2025 site:gov.cn"
+      ],
+      "note": "旧表有额尔登，不与满都拉镇额尔登敖包等复合名混用。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150223.html",
+        "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/b8c31c11feec26194137f213f82dc438.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "额尔登嘎查",
+      "mapNote": "首项为四子王旗，未采作达茂旗用例。",
+      "mapMn": null
+    },
+    "150421106214": {
+      "queries": [
+        "阿鲁科尔沁旗 \"扎嘎斯台镇\" \"专业嘎查\" 2026 行政嘎查 16个名单",
+        "阿鲁科尔沁旗 \"专业嘎查\" \"扎嘎斯台\" 2026 site:gov.cn",
+        "\"扎嘎斯台镇\" \"专业嘎查\" 蒙古文"
+      ],
+      "note": "扎嘎斯台镇专业嘎查在2026年12月17日招标平台转载中与爱心服务中心连用，缺少可逐字核对的双语原文。镇两委换届蒙古文访谈也未提供该名。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2020/11/18/79ec496b6c37403a91a95f4c99d055db.html",
+        "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150001/gpx-tender/2023/2/14/402881dd85c7dfa801864db1359e6819.pdf?accessCode=f2b272b5638a8c8c0052b51b032960d6#page=17",
+        "https://neimenggu.jianyu360.cn/jybx/20261217_261216115855430.html",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "专业嘎查",
+      "mapNote": "首项是土默特左旗商户，不能据此确定专业嘎查。",
+      "mapMn": null
+    },
+    "150421206200": {
+      "queries": [
+        "阿鲁科尔沁 \"巴彦温都尔苏木\" \"海拉苏台嘎查\" \"吉布图嘎查\" 2025 2026 site:gov.cn",
+        "\"海拉苏台嘎查\" \"巴彦温都尔\" 2026 阿鲁科尔沁 生态项目"
+      ],
+      "note": "2026年9月小院治理报道及2025年草畜平衡报道均可核海拉苏台嘎查，回迁普法报道未提供同一嘎查的蒙汉对照。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html",
+        "https://www.chifeng.gov.cn/ywdt/qxdt/202609/t20260915_2817482.html",
+        "https://szb.northnews.cn/nmgrb/html/2025-01/26/content_50512_250133.htm",
+        "https://xzqh.org/show/china/2021/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "海拉苏台嘎查",
+      "mapNote": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+      "mapMn": null
+    },
+    "150421206205": {
+      "queries": [
+        "\"阿鲁科尔沁旗\" \"吉布图\" \"毛浩尔\" 名单 2025 2026 site:gov.cn OR site:org.cn",
+        "阿鲁科尔沁 \"巴彦温都尔苏木\" \"海拉苏台嘎查\" \"吉布图嘎查\" 2025 2026 site:gov.cn",
+        "\"吉布图嘎查\" \"阿鲁科尔沁\" 2025 OR 2026 生态项目"
+      ],
+      "note": "2024年高标准农田设计方案评审材料可核吉布图，后续回迁报道未给出其蒙古文。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html",
+        "https://nmj.chifeng.gov.cn/zwxx/tzgg/gsgg/202403/t20240308_2273524.html",
+        "https://xzqh.org/show/china/2021/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "吉布图嘎查",
+      "mapNote": "首项指向扎鲁特旗，跨旗同名不能套用。",
+      "mapMn": null
+    },
+    "150421206206": {
+      "queries": [
+        "\"阿旗\" \"阿拉坦温都尔\" \"阿木斯尔\" \"巴彦温都尔\" 乡村 牧民",
+        "\"巴彦温都尔苏木\" \"阿木斯尔嘎查\" 2025 2026 \"毛浩尔嘎查\" 阿鲁科尔沁旗 名单",
+        "\"阿木斯尔嘎查\" \"阿鲁科尔沁\" 项目 村生态 转场 2025"
+      ],
+      "note": "阿木斯尔可对照2019和2021年区划表，草原转场报道未逐名列出23个嘎查，不能凭音近地名补字。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://www.spp.gov.cn/zdgz/202211/t20221110_592358.shtml",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "阿木斯尔嘎查",
+      "mapNote": "首项指向扎鲁特旗，跨旗同名不能套用。",
+      "mapMn": null
+    },
+    "150421206207": {
+      "queries": [
+        "\"阿鲁科尔沁旗\" \"吉布图\" \"毛浩尔\" 名单 2025 2026 site:gov.cn OR site:org.cn",
+        "\"巴彦温都尔苏木\" \"阿木斯尔嘎查\" 2025 2026 \"毛浩尔嘎查\" 阿鲁科尔沁旗 名单",
+        "\"毛浩尔嘎查\" \"阿鲁科尔沁\" 2025 OR 2026"
+      ],
+      "note": "毛浩尔见旧区划表。2026年巴彦温都尔回迁普法稿未附逐嘎查双语表，未找到隶属关系明确的同名蒙古文。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn/17210/172101/2024/12/6/64ad22185f247c7bb7858e2f7c63ee45.html",
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "毛浩尔嘎查",
+      "mapNote": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+      "mapMn": null
+    },
+    "150421206210": {
+      "queries": [
+        "\"阿旗\" \"阿拉坦温都尔\" \"阿木斯尔\" \"巴彦温都尔\" 乡村 牧民",
+        "阿鲁科尔沁旗 \"巴彦温都尔苏木\" \"阿拉坦温都尔嘎查\" \"拉嘎赛花嘎查\" 2026 公示",
+        "\"阿拉坦温都尔\" 巴彦温都尔苏木 2026 项目 阿鲁科尔沁"
+      ],
+      "note": "阿拉坦温都尔的旧表上级为巴彦温都尔苏木。回迁普法稿仅能核对苏木，不能把两个温都尔互用。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "阿拉坦温都尔嘎查",
+      "mapNote": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+      "mapMn": null
+    },
+    "150421206212": {
+      "queries": [
+        "\"阿鲁科尔沁旗\" \"雅图特\" \"拉嘎赛花\" 2025 2026 嘎查 游牧",
+        "阿鲁科尔沁旗 \"巴彦温都尔苏木\" \"阿拉坦温都尔嘎查\" \"拉嘎赛花嘎查\" 2026 公示",
+        "\"拉嘎赛花\" 阿鲁科尔沁旗 2026 草原"
+      ],
+      "note": "拉嘎赛花依两版区划表定位到巴彦温都尔，邮寄项目并列罕苏木、巴彦温都尔等地，不能跨苏木对号。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150001/gpx-tender/2023/2/14/402881dd85c7dfa801864db1359e6819.pdf?accessCode=f2b272b5638a8c8c0052b51b032960d6#page=17",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "拉嘎赛花嘎查",
+      "mapNote": "首项含嘎查通名，地址到阿鲁科尔沁旗，未核到乡级。",
+      "mapMn": null
+    },
+    "150421206217": {
+      "queries": [
+        "\"阿鲁科尔沁旗\" \"雅图特\" \"拉嘎赛花\" 2025 2026 嘎查 游牧",
+        "\"雅图特嘎查\" \"和日木嘎查\" 阿鲁科尔沁旗 巴彦温都尔苏木 2026 村嘎查 名单",
+        "\"雅图特\" 阿鲁科尔沁旗 巴彦温都尔 2026"
+      ],
+      "note": "全球变化数据资料第3.1节提及雅图特，日报另列其为六个夏营地之一，牧点不能直接认定与嘎查等同。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://szb.northnews.cn/nmgrb/resfile/2024-07-12/08/nmgrb2024071208.pdf#page=1",
+        "https://www.spp.gov.cn/zdgz/202211/t20221110_592358.shtml",
+        "https://www.geodoi.ac.cn/DOIPaper/HTML/2022139404/202204139411.html",
+        "https://xzqh.org/show/china/2021/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "雅图特嘎查",
+      "mapNote": "首项指向镶黄旗，同名不能套用。",
+      "mapMn": null
+    },
+    "150421206222": {
+      "queries": [
+        "\"雅图特嘎查\" \"和日木嘎查\" 阿鲁科尔沁旗 巴彦温都尔苏木 2026 村嘎查 名单",
+        "\"和日木\" \"巴彦温都尔苏木\" 2025 2026"
+      ],
+      "note": "和日木见历史区划表，央行许可表的和日木图村在巴林右旗幸福之路苏木，旗、苏木和通名均不同，排除。",
+      "urls": [
+        "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html",
+        "https://huhehaote.pbc.gov.cn/huhehaote/129797/129815/129818/5482995/2025080511173175295/2023082915423795704.pdf#page=3",
+        "https://xzqh.org/show/china/2021/15/150421.html",
+        "https://www.xzqh.org/show/china/2019/15/150421.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "和日木嘎查",
+      "mapNote": "首项指向东乌珠穆沁旗，同名不能套用。",
+      "mapMn": null
+    },
+    "150625200200": {
+      "queries": [
+        "\"巴音乌素嘎查\" \"伊和乌素苏木\" 杭锦旗 2026 site:gov.cn"
+      ],
+      "note": "2021年伊和乌素苏木蒙文报道中，阿日善后列另一嘎查，专名作ᠪᠠᠶᠠᠠᠠᠤᠰᠤ。2023年短讯作ᠪᠠᠶᠠᠠ᠋ᠤᠰᠤ。两文连续元音有异，未自行修正。",
+      "urls": [
+        "http://mgl.hjq.gov.cn/1591/15913/2023/5/6/e0dbd3629f7d2a4d81ea20698611d520.html",
+        "https://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/ghjh/zxgh/202605/t20260522_1846628.html",
+        "http://mgl.hjq.gov.cn/1591/15913/2021/3/16/7a53c9f16da564217435747b998bef8c.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴音乌素嘎查",
+      "mapNote": "首项未显示可用于确定苏木的地址。",
+      "mapMn": null
+    },
+    "150625200209": {
+      "queries": [
+        "site:gov.cn 杭锦旗 伊和乌素苏木 “巴音嘎查” 各嘎查 名单 2026 乡村振兴 12个嘎查",
+        "\"巴音嘎查\" \"伊和乌素苏木\" 2026 杭锦旗 村民委员会 site:gov.cn",
+        "杭锦旗 \"巴音嘎查\" \"浩绕柴达木\" 苏木 合并 拆分 2005 \"伊和乌素\"",
+        "杭锦旗 \"浩绕柴达木苏木\" \"巴音嘎查\" 2005 阿日善 敖楞布拉格 调整"
+      ],
+      "note": "原辖列表及敖包专文均有巴音嘎查。现伊和乌素苏木设备表第44项写巴音嘎查，尚缺明确划转链条。",
+      "urls": [
+        "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/b07e7cf8f593b3287f4c0b0534e3d8e3.html",
+        "http://www.hjq.gov.cn/zwgk2023/xxgk/zfgb/2024n/zfgbdwq_160141/202412/t20241213_1851144.html",
+        "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/0f15c4b022a9d809dbc2fec93575bb42.html",
+        "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/ee8eea3f4b35aa2834d487580eb9b906.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴音嘎查",
+      "mapNote": "首项为东乌珠穆沁旗，不能套用到杭锦旗。",
+      "mapMn": null
+    },
+    "150625200210": {
+      "queries": [
+        "\"敖楞布拉格嘎查\" \"伊和乌素苏木\" 2026 杭锦旗 site:gov.cn"
+      ],
+      "note": "沿革中间项出现连续元音，疑有转码异常。未核准与敖楞布拉格的对应关系。",
+      "urls": [
+        "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/0f15c4b022a9d809dbc2fec93575bb42.html",
+        "https://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/ghjh/zxgh/202605/t20260522_1846628.html",
+        "https://szb.northnews.cn/nmgrb/html/2025-04/22/content_51627_255754.htm",
+        "https://nxw.org.cn/webnews/a/f/b/h/content_174080.shtml",
+        "https://szb.northnews.cn/nmgrb/resfile/2024-04-03/08/nmgrb2024040308.pdf#page=1"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "敖楞布拉格嘎查",
+      "mapNote": "杭锦旗首项含通名，第二项只见专名。缺苏木层级的直接印证。",
+      "mapMn": null
+    },
+    "150625200211": {
+      "queries": [
+        "\"巴音温都尔嘎查\" \"伊和乌素苏木\" 杭锦旗 2026 site:gov.cn",
+        "site:hjq.gov.cn 杭锦旗 \"巴音温都尔\" \"公路\" 断头路 2022",
+        "site:ordos.gov.cn 杭锦旗 \"巴音温都尔\" \"乌日根\" 2022建设 断头路"
+      ],
+      "note": "蒙汉报告同列两段公路，中文起讫为巴音温都尔至乌日更，下一段至锡尼其日格。三名在旗养老规划附表6同列于伊和乌素苏木。项目按组合判断，另排除呼和木独镇同名报道。",
+      "urls": [
+        "http://mgl.hjq.gov.cn//1592/15927/2022/6/16/0142704f5e1c69ac6d6b119de6532cf4.html",
+        "http://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/gzbg/202308/t20230824_1849800.html",
+        "http://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/ghjh/zxgh/202605/t20260522_1846628.html",
+        "http://www.hjq.gov.cn/zwgk2023/xxgk/zfgb/2024n/zfgbdwq_160141/202412/t20241213_1851144.html",
+        "http://mgl.hjq.gov.cn/1591/15913/2023/9/8/7e10f54ac71351425d24bbabe1f93d5d.html",
+        "http://mgl.hjq.gov.cn/1591/15913/2023/3/16/0a6251dff4f485582f875c271fd09341.html",
+        "https://szb.northnews.cn/nmgrb/html/2023-04/26/content_41884_206065.htm"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴音温都尔嘎查",
+      "mapNote": "首项缺属地，杭锦旗内有同名嘎查。另据两条道路和旗规划定位。",
+      "mapMn": null
+    },
+    "150802400201": {
+      "queries": [
+        "\"狼山农场一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“一分场”。2026-03-17《临河区：沃土良田处处“新”》引黄滴灌节水账段可核对狼山农场下的一分场。2021-07-05《关系每一个居民！临河区各街道、乡镇、农场要为群众办这些实事》狼山农场第2项高标准农田整治 · 一分场可核对狼山农场下的一分场。2025-02-25《关于2024年度临河区堡垒支部拟评定对象的公示》狼山农场所属党支部 · 一分场可核对狼山农场下的一分场。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场一分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.bynesrmtzx.cn/content/202603/17/c458431.html",
+        "https://www.sohu.com/a/475621289_121123864",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场一分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802400202": {
+      "queries": [
+        "\"狼山农场二分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场二分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“二分场”。2021-07-05《关系每一个居民！临河区各街道、乡镇、农场要为群众办这些实事》狼山农场第2项高标准农田整治 · 二分场可核对狼山农场下的二分场。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场二分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/475621289_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场二分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802400204": {
+      "queries": [
+        "\"狼山农场四分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场四分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“四分场”。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场四分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场四分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802400205": {
+      "queries": [
+        "\"狼山农场五分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场五分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“五分场”。2026-11-25《临河区第三次全国土壤普查重度及以上盐碱地动态监测点建设及书籍出版询价函》动态监测点 · 狼山农场 / 五分场可核对狼山农场下的五分场。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场五分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261125_619662.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场五分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802400206": {
+      "queries": [
+        "\"狼山农场六分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场六分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“六分场”。2025-02-25《关于2024年度临河区堡垒支部拟评定对象的公示》狼山农场所属党支部 · 六分场可核对狼山农场下的六分场。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场六分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场六分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802400207": {
+      "queries": [
+        "\"狼山农场七分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场七分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“七分场”。2026-11-24《临河区2026年粮油规模种植主体单产提升项目拟奖补主体及奖补资金情况公示》项目拟奖补公示·地名 · 狼山农场 / 七分场可核对狼山农场下的七分场。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场七分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261124_619313.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场七分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802400208": {
+      "queries": [
+        "\"狼山农场八分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场八分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“八分场”。2025-04-27《临河区：一块地“两片田” 科学套种“双丰收”》套种地块段可核对狼山农场下的八分场。2025-05-13《一块地上“两片田” 科学套种促增收》套种地块段可核对狼山农场下的八分场。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场八分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202504/t20250427_73652.html?senior=true",
+        "https://www.bynesrmtzx.cn/content/202505/13/c395531.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场八分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802400209": {
+      "queries": [
+        "\"狼山农场九分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场九分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“九分场”。2025-11-26《临河区：农机补贴办理热潮涌动 便民服务获农户点赞》农机补贴办理报道可核对狼山农场下的九分场。2026-11-24《临河区2026年粮油规模种植主体单产提升项目拟奖补主体及奖补资金情况公示》项目拟奖补公示·地名 · 狼山农场 / 九分场可核对狼山农场下的九分场。2025-11-26《临河区：农机补贴办理热潮涌动 便民服务获农户点赞》拖拉机补贴采访段 · 九分场可核对狼山农场下的九分场。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场九分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202511/t20251126_75004.html?senior=true",
+        "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261124_619313.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202511/t20251126_75004.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场九分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802400211": {
+      "queries": [
+        "\"狼山农场十一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "狼山农场十一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"狼山农场\" \"分场\" 社区 2026年 村级 \"农牧业发展有限公司\"",
+        "laNSan tarijalaN"
+      ],
+      "note": "2021-10历史表在狼山农场下列“十一分场”。2021-07-05《关系每一个居民！临河区各街道、乡镇、农场要为群众办这些实事》狼山农场第2项高标准农田整治 · 十一分场可核对狼山农场下的十一分场。2020-01-23《国家林业和草原局关于公布第二批国家森林乡村名单的通知（附件）》PDF第11页 · 内蒙古 · 巴彦淖尔市 · 临河区 · 十一分场可核对狼山农场下的十一分场。蒙古文对照只定位到三分场、十分场等同场用例，未见“狼山农场十一分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/475621289_121123864",
+        "https://www.forestry.gov.cn/html/main/main_72/20200122163947779131881/file/20200122164019266140597.pdf",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html",
+        "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "狼山农场十一分场",
+      "mapNote": "首项为狼山农场的队名，不能按数字直接对应分场。",
+      "mapMn": null
+    },
+    "150802401202": {
+      "queries": [
+        "\"临河农场二分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "临河农场二分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"临农\" \"八分场\" 2026 2025",
+        "lin HE tarijalaN"
+      ],
+      "note": "2021-10历史表在临河农场下列“二分场”。蒙古文对照只定位到一分场、七分场、八分场等同场用例，未见“临河农场二分场”对应原文。临河农场后出现“ᠬᠣᠶᠠᠳᠤᠭᠠᠷ ᠰᠤᠪᠠᠭ”字样，指第二渠，不是二分场。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html",
+        "http://mgl.linhe.gov.cn//1783/17835/2024/4/25/7c90d9c84e69c96de79e249bc523655c.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "临河农场二分场",
+      "mapNote": "首项为临河农场总场，不能推算本分场写法。",
+      "mapMn": null
+    },
+    "150802401203": {
+      "queries": [
+        "\"临河农场三分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "临河农场三分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"临农\" \"八分场\" 2026 2025",
+        "lin HE tarijalaN"
+      ],
+      "note": "2021-10历史表在临河农场下列“三分场”。蒙古文对照只定位到一分场、七分场、八分场等同场用例，未见“临河农场三分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "临河农场三分场",
+      "mapNote": "首项为临河农场总场，不能推算本分场写法。",
+      "mapMn": null
+    },
+    "150802401204": {
+      "queries": [
+        "\"临河农场四分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "临河农场四分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"临农\" \"八分场\" 2026 2025",
+        "lin HE tarijalaN"
+      ],
+      "note": "2021-10历史表在临河农场下列“四分场”。蒙古文对照只定位到一分场、七分场、八分场等同场用例，未见“临河农场四分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "临河农场四分场",
+      "mapNote": "首项为临河农场第四队，不能等同四分场。",
+      "mapMn": null
+    },
+    "150802401205": {
+      "queries": [
+        "\"临河农场五分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "临河农场五分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"临农\" \"八分场\" 2026 2025",
+        "lin HE tarijalaN"
+      ],
+      "note": "2021-10历史表在临河农场下列“五分场”。2021-07-05《关系每一个居民！临河区各街道、乡镇、农场要为群众办这些实事》临河农场第4项毛渠腰闸 · 五分场可核对临河农场下的五分场。蒙古文对照只定位到一分场、七分场、八分场等同场用例，未见“临河农场五分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/475621289_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "临河农场五分场",
+      "mapNote": "首项为临河农场总场，不能推算本分场写法。",
+      "mapMn": null
+    },
+    "150802401206": {
+      "queries": [
+        "\"临河农场六分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "临河农场六分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"临农\" \"八分场\" 2026 2025",
+        "lin HE tarijalaN"
+      ],
+      "note": "2021-10历史表在临河农场下列“六分场”。2026-11-11《巴彦淖尔市全域535万亩玉米凭什么近三分之二过吨？》260亩核心示范区可核对临河农场下的六分场。2026-05-06《精准播种筑根基 密植玉米看禾选种强“种芯”》玉米密植看禾选种试验可核对临河农场下的六分场。2025-02-25《关于2024年度临河区堡垒支部拟评定对象的公示》临河农场所属党支部 · 六分场可核对临河农场下的六分场。蒙古文对照只定位到一分场、七分场、八分场等同场用例，未见“临河农场六分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202611/t20261111_615993.html",
+        "https://nmj.bynr.gov.cn/zwdt/dfxx/202605/t20260506_75945.html?senior=true",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "临河农场六分场",
+      "mapNote": "首项为临河农场总场，不能推算本分场写法。",
+      "mapMn": null
+    },
+    "150802401209": {
+      "queries": [
+        "\"临河农场九分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "临河农场九分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"临农\" \"八分场\" 2026 2025",
+        "lin HE tarijalaN"
+      ],
+      "note": "2021-10历史表在临河农场下列“九分场”。2025-02-25《关于2024年度临河区堡垒支部拟评定对象的公示》临河农场所属党支部 · 九分场可核对临河农场下的九分场。蒙古文对照只定位到一分场、七分场、八分场等同场用例，未见“临河农场九分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "临河农场九分场",
+      "mapNote": "首项为临河农场总场，不能推算本分场写法。",
+      "mapMn": null
+    },
+    "150802401210": {
+      "queries": [
+        "\"临河农场十分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "临河农场十分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"临农\" \"八分场\" 2026 2025",
+        "lin HE tarijalaN"
+      ],
+      "note": "2021-10历史表在临河农场下列“十分场”。2026-08-11《临河农场供水管网改造工程提速》供水管网改造项目现场 · 十分场可核对临河农场下的十分场。2025-02-25《关于2024年度临河区堡垒支部拟评定对象的公示》临河农场所属党支部 · 十分场可核对临河农场下的十分场。蒙古文对照只定位到一分场、七分场、八分场等同场用例，未见“临河农场十分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://bynr.gov.cn/zfxxgk/fdzdgk/cxjs/202608/t20260811_507553.html",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "临河农场十分场",
+      "mapNote": "首项为临河农场总场，不能推算本分场写法。",
+      "mapMn": null
+    },
+    "150802401211": {
+      "queries": [
+        "\"临河农场十一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "临河农场十一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "site:linhe.gov.cn \"临农\" \"八分场\" 2026 2025",
+        "lin HE tarijalaN"
+      ],
+      "note": "2021-10历史表在临河农场下列“十一分场”。2026-08-11《临河农场供水管网改造工程提速》供水管网改造项目现场 · 十一分场可核对临河农场下的十一分场。2025-02-25《关于2024年度临河区堡垒支部拟评定对象的公示》临河农场所属党支部 · 十一分场可核对临河农场下的十一分场。蒙古文对照只定位到一分场、七分场、八分场等同场用例，未见“临河农场十一分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150802.html",
+        "https://bynr.gov.cn/zfxxgk/fdzdgk/cxjs/202608/t20260811_507553.html",
+        "https://www.sohu.com/a/863765980_121123864",
+        "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html",
+        "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html",
+        "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html",
+        "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "临河农场十一分场",
+      "mapNote": "首项为临河农场总场，不能推算本分场写法。",
+      "mapMn": null
+    },
+    "150822400200": {
+      "queries": [
+        "\"乌兰布和农场一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "乌兰布和农场一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"乌兰布和农场\" \"一分场\" \"二分场\" 磴口 第一书记 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦乌兰布和农场有限责任公司下列“一分场”。2026年河湖长公示附件第三节第1项原列“一分场”，同项职务栏作“一分场支部书记”，不推定建制。2026-10-01《国家税务总局磴口县税务局非正常户公告》公告表地址栏检索“乌兰布和农场一分场” · 一分场可核对乌兰布和农场下的一分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“乌兰布和农场一分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202611/t20261104_898593.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰布和农场一分场",
+      "mapNote": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+      "mapMn": null
+    },
+    "150822400201": {
+      "queries": [
+        "\"乌兰布和农场二分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "乌兰布和农场二分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"乌兰布和农场\" \"一分场\" \"二分场\" 磴口 第一书记 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦乌兰布和农场有限责任公司下列“二分场”。2026年河湖长公示附件第三节第2项原列“二分场”，同项职务栏作“二分场支部书记”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“乌兰布和农场二分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰布和农场二分场",
+      "mapNote": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+      "mapMn": null
+    },
+    "150822400202": {
+      "queries": [
+        "\"乌兰布和农场三分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "乌兰布和农场三分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"乌兰布和农场\" \"一分场\" \"二分场\" 磴口 第一书记 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦乌兰布和农场有限责任公司下列“三分场”。2026年河湖长公示附件第三节第3项原列“三分场”，同项职务栏作“三分场支部书记”，不推定建制。2025-11-06《国家税务总局磴口县税务局非正常户公告》公告地址栏可核对乌兰布和农场下的三分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“乌兰布和农场三分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202511/t20251106_846965.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰布和农场三分场",
+      "mapNote": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+      "mapMn": null
+    },
+    "150822400203": {
+      "queries": [
+        "\"乌兰布和农场四分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "乌兰布和农场四分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"乌兰布和农场\" \"一分场\" \"二分场\" 磴口 第一书记 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦乌兰布和农场有限责任公司下列“四分场”。2026年河湖长公示附件第三节第4项原列“四分场”，同项职务栏作“四分场党支部书记”，不推定建制。2023-07-19《打出特色产业牌 走好乡村振兴路》比赛获奖名单段可核对乌兰布和农场公司下的四分场。2025-04-23《拟推荐、拟命名对象公示！》磴口县乌兰布和农场所属党支部 · 四分场可核对乌兰布和农场下的四分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“乌兰布和农场四分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰布和农场四分场",
+      "mapNote": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+      "mapMn": null
+    },
+    "150822400204": {
+      "queries": [
+        "\"乌兰布和农场五分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "乌兰布和农场五分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"乌兰布和农场\" \"一分场\" \"二分场\" 磴口 第一书记 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦乌兰布和农场有限责任公司下列“五分场”。2026年河湖长公示附件第三节第5项原列“五分场”，同项职务栏作“五分场场主任”，不推定建制。2026-02-25《贺伟华深入磴口县调研指导黄河防凌、春耕备耕和高标准农田建设工作》正文 · 乌兰布和农场 / 五分场可核对乌兰布和农场下的五分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“乌兰布和农场五分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynr.gov.cn/ywdt/tpxw/202602/t20260225_4951.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰布和农场五分场",
+      "mapNote": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+      "mapMn": null
+    },
+    "150822400205": {
+      "queries": [
+        "\"乌兰布和农场六分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "乌兰布和农场六分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"乌兰布和农场\" \"一分场\" \"二分场\" 磴口 第一书记 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦乌兰布和农场有限责任公司下列“六分场”。2026年河湖长公示附件第三节第6项原列“六分场”，同项职务栏作“六分场支部书记”，不推定建制。2025-04-23《拟推荐、拟命名对象公示！》磴口县乌兰布和农场所属党支部 · 六分场可核对乌兰布和农场下的六分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“乌兰布和农场六分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰布和农场六分场",
+      "mapNote": "首项为乌兰布和农场三分场下属六队，未直接用作分场名。",
+      "mapMn": null
+    },
+    "150822400206": {
+      "queries": [
+        "\"乌兰布和农场七分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "乌兰布和农场七分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"乌兰布和农场\" \"一分场\" \"二分场\" 磴口 第一书记 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦乌兰布和农场有限责任公司下列“七分场”。2026年河湖长公示附件第三节第7项原列“七分场”，同项职务栏作“七分场支部书记”，不推定建制。2023-07-19《打出特色产业牌 走好乡村振兴路》比赛获奖名单段可核对乌兰布和农场公司下的七分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“乌兰布和农场七分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰布和农场七分场",
+      "mapNote": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+      "mapMn": null
+    },
+    "150822400207": {
+      "queries": [
+        "\"乌兰布和农场八分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "乌兰布和农场八分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"乌兰布和农场\" \"一分场\" \"二分场\" 磴口 第一书记 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦乌兰布和农场有限责任公司下列“八分场”。2026年河湖长公示附件第三节第8项原列“八分场”，同项职务栏作“八分场党支部书记”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“乌兰布和农场八分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰布和农场八分场",
+      "mapNote": "首项为乌兰布和农场三分场下属四队，未直接用作分场名。",
+      "mapMn": null
+    },
+    "150822401200": {
+      "queries": [
+        "\"巴彦套海农场一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "巴彦套海农场一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "磴口县 农垦巴彦套海 机械队 机械生产队 2026年 名单 包联 分场"
+      ],
+      "note": "2021-10历史表在磴口县农垦巴彦套海农场有限责任公司下列“一分场”。2026年河湖长公示附件第三节第1项原列“一二分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“巴彦套海农场一分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦套海农场一分场",
+      "mapNote": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+      "mapMn": null
+    },
+    "150822401201": {
+      "queries": [
+        "\"巴彦套海农场二分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "巴彦套海农场二分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "磴口县 农垦巴彦套海 机械队 机械生产队 2026年 名单 包联 分场"
+      ],
+      "note": "2021-10历史表在磴口县农垦巴彦套海农场有限责任公司下列“二分场”。2026年河湖长公示附件第三节第1项原列“一二分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“巴彦套海农场二分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦套海农场二分场",
+      "mapNote": "首项指向哈腾套海农场。未确认巴彦套海对应项。",
+      "mapMn": null
+    },
+    "150822401202": {
+      "queries": [
+        "\"巴彦套海农场三分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "巴彦套海农场三分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "磴口县 农垦巴彦套海 机械队 机械生产队 2026年 名单 包联 分场"
+      ],
+      "note": "2021-10历史表在磴口县农垦巴彦套海农场有限责任公司下列“三分场”。2026年河湖长公示附件第三节第2项原列“三分场、机械队”，不推定建制。2023-07-19《打出特色产业牌 走好乡村振兴路》比赛获奖名单段可核对巴彦套海农场公司下的三分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“巴彦套海农场三分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦套海农场三分场",
+      "mapNote": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+      "mapMn": null
+    },
+    "150822401203": {
+      "queries": [
+        "\"巴彦套海农场四分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "巴彦套海农场四分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "磴口县 农垦巴彦套海 机械队 机械生产队 2026年 名单 包联 分场"
+      ],
+      "note": "2021-10历史表在磴口县农垦巴彦套海农场有限责任公司下列“四分场”。2026年河湖长公示附件第三节第3项原列“四、八分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“巴彦套海农场四分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦套海农场四分场",
+      "mapNote": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+      "mapMn": null
+    },
+    "150822401204": {
+      "queries": [
+        "\"巴彦套海农场五分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "巴彦套海农场五分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "磴口县 农垦巴彦套海 机械队 机械生产队 2026年 名单 包联 分场"
+      ],
+      "note": "2021-10历史表在磴口县农垦巴彦套海农场有限责任公司下列“五分场”。2026年河湖长公示附件第三节第4项原列“五、七分场”，同项职务栏作“五、七分场支部书记”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“巴彦套海农场五分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦套海农场五分场",
+      "mapNote": "首项指向哈腾套海农场。未确认巴彦套海对应项。",
+      "mapMn": null
+    },
+    "150822401205": {
+      "queries": [
+        "\"巴彦套海农场六分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "巴彦套海农场六分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "磴口县 农垦巴彦套海 机械队 机械生产队 2026年 名单 包联 分场"
+      ],
+      "note": "2021-10历史表在磴口县农垦巴彦套海农场有限责任公司下列“六分场”。2026年河湖长公示附件第三节第5项原列“六分场”，同项职务栏作“六分场支部书记”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“巴彦套海农场六分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦套海农场六分场",
+      "mapNote": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+      "mapMn": null
+    },
+    "150822401206": {
+      "queries": [
+        "\"巴彦套海农场机械生产队\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "巴彦套海农场机械生产队",
+        "三分场、机械队",
+        "qubijari talaba",
+        "磴口县 农垦巴彦套海 机械队 机械生产队 2026年 名单 包联 分场",
+        "\"机械生产队\" 磴口 \"巴彦套海\" site:gov.cn 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦巴彦套海农场有限责任公司下列“机械生产队”。2026年河湖长公示附件第三节第2项写“三分场、机械队”，简称不能证明与机械生产队等同或正式改名。未找到直接对应生产队全称的蒙古文，不用三分场名代填。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦套海农场机械生产队",
+      "mapNote": "首项为机械设备相关机构。未确认巴彦套海对应项。",
+      "mapMn": null
+    },
+    "150822401207": {
+      "queries": [
+        "\"巴彦套海农场九分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "巴彦套海农场九分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "磴口县 农垦巴彦套海 机械队 机械生产队 2026年 名单 包联 分场"
+      ],
+      "note": "2021-10历史表在磴口县农垦巴彦套海农场有限责任公司下列“九分场”。2026年河湖长公示未见“九分场”分场级标题，不能推定已撤并。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“巴彦套海农场九分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦套海农场九分场",
+      "mapNote": "首项指向纳林套海农场。未确认巴彦套海对应项。",
+      "mapMn": null
+    },
+    "150822402200": {
+      "queries": [
+        "\"哈腾套海农场一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“一分场”。2026年河湖长公示附件第三节第1项原列“一、四分场”，不推定建制。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场一分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场一分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822402201": {
+      "queries": [
+        "\"哈腾套海农场二分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场二分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“二分场”。2026年河湖长公示附件第三节第2项原列“二分场”，同项职务栏作“二分场主任”，不推定建制。2026-10-01《国家税务总局磴口县税务局非正常户公告》公告表地址栏检索“哈腾套海农场二分场” · 二分场可核对哈腾套海农场下的二分场。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场二分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202611/t20261104_898593.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场二分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822402202": {
+      "queries": [
+        "\"哈腾套海农场三分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场三分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“三分场”。2026年河湖长公示附件第三节第3项原列“三分场”，同项职务栏作“三分场主任”，不推定建制。2023-09-01《穿越乌兰布和（60）》团结支渠的治沙经验段 · 三分场可核对哈腾套海农场下的三分场。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场三分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202309/01/c325224.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场三分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822402203": {
+      "queries": [
+        "\"哈腾套海农场四分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场四分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“四分场”。2026年河湖长公示附件第三节第1项原列“一、四分场”，不推定建制。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场四分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场四分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822402204": {
+      "queries": [
+        "\"哈腾套海农场五分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场五分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“五分场”。2026年河湖长公示附件第三节第4项原列“五分场”，同项职务栏作“五分场支部书记”，不推定建制。2026-10-01《国家税务总局磴口县税务局非正常户公告》公告表地址栏检索“哈腾套海农场五分场” · 五分场可核对哈腾套海农场下的五分场。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场五分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202611/t20261104_898593.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场五分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822402205": {
+      "queries": [
+        "\"哈腾套海农场六分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场六分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“六分场”。2026年河湖长公示附件第三节第5项原列“六分场”，同项职务栏作“六分场支部书记”，不推定建制。2023-09-01《穿越乌兰布和（60）》团结支渠的治沙经验段 · 六分场可核对哈腾套海农场下的六分场。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场六分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202309/01/c325224.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场六分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822402206": {
+      "queries": [
+        "\"哈腾套海农场七分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场七分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“七分场”。2026年河湖长公示附件第三节第6项原列“七、九分场”，同项职务栏作“七、九分场支部书记”，不推定建制。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场七分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场七分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822402207": {
+      "queries": [
+        "\"哈腾套海农场八分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场八分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“八分场”。2026年河湖长公示附件第三节第7项原列“八分场”，同项职务栏作“八分场主任”，不推定建制。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场八分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场八分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822402209": {
+      "queries": [
+        "\"哈腾套海农场十分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "哈腾套海农场十分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"哈腾套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "qadan toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦哈腾套海农场有限责任公司下列“十分场”。2026年河湖长公示附件第三节第8项原列“十分场”，同项职务栏作“十分场支部书记”，不推定建制。蒙古文对照只定位到九分场等同场用例，未见“哈腾套海农场十分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈腾套海农场十分场",
+      "mapNote": "首项指向哈腾套海农场五分场二队，队名与分场分开核。",
+      "mapMn": null
+    },
+    "150822403200": {
+      "queries": [
+        "\"包尔盖农场一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“一分场”。2026年河湖长公示附件第三节第1项原列“一分场”，不推定建制。2023-07-20《“大托管”里的“增收账”》麦田收割段及图片说明 · 一分场可核对包尔盖农场下的一分场。2026-04-02《国家税务总局磴口县税务局非正常户公告》公告表地址栏检索“包尔盖农场一分场” · 一分场可核对包尔盖农场下的一分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场一分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://paper.people.com.cn/rmrbhwb/images/2023-07/20/04/rmrbhwb2023072004.pdf#page=1",
+        "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202604/t20260402_892589.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场一分场",
+      "mapNote": "首项指向纳林套海农场，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403201": {
+      "queries": [
+        "\"包尔盖农场二分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场二分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“二分场”。2026年河湖长公示附件第三节第2项原列“二分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场二分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场二分场",
+      "mapNote": "首项农牧场专名不符，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403202": {
+      "queries": [
+        "\"包尔盖农场三分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场三分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“三分场”。2026年河湖长公示附件第三节第3项原列“三分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场三分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场三分场",
+      "mapNote": "首项农牧场专名不符，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403203": {
+      "queries": [
+        "\"包尔盖农场四分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场四分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“四分场”。2026年河湖长公示附件第三节第4项原列“四、八分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场四分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场四分场",
+      "mapNote": "首项农牧场专名不符，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403204": {
+      "queries": [
+        "\"包尔盖农场五分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场五分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“五分场”。2026年河湖长公示附件第三节第5项原列“五、九分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场五分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场五分场",
+      "mapNote": "首项农牧场专名不符，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403205": {
+      "queries": [
+        "\"包尔盖农场六分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场六分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“六分场”。2026年河湖长公示附件第三节第6项原列“六分场”，不推定建制。2023-07-20《“大托管”里的“增收账”》规模化集中采购降低成本采访段 · 六分场可核对包尔盖农场下的六分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场六分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://paper.people.com.cn/rmrbhwb/images/2023-07/20/04/rmrbhwb2023072004.pdf#page=1",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场六分场",
+      "mapNote": "首项指向纳林套海农场，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403206": {
+      "queries": [
+        "\"包尔盖农场七分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场七分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“七分场”。2026年河湖长公示未见“七分场”分场级标题，不能推定已撤并。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场七分场”对应原文。报道提到包尔盖农场种植情况，未分列分场，不据此推断七分场去留。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场七分场",
+      "mapNote": "首项农牧场专名不符，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403207": {
+      "queries": [
+        "\"包尔盖农场八分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场八分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“八分场”。2026年河湖长公示附件第三节第4项原列“四、八分场”，不推定建制。2025-04-23《拟推荐、拟命名对象公示！》包尔盖农场八分场党支部 · 八分场可核对包尔盖农场下的八分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场八分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场八分场",
+      "mapNote": "首项农牧场专名不符，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403208": {
+      "queries": [
+        "\"包尔盖农场九分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场九分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“九分场”。2026年河湖长公示附件第三节第5项原列“五、九分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场九分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场九分场",
+      "mapNote": "首项农牧场专名不符，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822403209": {
+      "queries": [
+        "\"包尔盖农场十分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "包尔盖农场十分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"包尔盖农场\" \"一分场\" \"二分场\" 磴口 2026"
+      ],
+      "note": "2021-10历史表在磴口县农垦包尔盖农场有限责任公司下列“十分场”。2026年河湖长公示附件第三节第7项原列“十分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“包尔盖农场十分场”对应原文。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "包尔盖农场十分场",
+      "mapNote": "首项农牧场专名不符，未确认包尔盖对应项。",
+      "mapMn": null
+    },
+    "150822404200": {
+      "queries": [
+        "\"纳林套海农场一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“一分场”。2026年河湖长公示附件第三节第1项原列“一二分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场一分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场一分场",
+      "mapNote": "首项指向磴口县，纳林套海农场和分场序号相合。地图未带村通名，仅存分场标注。",
+      "mapMn": "ᠨᠠᠷᠢᠨᠲᠣᠬᠤᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠨᠢᠭᠡᠳᠦᠭᠡᠷ ᠬᠤ᠋ᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ"
+    },
+    "150822404201": {
+      "queries": [
+        "\"纳林套海农场二分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场二分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“二分场”。2026年河湖长公示附件第三节第1项原列“一二分场”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场二分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场二分场",
+      "mapNote": "首项为纳林套海一分场，分场序号不符。",
+      "mapMn": null
+    },
+    "150822404202": {
+      "queries": [
+        "\"纳林套海农场三分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场三分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“三分场”。2026年河湖长公示附件第三节第2项原列“三、九分场”，同项职务栏作“九分场支部书记”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场三分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场三分场",
+      "mapNote": "首项指向磴口县，纳林套海农场和分场序号相合。地图未带村通名，仅存分场标注。",
+      "mapMn": "ᠨᠠᠷᠢᠨᠲᠣᠬᠤᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠭᠤᠷᠪᠠᠳᠤᠭᠠᠷ ᠬᠤ᠋ᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ"
+    },
+    "150822404203": {
+      "queries": [
+        "\"纳林套海农场四分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场四分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“四分场”。2026年河湖长公示附件第三节第3项原列“四五分场”，同项职务栏作“四分场支部书记”，不推定建制。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场四分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场四分场",
+      "mapNote": "首项为纳林套海一分场，分场序号不符。",
+      "mapMn": null
+    },
+    "150822404204": {
+      "queries": [
+        "\"纳林套海农场五分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场五分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“五分场”。2026年河湖长公示附件第三节第3项原列“四五分场”，同项职务栏作“四分场支部书记”，不推定建制。2023-07-19《打出特色产业牌 走好乡村振兴路》比赛获奖名单段可核对纳林套海农场公司下的五分场。2023-04-19《内蒙古自治区星级家庭旅游接待户名录》公示或名录内地点栏 · 纳林套海农场 / 五分场可核对纳林套海农场下的五分场。2026-11-04《磴口县2026年高标准农田建设项目第三标段项目部以工代赈劳务协作队伍合作事宜商榷函》正文首段项目区范围 · 五分场可核对纳林套海农场下的五分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场五分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+        "https://wlgdj.bynr.gov.cn/zwfw/ggfw/202310/t20231016_327020.html",
+        "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场五分场",
+      "mapNote": "首项为纳林套海一分场，分场序号不符。",
+      "mapMn": null
+    },
+    "150822404205": {
+      "queries": [
+        "\"纳林套海农场六分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场六分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“六分场”。2026年河湖长公示附件第三节第4项原列“六七分场”，同项职务栏作“七分场党支部书记”，不推定建制。2026-11-04《磴口县2026年高标准农田建设项目第三标段项目部以工代赈劳务协作队伍合作事宜商榷函》正文首段项目区范围 · 六分场可核对纳林套海农场下的六分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场六分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场六分场",
+      "mapNote": "首项指向磴口县，纳林套海农场和分场序号相合。地图未带村通名，仅存分场标注。",
+      "mapMn": "ᠨᠠᠷᠢᠨᠲᠣᠬᠤᠢ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠲᠠᠯᠠᠪᠠᠢ ᠶᠢᠨ ᠵᠢᠷᠭᠤᠳᠤᠭᠠᠷ ᠬᠤ᠋ᠪᠢᠶᠠᠷᠢ ᠲᠠᠯᠠᠪᠠᠢ"
+    },
+    "150822404206": {
+      "queries": [
+        "\"纳林套海农场七分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场七分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“七分场”。2026年河湖长公示附件第三节第4项原列“六七分场”，同项职务栏作“七分场党支部书记”，不推定建制。2026-11-04《磴口县2026年高标准农田建设项目第三标段项目部以工代赈劳务协作队伍合作事宜商榷函》正文首段项目区范围 · 七分场可核对纳林套海农场下的七分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场七分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场七分场",
+      "mapNote": "首项为纳林套海一分场，分场序号不符。",
+      "mapMn": null
+    },
+    "150822404207": {
+      "queries": [
+        "\"纳林套海农场九分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场九分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“九分场”。2026年河湖长公示附件第三节第2项原列“三、九分场”，同项职务栏作“九分场支部书记”，不推定建制。2025-04-23《拟推荐、拟命名对象公示！》纳林套海农场九分场党支部 · 九分场可核对纳林套海农场下的九分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场九分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场九分场",
+      "mapNote": "首项为纳林套海一分场，分场序号不符。",
+      "mapMn": null
+    },
+    "150822404208": {
+      "queries": [
+        "\"纳林套海农场十一分场\" 巴彦淖尔 2026 site:gov.cn OR site:bynesrmtzx.cn",
+        "纳林套海农场十一分场",
+        "qubijari talaba",
+        "salburi",
+        "salaG-a",
+        "\"纳林套海农场\" \"一分场\" \"二分场\" 磴口 2026",
+        "narin toqui"
+      ],
+      "note": "2021-10历史表在磴口县农垦纳林套海农场有限责任公司下列“十一分场”。2026年河湖长公示未见“十一分场”分场级标题，不能推定已撤并。2026-11-04《磴口县2026年高标准农田建设项目第三标段项目部以工代赈劳务协作队伍合作事宜商榷函》正文首段项目区范围 · 十一分场可核对纳林套海农场下的十一分场。蒙古文对照只定位到九分场（哈腾套海农场，非本场），未见“纳林套海农场十一分场”对应原文。正文列纳林套海农场，未见分场序号，不能将上级地名拆填为分场名。",
+      "urls": [
+        "https://xzqh.org/show/china/2021/15/150822.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html",
+        "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx",
+        "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html",
+        "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html",
+        "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "纳林套海农场十一分场",
+      "mapNote": "首项为纳林套海一分场，分场序号不符。",
+      "mapMn": null
+    },
+    "150822405200": {
+      "queries": [
+        "\"沙漠林业实验中心\" \"第一实验场\" 磴口 2026 site:gov.cn OR site:caf.ac.cn",
+        "中国林业科学研究院沙漠林业实验中心第一实验场",
+        "turSilta",
+        "salburi",
+        "\"沙林中心\" \"第一实验场\" \"第二实验场\" 2025年 磴口县 林草局"
+      ],
+      "note": "2023-07-24《绿进沙退 科技助力》在中国林业科学研究院沙漠林业实验中心下列“第一实验场”。2026-05-19《国林业科学研究院沙漠林业实验中心沙林中心科研实验区基础设施改造项目中标公告》第一实验场实习基地改造工程可核对中国林业科学研究院沙漠林业实验中心下的第一实验场。2025-04-23《拟推荐、拟命名对象公示！》沙漠林业实验中心第一实验场党支部 · 第一实验场可核对中国林业科学研究院沙漠林业实验中心下的第一实验场。2023-06-26《用科技力量创造沙漠绿色奇迹》首次引种欧李的温室大棚段 · 第一实验场可核对中国林业科学研究院沙漠林业实验中心下的第一实验场。原称科研实验场，未找到同时指明沙林中心及该序号的蒙古文原句，不移用农垦分场名称。",
+      "urls": [
+        "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+        "https://www.forestry.gov.cn/c/www/gkzfzbgg/671408.jhtml",
+        "https://www.bynesrmtzx.cn/content/202504/23/c391975.html",
+        "https://www.forestry.gov.cn/c/www/hmgzdt/512991.jhtml",
+        "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "沙漠林业实验中心第一实验场",
+      "mapNote": "首项为回民区实验小学，不能用于林业实验场。",
+      "mapMn": null
+    },
+    "150822405201": {
+      "queries": [
+        "\"沙漠林业实验中心\" \"第二实验场\" 磴口 2026 site:gov.cn OR site:caf.ac.cn",
+        "中国林业科学研究院沙漠林业实验中心第二实验场",
+        "turSilta",
+        "salburi",
+        "\"沙林中心\" \"第一实验场\" \"第二实验场\" 2025年 磴口县 林草局"
+      ],
+      "note": "2023-07-24《绿进沙退 科技助力》在中国林业科学研究院沙漠林业实验中心下列“第二实验场”。2023-06-26《用科技力量创造沙漠绿色奇迹》47万亩实验场地划分和天然荒漠牧场段 · 第二实验场可核对中国林业科学研究院沙漠林业实验中心下的第二实验场。原称科研实验场，未找到同时指明沙林中心及该序号的蒙古文原句，不移用农垦分场名称。",
+      "urls": [
+        "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+        "https://www.forestry.gov.cn/c/www/hmgzdt/512991.jhtml",
+        "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "沙漠林业实验中心第二实验场",
+      "mapNote": "首项为回民区实验小学，不能用于林业实验场。",
+      "mapMn": null
+    },
+    "150822405202": {
+      "queries": [
+        "\"沙漠林业实验中心\" \"第三实验场\" 磴口 2026 site:gov.cn OR site:caf.ac.cn",
+        "中国林业科学研究院沙漠林业实验中心第三实验场",
+        "turSilta",
+        "salburi",
+        "\"沙林中心\" \"第一实验场\" \"第二实验场\" 2025年 磴口县 林草局"
+      ],
+      "note": "2023-07-24《绿进沙退 科技助力》在中国林业科学研究院沙漠林业实验中心下列“第三实验场”。2026-10-23《国家林业和草原局直属单位2027年度公开招聘应届毕业生岗位信息表（京外单位）》PDF第17页第68行 · 岗位3168 · 第三实验场可核对中国林业科学研究院沙漠林业实验中心下的第三实验场。原称科研实验场，未找到同时指明沙林中心及该序号的蒙古文原句，不移用农垦分场名称。",
+      "urls": [
+        "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+        "https://www.forestry.gov.cn/u/cms/zny/202610/23095707yzvk.pdf",
+        "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "沙漠林业实验中心第三实验场",
+      "mapNote": "首项为回民区实验小学，不能用于林业实验场。",
+      "mapMn": null
+    },
+    "150822405203": {
+      "queries": [
+        "\"沙漠林业实验中心\" \"第四实验场\" 磴口 2026 site:gov.cn OR site:caf.ac.cn",
+        "中国林业科学研究院沙漠林业实验中心第四实验场",
+        "turSilta",
+        "salburi",
+        "\"沙林中心\" \"第一实验场\" \"第二实验场\" 2025年 磴口县 林草局"
+      ],
+      "note": "2023-07-24《绿进沙退 科技助力》在中国林业科学研究院沙漠林业实验中心下列“第四实验场”。2026-10-23《国家林业和草原局直属单位2027年度公开招聘应届毕业生岗位信息表（京外单位）》PDF第17页第69行 · 岗位3169 · 第四实验场可核对中国林业科学研究院沙漠林业实验中心下的第四实验场。原称科研实验场，未找到同时指明沙林中心及该序号的蒙古文原句，不移用农垦分场名称。",
+      "urls": [
+        "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml",
+        "https://www.forestry.gov.cn/u/cms/zny/202610/23095707yzvk.pdf",
+        "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "沙漠林业实验中心第四实验场",
+      "mapNote": "首项为回民区实验小学，不能用于林业实验场。",
+      "mapMn": null
+    },
+    "150823201200": {
+      "queries": [
+        "沙德格苏木 \"呼和温都尔嘎查\" ᠬᠥᠬᠡᠥᠨᠳᠦᠷ 蒙古文 site:gov.cn",
+        "沙德格苏木呼和温都尔嘎查",
+        "saGadaG sumu",
+        "qüqeaündür GacaG-a",
+        "\"呼和温都尔嘎查\" 蒙文 地名 国家标准地名 旗 2025"
+      ],
+      "note": "2026-07-15《沙德格苏木》在沙德格苏木下列“呼和温都尔嘎查”。2024-01-04《关于公布乌拉特前旗征地区片综合地价更新的公告 · 巴彦淖尔市乌拉特前旗征地区片综合地价核对表》Sheet1 D8 · Ⅴ区片可核对沙德格苏木下的呼和温都尔嘎查。2026-11-16《关于处置沙德格苏木金矿尾渣堆的公告》正文 · 沙德格苏木 / 呼和温都尔嘎查可核对沙德格苏木下的呼和温都尔嘎查。2025-12-10《关于对提前下达2026年中央财政衔接推进乡村振兴补助资金（少数民族发展任务）分配的公告》第二项绒山羊养殖项目 · 呼和温都尔嘎查可核对沙德格苏木下的呼和温都尔嘎查。2026-08-06《特色种养齐发力 兴业富民促振兴》种出大麦草和养殖绒山羊段 · 呼和温都尔嘎查可核对沙德格苏木下的呼和温都尔嘎查。4月17日汉文与20日蒙古文通告中沙德格苏木第3项可对应，但转写为“ᠬᠦᠬᠡᠠᠦ᠋ᠨᠳᠦᠷ ᠭᠠᠴᠠᠭ᠎ᠠ”，词界与首字形待核。其他嘎查用例不代填。2月5日报道中沙德格嘎查东邻写法与4月通告转写不一致，7月15日苏木简介从东向西的次序只可辅助核对位置。",
+      "urls": [
+        "https://www.wltqq.gov.cn/zjqq/xzqh/202512/t20251210_212794.html",
+        "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202512/W020251215738946146736.xlsx",
+        "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202611/t20261117_617082.html",
+        "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202512/t20251215_205622.html",
+        "https://www.bynesrmtzx.cn/content/202608/06/c494085.html",
+        "http://mgl.wltqq.gov.cn//1703/17031/2026/4/20/768103e9085d324020c358ed37f9f73d.html",
+        "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202604/t20260417_205701.html",
+        "http://mgl.wltqq.gov.cn/1702/17023/2026/2/5/2d15b7385b7fd3ad0f03626f24637bb4.html",
+        "http://mgl.wltqq.gov.cn/1703/17031/2025/5/23/a9396c39b0153f00c297d3b2ee64c453.html",
+        "http://mgl.wltqq.gov.cn//1702/17022/2026/9/8/820bb3aa5cea3232078c3c3007b3494d.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "呼和温都尔嘎查",
+      "mapNote": "首项指向另一旗，不能解决本旗蒙古文异写。",
+      "mapMn": null
+    },
+    "152524100200": {
+      "queries": [
+        "\"苏尼特右旗\" \"巴润宝拉格\" \"赛汉塔拉镇\" 2026 牧场 生态",
+        "\"赛汉塔拉镇\" \"巴润宝拉格嘎查\" \"巴彦杭盖嘎查\" 苏尼特右旗 名单 2026"
+      ],
+      "note": "《内蒙古日报》演出段明确赛汉塔拉镇巴润宝拉格嘎查，补贴表也列巴润宝拉格。旗政府赛马稿第二次提到赛汉塔拉镇时紧接巴润宝拉格嘎查，已取蒙古文专名。",
+      "urls": [
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/6/23/a65a3071046a3dfc398055149cc97018.html",
+        "https://szb.northnews.cn/nmgrb/resfile/2024-09-05/09/nmgrb2024090509.pdf#page=1",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026101517433255277/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026032317005985694/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴润宝拉格嘎查",
+      "mapNote": "第十项为同旗近名，另据政府蒙古文原句核对。",
+      "mapMn": null
+    },
+    "152524100201": {
+      "queries": [
+        "\"苏尼特右旗\" \"巴彦杭盖\" \"赛汉塔拉镇\" 建设 2026",
+        "\"赛汉塔拉镇\" \"巴润宝拉格嘎查\" \"巴彦杭盖嘎查\" 苏尼特右旗 名单 2026"
+      ],
+      "note": "花原旅游简介与生态发布会作巴彦杭盖，风电项目另写巴音杭盖。旗乌兰牧骑服务报道两次写出同一蒙古文，提取专名并保留变体选择符。",
+      "urls": [
+        "http://mgl.sntyq.gov.cn/1B395/1B3951/2024/3/19/dc44feff8554268c6064ab8310901423.html",
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=ee89bb0556a242b9bf242f973f32300b&columnId=fecd3c4d15274d74bdc2fc8b819d8463&pageId=695aec256f244ebea6e0e1e372c57e81",
+        "https://www.sntyq.gov.cn/sntyq/gk/xwfbh/2025032510342371842/index.html",
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/zjxs35/whly/lyzn/mj/2022090613430015683/index.html",
+        "https://wenming.xlgl.gov.cn/wenming/xwzx/tzgg/a450c9fdf26f4258be40af8420c250ff/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦杭盖嘎查",
+      "mapNote": "首项指向苏尼特左旗，本条所用蒙古文另有苏尼特右旗政府出处。",
+      "mapMn": null
+    },
+    "152524100202": {
+      "queries": [
+        "\"苏尼特右旗\" \"巴彦高毕\" \"赛汉塔拉镇\" 2026",
+        "\"苏尼特右旗\" \"巴彦高毕嘎查\" \"哈登胡舒嘎查\" 赛汉塔拉镇 2026 site:gov.cn"
+      ],
+      "note": "补贴公示作巴彦高毕，风电项目写巴音高毕。蒙古文演出稿同段列多个单位，近似字串缺赛汉塔拉镇名，元音也存疑。",
+      "urls": [
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/7/9/ab1d7957b91fe72d6b8d66cd7be34338.html",
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026032317005985694/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032509003651661/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦高毕嘎查",
+      "mapNote": "首项为东乌珠穆沁旗，未据此认定同一地名。",
+      "mapMn": null
+    },
+    "152524100204": {
+      "queries": [
+        "\"苏尼特右旗\" \"哈登胡舒\" \"赛汉塔拉镇\" 2025 2026 牧民",
+        "\"苏尼特右旗\" \"巴彦高毕嘎查\" \"哈登胡舒嘎查\" 赛汉塔拉镇 2026 site:gov.cn"
+      ],
+      "note": "2026年11月查干敖包庙遗址介绍与2024年户改厕段均明确哈登胡舒，庙名另有所指。",
+      "urls": [
+        "https://www.nmgqq.com.cn/xuanchuanjiaoyu/yizhiyiji/xilinguolemeng/2026-11-06/435699.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/xwfbh/2025032510342371842/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508593975354/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032509003651661/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈登胡舒嘎查",
+      "mapNote": "首项指向苏尼特右旗，未核到镇级。",
+      "mapMn": null
+    },
+    "152524100205": {
+      "queries": [
+        "\"苏尼特右旗\" \"查干胡舒\" \"赛汉塔拉镇\" 2026 乡村",
+        "\"查干胡舒嘎查\" \"阿拉坦宝拉格嘎查\" \"赛汉塔拉镇\" 苏尼特右旗 2025 2026"
+      ],
+      "note": "2025年乡村道路资料可核查干胡舒，另核2026年种公羊补贴公示同镇名称。11月旗政府蒙古文巡诊报道两次出现同一专名，按旧字形转写，保留提示。",
+      "urls": [
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2026/12/1/12d009f36a7e47d33539f1ab7198cc12.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025120317141182614/index.html",
+        "https://www.xzqh.org/show/china/2019/15/152524.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "查干胡舒嘎查",
+      "mapNote": "首项在苏尼特右旗，另据巡诊报道核定镇名和专名。",
+      "mapMn": null
+    },
+    "152524100206": {
+      "queries": [
+        "\"苏尼特右旗\" \"阿拉坦宝拉格\" \"赛汉塔拉镇\" 2026 蒙汉双语",
+        "\"查干胡舒嘎查\" \"阿拉坦宝拉格嘎查\" \"赛汉塔拉镇\" 苏尼特右旗 2025 2026"
+      ],
+      "note": "盟地情网桂乐松希热遗址位置作阿拉坦宝拉格，补贴公示作阿拉腾宝拉格。旗政府赛马稿首处赛汉塔拉镇后明写蒙古文，取专名并保留中文异写。",
+      "urls": [
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/6/23/a65a3071046a3dfc398055149cc97018.html",
+        "https://xmdq.nmgqq.com.cn/dangshiyanjiu/xj/5334.html",
+        "https://www.xzqh.org/show/china/2019/15/152524.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "阿拉坦宝拉格嘎查",
+      "mapNote": "首项在苏尼特右旗，另据旗政府赛马报道核定镇名和专名。",
+      "mapMn": null
+    },
+    "152524101200": {
+      "queries": [
+        "\"苏尼特右旗\" \"额很乌苏\" \"朱日和\" 2026 供水",
+        "\"朱日和镇\" \"额很乌苏村\" \"乌兰村\" 2026 site:gov.cn"
+      ],
+      "note": "候选公示同页分列朱日和镇额很乌苏村、赛罕乌力吉苏木额很乌苏嘎查。仅采前者中文，不套用乌兰牧骑稿中属于另一苏木的嘎查名。",
+      "urls": [
+        "http://mgl.sntyq.gov.cn/1B395/1B3951/2024/12/11/15dc00c2963cefcc3a5aff3ec2b5fd5f.html",
+        "https://www.tpsq.gov.cn/tpsq/ztzl/gdzt/tpsqtpgjzt/52f6795f8776428c9d16842435c3abf4/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "额很乌苏村",
+      "mapNote": "首项为苏尼特右旗村名，须与另一苏木的同名嘎查区分。",
+      "mapMn": null
+    },
+    "152524101201": {
+      "queries": [
+        "\"朱日和镇\" \"乌兰村\" 项目 2026",
+        "\"朱日和镇\" \"乌兰哈达嘎查\" 苏尼特右旗 2026 项目",
+        "\"朱日和镇\" \"额很乌苏村\" \"乌兰村\" 2026 site:gov.cn"
+      ],
+      "note": "光伏项目明列朱日和镇乌兰村，与五经普通知的乌兰村委会分层记录。乌兰哈达嘎查为另一项。",
+      "urls": [
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰村",
+      "mapNote": "首屏多见山口等地物，未确认本村。",
+      "mapMn": null
+    },
+    "152524101202": {
+      "queries": [
+        "\"朱日和镇\" \"榆树村\" 2026 项目",
+        "\"朱日和镇\" \"榆树村\" \"哈敦乌苏村\" 2026 site:gov.cn"
+      ],
+      "note": "光伏项目列榆树村，五经普通知作榆树村委会。未从普通树名意译蒙古文。",
+      "urls": [
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "榆树村",
+      "mapNote": "首项在武川县，不能对应本村。",
+      "mapMn": null
+    },
+    "152524101203": {
+      "queries": [
+        "\"朱日和镇\" \"哈敦乌苏\" 2026 项目",
+        "\"朱日和镇\" \"榆树村\" \"哈敦乌苏村\" 2026 site:gov.cn"
+      ],
+      "note": "光伏文件和空心村试点报道有哈敦乌苏村，旗蒙古文种植业报道含朱日和镇及村级通名，但旧编码转写专名出现连续异常元音，暂不录入。",
+      "urls": [
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/gk/xwfbh/2025032510342371842/index.html",
+        "https://mgl.sntyq.gov.cn/1B391/1B3916/2026/8/27/79288addfa96a8c21f2e1a4d4046212c.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "哈敦乌苏村",
+      "mapNote": "第十项为敦达乌苏，与哈敦乌苏有别。",
+      "mapMn": null
+    },
+    "152524101206": {
+      "queries": [
+        "\"朱日和镇\" \"敦达乌苏\" 2026 项目",
+        "\"朱日和镇\" \"14个嘎查\" \"敦达乌苏\" 2026 site:gov.cn",
+        "\"朱日和镇\" \"敦达乌苏嘎查\" \"巴彦塔拉嘎查\" 2026年 site:gov.cn"
+      ],
+      "note": "2026年购买种公羊公示及双峰驼项目有敦达乌苏，五经普通知也列为嘎查，与额很乌苏村分开核查。",
+      "urls": [
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026090115571637047/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "敦达乌苏嘎查",
+      "mapNote": "第一、第七项在苏尼特右旗，仅专名，未证实对应嘎查。",
+      "mapMn": null
+    },
+    "152524101207": {
+      "queries": [
+        "\"朱日和镇\" \"巴彦塔拉嘎查\" 2025 项目",
+        "\"朱日和镇\" \"敦达乌苏嘎查\" \"巴彦塔拉嘎查\" 2026年 site:gov.cn"
+      ],
+      "note": "蒙古文报道首段明写朱日和镇巴彦塔拉嘎查，原生 Unicode 中嘎查带属格，已提取专名并保存原句用例。另一篇赛马报道同样连称镇与嘎查。",
+      "urls": [
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/1/22/f43ec401d4fd9e5a04377053e460de19.html",
+        "https://www.sntyq.gov.cn/sntyq/sj/czsj/2025011615380458212/index.html",
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/6/23/a65a3071046a3dfc398055149cc97018.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦塔拉嘎查",
+      "mapNote": "首屏未确认苏尼特右旗条目，另据旗政府蒙古文报道。",
+      "mapMn": null
+    },
+    "152524101210": {
+      "queries": [
+        "\"朱日和镇\" \"巴彦敖日格勒\" 苏尼特右旗",
+        "\"朱日和镇\" \"巴彦敖日格勒嘎查\" \"乌兰哈达嘎查\" 2026年 site:gov.cn"
+      ],
+      "note": "交通局抢修报道写洪格尔至巴彦敖日格勒，未载嘎查通名。以五经普通知核对隶属，不把路线名补作村名。",
+      "urls": [
+        "https://www.sntyq.gov.cn/sntyq/xw/zwlb/2025032510080490459/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026032317005985694/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "巴彦敖日格勒嘎查",
+      "mapNote": "首项为苏尼特右旗，未核到镇级。",
+      "mapMn": null
+    },
+    "152524101213": {
+      "queries": [
+        "\"朱日和镇\" \"乌兰哈达嘎查\" 苏尼特右旗 2026 项目",
+        "\"朱日和镇\" \"巴彦敖日格勒嘎查\" \"乌兰哈达嘎查\" 2026年 site:gov.cn"
+      ],
+      "note": "镇整改通报和补贴公示可核乌兰哈达嘎查，光伏项目的乌兰村为不同地点。蒙古文养驴报道提及赤峰、唐山客户，不能对应本嘎查。",
+      "urls": [
+        "http://mgl.sntyq.gov.cn/1B392/1B3923/2026/8/27/a9ba996fe792e69af37096d8cca766d3.html",
+        "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508525183204/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "乌兰哈达嘎查",
+      "mapNote": "首项为近名，未能确认乌兰哈达嘎查。",
+      "mapMn": null
+    },
+    "152524101214": {
+      "queries": [
+        "\"朱日和镇\" \"查干乌拉嘎查\" 2025 2026 生态 农牧村",
+        "\"朱日和镇\" \"查干乌拉嘎查\" 2026年 site:gov.cn"
+      ],
+      "note": "五经普通知作朱日和镇查干乌拉嘎查，历史决算同段并见朱日和镇和朱和镇。两篇旗政府蒙古文稿中嘎查前的专名转写出现异常连续元音，待原生编码对照。",
+      "urls": [
+        "https://www.sntyq.gov.cn/sntyq/sj/czsj/2025011615380458212/index.html",
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/11/11/c4294f16d69cea689a6b939b20abb600.html",
+        "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/11/11/c0ee64819c901636d7ef7270e0887ae3.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html",
+        "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508525183204/index.html",
+        "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "查干乌拉嘎查",
+      "mapNote": "首项为苏尼特右旗，未核到镇级。",
+      "mapMn": null
+    },
+    "152525103208": {
+      "queries": [
+        "\"东乌\" \"宝格达乌拉农村牧区社区\" \"满都\"  社区 2026 \"宝格达乌拉\"",
+        "\"东乌旗\" \"宝格达乌拉\" \"社区\" 满都宝力格镇 行政区划 项目",
+        "\"满都宝力格镇\" \"宝格达乌拉\" \"社区\" 2026 site:gov.cn"
+      ],
+      "note": "2019、2021年区划表存宝格达乌拉。2023年旅游项目同名，2026年供水范围仅列都勒其社区，蒙古文调研稿另及国有林场、文旅资源，均不能确认该社区更名或蒙古文。",
+      "urls": [
+        "https://mgl.dwq.gov.cn/1B041/1B0412/2026/10/9/e8d8191b243bf4d325cf5b28562400a7.html",
+        "https://mgl.dwq.gov.cn/1B041/1B0412/2026/4/16/23aa210d5e057224cf132ce9cc739c94.html",
+        "https://www.dwq.gov.cn/eportal/ui?pageId=5e513518126549af89300d1aa10fdb59&qnId=e32a11743dd144daa3c182504b1a0d97",
+        "https://mw.xlgl.gov.cn/eportal/ui?articleKey=ad7dae8676314dfab2a3b9c813c3bfe8&columnId=b0c6e9beb2de4d2582f5eb8dddcb1602&pageId=6d4a786c2987477a9497764e53c05a6a",
+        "https://www.dwq.gov.cn/dwq/zwgk/zfgzbg/2026011914485470455/index.html",
+        "https://www.xzqh.org/show/china/2019/15/152525.html",
+        "https://xzqh.org/show/china/2021/15/152525.html"
+      ],
+      "checkedOn": "2026-12-19",
+      "mapQuery": "宝格达乌拉农村牧区社区",
+      "mapNote": "首项指向鄂托克前旗的农牧机构，未能对应目标社区。",
+      "mapMn": null
+    }
+  },
+  "sources": {
+    "http://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/ghjh/zxgh/202605/t20260522_1846628.html": {
+      "title": "鄂尔多斯市杭锦旗养老服务设施布局专项规划",
+      "published": "2026-05-22",
+      "asOf": null
+    },
+    "http://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/gzbg/202308/t20230824_1849800.html": {
+      "title": "2022年政府工作报告",
+      "published": "2022-01-26",
+      "asOf": null
+    },
+    "http://mgl.alkeqq.gov.cn//1723/17235/2020/11/18/79ec496b6c37403a91a95f4c99d055db.html": {
+      "title": "阿鲁科尔沁旗政府蒙古文网站（内容摘要）嘎查村两委换届专访",
+      "published": "2020-11-17",
+      "asOf": null
+    },
+    "http://mgl.alkeqq.gov.cn//1723/17235/2022/12/14/19b25e39bf89caa2aa7377d2ac7aa430.html": {
+      "title": "阿鲁科尔沁旗政府蒙古文网站（内容摘要）生态优先与文化旅游融合发展访谈",
+      "published": "2022-12-10",
+      "asOf": null
+    },
+    "http://mgl.alkeqq.gov.cn/17210/172101/2024/12/6/64ad22185f247c7bb7858e2f7c63ee45.html": {
+      "title": "阿鲁科尔沁旗政府蒙古文网站（内容摘要）草原嘎查及相邻地区介绍",
+      "published": "2024-12-06",
+      "asOf": null
+    },
+    "http://mgl.bynr.gov.cn/A01A11A01/11116/2026/11/5/84fc74ee436b874ce0d8309b36b95a9e.html": {
+      "title": "巴彦淖尔市政府蒙古文网站 · 专项整治工作报道（内容摘记）",
+      "published": "2026-11-05",
+      "asOf": null
+    },
+    "http://mgl.dmlhq.gov.cn//1B092/1B0923/2026/5/11/91eaea2f6b547950bcb854f9187efc89.html": {
+      "title": "达茂旗蒙古文网养羊产业报道（题意）",
+      "published": "2026-05-11",
+      "asOf": null
+    },
+    "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/4018873d5b733aeb32133903b142134d.html": {
+      "title": "达茂旗蒙古文网巴音花镇介绍（题意）",
+      "published": "2024-07-15",
+      "asOf": null
+    },
+    "http://mgl.dmlhq.gov.cn/1B093/1B0934/2024/7/15/b8c31c11feec26194137f213f82dc438.html": {
+      "title": "达茂旗蒙古文网达尔汗苏木介绍（题意）",
+      "published": "2024-07-15",
+      "asOf": null
+    },
+    "http://mgl.dmlhq.gov.cn/1B096/1B0961/2026/9/24/ae099e813fc9122bac1a68520a2917ee.html": {
+      "title": "蒙古文报道",
+      "published": "2026-09-23",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn//1592/15927/2022/6/16/0142704f5e1c69ac6d6b119de6532cf4.html": {
+      "title": "蒙古文报道",
+      "published": "2022-06-16",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn/1591/15913/2021/3/16/7a53c9f16da564217435747b998bef8c.html": {
+      "title": "杭锦旗蒙古文网伊和乌素苏木信访工作报道（题意）",
+      "published": "2021-03-16",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn/1591/15913/2023/3/16/0a6251dff4f485582f875c271fd09341.html": {
+      "title": "杭锦旗蒙古文网巴音温都尔分红消息（题意）",
+      "published": "2023-03-16",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn/1591/15913/2023/5/6/e0dbd3629f7d2a4d81ea20698611d520.html": {
+      "title": "杭锦旗蒙古文网巴音乌素相关短讯（题意）",
+      "published": "2023-05-06",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn/1591/15913/2023/9/8/7e10f54ac71351425d24bbabe1f93d5d.html": {
+      "title": "杭锦旗蒙古文网呼和木独镇丰收报道（题意）",
+      "published": "2023-09-08",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/0f15c4b022a9d809dbc2fec93575bb42.html": {
+      "title": "原伊和乌素苏木嘎查及地名来历与传说（题意） · 苏木调整沿革，阿日善等三嘎查并列处末项",
+      "published": "2021-01-27",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/b07e7cf8f593b3287f4c0b0534e3d8e3.html": {
+      "title": "杭锦旗蒙古文网原浩绕柴达木苏木地名资料（题意）",
+      "published": "2021-01-27",
+      "asOf": null
+    },
+    "http://mgl.hjq.gov.cn/1594/15942/2021/1/27/ee8eea3f4b35aa2834d487580eb9b906.html": {
+      "title": "杭锦旗蒙古文网原浩绕柴达木苏木境内敖包资料（题意）",
+      "published": "2021-01-27",
+      "asOf": null
+    },
+    "http://mgl.linhe.gov.cn//1782/17825/2026/10/20/7d18f947e25e9467e0cf7b12c780389f.html": {
+      "title": "临河区政府蒙古文网站 · 农村人居环境整治调研（内容摘记）",
+      "published": "2026-10-20",
+      "asOf": null
+    },
+    "http://mgl.linhe.gov.cn//1783/17831/2026/3/17/db5312e08aecd44ccd11c7ee0829174d.html": {
+      "title": "临河区政府蒙古文网站 · 2026年森林草原防火材料（内容摘记）",
+      "published": "2026-03-13",
+      "asOf": null
+    },
+    "http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html": {
+      "title": "蒙古文报道",
+      "published": "2025-12-29",
+      "asOf": null
+    },
+    "http://mgl.linhe.gov.cn//1783/17835/2024/4/25/7c90d9c84e69c96de79e249bc523655c.html": {
+      "title": "临河区政府蒙古文网站 · 住房和城乡建设局（内容摘记）",
+      "published": "2026-05-19",
+      "asOf": null
+    },
+    "http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html": {
+      "title": "蒙古文报道",
+      "published": "2026-04-10",
+      "asOf": null
+    },
+    "http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html": {
+      "title": "蒙古文政府文件",
+      "published": "2022-08-03",
+      "asOf": null
+    },
+    "http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html": {
+      "title": "蒙古文报道",
+      "published": "2026-11-03",
+      "asOf": null
+    },
+    "http://mgl.nmgdk.gov.cn/1901/19015/2026/9/8/1f245700c797afe4e8a5a5621e8e2acc.html": {
+      "title": "磴口县政府蒙古文网站 · 高标准农田建设调研（内容摘记）",
+      "published": "2026-09-03",
+      "asOf": null
+    },
+    "http://mgl.sntyq.gov.cn/1B392/1B3923/2026/8/27/a9ba996fe792e69af37096d8cca766d3.html": {
+      "title": "苏尼特右旗政府蒙古文网站（内容摘要）牧民养驴增收报道",
+      "published": "2026-08-07",
+      "asOf": null
+    },
+    "http://mgl.sntyq.gov.cn/1B395/1B3951/2024/12/11/15dc00c2963cefcc3a5aff3ec2b5fd5f.html": {
+      "title": "苏尼特右旗政府蒙古文网站（内容摘要）乌兰牧骑基层文艺服务",
+      "published": "2024-11-23",
+      "asOf": null
+    },
+    "http://mgl.sntyq.gov.cn/1B395/1B3951/2024/3/19/dc44feff8554268c6064ab8310901423.html": {
+      "title": "旗乌兰牧骑基层服务报道，赛汉塔拉镇后",
+      "published": "2024-02-22",
+      "asOf": null
+    },
+    "http://mgl.tmtyq.gov.cn//1B061/1B0617/2026/8/5/9caf9bb7f5f37b731a27427eb818d56d.html": {
+      "title": "土默特右旗蒙古文网政府班子分工调整（题意）",
+      "published": "2026-07-18",
+      "asOf": null
+    },
+    "http://mgl.wltqq.gov.cn//1702/17022/2026/9/8/820bb3aa5cea3232078c3c3007b3494d.html": {
+      "title": "乌拉特前旗政府蒙古文网站 · 古树名木保护工作（内容摘记）",
+      "published": "2026-09-08",
+      "asOf": null
+    },
+    "http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html": {
+      "title": "乌拉特前旗蒙古文网小麦测产报道（题意）",
+      "published": "2026-09-18",
+      "asOf": null
+    },
+    "http://mgl.wltqq.gov.cn//1703/17031/2026/4/20/768103e9085d324020c358ed37f9f73d.html": {
+      "title": "蒙古文通告 · 第三项",
+      "published": "2026-04-20",
+      "asOf": null
+    },
+    "http://mgl.wltqq.gov.cn/1702/17023/2026/2/5/2d15b7385b7fd3ad0f03626f24637bb4.html": {
+      "title": "蒙古文报道",
+      "published": "2026-02-05",
+      "asOf": null
+    },
+    "http://mgl.wltqq.gov.cn/1703/17031/2025/5/23/a9396c39b0153f00c297d3b2ee64c453.html": {
+      "title": "蒙古文通告 · 第三项",
+      "published": "2025-05-23",
+      "asOf": null
+    },
+    "http://mgl.xinchengqu.gov.cn//1211/12115/2024/11/11/3a5a5e3dc6507b623af35e1cc6b8a642.html": {
+      "title": "新城区蒙古文网农牧水利部门访谈（题意）",
+      "published": "2024-08-12",
+      "asOf": null
+    },
+    "http://www.hjq.gov.cn/zwgk2023/xxgk/zfgb/2024n/zfgbdwq_160141/202412/t20241213_1851144.html": {
+      "title": "杭锦旗人民政府办公室关于印发《杭锦旗突发地质灾害应急预案》的通知",
+      "published": "2024-11-28",
+      "asOf": null
+    },
+    "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/P020261111564672676643.docx": {
+      "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+      "published": "2026-11-11",
+      "asOf": null
+    },
+    "http://www.nmgdk.gov.cn/dkdtxx/dkbmdt/202611/t20261111_616064.html": {
+      "title": "磴口县苏木镇（农场公司）、村（嘎查、分场）两级河湖长名录公示",
+      "published": "2026-11-11",
+      "asOf": null
+    },
+    "https://150822.bidcenter.com.cn/bidinfo-1-a0f73512c37219a9d9bbe6d75a213b772684e61674306f5c.html": {
+      "title": "磴口县2026年高标准农田建设项目第三标段项目部以工代赈劳务协作队伍合作事宜商榷函",
+      "published": "2026-11-04",
+      "asOf": null
+    },
+    "https://bynerb.bynesrmtzx.cn/wap/content/202607/31/c22921.html": {
+      "title": "磴口县：沃土兴农绘丰景 产业富民谱新篇",
+      "published": "2026-07-31",
+      "asOf": null
+    },
+    "https://bynr.gov.cn/zfxxgk/fdzdgk/cxjs/202608/t20260811_507553.html": {
+      "title": "临河农场供水管网改造工程提速",
+      "published": "2026-08-11",
+      "asOf": null
+    },
+    "https://fgw.chifeng.gov.cn/xycf/news/MDAvNzE": {
+      "title": "内蒙古自治区人民政府关于禁止在内蒙古大黑河等重点中小河流防洪治理工程（大黑河、美岱沟）建设范围内新增建设项目和迁入人口的通告",
+      "published": "2026-01-23",
+      "asOf": "2026-01-17"
+    },
+    "https://finance.sina.com.cn/roll/2026-07-08/doc-inihattv1494047.shtml": {
+      "title": "良种“出圈”！番茄新品种 “内番 402” 在北方加速推广",
+      "published": "2026-07-08",
+      "asOf": null
+    },
+    "https://hjq.gov.cn/zwgk2023/xxgk/fdzdgk/ghjh/zxgh/202605/t20260522_1846628.html": {
+      "title": "鄂尔多斯市杭锦旗养老服务设施布局专项规划",
+      "published": "2026-05-22",
+      "asOf": null
+    },
+    "https://huhehaote.pbc.gov.cn/huhehaote/129797/129815/129818/5482995/2025080511173175295/2023082915423795704.pdf#page=3": {
+      "title": "中国人民银行赤峰市中心支行行政许可信息公示表",
+      "published": null,
+      "asOf": "2020-09-27"
+    },
+    "https://inews.nmgnews.com.cn/system/2023/01/29/013400182.shtml": {
+      "title": "新一届内蒙古自治区文明城市、文明村镇、文明单位、文明家庭、文明校园和文明社区（小区）名单公示",
+      "published": "2023-01-29",
+      "asOf": null
+    },
+    "https://mgl.dwq.gov.cn/1B041/1B0412/2026/10/9/e8d8191b243bf4d325cf5b28562400a7.html": {
+      "title": "东乌珠穆沁旗政府蒙古文网站（内容摘要）旗政府调研报道（涉及国有林场）",
+      "published": "2026-10-09",
+      "asOf": null
+    },
+    "https://mgl.dwq.gov.cn/1B041/1B0412/2026/4/16/23aa210d5e057224cf132ce9cc739c94.html": {
+      "title": "东乌珠穆沁旗政府蒙古文网站（内容摘要）国道331沿线调研",
+      "published": "2026-04-16",
+      "asOf": null
+    },
+    "https://mgl.sntyq.gov.cn/1B391/1B3916/2026/8/27/79288addfa96a8c21f2e1a4d4046212c.html": {
+      "title": "苏尼特右旗政府蒙古文网站（内容摘要）特色种植业增收",
+      "published": "2026-08-09",
+      "asOf": null
+    },
+    "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/1/22/f43ec401d4fd9e5a04377053e460de19.html": {
+      "title": "牧户接羔过冬报道，首段朱日和镇后",
+      "published": "2025-01-16",
+      "asOf": null
+    },
+    "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/11/11/c0ee64819c901636d7ef7270e0887ae3.html": {
+      "title": "苏尼特右旗政府蒙古文网站（内容摘要）牧民打草报道",
+      "published": "2025-10-08",
+      "asOf": null
+    },
+    "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/11/11/c4294f16d69cea689a6b939b20abb600.html": {
+      "title": "苏尼特右旗政府蒙古文网站（内容摘要）牧民多渠道增收",
+      "published": "2025-10-15",
+      "asOf": null
+    },
+    "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/6/23/a65a3071046a3dfc398055149cc97018.html": {
+      "title": "11户牧民举办赛马活动报道，第二处赛汉塔拉镇后",
+      "published": "2025-06-10",
+      "asOf": null
+    },
+    "https://mgl.sntyq.gov.cn/1B392/1B3921/2025/7/9/ab1d7957b91fe72d6b8d66cd7be34338.html": {
+      "title": "苏尼特右旗政府蒙古文网站（内容摘要）嘎查社区文艺演出",
+      "published": "2025-07-02",
+      "asOf": null
+    },
+    "https://mgl.sntyq.gov.cn/1B392/1B3921/2026/12/1/12d009f36a7e47d33539f1ab7198cc12.html": {
+      "title": "免费巡诊报道，巡诊地点及嘎查卫生室段",
+      "published": "2026-11-09",
+      "asOf": null
+    },
+    "https://mw.xlgl.gov.cn/eportal/ui?articleKey=ad7dae8676314dfab2a3b9c813c3bfe8&columnId=b0c6e9beb2de4d2582f5eb8dddcb1602&pageId=6d4a786c2987477a9497764e53c05a6a": {
+      "title": "锡林郭勒盟东乌珠穆沁旗2023年政府工作报告",
+      "published": "2023-02-01",
+      "asOf": null
+    },
+    "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202511/t20251106_846965.html": {
+      "title": "国家税务总局磴口县税务局非正常户公告",
+      "published": "2025-11-06",
+      "asOf": null
+    },
+    "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202604/t20260402_892589.html": {
+      "title": "国家税务总局磴口县税务局非正常户公告",
+      "published": "2026-04-02",
+      "asOf": null
+    },
+    "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202611/t20261104_898593.html": {
+      "title": "国家税务总局磴口县税务局非正常户公告",
+      "published": "2026-10-01",
+      "asOf": null
+    },
+    "https://neimenggu.jianyu360.cn/jybx/20261217_261216115855430.html": {
+      "title": "扎嘎斯台镇专业嘎查爱心服务中心建设项目",
+      "published": "2026-12-17",
+      "asOf": null
+    },
+    "https://nm.cnr.cn/hlnmg/20260420/t20260420_527592876.shtml": {
+      "title": "“穿越九峰山 驰骋敕勒川”发车 土右旗打造“西北越野第一站”",
+      "published": "2026-04-20",
+      "asOf": null
+    },
+    "https://nmj.bynr.gov.cn/zwdt/dfxx/202504/t20250427_73652.html?senior=true": {
+      "title": "临河区：一块地“两片田” 科学套种“双丰收”",
+      "published": "2025-04-27",
+      "asOf": null
+    },
+    "https://nmj.bynr.gov.cn/zwdt/dfxx/202511/t20251126_75004.html": {
+      "title": "临河区：农机补贴办理热潮涌动 便民服务获农户点赞",
+      "published": "2025-11-26",
+      "asOf": null
+    },
+    "https://nmj.bynr.gov.cn/zwdt/dfxx/202511/t20251126_75004.html?senior=true": {
+      "title": "临河区：农机补贴办理热潮涌动 便民服务获农户点赞",
+      "published": "2025-11-26",
+      "asOf": null
+    },
+    "https://nmj.bynr.gov.cn/zwdt/dfxx/202605/t20260506_75945.html?senior=true": {
+      "title": "精准播种筑根基 密植玉米看禾选种强“种芯”",
+      "published": "2026-05-06",
+      "asOf": null
+    },
+    "https://nmj.bynr.gov.cn/zwdt/dfxx/202611/t20261111_615993.html": {
+      "title": "巴彦淖尔市全域535万亩玉米凭什么近三分之二过吨？",
+      "published": "2026-11-11",
+      "asOf": null
+    },
+    "https://nmj.chifeng.gov.cn/zwxx/tzgg/gsgg/202403/t20240308_2273524.html": {
+      "title": "阿鲁科尔沁旗2024年14.91万亩高标准农田建设项目设计方案评审结果公示",
+      "published": "2024-03-04",
+      "asOf": null
+    },
+    "https://nxw.org.cn/webnews/a/f/b/h/content_174080.shtml": {
+      "title": "可是火红了！伊和乌素苏木首届牧民冬储肉食文化节",
+      "published": "2024-12-03",
+      "asOf": null
+    },
+    "https://paper.people.com.cn/rmrbhwb/images/2023-07/20/04/rmrbhwb2023072004.pdf#page=1": {
+      "title": "“大托管”里的“增收账”",
+      "published": "2023-07-20",
+      "asOf": null
+    },
+    "https://sfj.chifeng.gov.cn/sfj_ggflfw/202610/t20261023_2838038.html": {
+      "title": "马背普法伴回迁 法治服务进牧点——阿鲁科尔沁旗“马背普法行”巴彦温都尔分队开展游牧回迁专项普法宣传",
+      "published": "2026-10-23",
+      "asOf": null
+    },
+    "https://szb.northnews.cn/nmgrb/html/2023-04/26/content_41884_206065.htm": {
+      "title": "集体经济“滚雪球” 村民日子有奔头",
+      "published": "2023-04-26",
+      "asOf": null
+    },
+    "https://szb.northnews.cn/nmgrb/html/2025-01/26/content_50512_250133.htm": {
+      "title": "内蒙古17个试点旗县草畜平衡指数全部降至10%以下",
+      "published": "2025-01-26",
+      "asOf": null
+    },
+    "https://szb.northnews.cn/nmgrb/html/2025-04/22/content_51627_255754.htm": {
+      "title": "北疆沃野崛起产业“矩阵”",
+      "published": "2025-04-22",
+      "asOf": null
+    },
+    "https://szb.northnews.cn/nmgrb/html/2025-10/06/content_53834_266628.htm": {
+      "title": "感受采摘乐趣",
+      "published": "2025-10-06",
+      "asOf": null
+    },
+    "https://szb.northnews.cn/nmgrb/resfile/2024-04-03/08/nmgrb2024040308.pdf#page=1": {
+      "title": "让“铁姑娘”品质广为传承",
+      "published": "2024-04-03",
+      "asOf": null
+    },
+    "https://szb.northnews.cn/nmgrb/resfile/2024-07-12/08/nmgrb2024071208.pdf#page=1": {
+      "title": "内蒙古日报2024年7月12日第8版（阿鲁科尔沁旗游牧转场）",
+      "published": "2024-07-12",
+      "asOf": null
+    },
+    "https://szb.northnews.cn/nmgrb/resfile/2024-09-05/09/nmgrb2024090509.pdf#page=1": {
+      "title": "内蒙古日报2024年9月5日第9版（乌兰牧骑惠民演出）",
+      "published": "2024-09-05",
+      "asOf": null
+    },
+    "https://wenming.xlgl.gov.cn/wenming/xwzx/tzgg/a450c9fdf26f4258be40af8420c250ff/index.html": {
+      "title": "锡盟关于对复查往届全区文明城市、文明村镇名单的公示",
+      "published": "2022-07-27",
+      "asOf": null
+    },
+    "https://wlgdj.bynr.gov.cn/zwfw/ggfw/202310/t20231016_327020.html": {
+      "title": "内蒙古自治区星级家庭旅游接待户名录",
+      "published": "2023-04-19",
+      "asOf": null
+    },
+    "https://www.baotounews.com.cn/443516/2025/06/39643429.html": {
+      "title": "抢抓雨季播种新绿 生态攻坚持续发力",
+      "published": "2025-06-29",
+      "asOf": null
+    },
+    "https://www.bynesrmtzx.cn/content/202307/19/c321316.html": {
+      "title": "打出特色产业牌 走好乡村振兴路",
+      "published": "2023-07-19",
+      "asOf": null
+    },
+    "https://www.bynesrmtzx.cn/content/202309/01/c325224.html": {
+      "title": "穿越乌兰布和（60）",
+      "published": "2023-09-01",
+      "asOf": null
+    },
+    "https://www.bynesrmtzx.cn/content/202504/23/c391975.html": {
+      "title": "拟推荐、拟命名对象公示！",
+      "published": "2025-04-23",
+      "asOf": null
+    },
+    "https://www.bynesrmtzx.cn/content/202505/13/c395531.html": {
+      "title": "一块地上“两片田” 科学套种促增收",
+      "published": "2025-05-13",
+      "asOf": null
+    },
+    "https://www.bynesrmtzx.cn/content/202603/17/c458431.html": {
+      "title": "临河区：沃土良田处处“新”",
+      "published": "2026-03-17",
+      "asOf": null
+    },
+    "https://www.bynesrmtzx.cn/content/202608/06/c494085.html": {
+      "title": "特色种养齐发力 兴业富民促振兴",
+      "published": "2026-08-06",
+      "asOf": null
+    },
+    "https://www.bynr.gov.cn/ywdt/tpxw/202602/t20260225_4951.html": {
+      "title": "贺伟华深入磴口县调研指导黄河防凌、春耕备耕和高标准农田建设工作",
+      "published": "2026-02-25",
+      "asOf": null
+    },
+    "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150001/gpx-tender/2023/2/14/402881dd85c7dfa801864db1359e6819.pdf?accessCode=f2b272b5638a8c8c0052b51b032960d6#page=17": {
+      "title": "免费赠阅《内蒙古青年》《花蕾》杂志邮寄服务项目（二次）竞争性磋商文件",
+      "published": "2023-02-14",
+      "asOf": null
+    },
+    "https://www.chifeng.gov.cn/ywdt/qxdt/202609/t20260915_2817482.html": {
+      "title": "阿鲁科尔沁旗：“小院”赋能“大治理”",
+      "published": "2026-09-15",
+      "asOf": null
+    },
+    "https://www.dwq.gov.cn/dwq/zwgk/zfgzbg/2026011914485470455/index.html": {
+      "title": "政 府 工 作 报 告（2026年）",
+      "published": "2026-01-19",
+      "asOf": null
+    },
+    "https://www.dwq.gov.cn/eportal/ui?pageId=5e513518126549af89300d1aa10fdb59&qnId=e32a11743dd144daa3c182504b1a0d97": {
+      "title": "八个苏木镇集中供水工程水价制定社会稳定风险评估公示",
+      "published": "2026-09-08",
+      "asOf": null
+    },
+    "https://www.eiacloud.com/gs/detail/1?id=60119SkNFM": {
+      "title": "达茂旗冰晶科技莹石开发有限公司黑沙图矿区萤石矿10万吨/年采选改扩工程项目环境影响报告书报批前信息公示",
+      "published": "2026-01-19",
+      "asOf": null
+    },
+    "https://www.forestry.gov.cn/c/www/ggzyxx/630709.jhtml": {
+      "title": "一张“草票”开启的生态价值转化新路径",
+      "published": "2025-06-22",
+      "asOf": null
+    },
+    "https://www.forestry.gov.cn/c/www/gkzfzbgg/671408.jhtml": {
+      "title": "国林业科学研究院沙漠林业实验中心沙林中心科研实验区基础设施改造项目中标公告",
+      "published": "2026-05-19",
+      "asOf": null
+    },
+    "https://www.forestry.gov.cn/c/www/hmgzdt/512991.jhtml": {
+      "title": "用科技力量创造沙漠绿色奇迹",
+      "published": "2023-06-26",
+      "asOf": null
+    },
+    "https://www.forestry.gov.cn/c/www/xxgcjqxxgc/514071.jhtml": {
+      "title": "绿进沙退 科技助力",
+      "published": "2023-07-24",
+      "asOf": null
+    },
+    "https://www.forestry.gov.cn/c/www/zxdt/508274.jhtml": {
+      "title": "用科技力量创造沙漠绿色奇迹",
+      "published": "2023-06-26",
+      "asOf": null
+    },
+    "https://www.forestry.gov.cn/html/main/main_72/20200122163947779131881/file/20200122164019266140597.pdf": {
+      "title": "国家林业和草原局关于公布第二批国家森林乡村名单的通知（附件）",
+      "published": "2020-01-23",
+      "asOf": null
+    },
+    "https://www.forestry.gov.cn/lyj/1/cybhdt/20260727/682275.html": {
+      "title": "一张“草票”里的生态富民明白账",
+      "published": "2026-07-27",
+      "asOf": null
+    },
+    "https://www.forestry.gov.cn/u/cms/zny/202610/23095707yzvk.pdf": {
+      "title": "国家林业和草原局直属单位2027年度公开招聘应届毕业生岗位信息表（京外单位）",
+      "published": "2026-10-23",
+      "asOf": null
+    },
+    "https://www.geodoi.ac.cn/DOIPaper/HTML/2022139404/202204139411.html": {
+      "title": "全球重要农业文化遗产地——内蒙古阿鲁科尔沁草原游牧系统空间数据分析",
+      "published": null,
+      "asOf": null
+    },
+    "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261124_619313.html": {
+      "title": "临河区2026年粮油规模种植主体单产提升项目拟奖补主体及奖补资金情况公示",
+      "published": "2026-11-24",
+      "asOf": null
+    },
+    "https://www.linhe.gov.cn/zwgk/fdzdgknr/gggs/202611/t20261125_619662.html": {
+      "title": "临河区第三次全国土壤普查重度及以上盐碱地动态监测点建设及书籍出版询价函",
+      "published": "2026-11-25",
+      "asOf": null
+    },
+    "https://www.nm.jcy.gov.cn/dwjs1/ztjy/xpzrtzxx/mtbd1/201603/t20160317_1766140.shtml": {
+      "title": "潘志荣：牧民心中的检察官“安达”",
+      "published": "2016-03-17",
+      "asOf": null
+    },
+    "https://www.nmgnews.com.cn/doc/003/005/622/00300562259_b9ad1d97.pdf#page=40": {
+      "title": "中央生态环境保护督察群众信访举报边督边改公开情况一览表（第28批）",
+      "published": null,
+      "asOf": null
+    },
+    "https://www.nmgqq.com.cn/xuanchuanjiaoyu/yizhiyiji/xilinguolemeng/2026-11-06/435699.html": {
+      "title": "锡林郭勒革命遗址遗迹｜内蒙古早期革命领导人活动地查干敖包庙",
+      "published": "2026-11-06",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508525183204/index.html": {
+      "title": "中共苏尼特右旗朱日和镇委员会关于旗委第二巡察组反馈意见整改情况通报",
+      "published": "2024-10-30",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508593975354/index.html": {
+      "title": "农牧和科技局关于赛汉塔拉镇小额信贷申请的公示",
+      "published": "2024-06-25",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032509003651661/index.html": {
+      "title": "2023年苏尼特右旗认定家庭牧场、示范社，示范家庭牧场的公示_苏尼特右旗人民政府",
+      "published": "2023-11-07",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025120317141182614/index.html": {
+      "title": "内蒙古锡林郭勒盟苏尼特右旗赛汉塔拉镇查干胡舒嘎查以工代赋乡村道路建设项目社会稳定风险评估公示_苏尼特右旗人民政府",
+      "published": "2025-12-03",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026032317005985694/index.html": {
+      "title": "苏尼特右旗现代农牧业（苏尼特双峰驼）产业园项目--驼产业“倍增计划”家庭牧场发展引导项目优质种公驼引进补贴扶持对象公示",
+      "published": "2026-03-23",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026090115571637047/index.html": {
+      "title": "苏尼特右旗现代农牧业（苏尼特双峰驼）产业园建设项目建设内容及补贴扶持对象公示（第三批）_苏尼特右旗人民政府",
+      "published": "2026-08-24",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026101517433255277/index.html": {
+      "title": "西苏旗温都尔至苏尼特变Ⅲ回220千伏线路工程社会稳定风险评估公示",
+      "published": "2026-10-15",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026111311145162544/index.html": {
+      "title": "2026年购买种公羊补贴发放牧户公示表",
+      "published": "2026-11-13",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/gk/xwfbh/2025032510342371842/index.html": {
+      "title": "苏尼特右旗召开2024年筑牢我国北方重要生态安全屏障专项工作新闻发布会",
+      "published": "2024-08-12",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/sj/czsj/2025011615380458212/index.html": {
+      "title": "苏尼特右旗关于2016年本级财政决算和2017年上半年预算执行情况的报告",
+      "published": "2017-10-10",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/xw/zwlb/2025032510080490459/index.html": {
+      "title": "以“迅”应“汛”|苏尼特右旗交通运输局持续做好水毁抢险保畅工作",
+      "published": "2024-07-05",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/zjxs35/whly/lyzn/mj/2022090613430015683/index.html": {
+      "title": "苏尼特右旗“花原游牧文化旅游点”简介",
+      "published": "2025-03-08",
+      "asOf": null
+    },
+    "https://www.sntyq.gov.cn/sntyq/zwgk/zfxxgk/fdzdgknr/zfwj0/zfwj/2023070511083924156/index.html": {
+      "title": "关于成立朱日和镇第五次全国 经济普查领导小组的通知",
+      "published": "2023-07-05",
+      "asOf": null
+    },
+    "https://www.sohu.com/a/475621289_121123864": {
+      "title": "关系每一个居民！临河区各街道、乡镇、农场要为群众办这些实事",
+      "published": "2021-07-05",
+      "asOf": null
+    },
+    "https://www.sohu.com/a/863765980_121123864": {
+      "title": "关于2024年度临河区堡垒支部拟评定对象的公示",
+      "published": "2025-02-25",
+      "asOf": null
+    },
+    "https://www.spp.gov.cn/spp/zdgz/202109/t20210924_530585.shtml": {
+      "title": "维护生态安全·检察听证凝聚执法合力|判决8年来，破坏草原行为仍在持续",
+      "published": "2021-09-24",
+      "asOf": null
+    },
+    "https://www.spp.gov.cn/zdgz/202211/t20221110_592358.shtml": {
+      "title": "“聚焦农业文化遗产保护系列报道”之三|草原栖息地的再次启程",
+      "published": "2022-11-10",
+      "asOf": null
+    },
+    "https://www.tpsq.gov.cn/tpsq/ztzl/gdzt/tpsqtpgjzt/52f6795f8776428c9d16842435c3abf4/index.html": {
+      "title": "锡盟委宣传部关于对全盟“最美扶贫干部”和 “致富带头人”候选名单公示的通知",
+      "published": "2019-03-29",
+      "asOf": null
+    },
+    "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202512/W020251215738946146736.xlsx": {
+      "title": "关于公布乌拉特前旗征地区片综合地价更新的公告 · 巴彦淖尔市乌拉特前旗征地区片综合地价核对表",
+      "published": "2024-01-04",
+      "asOf": "2024-01-01"
+    },
+    "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202512/t20251215_205622.html": {
+      "title": "关于对提前下达2026年中央财政衔接推进乡村振兴补助资金（少数民族发展任务）分配的公告",
+      "published": "2025-12-10",
+      "asOf": null
+    },
+    "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202604/t20260417_205701.html": {
+      "title": "通告（草原鼠害防治）",
+      "published": "2026-04-17",
+      "asOf": null
+    },
+    "https://www.wltqq.gov.cn/xxzx/tzgg_19350/202611/t20261117_617082.html": {
+      "title": "关于处置沙德格苏木金矿尾渣堆的公告",
+      "published": "2026-11-16",
+      "asOf": null
+    },
+    "https://www.wltqq.gov.cn/zjqq/xzqh/202512/t20251210_212794.html": {
+      "title": "沙德格苏木",
+      "published": "2026-07-15",
+      "asOf": null
+    },
+    "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782": {
+      "title": "苏尼特右旗人民政府办公室 关于印发《苏尼特右旗防沙治沙和风电光伏一体化工程推进实施方案》的通知",
+      "published": "2024-05-27",
+      "asOf": null
+    },
+    "https://www.xlgl.gov.cn/eportal/ui?articleKey=ee89bb0556a242b9bf242f973f32300b&columnId=fecd3c4d15274d74bdc2fc8b819d8463&pageId=695aec256f244ebea6e0e1e372c57e81": {
+      "title": "苏尼特右旗“花原游牧文化旅游点”简介",
+      "published": "2025-03-08",
+      "asOf": null
+    },
+    "https://www.xzqh.org/show/china/2019/15/150421.html": {
+      "title": "阿鲁科尔沁旗行政区划（2019年）",
+      "published": null,
+      "asOf": "2019-10"
+    },
+    "https://www.xzqh.org/show/china/2019/15/152524.html": {
+      "title": "苏尼特右旗行政区划（2019年）",
+      "published": null,
+      "asOf": "2019-10"
+    },
+    "https://www.xzqh.org/show/china/2019/15/152525.html": {
+      "title": "东乌珠穆沁旗行政区划（2019年）",
+      "published": null,
+      "asOf": "2019-10"
+    },
+    "https://www.xzqh.org/show/china/2021/15/150221.html": {
+      "title": "土默特右旗行政区划（2021年）",
+      "published": null,
+      "asOf": "2021-10"
+    },
+    "https://www.yfbzb.com/inviteBid/detail/20260716_614501563.html": {
+      "title": "九峰山煤炭物流便民服务站建设项目竞争性磋商公告",
+      "published": "2026-07-16",
+      "asOf": null
+    },
+    "https://www.yfbzb.com/inviteBid/detail/20261214_657159565.html": {
+      "title": "内蒙古自治区包头市土默特右旗九峰山生态管理委员会九峰源村村民委员会养鱼池建设项目竞争性磋商公告",
+      "published": "2026-12-14",
+      "asOf": null
+    },
+    "https://xmdq.nmgqq.com.cn/dangshiyanjiu/xj/5334.html": {
+      "title": "锡林郭勒盟地情网 - 锡林郭勒革命遗址遗迹| 桂乐松希热（杏树滩）、 乌日图高勒庙战斗遗址",
+      "published": "2026-09-10",
+      "asOf": null
+    },
+    "https://xzqh.org/show/china/2021/15/150223.html": {
+      "title": "达尔罕茂明安联合旗行政区划（2021年）",
+      "published": null,
+      "asOf": "2021-10"
+    },
+    "https://xzqh.org/show/china/2021/15/150421.html": {
+      "title": "阿鲁科尔沁旗行政区划（2021年）",
+      "published": null,
+      "asOf": "2021-10"
+    },
+    "https://xzqh.org/show/china/2021/15/150802.html": {
+      "title": "巴彦淖尔市临河区行政区划（2021年）",
+      "published": null,
+      "asOf": "2021-10"
+    },
+    "https://xzqh.org/show/china/2021/15/150822.html": {
+      "title": "磴口县行政区划（2021年）",
+      "published": null,
+      "asOf": "2021-10"
+    },
+    "https://xzqh.org/show/china/2021/15/152525.html": {
+      "title": "东乌珠穆沁旗行政区划（2021年）",
+      "published": null,
+      "asOf": "2021-10"
+    }
+  }
+}

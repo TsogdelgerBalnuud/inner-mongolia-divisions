@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Shanghai",
   "release": {
-    "tag": "v2.7.0",
-    "publishedAt": "2026-12-19T15:29:20Z",
-    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.7.0",
-    "commit": "87682232983b9334a6364abf4e03f2d45e88c428",
-    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/manifest.json",
-    "manifestSha256": "e17c94c287f10f47196fb908b5646deb3627e4c2fb2bc3276dca107b6e905b3f",
-    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/full.json",
+    "tag": "v2.8.0",
+    "publishedAt": null,
+    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.8.0",
+    "commit": null,
+    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/manifest.json",
+    "manifestSha256": "8dddaa321839b3c23cd83859910254597bc2dd6c3c45c3e06748364ee97afc84",
+    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/full.json",
     "mongolianReviewDate": "2026-12-19",
-    "apiUrl": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.7.0",
-    "note": "GitHub 正式发布时间以 UTC 记录。上游资料的截止日期、网页发布日期和项目核对时间各自独立。"
+    "apiUrl": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.8.0",
+    "note": "见 GitHub Release 发布记录与标签。资料截止日、网页发布日期与项目查阅日分开记录。"
   },
   "updates": {
     "repository": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions",
@@ -94,7 +94,7 @@
     "individualRetrievalTimes": null,
     "note": "按 code 查记录。sourceIndex 指向主要依据，reviewReason 解释取舍。新增来源提供 checkedOn，能核到发布日期时另附 published。"
   },
-  "snapshotVersion": "2.7.0",
+  "snapshotVersion": "2.8.0",
   "villages": {
     "asOf": "2023-06-30",
     "published": "2023-09-11",
@@ -143,25 +143,25 @@
         "整县名单": 12,
         "局部名单": 91
       },
-      "sources": 1308,
-      "urls": 976,
-      "items": 7047,
+      "sources": 1340,
+      "urls": 1008,
+      "items": 7098,
       "status": {
         "同乡简称待核": 122,
-        "未对应": 1138,
-        "仅县内同名": 643,
-        "同乡同名": 4442,
+        "未对应": 1163,
+        "仅县内同名": 645,
+        "同乡同名": 4444,
         "仅线索": 81,
         "同名待分辨": 83,
-        "同乡通名待核": 538
+        "同乡通名待核": 560
       },
-      "committeeMentions": 205,
+      "committeeMentions": 206,
       "committeeMatches": 185,
-      "matchedRural": 3456,
-      "matchedRegular": 3521,
+      "matchedRural": 3457,
+      "matchedRegular": 3522,
       "checkedOn": "2026-12-19",
-      "sourcesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/references/county-rosters.json",
-      "resultsUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/county-review.json",
+      "sourcesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/county-rosters.json",
+      "resultsUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/county-review.json",
       "limits": "完整列名只说明来源自身范围。村居底表仍为2023年统计快照，逐项查阅日、网页发布日期与名单时点分列。",
       "listTypes": {
         "二手整表": 2,
@@ -174,30 +174,30 @@
       "ruralTowns": 808,
       "matchedTowns": 784,
       "bilingual": {
-        "仅与统计底表对照": 353,
-        "不同政府资料对照": 212,
+        "仅与统计底表对照": 360,
+        "不同政府资料对照": 216,
         "同一报道两版（通名待核）": 10,
         "同一报道两版": 33,
         "同一报道两版（中文媒体）": 2,
         "原文蒙汉对照": 1
       },
-      "auditUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/references/county-audit.json",
-      "townReviewUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/town-review.csv",
+      "auditUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/county-audit.json",
+      "townReviewUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/town-review.csv",
       "townAudit": {
         "checked": 280,
         "rural": 3203,
         "matchedTowns": 256,
         "matchedRural": 822,
         "stillZero": 24,
-        "mnCount": 322,
+        "mnCount": 328,
         "snippets": 0,
         "fullLists": 66,
         "checkedOn": "2026-12-19"
       },
-      "townAuditUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/town-audit.json",
-      "townAuditSourcesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/references/town-audit.json",
-      "townRecheckUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/town-recheck.json",
-      "townPlacesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/town-places.csv",
+      "townAuditUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/town-audit.json",
+      "townAuditSourcesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/town-audit.json",
+      "townRecheckUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/town-recheck.json",
+      "townPlacesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/town-places.csv",
       "recheck": {
         "checked": 57,
         "rural": 440,
@@ -205,13 +205,13 @@
         "matchedRural": 219,
         "stillZero": 24,
         "withEnumerations": 57,
-        "withReference": 122,
+        "withReference": 128,
         "recentGovernmentMatches": 2,
         "checkedOn": "2026-12-19"
       },
-      "townFollowupUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/town-followup.json",
-      "placesFollowupUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/places-followup.csv",
-      "followupNotes": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/FOLLOWUP.md",
+      "townFollowupUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/town-followup.json",
+      "placesFollowupUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/places-followup.csv",
+      "followupNotes": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/FOLLOWUP.md",
       "followup": {
         "checked": 25,
         "rural": 214,
@@ -219,13 +219,13 @@
         "matchedRural": 1,
         "stillZero": 24,
         "withEnumerations": 25,
-        "withReference": 98,
+        "withReference": 104,
         "recentGovernmentMatches": 0,
         "checkedOn": "2026-12-19"
       },
-      "townRevisitUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/town-revisit.json",
-      "placesRevisitUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/places-revisit.csv",
-      "revisitNotes": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/RECHECK27.md",
+      "townRevisitUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/town-revisit.json",
+      "placesRevisitUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/places-revisit.csv",
+      "revisitNotes": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/TRACE28.md",
       "revisit": {
         "checked": 24,
         "rural": 207,
@@ -233,7 +233,7 @@
         "matchedRural": 0,
         "stillZero": 24,
         "withEnumerations": 24,
-        "withReference": 95,
+        "withReference": 101,
         "recentGovernmentMatches": 0,
         "checkedOn": "2026-12-19",
         "rongfeng": {
@@ -259,15 +259,27 @@
           }
         },
         "ononReviewed": 207
+      },
+      "trace": {
+        "checkedOn": "2026-12-19",
+        "baseline": "2.7.0",
+        "records": 112,
+        "withReference": 6,
+        "sourceUrls": 144,
+        "undated": 12,
+        "json": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/trace-112.json",
+        "csv": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/trace-112.csv",
+        "viewer": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#trace",
+        "sources": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/trace-112.json"
       }
     },
     "localGovernment": {
       "checkedOn": "2026-12-19",
-      "entries": 610,
-      "pages": 446,
-      "sourcesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/references/local-mn.json",
-      "pending": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/references/local-mn-pending.json",
-      "bilingualUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/data/village-bilingual.csv",
+      "entries": 621,
+      "pages": 453,
+      "sourcesUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/local-mn.json",
+      "pending": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/local-mn-pending.json",
+      "bilingualUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/data/village-bilingual.csv",
       "firstPublished": "2017-06-06",
       "lastPublished": "2026-12-18"
     },
@@ -280,11 +292,19 @@
         "旗县吻合": 110,
         "待复核": 21
       },
-      "log": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/references/onon-checks.json",
+      "log": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/onon-checks.json",
       "includedInReferenceCount": false,
       "queries": 92,
       "revisitedCodes": 85,
-      "queryLog": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/references/onon-revisit.json"
+      "queryLog": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/onon-revisit.json",
+      "queryLogVersion": "2.7.0",
+      "trace28": {
+        "queries": 112,
+        "mapOnlyLabels": 3,
+        "log": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/trace-112.csv",
+        "checkedOn": "2026-12-19",
+        "published": null
+      }
     }
   },
   "initialRelease": {
@@ -548,27 +568,27 @@
   },
   "toolkit": {
     "updatedOn": "2026-12-19",
-    "guide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/TOOLKIT.md",
-    "js": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/diming.js",
-    "ime": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/ime.csv",
-    "rime": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/diming-rime.zip",
+    "guide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/TOOLKIT.md",
+    "js": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/diming.js",
+    "ime": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/ime.csv",
+    "rime": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/diming-rime.zip",
     "pinyin": "https://pypi.org/project/pypinyin/0.55.0/",
-    "spellingTable": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/references/ime-pinyin.tsv",
+    "spellingTable": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/references/ime-pinyin.tsv",
     "entries": 15053,
-    "withMongolianOutput": 1693,
-    "workbench": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/workbench.html",
-    "miniProgram": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/diming-picker.zip",
-    "miniProgramGuide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/miniprogram/README.md",
+    "withMongolianOutput": 1697,
+    "workbench": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/workbench.html",
+    "miniProgram": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/diming-picker.zip",
+    "miniProgramGuide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/miniprogram/README.md",
     "contribute": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#contribute",
     "parseAddresses": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses",
     "regionalExcel": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html",
-    "localPage": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/local.html",
+    "localPage": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/local.html",
     "bulkCorrections": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#check",
-    "regionalGuide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/LOCAL.md",
+    "regionalGuide": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/LOCAL.md",
     "spacing": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/spacing.html",
-    "spacingOffline": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/spacing.html",
+    "spacingOffline": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/spacing.html",
     "history": "https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html",
-    "historyOffline": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/history.html"
+    "historyOffline": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.html"
   },
   "administrativeHistory": {
     "checkedOn": "2026-12-19",
@@ -579,10 +599,10 @@
     "agency": "内蒙古自治区民政厅",
     "index": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/",
     "noticeIndex": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/",
-    "tables": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/history/tables.json",
-    "events": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/source/history/notices.json",
-    "data": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/history.json",
-    "csv": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/history.csv",
-    "method": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/HISTORY.md"
+    "tables": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/history/tables.json",
+    "events": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/source/history/notices.json",
+    "data": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.json",
+    "csv": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.csv",
+    "method": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.8.0/HISTORY.md"
   }
 }

@@ -1,4 +1,4 @@
-# 生成与核对 · v2.7.0
+# 生成与核对 · v2.8.0
 
 [工具使用指南](../TOOLKIT.md) · [数据索引](../data/README.md) · [24 个单位与荣丰六村](../RECHECK27.md) · [25 个乡级单位复查](../FOLLOWUP.md) · [维护与发布](../CONTRIBUTING.md)
 
@@ -20,7 +20,7 @@ node tools/test.js
 | 任务 | 修改或复查的位置 |
 | --- | --- |
 | 乡级以上数据与查询页 | [viewer.html](viewer.html) 为网页模板。另用 `python3 tools/check_official.py` 联网比对民政厅中文名录，只报告差异 |
-| 村级底表与地方资料 | [villages.py](villages.py) 处理底表，[village_review.py](village_review.py) 区分地名和机构原称，[followup.py](followup.py) 生成本轮 214 条逐村对照。[check_village_sources.py](check_village_sources.py) 联网复查政府蒙古文页面摘要 |
+| 村级底表与地方资料 | [villages.py](villages.py) 处理底表，[village_review.py](village_review.py) 区分地名和机构原称，[followup.py](followup.py) 生成 214 条逐村对照。另由 `village_review.trace_products` 合成[固定 112 条核查明细](../TRACE28.md)。[check_village_sources.py](check_village_sources.py) 联网复查政府蒙古文页面摘要 |
 | 地址、地区和词库 JavaScript API | [region-kit.js](region-kit.js) 提供逻辑，[toolkit.py](toolkit.py) 内嵌数据生成 [diming.js](../docs/diming.js)，[regions.js](../regions.js) 从 Node 引用同一文件。改接口时同步 [类型声明](../regions.d.ts) |
 | 单条地址解析、地区选择和词库页 | [toolkit-viewer.html](toolkit-viewer.html) |
 | 历年名录与公告 | [来源与更新](../HISTORY.md) · [提取和校验](history.py) · [页面](history-viewer.html) · [对照逻辑](history-app.js) |

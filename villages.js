@@ -6,6 +6,9 @@ const asOf = require('./data/manifest.json').villages.asOf
 const records = Object.freeze(require('./data/villages.json').map(r => Object.freeze({
   ...r, zhEvidence: Object.freeze([...r.zhEvidence]), zhCandidates: Object.freeze([...r.zhCandidates]),
   observedCommittees: Object.freeze(r.observedCommittees.map(o => Object.freeze({...o}))),
+  ...(r.trace28 && {trace28: Object.freeze({...r.trace28,
+    queries: Object.freeze([...r.trace28.queries]), urls: Object.freeze([...r.trace28.urls])})}),
+  ...(r.mapSearches && {mapSearches: Object.freeze(r.mapSearches.map(s => Object.freeze({...s})))}),
   mapReview: r.mapReview && Object.freeze({...r.mapReview}),
   mnReference: r.mnReference && Object.freeze({...r.mnReference})
 })))

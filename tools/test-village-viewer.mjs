@@ -38,11 +38,17 @@ try {
   const parents = JSON.parse(await page.locator('#parents').textContent());
   const regular = rows.filter(r => ['嘎查','居委会','村委会'].includes(r.kind));
   const withRef = regular.filter(r => r.mnReference);
+  const traced = regular.filter(r => r.trace28);
+  const resolved = traced.filter(r => r.mnReference);
+  const unresolved = traced.filter(r => !r.mnReference);
   const government = withRef.find(r => r.mnReference.kind === '内蒙古自治区民政厅');
   const adjusted = withRef.find(r => r.mnReference.original);
   assert.equal(rows.length,14592);
   assert.equal(regular.length,13905);
-  assert.equal(await page.locator('#downloads a[download]').count(),3);
+  assert.equal(traced.length,112);
+  assert.equal(await page.locator('#downloads a[download]').count(),4);
+  assert.equal(await page.locator('#downloads a[download="trace-112.csv"]').getAttribute('href'),
+               await page.locator('#downloads').getAttribute('data-root') + '/data/trace-112.csv');
   assert.match(await page.locator('#notice pre').textContent(),/SIL OPEN FONT LICENSE/);
   await count(regular.length);
   assert.equal(await page.locator('.row').count(),50);
@@ -91,6 +97,51 @@ try {
   await count(regular.length - withRef.length);
   await page.selectOption('#mn','gov');
   await count(withRef.filter(r=>!['OpenStreetMap','Wikidata'].includes(r.mnReference.kind)).length);
+  for (const [key, group] of [['trace',traced],['resolved',resolved],['unresolved',unresolved]]) {
+    await page.click('#stats a[href="#'+key+'"]');
+    await page.waitForFunction(k => document.querySelector('#mn').value === k, key);
+    assert.equal(page.url(),target+'#'+key);
+    await count(group.length);
+    if (group.length) {
+      const r = group[0];
+      await detail(r);
+      assert.ok((await page.textContent('.trace')).includes(r.trace28.note));
+      assert.match(await page.textContent('.trace h3'),r.mnReference ? /已补/ : /待补/);
+      await page.click('.trace > details summary');
+      assert.deepEqual(await page.locator('.trace li').allTextContents(), r.trace28.queries);
+      await page.fill('#q',r.code);
+      await count(1);
+      assert.equal(page.url(),target);
+    }
+    await reset();
+    await page.selectOption('#mn',key);
+    await count(group.length);
+  }
+  await shot('villages-trace');
+  const mapCandidate = traced.find(r => r.trace28.mapMn);
+  if (mapCandidate) {
+    await open(mapCandidate.code);
+    await page.click('.trace .map summary');
+    assert.equal(await page.textContent('.trace .map .mong'),mapCandidate.trace28.mapMn);
+  }
+  // Check all sources, including those in later pages, without following any links.
+  assert.deepEqual(await page.evaluate(() => {
+    const failed = [];
+    for (const r of records.filter(r => r.trace28)) {
+      const box = document.createElement('div');
+      traceEvidence(box, r);
+      const t = r.trace28;
+      const sources = [...box.querySelectorAll('.links a')];
+      const map = box.querySelector('.map');
+      if (!box.textContent.includes(t.checkedOn) || sources.length !== t.urls.length ||
+          sources.some((a, i) => a.href !== new URL(t.urls[i]).href) ||
+          [...box.querySelectorAll('a')].some(a => a.target !== '_blank' || a.rel !== 'noopener noreferrer') ||
+          !map.textContent.includes(t.mapQuery) || !map.textContent.includes(t.mapNote) ||
+          map.querySelector('a').hostname !== 'map.onon.cn' ||
+          (map.querySelector('.mong')?.textContent || '') !== (t.mapMn || '')) failed.push(r.code);
+    }
+    return failed;
+  }),[]);
   await reset();
   await page.fill('#q','No-Results');
   await count(0);
@@ -146,8 +197,8 @@ try {
       const range = document.createRange();
       const line = parseFloat(getComputedStyle(box).lineHeight);
       for (const r of JSON.parse(document.getElementById('data').textContent)) {
-        if (!r.mnReference && !r.mapReview) continue;
-        for (const text of [r.mnReference?.mn,r.mnReference?.original,r.mnReference?.attested,r.mapReview?.mn].filter(Boolean)) {
+        if (!r.mnReference && !r.mapReview && !r.trace28?.mapMn) continue;
+        for (const text of [r.mnReference?.mn,r.mnReference?.original,r.mnReference?.attested,r.mapReview?.mn,r.trace28?.mapMn].filter(Boolean)) {
           box.textContent = text;
           if (box.scrollHeight>box.clientHeight+1 || box.scrollWidth>box.clientWidth+1) overflow.push(r.code);
           for (const m of text.matchAll(/[^ ]+/gu)) {
@@ -169,14 +220,17 @@ try {
   // Source text is inert, and only the project and known HTTPS source hosts can be linked.
   assert.equal(await page.evaluate(() => {
     const box = document.createElement('div');
-    for (const u of ['javascript:alert(1)','https://mzt.nmg.gov.cn.example.com','https://user@www.wikidata.org']) {
+    for (const u of ['javascript:alert(1)','https://mzt.nmg.gov.cn.example.com','https://user@www.wikidata.org',
+                     'http://xzqh.org', 'https://xzqh.org.example.com', 'https://user@xzqh.org', 'https://xzqh.org:8080']) {
       link(box,'bad',u);
+      link(box,'bad',u,true);
     }
     add(box,'p','<img onerror="bad">');
     return box.querySelectorAll('img,a').length;
   }),0);
   assert.deepEqual(errors,[]);
-  console.log('OK',rows.length,'records',withRef.length,'regular rows with Mongolian references');
+  console.log('OK',rows.length,'records',withRef.length,'regular rows with Mongolian references',
+              traced.length,'traced',resolved.length,'resolved',unresolved.length,'unresolved');
 } finally {
   await browser.close();
 }

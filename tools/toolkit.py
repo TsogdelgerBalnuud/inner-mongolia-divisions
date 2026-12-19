@@ -140,7 +140,7 @@ def products(meta, rows, regular, read, script_json):
         ref = row['mnReference'] or {}
         mn, form = ref.get('mn'), ref.get('form')
         path = ' / '.join([row['prefecture'], row['county'], row['town'], place or row['name']])
-        ime_form = form if ref.get('ime', True) else '转写待复核'
+        ime_form = form if ref.get('ime', True) else ref.get('imeReason', '转写待复核')
         keys = words(c, place, villages.AS_OF, mn, ime_form, villages.ORIGIN + '/villages.csv',
                      ref.get('url'), ref.get('published') or ref.get('modifiedAt'), path) if place else []
         leaves.append([c, parent, 4, place or row['name'], mn, form, sorted(set(more) - {place}), *keys])

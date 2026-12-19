@@ -1,6 +1,6 @@
 # 内蒙古历年行政区划对照
 
-[名录对照](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html) · [变更公告](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html#notices) · [项目校订](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html#edits) · [单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/history.html)
+[名录对照](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html) · [变更公告](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html#notices) · [项目校订](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html#edits) · [单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.html)
 
 自治区民政厅[乡级以上名录](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/)共取九期。2026-12-19 核对。数据到 2026 年 6 月 30 日，未把半年表当作全年结果。村居资料使用另一套历史统计代码，未纳入这条时间线。
 
@@ -25,9 +25,9 @@
 | 2025-12-31 | 2026-01-13 | 1 | 12 | 103 | 1033 | [名录](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202603/t20260327_2880903.html) |
 | 2026-06-30 | 2026-07-17 | 1 | 12 | 103 | 1033 | [名录](https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html) |
 
-[下载长表 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/history.csv) 每行对应一个时点的一条记录，共 10,284 行。用字符串读取 rawCode 和 code。原始代码 rawCode 在 2018 至 2024 年为九位，之后为六位或九位。比较代码 code 仅将末三位为 000 的九位上级代码去掉末三位。原文中的乡镇数量括注、表格布局空白和移动版重复表已去除，保留原地名字形。
+[下载长表 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.csv) 每行对应一个时点的一条记录，共 10,284 行。用字符串读取 rawCode 和 code。原始代码 rawCode 在 2018 至 2024 年为九位，之后为六位或九位。比较代码 code 仅将末三位为 000 的九位上级代码去掉末三位。原文中的乡镇数量括注、表格布局空白和移动版重复表已去除，保留原地名字形。
 
-[下载 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/history.json) 中 tables 按时点升序排列，rows 元素为 [原码, 中文名称]。notices 包含公告和逐项摘要。两类记录各自保留网址、发布时间、查阅时间和网页 SHA-256。原始网页动态模块可能改变摘要，须分开核对名录内容。
+[下载 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.8.0/history.json) 中 tables 按时点升序排列，rows 元素为 [原码, 中文名称]。notices 包含公告和逐项摘要。两类记录各自保留网址、发布时间、查阅时间和网页 SHA-256。原始网页动态模块可能改变摘要，须分开核对名录内容。
 
 ## 相邻两期差异
 

@@ -55031,5 +55031,738 @@
       }
     ],
     "id": "150821-06e3f1b38e"
+  },
+  {
+    "code": "150802",
+    "url": "https://www.bynesrmtzx.cn/content/202603/17/c458431.html",
+    "title": "临河区：沃土良田处处“新”",
+    "agency": "巴彦淖尔新闻网",
+    "published": "2026-03-17",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "临河农场",
+        "name": "八分场",
+        "locator": "玉米密植精准调控示范区段"
+      },
+      {
+        "town": "狼山农场",
+        "name": "一分场",
+        "locator": "引黄滴灌节水账段"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "分属两个农场的农业生产地点，不能合并或推为完整名录。",
+    "id": "150802-78563a17d7"
+  },
+  {
+    "code": "150802",
+    "url": "https://nmj.bynr.gov.cn/zwdt/dfxx/202504/t20250427_73652.html?senior=true",
+    "title": "临河区：一块地“两片田” 科学套种“双丰收”",
+    "agency": "巴彦淖尔市农牧局",
+    "published": "2025-04-27",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "狼山农场",
+        "name": "八分场",
+        "locator": "套种地块段"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "报道中的套种地点，同一主题不重复计作两份完整名册。",
+    "id": "150802-87fec8eed7"
+  },
+  {
+    "code": "150802",
+    "url": "https://www.bynesrmtzx.cn/content/202505/13/c395531.html",
+    "title": "一块地上“两片田” 科学套种促增收",
+    "agency": "巴彦淖尔新闻网",
+    "published": "2025-05-13",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "狼山农场",
+        "name": "八分场",
+        "locator": "套种地块段"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "报道中的套种地点，同一主题不重复计作两份完整名册。",
+    "id": "150802-873b142a7b"
+  },
+  {
+    "code": "150802",
+    "url": "https://nmj.bynr.gov.cn/zwdt/dfxx/202511/t20251126_75004.html?senior=true",
+    "title": "临河区：农机补贴办理热潮涌动 便民服务获农户点赞",
+    "agency": "巴彦淖尔市农牧局",
+    "published": "2025-11-26",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "狼山农场",
+        "name": "九分场",
+        "locator": "农机补贴办理报道"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "用于核对农场与分场名称，不采集个人信息。",
+    "id": "150802-2b163d9080"
+  },
+  {
+    "code": "150802",
+    "url": "https://nmj.bynr.gov.cn/zwdt/dfxx/202611/t20261111_615993.html",
+    "title": "巴彦淖尔市全域535万亩玉米凭什么近三分之二过吨？",
+    "agency": "巴彦淖尔市农牧局",
+    "published": "2026-11-11",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "临河农场",
+        "name": "六分场",
+        "locator": "260亩核心示范区"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "农业试验地点名称，未列全场分场。",
+    "id": "150802-f9e8a1f596"
+  },
+  {
+    "code": "150802",
+    "url": "https://nmj.bynr.gov.cn/zwdt/dfxx/202605/t20260506_75945.html?senior=true",
+    "title": "精准播种筑根基 密植玉米看禾选种强“种芯”",
+    "agency": "巴彦淖尔市农牧局",
+    "published": "2026-05-06",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "临河农场",
+        "name": "六分场",
+        "locator": "玉米密植看禾选种试验"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "农业试验地点名称，未列全场分场。",
+    "id": "150802-92172781f9"
+  },
+  {
+    "code": "150822",
+    "url": "https://neimenggu.chinatax.gov.cn/nmgzzqswj/msxxgkml_19393/byneswj/hleswj_22811/202511/t20251106_846965.html",
+    "title": "国家税务总局磴口县税务局非正常户公告",
+    "agency": "国家税务总局磴口县税务局",
+    "published": "2025-11-06",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "乌兰布和农场",
+        "name": "三分场",
+        "locator": "公告地址栏"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "仅核对登记地名，未提取个人信息，不推定现行建制。",
+    "id": "150822-5a8755bec6"
+  },
+  {
+    "code": "150822",
+    "url": "https://www.bynesrmtzx.cn/content/202307/19/c321316.html",
+    "title": "打出特色产业牌 走好乡村振兴路",
+    "agency": "巴彦淖尔新闻网",
+    "published": "2023-07-19",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "纳林套海农场公司",
+        "name": "五分场",
+        "locator": "比赛获奖名单段"
+      },
+      {
+        "town": "乌兰布和农场公司",
+        "name": "七分场",
+        "locator": "比赛获奖名单段"
+      },
+      {
+        "town": "乌兰布和农场公司",
+        "name": "四分场",
+        "locator": "比赛获奖名单段"
+      },
+      {
+        "town": "巴彦套海农场公司",
+        "name": "三分场",
+        "locator": "比赛获奖名单段"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "保留报道中的农场公司名称和参赛单位，不能作为现行分场名册。",
+    "id": "150822-f5bdb41dfb"
+  },
+  {
+    "code": "150822",
+    "url": "https://www.forestry.gov.cn/c/www/gkzfzbgg/671408.jhtml",
+    "title": "国林业科学研究院沙漠林业实验中心沙林中心科研实验区基础设施改造项目中标公告",
+    "agency": "国家林业和草原局",
+    "published": "2026-05-19",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "中国林业科学研究院沙漠林业实验中心",
+        "name": "第一实验场",
+        "locator": "第一实验场实习基地改造工程"
+      }
+    ],
+    "checkedOn": "2026-12-19",
+    "note": "保留网页题头原文。科研场所名称，不是村委会。",
+    "id": "150822-26ab7c55f5"
+  },
+  {
+    "code": "150421",
+    "agency": "最高人民检察院",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "巴彦温都尔苏木",
+        "name": "那日苏台嘎查",
+        "locator": "清晨放牧段"
+      }
+    ],
+    "url": "https://www.spp.gov.cn/zdgz/202211/t20221110_592358.shtml",
+    "title": "“聚焦农业文化遗产保护系列报道”之三|草原栖息地的再次启程",
+    "published": "2022-11-10",
+    "checkedOn": "2026-12-19",
+    "note": "转场报道提到23个嘎查，未逐项列名。",
+    "id": "150421-546ad8bfbe"
+  },
+  {
+    "code": "152524",
+    "agency": "苏尼特右旗人民政府办公室",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "朱日和镇",
+        "name": "榆树村",
+        "locator": "光伏项目"
+      },
+      {
+        "town": "朱日和镇",
+        "name": "乌兰村",
+        "locator": "光伏项目"
+      },
+      {
+        "town": "朱日和镇",
+        "name": "哈敦乌苏村",
+        "locator": "光伏项目"
+      },
+      {
+        "town": "赛汉塔拉镇",
+        "name": "巴音杭盖嘎查",
+        "locator": "风电项目"
+      },
+      {
+        "town": "赛汉塔拉镇",
+        "name": "巴音高毕嘎查",
+        "locator": "风电项目"
+      },
+      {
+        "town": "赛汉塔拉镇",
+        "name": "脑敏塔拉嘎查",
+        "locator": "风电项目"
+      }
+    ],
+    "url": "https://www.xlgl.gov.cn/eportal/ui?articleKey=61b3ae026230438687e6ea9e2021b192&columnId=e11717a4cf994e37b58b3aff36497b54&pageId=d359552036244c23b002dd031177d782",
+    "title": "苏尼特右旗人民政府办公室 关于印发《苏尼特右旗防沙治沙和风电光伏一体化工程推进实施方案》的通知",
+    "published": "2024-05-27",
+    "checkedOn": "2026-12-19",
+    "note": "项目范围跨镇。保留“巴音”原字，与统计名称“巴彦”分列。",
+    "id": "152524-ac2b64469b"
+  },
+  {
+    "code": "152524",
+    "agency": "苏尼特右旗人民政府",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "赛汉塔拉镇",
+        "name": "巴彦杭盖嘎查",
+        "locator": "简介首句"
+      }
+    ],
+    "url": "https://www.xlgl.gov.cn/eportal/ui?articleKey=ee89bb0556a242b9bf242f973f32300b&columnId=fecd3c4d15274d74bdc2fc8b819d8463&pageId=695aec256f244ebea6e0e1e372c57e81",
+    "title": "苏尼特右旗“花原游牧文化旅游点”简介",
+    "published": "2025-03-08",
+    "checkedOn": "2026-12-19",
+    "note": "旅游点位置可核一处嘎查。",
+    "id": "152524-e363e2de22"
+  },
+  {
+    "code": "152524",
+    "agency": "内蒙古日报",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "赛汉塔拉镇",
+        "name": "巴润宝拉格嘎查",
+        "locator": "第9版“乌兰牧骑+”惠民演出段"
+      }
+    ],
+    "url": "https://szb.northnews.cn/nmgrb/resfile/2024-09-05/09/nmgrb2024090509.pdf#page=1",
+    "title": "内蒙古日报2024年9月5日第9版（乌兰牧骑惠民演出）",
+    "published": "2024-09-05",
+    "checkedOn": "2026-12-19",
+    "note": "惠民演出地点明确镇名和嘎查名。",
+    "id": "152524-1354de8d11"
+  },
+  {
+    "code": "152524",
+    "agency": "苏尼特右旗人民政府",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "朱日和",
+        "name": "哈敦乌苏村",
+        "locator": "空心村试点"
+      },
+      {
+        "town": "赛汉塔拉镇",
+        "name": "哈登胡舒嘎查",
+        "locator": "户改厕段"
+      },
+      {
+        "town": "赛汉塔拉镇",
+        "name": "巴彦杭盖嘎查",
+        "locator": "户改厕段"
+      }
+    ],
+    "url": "https://www.sntyq.gov.cn/sntyq/gk/xwfbh/2025032510342371842/index.html",
+    "title": "苏尼特右旗召开2024年筑牢我国北方重要生态安全屏障专项工作新闻发布会",
+    "published": "2024-08-12",
+    "checkedOn": "2026-12-19",
+    "note": "发布会举例，空心村试点一处将镇名简写作朱日和。",
+    "id": "152524-d805666023"
+  },
+  {
+    "code": "152524",
+    "agency": "内蒙古党史方志网",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "赛汉塔拉镇",
+        "name": "哈登胡舒嘎查",
+        "locator": "查干敖包庙首句"
+      }
+    ],
+    "url": "https://www.nmgqq.com.cn/xuanchuanjiaoyu/yizhiyiji/xilinguolemeng/2026-11-06/435699.html",
+    "title": "锡林郭勒革命遗址遗迹｜内蒙古早期革命领导人活动地查干敖包庙",
+    "published": "2026-11-06",
+    "checkedOn": "2026-12-19",
+    "note": "革命遗址地理位置写明所在嘎查。",
+    "id": "152524-07564b13eb"
+  },
+  {
+    "code": "152524",
+    "agency": "锡林郭勒盟地情网",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "赛汉塔拉镇",
+        "name": "阿拉坦宝拉格嘎查",
+        "locator": "桂乐松希热地理位置"
+      }
+    ],
+    "url": "https://xmdq.nmgqq.com.cn/dangshiyanjiu/xj/5334.html",
+    "title": "锡林郭勒盟地情网 - 锡林郭勒革命遗址遗迹| 桂乐松希热（杏树滩）、 乌日图高勒庙战斗遗址",
+    "published": "2026-09-10",
+    "checkedOn": "2026-12-19",
+    "note": "桂乐松希热位置写阿拉坦宝拉格，另有公示写阿拉腾宝拉格。",
+    "id": "152524-42932b35ab"
+  },
+  {
+    "code": "152524",
+    "agency": "锡盟委宣传部（太仆寺旗人民政府转载）",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "赛汉塔拉镇",
+        "name": "哈登胡舒嘎查",
+        "locator": "苏尼特右旗分项"
+      },
+      {
+        "town": "朱日和镇",
+        "name": "额很乌苏村",
+        "locator": "苏尼特右旗分项"
+      },
+      {
+        "town": "赛罕乌力吉苏木",
+        "name": "额很乌苏嘎查",
+        "locator": "苏尼特右旗分项"
+      }
+    ],
+    "url": "https://www.tpsq.gov.cn/tpsq/ztzl/gdzt/tpsqtpgjzt/52f6795f8776428c9d16842435c3abf4/index.html",
+    "title": "锡盟委宣传部关于对全盟“最美扶贫干部”和 “致富带头人”候选名单公示的通知",
+    "published": "2019-03-29",
+    "checkedOn": "2026-12-19",
+    "note": "朱日和镇额很乌苏村、赛罕乌力吉苏木额很乌苏嘎查在同页分列，不能按同名互补。",
+    "id": "152524-6fd3a3e2ce"
+  },
+  {
+    "code": "152524",
+    "agency": "锡林郭勒盟林业和草原局",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "朱日和镇",
+        "name": "巴彦高勒嘎查",
+        "locator": "首段"
+      }
+    ],
+    "url": "https://lcj.xlgl.gov.cn/lcj/lcdt/mnyw/2026120415221289904/index.html",
+    "title": "锡林郭勒盟：宪法宣传进牧区 法治清风润民心",
+    "published": "2026-12-04",
+    "checkedOn": "2026-12-19",
+    "note": "宣传活动地点。",
+    "id": "152524-1232abca94"
+  },
+  {
+    "code": "152524",
+    "agency": "苏尼特右旗人民政府",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "赛汉塔拉镇",
+        "name": "都呼木嘎查",
+        "locator": "赛汉塔拉镇条"
+      },
+      {
+        "town": "朱日和镇",
+        "name": "巴彦塔拉嘎查",
+        "locator": "朱日和镇条"
+      },
+      {
+        "town": "朱日和镇",
+        "name": "查干乌拉嘎查",
+        "locator": "2017至2019年扶贫计划"
+      },
+      {
+        "town": "朱日和镇",
+        "name": "巴彦高勒嘎查",
+        "locator": "朱日和镇巴彦高勒与桑宝拉格苏木巴彦淖尔并列处"
+      }
+    ],
+    "url": "https://www.sntyq.gov.cn/sntyq/sj/czsj/2025011615380458212/index.html",
+    "title": "苏尼特右旗关于2016年本级财政决算和2017年上半年预算执行情况的报告",
+    "published": "2017-10-10",
+    "checkedOn": "2026-12-19",
+    "note": "历史决算举例。查干乌拉两份计划并列，第一份写朱日和镇，第二份作朱和镇。",
+    "id": "152524-abce60d758"
+  },
+  {
+    "code": "152525",
+    "agency": "锡林浩特市人民政府",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "满都宝力格镇",
+        "name": "浩勒宝嘎查",
+        "locator": "家庭牧场段"
+      }
+    ],
+    "url": "https://www.xilinhaote.gov.cn/eportal/ui?articleKey=eb97579d79864a848f032b726ee23a0b&columnId=fbbcde981d6a49a0b6330218c41599eb&pageId=d0852b6bbaaa4031b97493c643f1e6a0",
+    "title": "〖考察学习〗朝克乌拉苏木赴东乌珠穆沁旗考察学习",
+    "published": "2025-03-10",
+    "checkedOn": "2026-12-19",
+    "note": "考察报道的镇名作满都宝力格镇。",
+    "id": "152525-e7dbb6c930"
+  },
+  {
+    "code": "150421",
+    "agency": "中国人民银行赤峰市中心支行",
+    "asOf": "2020-09-27",
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "巴彦温都尔苏木",
+        "name": "阿日户布嘎查委员会",
+        "locator": "第35项"
+      }
+    ],
+    "url": "https://huhehaote.pbc.gov.cn/huhehaote/129797/129815/129818/5482995/2025080511173175295/2023082915423795704.pdf#page=3",
+    "title": "中国人民银行赤峰市中心支行行政许可信息公示表",
+    "published": null,
+    "checkedOn": "2026-12-19",
+    "note": "表头落款2020年9月27日，未核到网页发布日期。另见第75项巴林右旗和日木图村，与阿旗和日木嘎查无关。",
+    "id": "150421-42e7956356"
+  },
+  {
+    "code": "150421",
+    "agency": "扎嘎斯台镇人民政府（内蒙古自治区政府采购网）",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "扎嘎斯台镇",
+        "name": "查干诺尔嘎查",
+        "locator": "封面与第一章项目名称"
+      }
+    ],
+    "url": "https://www.ccgp-neimenggu.gov.cn/gpx-bid-file/150421/gpx-tender/2022/6/28/402881cd8140d59d0181a8463c21544f.pdf?accessCode=ca2e3bc3ca3865c5750e8c383416cc98#page=2",
+    "title": "扎嘎斯台镇查干诺尔嘎查人居环境整治项目竞争性磋商文件",
+    "published": null,
+    "checkedOn": "2026-12-19",
+    "note": "2022年6月竞争性磋商文件的项目地。封面未标日。",
+    "id": "150421-292362015b"
+  },
+  {
+    "code": "152525",
+    "agency": "东乌珠穆沁旗人民政府",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "names": [
+      {
+        "town": "满都宝力格镇",
+        "name": "浩勒宝嘎查",
+        "locator": "PDF第36页"
+      },
+      {
+        "town": "满都宝力格镇",
+        "name": "巴彦布日德嘎查",
+        "locator": "PDF第48页"
+      }
+    ],
+    "url": "https://www.dwq.gov.cn/dwq/zwgk/zfgb/2021nd3q%28zd9q%29/zfwj/2022090517193835548/2024042409051258028.pdf#page=48",
+    "title": "东乌珠穆沁旗国民经济和社会发展第十四个五年规划和二〇三五年远景目标纲要",
+    "published": null,
+    "checkedOn": "2026-12-19",
+    "note": "纲要封面为2021年6月。规划举例，巴彦布日德与机具表巴彦布日都异写并存。",
+    "id": "152525-44ea83f854"
+  },
+  {
+    "code": "150223",
+    "title": "内蒙古宣讲十九大：蒙古包里春意浓 草原深处党旗红",
+    "url": "https://www.nm.jcy.gov.cn/xwzx/qnyw/201712/t20171213_2119883.shtml",
+    "agency": "内蒙古自治区人民检察院（人民网内蒙古频道）",
+    "published": "2017-12-13",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "checkedOn": "2026-12-19",
+    "note": "宣讲地点仅供历史用名比对。",
+    "names": [
+      {
+        "town": "满都拉镇",
+        "name": "巴音哈拉嘎查",
+        "locator": "距边境线8公里的宣讲地点"
+      }
+    ],
+    "id": "150223-b17920a632"
+  },
+  {
+    "code": "150223",
+    "title": "潘志荣：牧民心中的检察官“安达”",
+    "url": "https://www.nm.jcy.gov.cn/dwjs1/ztjy/xpzrtzxx/mtbd1/201603/t20160317_1766140.shtml",
+    "agency": "内蒙古自治区人民检察院（包头日报）",
+    "published": "2016-03-17",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "checkedOn": "2026-12-19",
+    "note": "保留报道原写，暂未据此合并巴音敖包。",
+    "names": [
+      {
+        "town": "巴音花镇",
+        "name": "白彦敖包嘎查",
+        "locator": "巡访草场承包诉求段"
+      }
+    ],
+    "id": "150223-7439d1949d"
+  },
+  {
+    "code": "150223",
+    "title": "一张“草票”开启的生态价值转化新路径",
+    "url": "https://www.forestry.gov.cn/c/www/ggzyxx/630709.jhtml",
+    "agency": "国家林业和草原局",
+    "published": "2025-06-22",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "checkedOn": "2026-12-19",
+    "note": "可核实一处牧户所在嘎查。",
+    "names": [
+      {
+        "town": "达尔汗苏木",
+        "name": "阿拉腾图格嘎查",
+        "locator": "牧民家住达茂旗达尔汗苏木段"
+      }
+    ],
+    "id": "150223-5297f0ed20"
+  },
+  {
+    "code": "150625",
+    "title": "北疆沃野崛起产业“矩阵”",
+    "url": "https://szb.northnews.cn/nmgrb/html/2025-04/22/content_51627_255754.htm",
+    "agency": "内蒙古日报",
+    "published": "2025-04-22",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "checkedOn": "2026-12-19",
+    "note": "报道中牧户所在嘎查，仅核所述原名。",
+    "names": [
+      {
+        "town": "伊和乌素苏木",
+        "name": "敖楞布拉格嘎查",
+        "locator": "伊和乌素苏木草原、牧民羊舍段"
+      }
+    ],
+    "id": "150625-1ab2276a4b"
+  },
+  {
+    "code": "150625",
+    "title": "可是火红了！伊和乌素苏木首届牧民冬储肉食文化节",
+    "url": "https://nxw.org.cn/webnews/a/f/b/h/content_174080.shtml",
+    "agency": "暖新闻",
+    "published": "2024-12-03",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "checkedOn": "2026-12-19",
+    "note": "仅记录文化节举办地。",
+    "names": [
+      {
+        "town": "伊和乌素苏木",
+        "name": "敖楞布拉格嘎查",
+        "locator": "开头举办地与冬储签约段"
+      }
+    ],
+    "id": "150625-40e6591736"
+  },
+  {
+    "code": "150625",
+    "title": "让“铁姑娘”品质广为传承",
+    "url": "https://szb.northnews.cn/nmgrb/resfile/2024-04-03/08/nmgrb2024040308.pdf#page=1",
+    "agency": "内蒙古日报",
+    "published": "2024-04-03",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "checkedOn": "2026-12-19",
+    "note": "本文提到12个嘎查、2个社区，未列全名单。",
+    "names": [
+      {
+        "town": "伊和乌素苏木",
+        "name": "敖楞布拉格嘎查",
+        "locator": "第8版报道开头，事迹报告会举办地"
+      }
+    ],
+    "id": "150625-af1bdecaa0"
+  },
+  {
+    "code": "150625",
+    "title": "改良项目让荒漠化草原重现生机",
+    "url": "https://www.nmgsb.com.cn/system/yaowen/2024/0H5152c2024.html",
+    "agency": "内蒙古经济网（内蒙古日报）",
+    "published": "2024-07-25",
+    "asOf": null,
+    "scope": "局部名单",
+    "count": null,
+    "checkedOn": "2026-12-19",
+    "note": "与报道所述苏木的草牧场改良情况对照，保留希日摩仁、乌日更原写。",
+    "names": [
+      {
+        "town": "伊和乌素苏木",
+        "name": "希日摩仁嘎查",
+        "locator": "开头草牧场改良项目"
+      },
+      {
+        "town": "伊和乌素苏木",
+        "name": "哈夏图嘎查",
+        "locator": "牧户草牧场段"
+      },
+      {
+        "town": "伊和乌素苏木",
+        "name": "巴音孟和嘎查",
+        "locator": "驼奶收入段"
+      },
+      {
+        "town": "伊和乌素苏木",
+        "name": "乌日更嘎查",
+        "locator": "牧草试种段"
+      }
+    ],
+    "id": "150625-f39d1e558f"
+  },
+  {
+    "code": "150821",
+    "url": "https://www.saac.gov.cn/daj/c100179/202607/2f884ae17309489a9f89cc4070c8e086.shtml",
+    "agency": "国家档案局",
+    "title": "内蒙古五原 开展村级“两委”换届档案专项指导",
+    "published": "2026-07-07",
+    "checkedOn": "2026-12-19",
+    "asOf": null,
+    "scope": "数量",
+    "count": 117,
+    "names": [],
+    "note": "换届档案业务指导覆盖全县9个乡镇、117个行政村及12个社区。未分列荣丰六村，不能据此认定其所属或统计代码变化。",
+    "id": "150821-78f1ee91e3"
+  },
+  {
+    "code": "152501",
+    "url": "https://www.elht.gov.cn/c/2025-08-06/109445.shtml",
+    "agency": "二连浩特市人民政府网站",
+    "title": "关于2025年二连浩特市格日勒敖都苏木赛乌素嘎查污水管网以工代赈项目相关情况的公示",
+    "published": "2025-08-06",
+    "asOf": "2025",
+    "checkedOn": "2026-12-19",
+    "scope": "局部名单",
+    "names": [
+      {
+        "town": "格日勒敖都苏木",
+        "name": "赛乌素嘎查",
+        "locator": "第二项项目建设地点"
+      }
+    ],
+    "note": "项目所在地。2026年蒙古文民生实事资料也列此地污水管网建设，两个来源分别保存。",
+    "id": "152501-6d8d51f758"
   }
 ]

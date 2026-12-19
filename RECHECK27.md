@@ -1,5 +1,7 @@
 # 24 个单位逐乡复查 · v2.7.0
 
+> 以下为当时的核查结果。最新进度见 [v2.8.0 逐名核查](TRACE28.md)。
+
 [按地区下载 Excel](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#review) · [逐乡记录](data/town-revisit.json) · [逐村明细](data/places-revisit.csv) · [地图复查](data/onon-revisit.csv) · [上轮记录](REVISIT.md)
 
 2026-12-19 查阅。沿用 v2.6.0 的 24 个统计乡级单位、207 条历史嘎查村记录。含农场、实验场和办事处。底表截至 2023-06-30，未改动原名、代码和隶属关系。

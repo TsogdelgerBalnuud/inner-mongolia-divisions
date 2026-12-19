@@ -287,6 +287,9 @@ def village_products(meta, rows):
     audit = json.loads(read('source/references/county-audit.json'))
     township_checks = json.loads(read('source/references/town-audit.json'))
     counties, stats, cohort, exports = village_review.review(rows, regular, documents, audit, township_checks, url_host)
+    trace, exports['data/trace-112.csv'] = village_review.trace_products(
+        json.loads(read('source/references/trace-112.json')), by_code, cohort, url_host)
+    exports['data/trace-112.json'] = encode(trace)
     exports['data/onon-revisit.csv'] = village_review.csv_data(
         ['2023统计代码', '地名或检索名', '统计乡名', '当次查询词', '首屏核对结果', '地图入口', '条目更新日', '查阅日'],
         [[s['code'], s['placeName'], by_code[s['code']]['town'], s['query'], s['result'],
@@ -327,7 +330,8 @@ def village_products(meta, rows):
     template = read('tools/village-viewer.html')
     entries = shared_entries(meta)
     entries.update(COUNTIES=script_json({g['code']: g['scope'] for g in counties}),
-                   VILLAGES=script_json(records), PARENTS=script_json({r['code']: r['mn'] for r in rows}))
+                   VILLAGES=script_json(records), TRACE_SOURCES=script_json(trace['sources']),
+                   PARENTS=script_json({r['code']: r['mn'] for r in rows}))
     return summary, {
         **exports,
         'docs/batch.html': fill_template(read('tools/batch-viewer.html'), {

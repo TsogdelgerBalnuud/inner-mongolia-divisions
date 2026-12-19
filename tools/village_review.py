@@ -95,6 +95,44 @@ def validate_source(doc, url_host):
         require(item['name'].strip() and item['locator'] and isinstance(item['town'], str), f'{code} 缺地名定位')
 
 
+def trace_products(review, by_code, cohort, url_host):
+    """Keep the v2.7 gaps stable even after their Mongolian references are found."""
+    towns = {t['code'] for t in cohort if t.get('review28') == '2.8.0'}
+    items, sources = review['items'], review['sources']
+    require(len(towns) == 24 and len(items) == 112, '逐名核查范围有误')
+    require(set(sources) == {u for t in items.values() for u in t['urls']}, '逐名核查网址未登记或有多余登记')
+    rows, flat = [], []
+    for code, t in sorted(items.items()):
+        r = by_code[code]
+        checked = date.fromisoformat(t['checkedOn'])
+        require(code[:9] in towns and r['kind'] != '居委会' and t['note'] and t['mapNote']
+                and t['mapQuery'] and t['queries'] and all(q.strip() for q in t['queries'])
+                and t['urls'] and len(set(t['urls'])) == len(t['urls']), f'{code} 核查资料不全')
+        require(not t['mapMn'] or village_mn.NAME.fullmatch(t['mapMn'].replace(' ', '᠎')),
+                f'{code} 地图原字异常')
+        for u in t['urls']:
+            s = sources[u]
+            require(valid_url(u, url_host) and s['title'] and
+                    (not s['published'] or date.fromisoformat(s['published']) <= checked),
+                    f'{code} 资料日期或地址异常')
+        r['trace28'] = t
+        ref = r['mnReference'] or {}
+        row = {k: r[k] for k in ('code', 'prefecture', 'county', 'town', 'name', 'placeName',
+                                  'committeeName', 'mnReference')}
+        row.update(t, mapUrl=r['mapReview']['url'], mapPublished=None)
+        rows.append(row)
+        flat.append([code, r['prefecture'], r['county'], r['town'], r['name'], r['placeName'],
+                     r['committeeName'], '已补参考' if ref else '待补', ref.get('mn'), ref.get('form'),
+                     ref.get('url'), ref.get('published'), ' | '.join(t['queries']), t['note'],
+                     ' | '.join(t['urls']), ' | '.join(sources[u]['published'] or '未注明' for u in t['urls']),
+                     t['mapQuery'], t['mapNote'], t['mapMn'], row['mapUrl'], None, t['checkedOn']])
+    fields = ['2023统计代码', '盟市', '旗县区', '2023统计乡级名称', '底表原称', '地名', '机构名',
+              '蒙古文进度', '蒙古文参考', '写法范围', '蒙古文出处', '蒙古文出处发布日期', '检索词或转写检索片段',
+              '查证说明', '资料网址', '网页发布日期（按网址顺序）', 'ONON检索词', 'ONON首屏核对',
+              '另录地图标注（仅线索）', '地图入口', '地图条目更新日', '查阅日']
+    return {'baseline': '2.7.0', 'items': rows, 'sources': sources}, csv_data(fields, flat)
+
+
 def enrich(regular, refs, local, checks, url_host, searches):
     by_code = {r['code']: r for r in regular}
     for r in regular:
@@ -112,6 +150,7 @@ def enrich(regular, refs, local, checks, url_host, searches):
                 and ref['kind'] == '地方政府蒙古文用例' and ref['form'] in ('含通名', '专名参考', '分场名参考', '社区名参考')
                 and url_host(ref['url']).endswith('.gov.cn') and ref['note'] and ref['field']
                 and ref.get('ime', False) is False
+                and ('imeReason' not in ref or (ref.get('ime') is False and ref['imeReason'] == '同名归属待复核'))
                 and ref['encoding'] in ('Unicode', '蒙科立转写')
                 and re.fullmatch('[0-9a-f]{64}', ref['pageSha256'])
                 and date.fromisoformat(ref['published']) <= date.fromisoformat(ref['retrieved']),
@@ -121,8 +160,8 @@ def enrich(regular, refs, local, checks, url_host, searches):
                 f'{c} 蒙古文或间隔异常')
         if ref['form'] == '专名参考':
             require(r['kind'] == '嘎查' and ref['attested'].startswith(raw + ' ')
-                    and re.fullmatch(r'ᠭᠠᠴᠠᠭ᠋?ᠠᠨ[᠎ ](?:ᠤ᠋?|ᠳᠠᠬᠢ)', ref['attested'].rsplit(' ', 1)[-1]),
-                    f'{c} 缺少原文属格或处所形式')
+                    and re.fullmatch(r'ᠭᠠᠴᠠᠭ᠋?ᠠᠨ[᠎ ](?:ᠤ᠋?|ᠳᠠᠬᠢ|ᠳᠤ)', ref['attested'].rsplit(' ', 1)[-1]),
+                    f'{c} 缺少原文属格、与位格或处所形式')
         if ref['form'] == '分场名参考':
             require(re.fullmatch(r'[一二三四五六七八九十]+分场村', r['placeName'])
                     and ref['attested'].endswith(' ' + raw)
@@ -326,6 +365,14 @@ def town_audit(towns, others, counties, checks, url_host):
             progress.append(base + [None] * len(AUDIT_FIELDS))
             continue
         a = entries[code].copy()
+        if a.get('review28'):
+            require(a.get('review27') == '2.7.0' and a['review28'] == '2.8.0'
+                    and all(sources[k]['code'] == county for k in a['countySources28']),
+                    f'{code} 逐名核查旗县资料不符')
+            for s in a['support28']:
+                require(s['code'] == code and s['title'] and s['note'] and valid_url(s['url'], url_host)
+                        and (not s['published'] or date.fromisoformat(s['published']) <= date.fromisoformat(s['checkedOn'])),
+                        f'{code} 补充出处不完整')
         if a.get('review27'):
             require(a.get('review26') == '2.6.0' and a['review27'] == '2.7.0'
                     and all(sources[k]['code'] == county for k in a['countySources27']),

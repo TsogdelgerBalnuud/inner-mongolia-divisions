@@ -4,7 +4,7 @@ export interface Reference {
   readonly original?: string
   readonly attested?: string
   readonly kind: 'OpenStreetMap' | 'Wikidata' | '内蒙古自治区民政厅' | '地方政府蒙古文用例'
-  readonly form: '专名参考' | '含通名'
+  readonly form: '专名参考' | '含通名' | '分场名参考' | '社区名参考'
   readonly url: string
   readonly field: string
   readonly town: string
@@ -18,6 +18,7 @@ export interface Reference {
   readonly encoding?: string
   readonly pageSha256?: string
   readonly ime?: false
+  readonly imeReason?: string
 }
 export interface MapReview {
   readonly query: string
@@ -40,7 +41,24 @@ export interface CommitteeUsage {
   readonly checkedOn: string
   readonly evidence: string
 }
+export interface NameReview {
+  readonly checkedOn: string
+  readonly queries: readonly string[]
+  readonly urls: readonly string[]
+  readonly note: string
+  readonly mapQuery: string
+  readonly mapNote: string
+  readonly mapMn: string | null
+}
 export interface Village {
+  readonly trace28?: NameReview
+  readonly mapSearches?: readonly {
+    readonly code: string
+    readonly placeName: string
+    readonly query: string
+    readonly result: string
+    readonly checkedOn: string
+  }[]
   readonly observedCommittees: readonly CommitteeUsage[]
   readonly placeName: string | null
   readonly committeeName: string | null

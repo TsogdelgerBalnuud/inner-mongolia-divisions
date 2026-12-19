@@ -74,7 +74,7 @@ class ToolkitTests(unittest.TestCase):
                          '6dc426a6a7c0bac23a29e5905ccf5ea63470614974d6f088ee3a7522564e8bd6')
         self.assertEqual(codes, [r['2023统计乡级代码'] for r in self.csv('town-revisit')])
         self.assertTrue(all(t['review27'] == '2.7.0' for t in towns))
-        self.assertEqual(sum(t['mnCount'] for t in towns), 95)
+        self.assertEqual(sum(t['mnCount'] for t in towns), 101)
         ma = next(r['mnList'] for r in towns if r['code'] == '150223107')
         self.assertEqual((ma['count'], len(ma['attestedNames'])), (7, 8))
         self.assertEqual(len(self.csv('onon-revisit')), 92)
@@ -91,6 +91,38 @@ class ToolkitTests(unittest.TestCase):
         for t in towns:
             group = [r for r in rows if r['2023统计代码'].startswith(t['code'])]
             self.assertEqual(sum(bool(r['蒙古文参考']) for r in group), t['mnCount'])
+
+    def test_trace_112(self):
+        review = json.loads(self.files['data/trace-112.json'])
+        flat = self.csv('trace-112')
+        items = review['items']
+        codes = [r['code'] for r in items]
+        self.assertEqual(review['baseline'], '2.7.0')
+        self.assertEqual(codes, [r['2023统计代码'] for r in flat])
+        self.assertEqual(hashlib.sha256(''.join(codes).encode()).hexdigest(),
+                         '8363159a569f841e5c728b99ae026826016eb5658f04f449375ce2f689b66211')
+        by_code = {r['code']: r for r in json.loads(self.files['data/villages.json'])}
+        self.assertEqual(set(codes), {c for c, r in by_code.items() if r.get('trace28')})
+        self.assertEqual(sum(bool(r['mnReference']) for r in items), 6)
+        self.assertEqual({r['code'] for r in items if r['mapMn']},
+                         {'150822404200', '150822404202', '150822404205'})
+        for r, row in zip(items, flat):
+            original = by_code[r['code']]
+            self.assertEqual(original['mnReference'], r['mnReference'])
+            self.assertEqual(row['蒙古文参考'], (original['mnReference'] or {}).get('mn', ''))
+            self.assertEqual(row['资料网址'].split(' | '), r['urls'])
+            self.assertEqual(row['网页发布日期（按网址顺序）'].split(' | '),
+                             [review['sources'][u]['published'] or '未注明' for u in r['urls']])
+            self.assertIsNone(r['mapPublished'])
+            if r['mapMn']:
+                self.assertFalse(r['mnReference'])
+                self.assertIn('分场', r['mapQuery'])
+        self.assertIsNone(by_code['150822401206']['placeName'])
+        for code in ['152524100201', '152524100205']:
+            ref = by_code[code]['mnReference']
+            self.assertEqual(ref['form'], '专名参考')
+            self.assertTrue(ref['attested'].endswith('ᠳᠤ'))
+            self.assertNotIn('ᠭᠠᠴᠠ', ref['mn'])
 
     def test_picker_zip(self):
         with zipfile.ZipFile(io.BytesIO(self.files['data/diming-picker.zip'])) as bundle:
@@ -113,6 +145,8 @@ class ToolkitTests(unittest.TestCase):
                 self.assertEqual(r['地名'], v['placeName'])
                 mn = v['mnReference'] or {}
                 self.assertEqual(r['蒙古文输出'], mn['mn'] if mn.get('form') == '含通名' and mn.get('ime', True) else '')
+                if r['代码'] == '150625200211':
+                    self.assertEqual(r['蒙古文依据范围'], '同名归属待复核')
                 if r['代码'] == '150223213206':
                     self.assertEqual(r['蒙古文输出'], '')
                     self.assertEqual(r['蒙古文依据范围'], '转写待复核')

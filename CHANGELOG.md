@@ -1,5 +1,11 @@
 # 更新记录
 
+## v2.8.0 · 2026-12-19
+
+- [112 条逐名核查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#trace)可直接筛选已补和待补，保留检索词、原文网址、网页日期、取舍和 ONON 首屏结果。新增 trace-112.csv 和 trace-112.json。
+- 24 个单位的 207 条历史记录已有 101 条蒙古文参考。补入杭锦旗 1 条、苏尼特右旗 5 条，仍缺 106 条。纳林套海 3 个分场另存地图标注。未新增可确认的完整现行名册。
+- 批次外新增 5 条，全库 13,905 条常规村居共有 1,172 条蒙古文参考。中文资料增至 1,340 组，原载称谓和 2023 年统计快照分开。词库蒙古文输出增加 4 条。
+
 ## v2.7.0 · 2026-12-19
 
 - [蒙古文间隔检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/spacing.html)支持多行、竖排预览、码位定位、建议稿与 CSV。[历年区划对照](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html)覆盖 2018 至 2026 年九期中文名录，另列六份变更公告和项目校订。
