@@ -20,7 +20,7 @@
     "mainManifestUrl": "https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/data/manifest.json",
     "mode": "manual-review",
     "schedule": "17 2 1 * *",
-    "note": "每月 1 日北京时间 10:17 计划检查上游，运行记录见 Actions。按公告和纠错线索人工核实后发布。",
+    "note": "每月 1 日北京时间 10:17 计划检查上游。云端访问部分政府网站可能受限。未完成时请另行复查。仅提示差异，由维护者核实后发布。",
     "scheduleTimeZone": "UTC",
     "monitorUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/actions/workflows/monitor.yml"
   },
@@ -32,7 +32,7 @@
     "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html",
     "indexUrl": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/",
     "announcementsUrl": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/",
-    "checkedAt": "2026-12-19T01:50:24+08:00",
+    "checkedAt": "2026-12-19T12:58:41+08:00",
     "pageSha256": "8305105e4ecb691509447e6bd7ec808df8c00e364bf0520e2762f2629e141711",
     "matchedNamesAndCodes": 1149,
     "note": "核对时栏目所列最新乡级以上完整名录。变更公告单独查阅。"
@@ -41,7 +41,7 @@
     "government": {
       "regionalPageUrl": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
       "regionalPagePublished": "2026-06-26",
-      "regionalPageCheckedAt": "2026-12-19T01:50:22+08:00",
+      "regionalPageCheckedAt": "2026-12-19T12:58:41+08:00",
       "portalUrl": "https://mgl.nmg.gov.cn/U_index.html",
       "seatReferenceUrl": "https://www.nmg.gov.cn/asnmg/yxnmg/xzqh/",
       "entries": 904,
@@ -184,5 +184,168 @@
       "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.0.0",
       "manifestSha256": "e18d23fdb94f9eb16efc3675712852f5ab6fcdb56db3894b61bc125441e43495"
     }
-  ]
+  ],
+  "verification": {
+    "date": "2026-12-19",
+    "githubActions": {
+      "run": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/actions/runs/50446123563",
+      "result": "incomplete",
+      "checked": [
+        "https://www.wikidata.org/wiki/Q11147603",
+        "https://www.wikidata.org/wiki/Q11148379",
+        "https://www.openstreetmap.org/relation/5660539",
+        "https://www.openstreetmap.org/relation/5661673"
+      ],
+      "unavailable": [
+        {
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/",
+          "httpStatus": 403
+        },
+        {
+          "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+          "httpStatus": 420
+        },
+        {
+          "url": "http://mgl.ybs.gov.cn//1B452/1B4522/2026/10/22/03dc094235af959cf8af23b31710f1b4.html",
+          "httpStatus": 420
+        },
+        {
+          "url": "http://mgl.ybs.gov.cn//1B452/1B4522/2026/6/5/7ae2fc75d3d7adc5e3f228c19095956a.html",
+          "httpStatus": 420
+        }
+      ],
+      "note": "根据运行摘要记录。云端六个政府网页无法访问，须看同日独立的本地复核。抽样仅验证当时链接可达。"
+    },
+    "localWithSample": {
+      "checkedAt": "2026-12-19T12:56:21+08:00",
+      "asOf": "2026-06-30",
+      "version": "2.0.0",
+      "checks": [
+        {
+          "task": "民政厅区划地名栏目",
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/",
+          "latest": {
+            "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html",
+            "title": "2026年6月内蒙古自治区乡级以上行政区划名称及代码",
+            "published": "2026-07-17"
+          },
+          "articles": 11
+        },
+        {
+          "task": "基准区划表",
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html",
+          "count": 1149,
+          "differences": 0,
+          "sha256": "8305105e4ecb691509447e6bd7ec808df8c00e364bf0520e2762f2629e141711"
+        },
+        {
+          "task": "变更公告栏目",
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/",
+          "articles": 12,
+          "latest": {
+            "url": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/202501/t20250115_2653562.html",
+            "title": "2024年内蒙古自治区乡级行政区划变更公告（2）",
+            "published": "2025-01-15"
+          },
+          "sha256": "232cd4ec0dd7fd0ee113d48e39f277494ad8ef6799ed3bb5e015fe3b58d9797f"
+        },
+        {
+          "task": "自治区政府蒙古文区划页",
+          "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+          "excerpts": 116,
+          "found": 116,
+          "sha256": "c4d769da1b47fdc419c060d136d2bf054c142dc507547232fbc916c546bfe942"
+        },
+        {
+          "task": "来源抽样，仅检查可访问性",
+          "url": "http://mgl.ybs.gov.cn//1B452/1B4522/2026/10/22/03dc094235af959cf8af23b31710f1b4.html",
+          "bytesRead": 2048
+        },
+        {
+          "task": "来源抽样，仅检查可访问性",
+          "url": "https://www.wikidata.org/wiki/Q11147603",
+          "bytesRead": 2048
+        },
+        {
+          "task": "来源抽样，仅检查可访问性",
+          "url": "http://mgl.ybs.gov.cn//1B452/1B4522/2026/6/5/7ae2fc75d3d7adc5e3f228c19095956a.html",
+          "bytesRead": 2048
+        },
+        {
+          "task": "来源抽样，仅检查可访问性",
+          "url": "https://www.wikidata.org/wiki/Q11148379",
+          "bytesRead": 2048
+        }
+      ],
+      "changes": [],
+      "unavailable": [
+        {
+          "task": "来源抽样，仅检查可访问性",
+          "url": "https://www.openstreetmap.org/relation/5660539",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+        },
+        {
+          "task": "来源抽样，仅检查可访问性",
+          "url": "https://www.openstreetmap.org/relation/5661673",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>"
+        }
+      ],
+      "sampled": 6,
+      "exitCode": 2
+    },
+    "localOfficial": {
+      "checkedAt": "2026-12-19T12:58:41+08:00",
+      "asOf": "2026-06-30",
+      "version": "2.0.0",
+      "checks": [
+        {
+          "task": "民政厅区划地名栏目",
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/",
+          "latest": {
+            "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html",
+            "title": "2026年6月内蒙古自治区乡级以上行政区划名称及代码",
+            "published": "2026-07-17"
+          },
+          "articles": 11
+        },
+        {
+          "task": "基准区划表",
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/qhdm/202607/t20260717_2929989.html",
+          "count": 1149,
+          "differences": 0,
+          "sha256": "8305105e4ecb691509447e6bd7ec808df8c00e364bf0520e2762f2629e141711"
+        },
+        {
+          "task": "变更公告栏目",
+          "url": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/",
+          "articles": 12,
+          "latest": {
+            "url": "https://mzt.nmg.gov.cn/zwgk/gsga/xzqhbggg/202501/t20250115_2653562.html",
+            "title": "2024年内蒙古自治区乡级行政区划变更公告（2）",
+            "published": "2025-01-15"
+          },
+          "sha256": "232cd4ec0dd7fd0ee113d48e39f277494ad8ef6799ed3bb5e015fe3b58d9797f"
+        },
+        {
+          "task": "自治区政府蒙古文区划页",
+          "url": "https://mgl.nmg.gov.cn//A01A01A44/A01A01A44A01/2026/6/26/46f08eb333e0efb2cb76dc2da8972d76.html",
+          "excerpts": 116,
+          "found": 116,
+          "sha256": "c4d769da1b47fdc419c060d136d2bf054c142dc507547232fbc916c546bfe942"
+        }
+      ],
+      "changes": [],
+      "unavailable": [],
+      "sampled": 0,
+      "exitCode": 0
+    }
+  }
 }

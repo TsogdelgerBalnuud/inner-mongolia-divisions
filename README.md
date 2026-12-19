@@ -38,7 +38,9 @@
 | 历史村居及蒙古文参考 | [固定中文归档](https://github.com/modood/Administrative-divisions-of-China/tree/c49d495b40ac73eb1a66f6eeae5f8fd10696f035) · [民政厅、地图及维基来源](VILLAGES.md) | 2023-06-30 统计快照，2026-12-19 复核。村级地图资料同步至 2026-12-19 08:42:34 |
 | 项目校订 | [逐条来源及取舍](data/full.json) · [更新记录](CHANGELOG.md) | 内部审阅表日期为 2026-10-13，蒙古文校订于 **2026-12-19** |
 
-2026-12-19 01:50 复查民政厅栏目，最新完整表仍为上述六月版，1,149 组中文名和代码均一致。**按上游公告和纠错线索人工核实后更新，无固定周期。** 计划每月 1 日北京时间 10:17 [检查上游](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/actions/workflows/monitor.yml)，只生成报告，校订稿由维护者复核后更新。
+2026-12-19 12:58 在本地复查民政厅栏目，最新完整表仍为上述六月版。1,149 组中文名和代码均一致，自治区蒙古文区划页仍可核到 116 项摘录。**按上游公告和纠错线索人工核实后更新，无固定周期。** 计划每月 1 日北京时间 10:17 [检查上游](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/actions/workflows/monitor.yml)，只生成报告，校订稿由维护者复核后更新。
+
+**监测范围**　[本次云端检查](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/actions/runs/50446123563)可读取维基数据和地图抽样，6 个政府网址返回 HTTP 403 或 420。这 6 个网址在本地均可访问。两条地图链接在本地连接失败。[实测记录](upstream.json)的 `verification` 分开保存结果。云端检查不完整时，请按[维护指南](CONTRIBUTING.md#上游监测与资料更新)复查。
 
 **乡级以上蒙古文是项目选用稿，不代表官方审定。** 680 条有政府出处可查，其中 336 条能在统一历史分隔符后与政府 Unicode 原文逐字对应。6 条尚未找到可直接采用的公开蒙古文全称。查阅[来源、选择标准与例外](SOURCES.md)，或在网页展开“核对各来源原文”。
 
