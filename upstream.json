@@ -3,15 +3,15 @@
   "timeZone": "Asia/Shanghai",
   "release": {
     "tag": "v2.5.0",
-    "publishedAt": null,
+    "publishedAt": "2026-12-19T13:16:53Z",
     "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.5.0",
-    "commit": null,
+    "commit": "3e1de0067744aff60f371c1f2c4f5e125bcfe285",
     "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/manifest.json",
     "manifestSha256": "812c3f99d4723bb2ddb01a194505dded9ea05d421f055253458ca0c7431e4ee3",
     "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.5.0/full.json",
     "mongolianReviewDate": "2026-12-19",
     "apiUrl": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.5.0",
-    "note": "正式发布时间及版本提交见 GitHub Release 和标签。发布后同步回填至 main。"
+    "note": "GitHub 正式发布时间以 UTC 记录。上游资料的截止日期、网页发布日期和项目核对时间各自独立。"
   },
   "updates": {
     "repository": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions",
@@ -320,6 +320,13 @@
       "commit": "b91c7c59520004e283e161111429a6da861eeecd",
       "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.4.0",
       "manifestSha256": "cb9121f9e1a2753fa0ed2b4f2e1abfc3300e6e9ea8a1f6d1946100a2f4d7d148"
+    },
+    {
+      "tag": "v2.5.0",
+      "publishedAt": "2026-12-19T13:16:53Z",
+      "commit": "3e1de0067744aff60f371c1f2c4f5e125bcfe285",
+      "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.5.0",
+      "manifestSha256": "812c3f99d4723bb2ddb01a194505dded9ea05d421f055253458ca0c7431e4ee3"
     }
   ],
   "verification": {
