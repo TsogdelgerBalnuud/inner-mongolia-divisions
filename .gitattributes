@@ -15,3 +15,5 @@ data/*.zip binary
 miniprogram/components/diming-picker/dataset.js linguist-generated=true
 docs/workbench.html linguist-generated=true
 docs/local.html linguist-generated=true
+docs/history.html linguist-generated=true
+docs/spacing.html linguist-generated=true

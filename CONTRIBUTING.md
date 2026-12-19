@@ -4,6 +4,8 @@
 
 [下载所属地区 Excel](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html)，按[回填指南](LOCAL.md)填写浅黄色建议列。在[本机检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#check)版本、代码、原值、材料和日期后，只分享修改稿。公开前请删除私人信息。资料类型、日期不明时留空。审核人逐项查看原文、行政范围与时间，不批量覆盖原表。
 
+[历年名录](HISTORY.md)需保留原码和网页时点。地图检索词、旧写法与选用稿分列。v2.7.0 的 `review27` 记录本轮重查，详见[逐乡依据](RECHECK27.md)。
+
 固定保留 v2.6.0 的 24 个 `review26` 代码。多种乡名仅在同一原表段确有依据时列入 `sourceTowns`。分场和社区参考需保留通名与原文，勿扩写为村或机构。新增或改动模板时同时复测 [XLSX 往返](tools/test-local-viewer.mjs)。
 
 ## 蒙古文地名、通名与归属投稿

@@ -4,7 +4,7 @@
 
 [在线查询](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html) · [v2.0.0 对照记录](source/references/village-mn.json) · [开放数据暂缓采用的 98 项](source/references/village-skipped.json) · [社区来源筛查摘要](source/references/village-summary.json) · [字段](data/README.md)
 
-[按地区下载 Excel](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html) · [基层批量纠错回填说明](LOCAL.md) · [本轮逐乡核查](REVISIT.md)
+[按地区下载 Excel](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html) · [基层批量纠错回填说明](LOCAL.md) · [本轮逐乡核查](RECHECK27.md)
 
 ## 2026-12-19 逐旗县核对
 
@@ -12,7 +12,7 @@
 
 当前有两种时间口径。2023 年统计底表用来识别历史记录。地方名单、公告与报道按各自的资料日期使用。[国家统计局答复](https://www.stats.gov.cn/hd/lyzx/zxgk/202509/t20250903_1960996.html)说明自 2024 年 10 月起不再公开具体统计用区划代码。本次未找到同时具有全区逐村名称、统一时点和上级归属的更新官方全表。不能用项目查阅日或附件上传日标记全区现状。
 
-已逐一复查 103 个旗县市区。[每县复查入口](source/references/county-audit.json)记录查阅日期、来源和仍待核实的内容。累计 1,269 组县级资料，按主链接去重 937 个网址。跨县文件按涉及地区分列。12 个旗县区查到下表所列的整表，另 91 个只有局部资料，其中有的仅列社区。白云鄂博矿区已核到四个社区的分街道用例，尚未查到单列的行政村名单。缺名单不能推断为零村。
+已逐一复查 103 个旗县市区。[每县复查入口](source/references/county-audit.json)记录查阅日期、来源和仍待核实的内容。累计 1,308 组县级资料，按主链接去重 976 个网址。跨县文件按涉及地区分列。12 个旗县区查到下表所列的整表，另 91 个只有局部资料，其中有的仅列社区。白云鄂博矿区已核到四个社区的分街道用例，尚未查到单列的行政村名单。缺名单不能推断为零村。
 
 整表指来源在其自身时间和范围内完整列名。按原文明确的年月、文件适用期和发布单位分组，只有海南区同时具备政府整表和明确的较近统计时点。其余资料的发布日期、规划基期、人口年份或当前总量均不能证明名单持续有效。
 
@@ -31,27 +31,27 @@
 | 二手整表 · [新城区](https://www.xzqh.org/show/china/2025/15/150102.html) | 24 | 0 | 区划地名网 2025 年版。涉及街道调整、简称和异写。 |
 | 二手整表 · [回民区](https://m.hu.bendibao.com/news/62142.shtm) | 5 | 5 | 2024-10-21 本地宝转载，仍需政府原页。 |
 
-表中同乡同名只针对该行原页。每县汇总包含其他来源，并按历史统计代码去重。6,962 次列名中，4,431 次同乡同名，637 次仅县内同名，122 次同乡简称待核，494 次同乡通名待核，83 次同名待分辨，1,115 次未对应，80 次仅作线索。按代码去重后，3,455 条嘎查或村委会类历史记录和 65 条居委会类记录有同乡同名用例。其中 1,478 条嘎查村记录在网页发布于 2026 年的材料中有同乡同名用例。
+表中同乡同名只针对该行原页。每县汇总包含其他来源，并按历史统计代码去重。7,047 次列名中，4,442 次同乡同名，643 次仅县内同名，122 次同乡简称待核，538 次同乡通名待核，83 次同名待分辨，1,138 次未对应，81 次仅作线索。按代码去重后，3,456 条嘎查或村委会类历史记录和 65 条居委会类记录有同乡同名用例。其中 1,478 条嘎查村记录在网页发布于 2026 年的材料中有同乡同名用例。
 
 [乡镇进度表](data/town-review.csv)按 2023 统计层级汇总全部 11,112 条嘎查和其他村委会类记录。103 个旗县下含这些记录的 808 个乡级统计单位中，784 个有至少一条同乡同名证据，24 个仍缺此类证据。其余 71 条分布在 4 个单列统计分组的 8 个乡级单位，匹配数字留空。只对照同一时点的统计层级，不截码拼接 2026 年民政名录。
 
 <a id="towns"></a>
 
-### v2.6.0 复查 24 个乡级单位
+### v2.7.0 复查 24 个乡级单位
 
-[核查说明](REVISIT.md) · [24 个单位汇总](data/town-revisit.csv) · [207 条逐村明细](data/places-revisit.csv) · [逐份名单与出处](data/town-revisit.json) · [下载本轮 Excel 和回填表](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#review)
+[核查说明](RECHECK27.md) · [24 个单位汇总](data/town-revisit.csv) · [207 条逐村明细](data/places-revisit.csv) · [逐份名单与出处](data/town-revisit.json) · [下载本轮 Excel 和回填表](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#review)
 
-本轮以 v2.5.0 仍无同乡同名对应的 24 个乡级统计单位为范围，逐项复查 207 条历史嘎查村记录。24 个单位都找到在各自范围内逐名列举的材料，其中 17 份为二手历史统计表，1 份为二手区划资料，6 份为政府预案、项目表、报道、简介、公示或通知。乡名、通名和统计范围等差异仍需核实，严格同乡同名数仍为零。蒙古文参考从 54 条增至 74 条，其中 23 条含通名、45 条仅列专名、6 条为分场名参考。另有 130 条可查 ONON 检索记录，其中 67 条同时有独立蒙古文参考。
+本轮以 v2.5.0 仍无同乡同名对应的 24 个乡级统计单位为范围，逐项复查 207 条历史嘎查村记录。24 个单位都找到在各自范围内逐名列举的材料，其中 17 份为二手历史统计表，1 份为二手区划资料，6 份为政府预案、项目表、报道、简介、公示或通知。乡名、通名和统计范围等差异仍需核实，严格同乡同名数仍为零。蒙古文参考从上轮 74 条增至 95 条，其中 40 条含通名、49 条仅列专名、6 条为分场名参考。明安镇和满都拉镇的蒙古文镇情简介另见 mnList。207 条均已查询 ONON，未采用地图直接补名。
 
-**[荣丰办事处六村](REVISIT.md#rongfeng)**　五原县[财政衔接资金项目公告](http://www.wuyuan.gov.cn/ywdt/tzgg/202212/t20221202_451712.html)所附[项目汇总表](http://www.wuyuan.gov.cn/ywdt/tzgg/202212/P020260723374728398744.xlsx)第 65、66 行都列出迎丰村、荣义村、永星村、先锋村、荣丰村和义丰村。公告落款 2022-01-26，网页标注 2026-07-23，项目年度为 **2022 年**。表中写“荣丰办事处”，统计底表写“五原县隆兴昌镇荣丰办事处”。六村在同一附件中可以对读，仍需更新的行政名册确认现行归属。
+**[荣丰办事处六村](RECHECK27.md#rongfeng)**　五原县[财政衔接资金项目公告](http://www.wuyuan.gov.cn/ywdt/tzgg/202212/t20221202_451712.html)所附[项目汇总表](http://www.wuyuan.gov.cn/ywdt/tzgg/202212/P020260723374728398744.xlsx)第 65、66 行都列出迎丰村、荣义村、永星村、先锋村、荣丰村和义丰村。公告落款 2022-01-26，网页标注 2026-07-23，项目年度为 **2022 年**。表中写“荣丰办事处”，统计底表写“五原县隆兴昌镇荣丰办事处”。六村在同一附件中可以对读，仍需更新的行政名册确认现行归属。
 
-县政府蒙古文报道在荣丰办事处名下写到[先锋村](http://mgl.wuyuan.gov.cn/1762/17623/2024/8/20/5ada3ad6d20ca78563dda3a96ba34bf1.html)、[迎丰村](http://mgl.wuyuan.gov.cn/1762/17623/2021/9/22/72ba9e57387271b4a9269caeacfedf7f.html)、[荣义村](http://mgl.wuyuan.gov.cn/1762/17623/2021/6/21/62b06f55a3c3875f713a41e6069c19e8.html)和[义丰村](http://mgl.wuyuan.gov.cn/1762/17623/2024/8/15/a26730b3f9a7b83b07dd1cbc789837ab.html)。另见[荣丰村卫生室](http://mgl.wuyuan.gov.cn/1762/17623/2021/8/6/296afad37be04843974aa8e0e3081834.html)报道，按县内唯一同名村对应，未明写办事处。永星村尚缺可靠蒙古文用例。
+县政府蒙古文报道在荣丰办事处名下写到[先锋村](http://mgl.wuyuan.gov.cn/1762/17623/2024/8/20/5ada3ad6d20ca78563dda3a96ba34bf1.html)、[迎丰村](http://mgl.wuyuan.gov.cn/1762/17623/2021/9/22/72ba9e57387271b4a9269caeacfedf7f.html)、[荣义村](http://mgl.wuyuan.gov.cn/1762/17623/2021/6/21/62b06f55a3c3875f713a41e6069c19e8.html)和[义丰村](http://mgl.wuyuan.gov.cn/1762/17623/2024/8/15/a26730b3f9a7b83b07dd1cbc789837ab.html)。另见[荣丰村卫生室](http://mgl.wuyuan.gov.cn/1762/17623/2021/8/6/296afad37be04843974aa8e0e3081834.html)报道，按县内唯一同名村对应，未明写办事处。另据县政府[2021-09-10 蒙古文报道](http://mgl.wuyuan.gov.cn/1762/17623/2021/9/10/a4ccb2ee2736b196386f7fe0367ed911.html)，永星村为 ᠶᠦᠩ ᠰᠢᠩ ᠲᠣᠰᠬᠣᠨ，原文首段荣丰办事处养牛项目处带属格。
 
 可[下载六村回填表](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#town=150821402)，按[填写说明](LOCAL.md)补充材料日期、原文位置及公开网址。地名和委员会名称分栏填写。
 
 ### v2.5.0 逐一复查余下 25 个乡级单位
 
-> 历史报告。下文保留 v2.5.0 当时的结论和统计，荣丰办事处六村的后续补证见[本版核查说明](REVISIT.md)。
+> 历史报告。下文保留 v2.5.0 当时的结论和统计，荣丰办事处六村的后续补证见[本版核查说明](RECHECK27.md)。
 
 [核查说明](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.5.0/FOLLOWUP.md) · [25 个单位汇总](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.5.0/data/town-followup.csv) · [214 条逐村明细](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.5.0/data/places-followup.csv) · [完整名单与出处](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.5.0/data/town-followup.json)
 
@@ -63,7 +63,7 @@
 
 ### v2.4.0 再查 57 个乡级单位
 
-> 历史报告。下文保留 v2.4.0 当时的结论和统计，后续补证见[v2.5.0 核查说明](FOLLOWUP.md)和[本版核查说明](REVISIT.md)。
+> 历史报告。下文保留 v2.4.0 当时的结论和统计，后续补证见[v2.5.0 核查说明](FOLLOWUP.md)和[本版核查说明](RECHECK27.md)。
 
 [57 行复查表](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.4.0/data/town-recheck.csv) · [440 行逐村明细](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.4.0/data/town-places.csv) · [全部表次与出处](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.4.0/data/town-recheck.json) · [上版基线](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.3.0/data/town-audit.json)
 
@@ -128,21 +128,21 @@
 
 ## 新增地方政府蒙古文证据
 
-截至本次核对，常规村居 **1,124 条**有蒙古文参考，较 v2.5.0 增加 68 条。含通名 524 条、仅专名 593 条、分场名参考 6 条、社区名参考 1 条。按历史分类为嘎查 649 条、其他村委会 473 条、居委会 2 条。其余 12,781 条留空。
+截至本次核对，常规村居 **1,161 条**有蒙古文参考，较 v2.6.0 增加 37 条。含通名 555 条、仅专名 599 条、分场名参考 6 条、社区名参考 1 条。按历史分类为嘎查 681 条、其他村委会 478 条、居委会 2 条。其余 12,744 条留空。
 
-在下述原有 551 条之外，[地方政府蒙古文用例](source/references/local-mn.json)共 573 条，来自 424 个页面，页面标注日期介于 2017-06-06 和 2026-12-18，查阅日为 2026-12-19。按报道中的旗县、苏木乡镇、地名专名和通名与统计底表对应。中文对照由项目整理。相邻旗县政府转载的跨县名单以正文所列地区为准。政府使用过某种写法，无法单凭报道确认蒙古文已经审定。
+在下述原有 551 条之外，[地方政府蒙古文用例](source/references/local-mn.json)共 610 条，来自 446 个页面，页面标注日期介于 2017-06-06 和 2026-12-18，查阅日为 2026-12-19。按报道中的旗县、苏木乡镇、地名专名和通名与统计底表对应。中文对照由项目整理。相邻旗县政府转载的跨县名单以正文所列地区为准。政府使用过某种写法，无法单凭报道确认蒙古文已经审定。
 
-其中 319 条为 Unicode，254 条由旧字形按[固定版 Mongol Library](https://github.com/suragch/mongol-library/blob/206193c5c45bfee417086e4e3ad1dd9562218956/mongol-library/src/main/java/net/studymongolian/mongollibrary/MongolCode.java#L138)转写，可能有字母歧义。478 条有嘎查或村通名，88 条只取专名并将带属格的原词组保存在 `attested`，另有 6 条分场名和 1 条社区名。10 条在 `original` 保留统一间隔前的写法，显示时统一使用 U+180E 并去掉紧邻的多余空格，保留变体选择符。[另 6 条](source/references/local-mn-pending.json)因近名、音形疑问或异写暂缓采用。
+其中 352 条为 Unicode，258 条由旧字形按[固定版 Mongol Library](https://github.com/suragch/mongol-library/blob/206193c5c45bfee417086e4e3ad1dd9562218956/mongol-library/src/main/java/net/studymongolian/mongollibrary/MongolCode.java#L138)转写，可能有字母歧义。509 条有嘎查或村通名，94 条只取专名并将带属格或处所形式的原词组保存在 `attested`，另有 6 条分场名和 1 条社区名。10 条在 `original` 保留统一间隔前的写法，显示时统一使用 U+180E 并去掉紧邻的多余空格，保留变体选择符。[另 8 条](source/references/local-mn-pending.json)因近名、音形疑问或异写暂缓采用。
 
-[政府用例蒙汉对照](data/village-bilingual.csv)列出 574 项。民政厅 1 项为原文蒙汉对照。地方政府的 573 项中，31 项为同一报道两版，2 项为同一报道两版且中文稿来自媒体，另有 5 项为“同一报道两版（通名待核）”。其余 210 项通过不同政府资料对照，325 项只与统计底表配对。表中保留汉文、蒙古文两侧来源及日期。地图与社区开放数据单独追溯。
+[政府用例蒙汉对照](data/village-bilingual.csv)列出 611 项。民政厅 1 项为原文蒙汉对照。地方政府的 610 项中，33 项为同一报道两版，2 项为同一报道两版且中文稿来自媒体，另有 10 项为“同一报道两版（通名待核）”。其余 212 项通过不同政府资料对照，353 项只与统计底表配对。表中保留两侧来源和日期。
 
-这 5 项的中文报道分别写额尔登敖包、吉忽龙图、阿拉腾敖都、道图、那仁宝拉格五个“嘎查”。前四项底表写“嘎查村”，最后一项写“嘎查社区”。两种文字可以核对同一事件，但通名仍有差异。**这 5 组报道不计入主表的同乡同名证据。** 例如[那仁宝拉格中文公示](https://www.sntyq.gov.cn/sntyq/gk/tzgg/2026102217465377183/index.html)和[蒙古文公示](http://mgl.sntyq.gov.cn//1B394/1B3941/2026/12/14/17305dcb74854985843deede4bf1a8b9.html)仅提取可核对的蒙古文专名。
+这 10 项均涉及“嘎查”与“嘎查村”或“嘎查社区”的差异。新增的查干哈达、阿日齐、白彦花、公忽洞、毕克梯见[乌拉特前旗蒙汉公告](RECHECK27.md)。通名不同，不能作为严格同乡同名证据。
 
 ### 分场名、社区名和输入法
 
 - **分场名参考**　临河区[表彰决定附件 2](http://mgl.linhe.gov.cn/1783/17831/2022/11/14/f408f8a751ff22da51edf9bab3306f88.html)第 10、12 项列狼山农场三分场、临河农场一分场。另见[狼山农场十分场](http://mgl.linhe.gov.cn//1783/17833/2025/12/31/b502efeec3da2afd4e6bbcf5d4165107.html)、临河农场[七分场](http://mgl.linhe.gov.cn/1782/17823/2026/4/21/e33a8402b1192e947b586e8befdb7aa7.html)和[八分场](http://mgl.wltqq.gov.cn//1702/17026/2026/9/18/a24da959410cea97ac5c9e28cceeff4a.html)、[哈腾套海农场九分场](http://mgl.nmgdk.gov.cn//1901/19015/2026/11/4/a0409d13c4ca986fcc04e952dd87f65b.html)。`attested` 保留含农场名的原词组，`mn` 只取分场称谓。原文未见“村”或“村委会”通名，不据此确认底表所列公司或机构的蒙古文全称。
 - **社区名参考**　朱日和镇[党委通报](https://www.sntyq.gov.cn/sntyq/gk/tzgg/2025032508525183204/index.html)和[蒙古文考察报道](https://mgl.sntyq.gov.cn/1B391/1B3916/2026/8/26/517bbc974d3a1ec900a11e63b5d54634.html)可对照哈日淖尔社区。统计原称为“哈日淖尔居委会”，蒙古文只用于社区地名。该记录按居委会统计，未计入本轮 207 条农村记录。
-- **输入法**　“专名参考”“分场名参考”“社区名参考”均不输出蒙古文。含通名的用例中，五原县[联丰村](http://mgl.wuyuan.gov.cn/1762/17623/2022/7/28/6f8b374f130c07c5e21b99e94c7dab30.html)、[丰乐村](http://mgl.wuyuan.gov.cn/1762/17623/2021/8/24/973cd168c38156e9ec3c4bd65a8d66d1.html)、荣丰村、迎丰村和义丰村的“丰”字写法待核，荣义村与 ONON 所见写法有异，达茂旗[阿拉腾敖都嘎查](http://mgl.dmlhq.gov.cn/1B096/1B0961/2026/9/24/ae099e813fc9122bac1a68520a2917ee.html)的旧字形转写有歧义。这 7 条保留原文参考，在[输入法词表](data/ime.csv)标为“转写待复核”，蒙古文输出留空。
+- **输入法**　“专名参考”“分场名参考”“社区名参考”均不输出蒙古文。含通名的用例中，五原县[联丰村](http://mgl.wuyuan.gov.cn/1762/17623/2022/7/28/6f8b374f130c07c5e21b99e94c7dab30.html)、[丰乐村](http://mgl.wuyuan.gov.cn/1762/17623/2021/8/24/973cd168c38156e9ec3c4bd65a8d66d1.html)、荣丰村、迎丰村和义丰村的“丰”字写法待核，荣义村与 ONON 所见写法有异，达茂旗[阿拉腾敖都嘎查](http://mgl.dmlhq.gov.cn/1B096/1B0961/2026/9/24/ae099e813fc9122bac1a68520a2917ee.html)的旧字形转写有歧义。此外，公忽洞、毕克梯、浩勒宝和三号村仍有异写或对应关系需要核对。这 11 条保留原文参考，在[输入法词表](data/ime.csv)标为“转写待复核”，蒙古文输出留空。
 
 ### 蒙汉资料对照举例
 
@@ -154,7 +154,7 @@
 - 沙圪堵镇石窑沟村和安定壕村见[准格尔旗中文稿](https://www.zge.gov.cn/zwdt/tpxw_1/202610/t20261012_2037921.html)及[蒙古文稿](http://mgy.zge.gov.cn//1571/15713/2026/10/14/60a3c009122ee5a4c0874438ad7b44be.html)，分别发布于 10 月 12 日和 14 日。
 - 西乌旗[中文稿](https://www.xwq.gov.cn/xwzmqq/ywdt/xwyw/2026092310593053610/index.html)写“萨如拉努图嘎嘎查”，底表作“萨如拉努特格嘎查”。[蒙古文报道](https://mgl.xwq.gov.cn/1B231/1B2315/2026/10/8/ac2c0a7c4fcaf780833e0b338696ebf3.html)与其有相同事件线索，未确认为同稿。保留异写待核。
 
-[ONON 地图检索记录](source/references/onon-checks.json)单独列出 237 条检索记录，含结果顺序、取舍及查阅日。本轮新增 81 条，其中 35 条旗县吻合、4 条待复核、42 条不采用，详见[复查说明](REFERENCES.md#onon26)。未见单条更新时间，保留为空。地图候选不计入 1,124 条蒙古文参考。
+[ONON 地图检索记录](source/references/onon-checks.json)累计 314 个代码。另存[本轮 92 次查询](data/onon-revisit.csv)，其中含试查音写、简称和农场名限定词。未见单条更新日，保留为空。地图候选不计入 1,161 条蒙古文参考。
 
 
 ## 上游、时间与验证

@@ -14,9 +14,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn, village_review, batch, toolkit, localdata
+    from . import villages, village_mn, village_review, batch, toolkit, localdata, history
 else:
-    import villages, village_mn, village_review, batch, toolkit, localdata
+    import villages, village_mn, village_review, batch, toolkit, localdata, history
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -281,11 +281,16 @@ def village_products(meta, rows):
             require(url_host(ref['url']).endswith('.gov.cn') and ref['mn']
                     and date.fromisoformat(ref['published']) <= date.fromisoformat(ref['retrieved']),
                     f'{code} 待核记录缺出处')
-    village_review.enrich(regular, refs, local, checks, url_host)
+    searches = json.loads(read('source/references/onon-revisit.json'))
+    village_review.enrich(regular, refs, local, checks, url_host, searches)
     documents = json.loads(read('source/references/county-rosters.json'))
     audit = json.loads(read('source/references/county-audit.json'))
     township_checks = json.loads(read('source/references/town-audit.json'))
     counties, stats, cohort, exports = village_review.review(rows, regular, documents, audit, township_checks, url_host)
+    exports['data/onon-revisit.csv'] = village_review.csv_data(
+        ['2023统计代码', '地名或检索名', '统计乡名', '当次查询词', '首屏核对结果', '地图入口', '条目更新日', '查阅日'],
+        [[s['code'], s['placeName'], by_code[s['code']]['town'], s['query'], s['result'],
+          checks[s['code']]['url'], None, s['checkedOn']] for s in searches])
     exports['docs/local.html'] = fill_template(read('tools/local-viewer.html'), {
         **shared_entries(meta), 'LOCAL': script_json(localdata.payload(meta, rows, regular, documents, cohort)),
         'TABLE': read('batch.js'), 'XLSX': read('tools/region-xlsx.js'), 'FORMS': read('tools/region-forms.js'),
@@ -372,6 +377,14 @@ def products():
     refs = [s for r in rows for s in r['sources']]
     village_summary, village_files = village_products(meta, rows)
     files.update(village_files)
+    timeline, yearly = history.products(rows, meta)
+    files['data/history.json'] = encode(timeline)
+    files['data/history.csv'] = yearly
+    files['docs/history.html'] = fill_template(read('tools/history-viewer.html'), {
+        **shared_entries(meta), 'HISTORY': script_json(dict(timeline, edits=changes)),
+        'HISTORY_APP': read('tools/history-app.js')})
+    files['docs/spacing.html'] = fill_template(read('tools/spacing-viewer.html'), {
+        **shared_entries(meta), 'SPACING': read('tools/spacing.js')})
     files['data/manifest.json'] = encode({
         'villages': village_summary,
         **{k: meta[k] for k in ('schemaVersion', 'version', 'asOf', 'published', 'reviewDate', 'levels', 'credit')},

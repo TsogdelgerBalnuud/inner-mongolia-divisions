@@ -54,6 +54,12 @@ def main():
     for code, ref in json.loads(SOURCE.read_text(encoding='utf-8')).items():
         if code.startswith(args.code):
             groups[ref['url']].append((code, ref))
+    audits = json.loads(SOURCE.with_name('town-audit.json').read_text(encoding='utf-8'))
+    for item in audits:
+        sheet = item.get('mnList')
+        if sheet and 'names' in sheet and item['code'].startswith(args.code):
+            for name in sheet['names']:
+                groups[sheet['url']].append((item['code'], dict(sheet, mn=name)))
     if not groups:
         ap.error('没有符合条件的地方政府蒙古文来源')
     errors = 0

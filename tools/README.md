@@ -1,6 +1,6 @@
-# 生成与核对 · v2.6.0
+# 生成与核对 · v2.7.0
 
-[工具使用指南](../TOOLKIT.md) · [数据索引](../data/README.md) · [24 个单位与荣丰六村](../REVISIT.md) · [25 个乡级单位复查](../FOLLOWUP.md) · [维护与发布](../CONTRIBUTING.md)
+[工具使用指南](../TOOLKIT.md) · [数据索引](../data/README.md) · [24 个单位与荣丰六村](../RECHECK27.md) · [25 个乡级单位复查](../FOLLOWUP.md) · [维护与发布](../CONTRIBUTING.md)
 
 ## 本地构建和基础测试
 
@@ -23,6 +23,8 @@ node tools/test.js
 | 村级底表与地方资料 | [villages.py](villages.py) 处理底表，[village_review.py](village_review.py) 区分地名和机构原称，[followup.py](followup.py) 生成本轮 214 条逐村对照。[check_village_sources.py](check_village_sources.py) 联网复查政府蒙古文页面摘要 |
 | 地址、地区和词库 JavaScript API | [region-kit.js](region-kit.js) 提供逻辑，[toolkit.py](toolkit.py) 内嵌数据生成 [diming.js](../docs/diming.js)，[regions.js](../regions.js) 从 Node 引用同一文件。改接口时同步 [类型声明](../regions.d.ts) |
 | 单条地址解析、地区选择和词库页 | [toolkit-viewer.html](toolkit-viewer.html) |
+| 历年名录与公告 | [来源与更新](../HISTORY.md) · [提取和校验](history.py) · [页面](history-viewer.html) · [对照逻辑](history-app.js) |
+| 蒙古文间隔与不可见字符 | [检查函数](spacing.js) · [页面](spacing-viewer.html) · [单测](test-spacing.cjs) |
 | 地区 Excel 与批量回填 | [数据整理](localdata.py)、[页面](local-viewer.html)、[交互](local-app.js)、[列与校验](region-forms.js)、[XLSX 读写](region-xlsx.js)。支持浏览器本地生成与读取本项目模板，测试包括全区回读和编辑后检查 |
 | 整列地址解析与纠错投稿 | [workbench-viewer.html](workbench-viewer.html) 和 [workbench.js](workbench.js)。表格读写复用 [batch.js](../batch.js)，分列地名核对另见 [batch-viewer.html](batch-viewer.html) |
 | 微信小程序组件 | [组件源码](../miniprogram/components/diming-picker)、[示例页](../miniprogram/pages/example)和[接入说明](../miniprogram/README.md)。`dataset.js` 由构建程序生成 |
@@ -35,6 +37,8 @@ node tools/test.js
 以下附加测试需安装 Playwright 和 Chromium，已有浏览器可用 `CHROME_PATH` 指定可执行文件。测试读取本地 HTML。工作台测试会拦截剪贴板写入和 GitHub 投稿跳转，检查导入、选列、歧义选择、导出、草稿预览和页面请求，不提交议题。
 
 ```sh
+node tools/test-history-viewer.mjs docs/history.html
+node tools/test-spacing-viewer.mjs docs/spacing.html
 node tools/test-viewer.mjs docs/index.html
 node tools/test-village-viewer.mjs docs/villages.html
 node tools/test-review-viewer.mjs docs/review.html

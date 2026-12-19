@@ -116,7 +116,20 @@ class ReviewTests(unittest.TestCase):
         self.assertIsNone(row['committeeName'])
         maps = {c: r['mapReview'] for c, r in self.villages.items() if r['mapReview']}
         self.assertEqual(maps, json.loads(build.read('source/references/onon-checks.json')))
-        self.assertEqual(len(maps), 237)
+        self.assertEqual(len(maps), 314)
+        searches = [q for r in self.villages.values() for q in r.get('mapSearches', [])]
+        self.assertEqual((len(searches),len({r['code'] for r in searches})), (92,85))
+        for row in self.cohort:
+            if row.get('review27'):
+                codes = {c for c,r in self.villages.items() if c[:9] == row['code'] and r['kind'] != '居委会'}
+                self.assertTrue(codes <= maps.keys())
+        y = self.villages['150821402204']
+        self.assertEqual(y['mnReference']['mn'], 'ᠶᠦᠩ ᠰᠢᠩ ᠲᠣᠰᠬᠣᠨ')
+        self.assertEqual(y['mnReference']['attested'], y['mnReference']['mn'] + '᠎ᠤ')
+        self.assertEqual(y['mnReference']['published'], '2021-09-10')
+        self.assertEqual(len(y['mapSearches']), 6)
+        self.assertIsNone(y['mapReview']['mn'])
+        self.assertEqual(y['committeeName'], '永星村委会')
         for c in ('150821402203', '150821402205'):
             self.assertEqual(maps[c]['status'], '旗县吻合')
             self.assertNotEqual(maps[c]['mn'], self.villages[c]['mnReference']['mn'])

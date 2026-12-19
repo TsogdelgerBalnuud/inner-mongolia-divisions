@@ -186,7 +186,7 @@
       <a href="./index.html">← 乡级以上区划</a>
       <a href="./review.html">逐旗县核对 →</a>
       <a href="./workbench.html#addresses">批量地址解析 →</a>
-      <a href="./local.html">地区 Excel · 回填</a><a href="./toolkit.html">地址 · 选区 · 词库 →</a>
+      <a href="./history.html">历年对照</a><a href="./spacing.html">间隔检查</a><a href="./local.html">地区 Excel · 回填</a><a href="./toolkit.html">地址 · 选区 · 词库 →</a>
       <a href="./batch.html">批量核对地名 →</a>
       <a id="repo" href="@@REPO@@" target="_blank" rel="noopener noreferrer">GitHub 项目 ↗</a>
     </div>
@@ -451,8 +451,17 @@ function evidence(parent, r) {
     const m = r.mapReview;
     add(notes, 'h3', 'ONON 地图 · ' + m.status);
     link(notes, '检索「' + m.query + '」 ↗', m.url);
-    add(notes, 'small', m.checkedOn + ' 查阅 · 当次第 ' + m.rank + ' 项 · 未见条目更新时间');
+    add(notes, 'small', m.checkedOn + ' 查阅 · ' + (m.rank ? '当次第 ' + m.rank + ' 项 · ' : '') + '未见条目更新时间');
     add(notes, 'p', m.note);
+    if (r.mapSearches?.length) {
+      const log = add(notes, 'details');
+      add(log, 'summary', '本轮地图复查 · ' + r.mapSearches.length + ' 次检索');
+      for (const item of r.mapSearches) {
+        add(log, 'small', item.checkedOn + ' · 检索词「' + item.query + '」');
+        add(log, 'p', item.result);
+      }
+      add(log, 'small', '检索词、同音和近名结果均不能直接作译名。');
+    }
     if (m.mn) {
       const detail = add(notes, 'details');
       add(detail, 'summary', '查看候选写法（未计入蒙古文参考）');

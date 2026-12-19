@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>历年行政区划对照 · 内蒙古蒙汉地名</title>
+<style>
+@font-face{font-family:DimingMongol;src:url(data:font/ttf;base64,@@FONT@@) format("truetype");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f5ef;color:#173d34;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:1160px;margin:auto;padding:32px 28px}
+a{color:#12634e;text-underline-offset:4px}
+header,nav,.row,.filters,.links,footer{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+header,.row,footer{justify-content:space-between}
+header strong{font-size:17px}
+h1,h2,h3,p{margin:0}
+h1{margin-top:24px;font-size:clamp(26px,4vw,36px)}
+h2{font-size:20px}h3{font-size:16px}
+.muted,small,footer,summary{color:#506a61}
+.tabs{border-bottom:1px solid #c4d4c8;gap:4px;margin:24px 0 16px}
+.tabs a{padding:8px 14px;text-decoration:none;border-bottom:3px solid transparent}
+.tabs a[aria-current]{border-color:#12634e;font-weight:650}
+article{background:white;border:1px solid #dae4dc;border-radius:14px;padding:22px;margin:14px 0}
+label{display:block;font-size:14px;font-weight:600}
+.filter{flex:1 1 190px}
+input,select,button{border:1px solid #a6beb1;border-radius:8px;background:white;font:inherit;padding:9px 11px;color:inherit;min-width:0;max-width:100%}
+input,select{display:block;font-size:16px;font-weight:400;width:100%;margin-top:4px}
+button{color:#12634e;cursor:pointer;font-weight:600}
+button:hover,a:hover{filter:brightness(.8)}
+button[disabled]{opacity:.48;cursor:default}
+.primary{background:#12634e;color:white;border-color:#12634e}
+.filters{align-items:end}
+.links{margin:12px 0 0;font-size:14px}
+.links button{padding:1px 0;border:none;text-decoration:underline;text-underline-offset:4px}
+#basis{margin:14px 0 0;color:#53665f;font-size:14px}
+#basis a{display:inline-block}
+table{border-collapse:collapse;width:100%;table-layout:fixed;text-align:left;margin:16px 0}
+th{color:#52685d;background:#eff4ee;font-size:14px}
+th,td{border-bottom:1px solid #e1e8e2;padding:12px;vertical-align:top}
+td b,td small{display:block}
+code{font:14px/1.6 ui-monospace,monospace;color:#35584e}
+.tag{display:inline-block;background:#e5f3eb;color:#0c5745;border-radius:5px;padding:2px 8px;font-size:14px}
+.tag.changed{background:#fbefdb;color:#814e15}
+p,summary{margin-top:6px}
+#note{margin:10px 0 0}
+summary{cursor:pointer}
+details{padding:8px 0;border-bottom:1px solid #dae4dc}
+li{margin:6px 0}
+footer{padding:16px 0;font-size:14px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.mn{font-family:DimingMongol,sans-serif;font-size:21px}
+[hidden]{display:none!important}
+@media(max-width:760px){
+main{padding:16px}article{padding:15px}header a{font-size:14px}
+nav,.filters,.links{gap:8px 12px}.tabs a{padding:8px 5px;font-size:14px}
+.filters label{flex:1 1 130px}
+.filters label.filter{flex-basis:100%}
+table,tbody,tr,td{display:block}
+thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
+tr{padding:12px 0;border-top:1px solid #dae4dc}
+td{padding:4px 0;border:none;display:grid;grid-template-columns:5.4em 1fr;gap:8px}
+td:before{content:attr(data-label);color:#566e63;font-size:13px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><strong>内蒙古蒙汉地名</strong>
+<nav><a href="./index.html">区划查询</a><a href="./spacing.html">间隔检查</a><a href="./local.html">地区 Excel</a><a href="@@RAW@@/docs/history.html" download id="offline">离线版 ↓</a></nav></header>
+<h1>历年行政区划对照</h1>
+<p class="muted" id="intro"></p>
+<nav class="tabs" aria-label="查看内容"><a href="#compare">名录对照</a><a href="#notices">变更公告</a><a href="#edits">项目校订</a></nav>
+<article>
+<div class="filters">
+<label id="a">较早时点<select id="before"></select></label>
+<label id="b">较晚时点<select id="after"></select></label>
+<label id="type">对照范围<select id="kind"><option>只看差异</option><option>同码异名</option><option>仅前表</option><option>仅后表</option><option>表格范围</option><option>未变</option><option>全部</option></select></label>
+<label class="filter">查找<input id="q" type="search" placeholder="地名、上级或代码" autocomplete="off" maxlength="90"></label>
+<button id="reset">重置</button>
+</div>
+<div class="links" id="examples"></div>
+<div id="basis"></div>
+</article>
+<article>
+<div class="row"><h2 id="count" aria-live="polite"></h2><button class="primary" id="export">下载筛选结果 CSV</button></div>
+<p id="note" class="muted"></p>
+<table aria-label="查询结果"><thead><tr id="columns"></tr></thead><tbody id="results"></tbody></table>
+<p id="empty" hidden></p>
+<div class="row" id="pages"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+</article>
+<details id="sources"><summary>名录来源、时点和查阅日期</summary><ol></ol></details>
+<details><summary>如何读懂代码和范围差异</summary>
+<p>2018 至 2024 年上级代码为九位。末三位全为零时取前六位做比较，表内及下载均保留原码。2018 至 2023 年未单列自治区，新增的自治区行只表示表格范围变化。</p>
+<p>同码异名可能源于简称、异体字或代码沿用。仅一侧有记录也可能是换码或收录范围改变。比较只按代码，不自动推断前身、继承关系或生效日。查调整原因请看公告及批复原文。</p>
+<p>只对照乡级及以上中文名录。历年数据不含嘎查村，当前蒙古文不会回填到历史名录。发布时间采用网页标注，依据时点采用表头。2018、2019 两页标注的发布日期早于表头时点，沿用原值。</p>
+</details>
+<footer><a href="@@REPO@@/blob/main/HISTORY.md">整理方法与下载</a><span>内蒙古自治区民政厅公开资料 · 在本机筛选</span></footer>
+<details><summary>蒙古文字体授权</summary><pre>@@OFL@@</pre></details>
+</main>
+<script id="data" type="application/json">@@HISTORY@@</script>
+<script>
+@@HISTORY_APP@@
+</script>
+</body>
+</html>

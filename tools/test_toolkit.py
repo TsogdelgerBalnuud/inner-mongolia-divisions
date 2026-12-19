@@ -60,7 +60,7 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(rf['荣丰村']['另署乡名'], '')
         self.assertTrue(rf['荣丰村']['另署乡名网址'])
         self.assertFalse(any(r['严格编号'] for r in rf.values()))
-        self.assertEqual({k for k,r in rf.items() if r['蒙古文参考']},set(rf)-{'永星村'})
+        self.assertEqual({k for k,r in rf.items() if r['蒙古文参考']},set(rf))
         self.assertEqual(sum(bool(r['乡名异写候选编号']) for r in rf.values()), 6)
         self.assertEqual({k for k, r in rf.items() if r['ONON地图写法']}, {'荣义村','义丰村'})
         exact = [r for r in rows if r['严格编号']]
@@ -73,6 +73,11 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(''.join(sorted(codes)).encode()).hexdigest(),
                          '6dc426a6a7c0bac23a29e5905ccf5ea63470614974d6f088ee3a7522564e8bd6')
         self.assertEqual(codes, [r['2023统计乡级代码'] for r in self.csv('town-revisit')])
+        self.assertTrue(all(t['review27'] == '2.7.0' for t in towns))
+        self.assertEqual(sum(t['mnCount'] for t in towns), 95)
+        ma = next(r['mnList'] for r in towns if r['code'] == '150223107')
+        self.assertEqual((ma['count'], len(ma['attestedNames'])), (7, 8))
+        self.assertEqual(len(self.csv('onon-revisit')), 92)
         rows = self.csv('places-revisit')
         self.assertEqual(len(rows), 207)
         self.assertEqual(rows, [r for r in self.csv('places-followup') if r['2023统计代码'][:9] in codes])

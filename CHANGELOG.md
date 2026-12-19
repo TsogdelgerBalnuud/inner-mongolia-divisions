@@ -1,5 +1,12 @@
 # 更新记录
 
+## v2.7.0 · 2026-12-19
+
+- [蒙古文间隔检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/spacing.html)支持多行、竖排预览、码位定位、建议稿与 CSV。[历年区划对照](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html)覆盖 2018 至 2026 年九期中文名录，另列六份变更公告和项目校订。
+- 逐个复查 24 个统计单位的 207 条历史记录，95 条有蒙古文参考，较上版增加 21 条。荣丰六村均有出处，永星村取自五原县政府 2021-09-10 蒙古文报道。未确认最新建制全表。
+- 全区新增 37 条政府蒙古文用例，合计 1,161 条蒙古文参考。新增 39 组中文资料。ONON 复查 92 次，覆盖 85 个代码，近名和无属地结果未计入蒙古文参考。
+- [逐乡依据](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/blob/v2.7.0/RECHECK27.md) · [逐村 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/places-revisit.csv) · [九期长表](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/history.csv) · [地图记录](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.7.0/onon-revisit.csv)
+
 ## v2.6.0 · 2026-12-19
 
 - [按地区下载 Excel](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html)，名录按盟市、旗县区和苏木乡镇筛选，地名与机构原称分列，保留蒙古文依据、时间和来源链接。[离线单文件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.6.0/local.html)可在浏览器直接使用。

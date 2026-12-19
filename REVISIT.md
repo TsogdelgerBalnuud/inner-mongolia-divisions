@@ -1,5 +1,7 @@
 # 24 个单位的嘎查村复查 · v2.6.0
 
+> 本页记录当时版本。请看 [v2.7.0 重新核对的 24 个单位及永星村出处](RECHECK27.md)，本版荣丰六村均已查到蒙古文用例。
+
 [按地区下载 Excel 和回填表](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#review) · [207 行逐名对照](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.6.0/places-revisit.csv) · [24 行核对摘要](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.6.0/town-revisit.csv) · [分乡原表及来源](data/town-revisit.json)
 
 核对日为 2026-12-19。范围固定为[上一轮](FOLLOWUP.md)仍无同乡同名记录的 24 个统计乡级单位，包括街道、农场和实验中心。按 2023-06-30 的统计底表，共 207 条农村记录。**可以逐条核对，尚不能认定为 24 份现行建制名册。**

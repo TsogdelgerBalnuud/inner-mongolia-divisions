@@ -245,3 +245,5 @@ for (const scope of ['admin', 'history']) {
   cell('版本','0.0.0')
   assert.throws(()=>forms.submission(validate(),local))
 }
+
+require('./test-spacing.cjs')

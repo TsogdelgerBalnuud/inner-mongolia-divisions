@@ -95,7 +95,7 @@ def validate_source(doc, url_host):
         require(item['name'].strip() and item['locator'] and isinstance(item['town'], str), f'{code} 缺地名定位')
 
 
-def enrich(regular, refs, local, checks, url_host):
+def enrich(regular, refs, local, checks, url_host, searches):
     by_code = {r['code']: r for r in regular}
     for r in regular:
         r['placeName'], r['committeeName'], r['nameMethod'] = split_name(r['name'])
@@ -121,8 +121,8 @@ def enrich(regular, refs, local, checks, url_host):
                 f'{c} 蒙古文或间隔异常')
         if ref['form'] == '专名参考':
             require(r['kind'] == '嘎查' and ref['attested'].startswith(raw + ' ')
-                    and re.fullmatch(r'ᠭᠠᠴᠠᠭ᠋?ᠠᠨ[᠎ ]ᠤ᠋?', ref['attested'].rsplit(' ', 1)[-1]),
-                    f'{c} 缺少原文属格形式')
+                    and re.fullmatch(r'ᠭᠠᠴᠠᠭ᠋?ᠠᠨ[᠎ ](?:ᠤ᠋?|ᠳᠠᠬᠢ)', ref['attested'].rsplit(' ', 1)[-1]),
+                    f'{c} 缺少原文属格或处所形式')
         if ref['form'] == '分场名参考':
             require(re.fullmatch(r'[一二三四五六七八九十]+分场村', r['placeName'])
                     and ref['attested'].endswith(' ' + raw)
@@ -135,8 +135,21 @@ def enrich(regular, refs, local, checks, url_host):
                 f'{c} 蒙古文或通名异常')
         refs[c] = ref
         r['mnReference'] = ref
+    # Keep the search history separate from adopted references. Some searches
+    # qualify a numbered branch with the farm, others shorten a committee label.
+    seen = set()
+    for item in searches:
+        c, query = item['code'], item['query']
+        require(c in checks and (by_code[c]['placeName'] or by_code[c]['name']) == item['placeName'] and query.strip()
+                and not re.match(r'[=+@\s-]', query) and item['result'] and (c, query) not in seen
+                and date.fromisoformat(item['checkedOn']), f'{c} 地图检索记录异常')
+        seen.add((c, query))
+        by_code[c].setdefault('mapSearches', []).append(item)
     for c, check in checks.items():
-        require(check['url'] == 'https://map.onon.cn/home/index' and by_code[c]['placeName'] in (check['query'], check['query'] + '村', check['query'] + '社区')
+        query = check['query']
+        place = by_code[c]['placeName']
+        direct = place in (query, query + '村', query + '社区')
+        require(check['url'] == 'https://map.onon.cn/home/index' and (direct or (c, query) in seen)
                 and check['note'] and date.fromisoformat(check['checkedOn']) and check['published'] is None
                 and check['status'] in ('待复核', '不采用', '旗县吻合'), f'{c} 地图核对异常')
         if check['status'] == '不采用':
@@ -278,7 +291,7 @@ def recheck(cohort, regular, docs, url_host):
         f = a.get('fullList', {})
         farm = a.get('farmGroups', {})
         m = a.get('mnList', {})
-        if m:
+        if m and 'codes' in m:
             refs = [r for r in by_town[a['code']] if r['code'] in m['codes']]
             require([r['code'] for r in refs] == m['codes'] and m['codes'] and m['note']
                     and all(r['mnReference'] and r['mnReference']['form'] == '含通名'
@@ -313,9 +326,23 @@ def town_audit(towns, others, counties, checks, url_host):
             progress.append(base + [None] * len(AUDIT_FIELDS))
             continue
         a = entries[code].copy()
+        if a.get('review27'):
+            require(a.get('review26') == '2.6.0' and a['review27'] == '2.7.0'
+                    and all(sources[k]['code'] == county for k in a['countySources27']),
+                    f'{code} 复查范围或旗县级资料不符')
         checked = date.fromisoformat(a['checkedOn'])
         require(a['title'] and a['note'] and valid_url(a['url'], url_host)
                 and (not a['published'] or date.fromisoformat(a['published']) <= checked), f'{code} 复查信息异常')
+        if a.get('mnList') and 'codes' not in a['mnList']:
+            sheet = a['mnList']
+            require(sheet['code'] == code and sheet['title'] and sheet['note'] and sheet['sourceTown']
+                    and sheet['encoding'] in ('Unicode', '蒙科立转写')
+                    and re.fullmatch('[0-9a-f]{64}', sheet['pageSha256'])
+                    and date.fromisoformat(sheet['published']) <= date.fromisoformat(sheet['checkedOn'])
+                    and url_host(sheet['url']).endswith('.gov.cn')
+                    and len(sheet['names']) == sheet['count'] > 0
+                    and list(dict.fromkeys(sheet.get('attestedNames', sheet['names']))) == sheet['names'],
+                    f'{code} 蒙古文列名或来源不符')
         if a.get('ononRevisit'):
             follow = a['ononRevisit']
             require(follow['url'] == 'https://map.onon.cn/home/index' and follow['published'] is None

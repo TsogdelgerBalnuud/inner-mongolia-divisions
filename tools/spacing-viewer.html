@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>蒙古文间隔与不可见字符检查 · 内蒙古蒙汉地名</title>
+<style>
+@font-face{font-family:DimingMongol;src:url(data:font/ttf;base64,@@FONT@@) format("truetype");font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f5ef;color:#173d34;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+main{max-width:1160px;margin:auto;padding:32px 28px}
+a{color:#12634e;text-underline-offset:4px}
+header,nav,.actions,.rail,footer{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+header,footer,.rail{justify-content:space-between}
+header{padding-bottom:19px;border-bottom:1px solid #cddad1}
+header strong{font-size:17px}header span{margin-left:9px;font-size:13px;color:#516f63}
+nav,footer,.small,.actions{font-size:14px}
+nav a{text-decoration:none;border-bottom:1px solid #96bcaa}
+h1{font-size:clamp(26px,4vw,35px);line-height:1.3;letter-spacing:-.03em;margin:29px 0 8px}
+h2{font-size:19px;margin:0}h3{font-size:14px;font-weight:600;margin:0 0 6px}
+p{margin:6px 0 14px;color:#51675f}
+.layout{display:grid;grid-template-columns:minmax(0,1.36fr) minmax(0,1fr);gap:18px}
+article{background:white;border:1px solid #dae4dc;padding:22px;border-radius:14px;min-width:0}
+button,textarea,select,input{max-width:100%;color:inherit;font:inherit}
+button,textarea,select{background:white;border:1px solid #a6beb1;border-radius:8px;padding:7px 11px}
+button{cursor:pointer;font-weight:600;color:#11614d}
+button.primary{background:#12634e;border-color:#12634e;color:white}
+button:disabled{opacity:.5;cursor:default}
+button:hover:not(:disabled),a:hover{filter:brightness(.82)}
+input[type=checkbox]{accent-color:#12634e;vertical-align:middle;width:17px;height:17px;margin:0 6px 2px 0}
+:focus-visible{outline:3px solid #cf8c35;outline-offset:3px}
+.actions{gap:8px}
+textarea{display:block;width:100%;resize:vertical;white-space:pre-wrap;tab-size:4;min-height:75px;margin:10px 0;line-height:1.55;font-family:DimingMongol,sans-serif;font-size:19px}
+textarea::placeholder{font:15px/1.65 sans-serif;color:#657c71}
+#input{height:118px}
+#suggestion{height:82px;background:#f4faf6;border-color:#d6e8dd}
+.options{margin:0 0 13px;color:#415d52;padding-bottom:14px;border-bottom:1px solid #e1e9e4}
+.options label{display:block;margin-top:6px}
+.options p{margin-bottom:4px}
+#message:not(:empty){margin-top:9px;color:#11614d}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);padding:12px 0;margin:19px 0 18px;background:#e8f3eb;border-radius:10px;text-align:center;color:#305949;font-size:14px}
+.metrics div+div{border-left:1px solid #c7dfd2}
+.metrics strong{display:block;font-variant-numeric:tabular-nums;font-size:25px;color:#0c5a44;line-height:1.4}
+.metrics .warning,.review{color:#883f12}
+.figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.preview{height:202px;overflow:auto;padding:13px 8px;background:#f6f8f5;border-radius:8px;border:1px solid #e3ebe5}
+.preview div{writing-mode:vertical-lr;text-orientation:mixed;white-space:pre;tab-size:4;min-height:100%;font:24px/1.5 DimingMongol,sans-serif}
+#verticalAfter{background:#f0f7f3}
+.visible{font:20px/1.8 DimingMongol,sans-serif;white-space:pre-wrap;max-height:140px;overflow:auto;background:#f6f8f5;padding:9px 11px;border-radius:8px;min-height:55px}
+#visibleTitle{margin-top:12px}
+.mark,.tag{white-space:nowrap;display:inline-block;background:#e6ece8;border-radius:5px;color:#344f44;padding:2px 5px;margin:0 2px;font:600 12px/1.5 sans-serif;vertical-align:middle}
+.review{background:#fff1d7;color:#8d4712}
+.change{background:#d6eee1;color:#0f6249}
+.hint{font-size:14px;line-height:1.6;margin:10px 0 0;color:#51675f}
+.report{margin-top:18px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:left;min-width:615px}
+th,td{border-bottom:1px solid #e2ebe4;padding:9px 7px;vertical-align:middle}
+th{font-weight:500;color:#586b63}
+td:first-child,td:nth-child(2),td:nth-child(3){font-variant-numeric:tabular-nums;white-space:nowrap}
+td button{padding:4px 8px}
+#page{margin-top:15px}
+#rules{margin-top:18px}
+summary{cursor:pointer;color:#155b49;font-weight:600}
+ul{padding-left:20px}
+footer{margin-top:25px;padding-top:18px;color:#53685f;border-top:1px solid #cddad1;gap:4px}
+footer details{width:100%;margin-top:7px}
+pre{white-space:pre-wrap;max-height:330px;overflow:auto}
+[hidden]{display:none!important}
+@media(max-width:760px){
+ main{padding:20px 14px}.layout{grid-template-columns:minmax(0,1fr)}
+ article{padding:16px}nav{gap:5px 15px}.metrics strong{font-size:22px}.metrics{font-size:13px}
+ .actions{gap:6px}.rail{gap:8px}.preview{height:172px}h2{font-size:17px}
+ button,select{padding:7px 9px}th,td{padding:8px 5px}
+ table,tbody{display:block;min-width:0}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ tr{display:grid;grid-template-columns:auto 1fr auto;gap:5px 9px;align-items:center;padding:11px 0;border-top:1px solid #e2ebe4}
+ td{padding:0;border:0}
+ td:first-child{grid-area:1/1}td:nth-child(2){grid-area:1/2;color:#51675f;font-size:13px}
+ td:nth-child(2)::before{content:'位置 '}
+ td:nth-child(3){grid-area:2/1}td:nth-child(4){grid-area:2/2/3/4}
+ td:nth-child(5){grid-area:1/3}td:last-child{grid-area:3/1/4/4;color:#51675f}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <strong>内蒙古蒙汉地名<span>本机检查 · 可离线使用</span></strong>
+  <nav><a href="./index.html">区划查询</a><a href="./villages.html">村居查询</a><a href="./local.html">地区 Excel</a><a href="./history.html">历年对照</a><a href="@@RAW@@/docs/spacing.html" download>离线版 ↓</a></nav>
+</header>
+<h1>蒙古文间隔与不可见字符检查</h1>
+<p>粘贴一个地名或整列文本，查看空格、分隔符和字形控制字符。原文保留在本页，建议可单独复制。</p>
+<section class="metrics" aria-label="检查统计" aria-live="polite">
+  <div><strong id="lines">0</strong>行</div>
+  <div><strong id="length">0</strong>Unicode 码位</div>
+  <div><strong id="reviewCount">0</strong>处待核</div>
+  <div><strong id="changes">0</strong>处建议修改</div>
+</section>
+<section class="layout">
+  <article>
+    <div class="rail"><h2><label for="input">原文</label></h2>
+      <div class="actions"><button id="example">试用示例</button><button id="clear" disabled>清空</button></div>
+    </div>
+    <textarea id="input" spellcheck="false" autocorrect="off" autocomplete="off" placeholder="在这里粘贴文本，支持多行和表格制表符"></textarea>
+    <div class="options small">
+      <p>默认仅合并两个蒙古文字母之间连续的普通空格。</p>
+      <label><input type="checkbox" id="legacy">旧式后缀间隔 U+202F 换为 U+180E</label>
+      <label><input type="checkbox" id="nbsp">不换行空格 U+00A0 换为普通空格</label>
+      <p class="hint">可选替换同样限于两个蒙古文字母之间，请先核实原意。</p>
+    </div>
+    <div class="rail"><h2><label for="suggestion">建议文本</label></h2>
+      <div class="actions"><button id="copy" class="primary" disabled>复制建议</button><button id="download" disabled>下载 TXT</button></div>
+    </div>
+    <textarea id="suggestion" readonly spellcheck="false" placeholder="这里会显示完整建议文本"></textarea>
+    <div id="message" class="small" role="status"></div>
+  </article>
+  <article>
+    <div class="rail">
+      <h2>竖排对照</h2>
+      <div class="actions"><button id="prevLine" disabled>上一行</button><span id="currentLine">0 / 0</span><button id="nextLine" disabled>下一行</button></div>
+    </div>
+    <div class="figures">
+      <div><h3>原文</h3><div class="preview" tabindex="0" aria-label="原文竖排"><div id="verticalBefore" lang="mn-Mong"></div></div></div>
+      <div><h3>建议</h3><div class="preview" tabindex="0" aria-label="建议竖排"><div id="verticalAfter" lang="mn-Mong"></div></div></div>
+    </div>
+    <h3 id="visibleTitle">原文间隔标记</h3>
+    <div id="visible" class="visible" aria-labelledby="visibleTitle"></div>
+    <p class="hint" id="lineHint">点击原文中的任意一行，即可预览。标记只用于显示。</p>
+    <p class="hint">U+180E 可以分隔末元音或后缀，本身不代表错误。即使码位相同，字体、字形和表格两端对齐也可能影响间距。</p>
+  </article>
+</section>
+<article class="report">
+  <div class="rail"><h2>逐项检查</h2>
+    <div class="actions">
+      <select id="filter" aria-label="筛选检查结果">
+        <option value="">全部标记</option><option>待核</option><option>建议</option><option>保留</option>
+      </select>
+      <button id="report" disabled>下载完整 CSV</button>
+    </div>
+  </div>
+  <p class="small">点行列可定位原文。行、列和全文位置从 1 起，按 Unicode 码位计数，连续普通空格合为一项。报告只含位置、标记和处理说明。</p>
+  <div class="scroll" tabindex="0">
+    <table>
+      <thead><tr><th>行 · 列</th><th>全文位置</th><th>Unicode</th><th>字符</th><th>处理</th><th>说明</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div class="rail small" id="page"><span id="results" role="status">等待输入</span>
+    <div class="actions" id="pagination" hidden><button id="previous">上一页</button><button id="next">下一页</button></div>
+  </div>
+</article>
+<details id="rules">
+  <summary>规则与依据</summary>
+  <ul>
+    <li>按本库约定，独立词之间用一个普通空格 U+0020，分写的属格后缀前及词内分写的末元音前用 U+180E。自 Unicode 16.0 起，分写后缀原用的 U+202F 由 U+180E 承担。仅凭空格无法判断词义或分词。</li>
+    <li>只对直接夹在 U+1820 至 U+1842 字母间的指定间隔提出修改。保留制表符、换行、MVS、FVS1 至 FVS4、ZWJ 和 ZWNJ。请对照来源核实零宽空格、方向控制符、私用区字符等提示。</li>
+    <li>依据 <a href="https://www.unicode.org/versions/Unicode17.0.0/core-spec/chapter-13/">Unicode 17 第 13 章蒙古文部分</a> 和 <a href="@@REPO@@/blob/main/source/meta.json">本库间隔规则 source/meta.json</a>。本页不执行拼写校对或旧编码转写。</li>
+  </ul>
+</details>
+<footer><span>内嵌 Noto Sans Mongolian 字体 · 文本不会上传</span><a href="./local.html#check">基层批量纠错回填</a>
+<details><summary>蒙古文字体许可</summary><pre>@@OFL@@</pre></details></footer>
+</main>
+<script>
+@@SPACING@@
+</script>
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const input = $('input')
+const example = 'ᠬᠥᠬᠡ  ᠬᠣᠲᠠ\nᠬᠣᠲᠠ\u202fᠶᠢᠨ\nᠬᠥᠬᠡ\u00a0ᠬᠣᠲᠠ\nᠬᠣᠲᠠ\u180eᠶᠢᠨ\nᠬᠥᠬᠡ\u200bᠬᠣᠲᠠ'
+let result, lines, suggestions, lineOffsets, lineItems, current = 1, page = 0
+const pageSize = 40
+const classFor = status => status === '建议' ? 'change' : status === '待核' ? 'review' : ''
+function element(tag, text, className = '') {
+  const node = document.createElement(tag)
+  node.textContent = text
+  node.className = className
+  return node
+}
+function showLine(number) {
+  current = Math.max(1, Math.min(number, result.lines))
+  const i = current - 1
+  $('currentLine').textContent = (result.lines ? current : 0) + ' / ' + result.lines
+  $('prevLine').disabled = current <= 1
+  $('nextLine').disabled = current >= result.lines
+  $('verticalBefore').textContent = lines[i]
+  $('verticalAfter').textContent = suggestions[i]
+  const visible = $('visible')
+  visible.replaceChildren()
+  const events = lineItems[i] || []
+  let at = lineOffsets[i]
+  const end = at + lines[i].length
+  // Bound the number of inline elements for unusually long pasted rows.
+  for (const e of events.slice(0, 300)) {
+    visible.append(result.text.slice(at,e.offset))
+    const marker = element('span', e.label, 'mark ' + classFor(e.status))
+    marker.title = e.code + ' · ' + e.name + ' · ' + e.note
+    visible.append(marker)
+    at = e.end
+  }
+  if (events.length > 300) visible.append('…（前 300 项，详见完整报告）')
+  else if (at < end) visible.append(result.text.slice(at,end))
+  if (!result.lines) visible.append(element('span','输入后显示间隔标记','small'))
+  $('lineHint').textContent = result.lines ? '本行 ' + events.length + ' 项标记。点击原文可切换预览行。' : '点击原文中的任意一行，即可预览。标记只用于显示。'
+}
+function followCursor() {
+  if (result.text !== input.value) return
+  let lo = 0, hi = lineOffsets.length
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1
+    if (lineOffsets[mid] <= input.selectionStart) lo = mid + 1
+    else hi = mid
+  }
+  if (current !== lo) showLine(lo)
+}
+function renderTable() {
+  const filter = $('filter').value
+  const events = !filter ? result.events : result.events.filter(e => e.status === filter)
+  const start = page * pageSize, end = Math.min(start+pageSize, events.length)
+  const rows = $('rows')
+  rows.replaceChildren()
+  for (const e of events.slice(start,end)) {
+    const tr = document.createElement('tr')
+    const goto = element('button',e.line + ' · ' + e.column)
+    goto.setAttribute('aria-label', '定位第 ' + e.line + ' 行第 ' + e.column + ' 列')
+    goto.onclick = () => {
+      input.focus()
+      input.setSelectionRange(e.offset,e.end)
+      showLine(e.line)
+    }
+    const pos = document.createElement('td'), status = document.createElement('td')
+    pos.append(goto)
+    status.append(element('span',e.status,'tag ' + classFor(e.status)))
+    tr.append(pos, element('td',e.count > 1 ? e.position + '–' + (e.position + e.count - 1) : e.position),
+      element('td',e.code),element('td',e.name + (e.count > 1 ? ' × ' + e.count : '')),status,element('td',e.note))
+    rows.append(tr)
+  }
+  $('results').textContent = events.length ? '第 ' + (start+1) + '–' + end + ' 项，共 ' + events.length + ' 项' :
+    result.length ? filter ? '此筛选条件下没有记录' : '未发现间隔或特殊字符' : '等待输入'
+  $('previous').disabled = page === 0
+  $('next').disabled = end >= events.length
+  $('pagination').hidden = events.length <= pageSize
+}
+function inspect(reset = false) {
+  const oldLine = reset ? 1 : current
+  result = DimingSpacing.inspect(input.value, {legacy:$('legacy').checked, nbsp:$('nbsp').checked})
+  const breaks = /[\n\u0085\u2028\u2029]/u
+  lines = result.text.split(breaks)
+  suggestions = result.suggestion.split(breaks)
+  let offset = 0
+  lineOffsets = lines.map(line => { const start = offset; offset += line.length + 1; return start })
+  lineItems = []
+  for (const e of result.events) (lineItems[e.line-1] ||= []).push(e)
+  $('suggestion').value = result.suggestion
+  for (const key of ['lines','length','changes']) $(key).textContent = result[key].toLocaleString('zh-CN')
+  $('reviewCount').textContent = result.review.toLocaleString('zh-CN')
+  $('reviewCount').classList.toggle('warning', !!result.review)
+  for (const key of ['copy','clear','download']) $(key).disabled = !result.length
+  $('report').disabled = !result.events.length
+  $('message').textContent = ''
+  if (reset) $('filter').value = ''
+  page = 0
+  showLine(oldLine)
+  renderTable()
+}
+function download(text,name,type) {
+  const url = URL.createObjectURL(new Blob([text],{type:type + ';charset=utf-8'}))
+  const link = document.createElement('a')
+  link.href = url
+  link.download = name
+  link.click()
+  setTimeout(() => URL.revokeObjectURL(url), 30000)
+}
+$('example').onclick = () => {
+  if (input.value && input.value !== example && !window.confirm('用示例替换当前输入？')) return
+  input.value = example
+  input.setSelectionRange(0,0)
+  inspect(true)
+}
+$('clear').onclick = () => {
+  input.value = ''
+  $('legacy').checked = $('nbsp').checked = false
+  inspect(true)
+  input.focus()
+}
+input.oninput = () => inspect(true)
+input.onclick = input.onkeyup = followCursor
+$('legacy').onchange = $('nbsp').onchange = () => inspect()
+$('prevLine').onclick = () => showLine(current-1)
+$('nextLine').onclick = () => showLine(current+1)
+$('filter').onchange = () => {page = 0;renderTable()}
+$('previous').onclick = () => {page--;renderTable()}
+$('next').onclick = () => {page++;renderTable()}
+$('download').onclick = () => download(result.suggestion,'蒙古文间隔建议.txt','text/plain')
+$('report').onclick = () => download(DimingSpacing.csv(result),'蒙古文间隔检查.csv','text/csv')
+$('copy').onclick = async () => {
+  const value = result.suggestion
+  try {
+    await navigator.clipboard.writeText(value)
+    if (result.suggestion === value) $('message').textContent = '已复制完整建议文本'
+  } catch {
+    $('suggestion').focus()
+    $('suggestion').select()
+    $('message').textContent = '已选中建议文本，请手动复制。'
+  }
+}
+inspect(true)
+</script>
+</body>
+</html>
