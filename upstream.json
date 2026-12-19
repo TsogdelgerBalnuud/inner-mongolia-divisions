@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "timeZone": "Asia/Shanghai",
   "release": {
-    "tag": "v2.10.0",
-    "publishedAt": "2026-12-19T16:36:28Z",
-    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.10.0",
-    "commit": "3d439c7d9dcc4d13febd36732705a3c43337285e",
-    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/manifest.json",
-    "manifestSha256": "fbb686481d2dff12532a2eeff6b05766d49d7f49ff59ee66088d37dc2dff60ec",
-    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.10.0/full.json",
+    "tag": "v2.11.0",
+    "publishedAt": "2026-12-19T16:40:23Z",
+    "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.11.0",
+    "commit": "7a62046f4d882d3ea2d4c9da54e83dadbc3989e4",
+    "manifestUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/manifest.json",
+    "manifestSha256": "b0f6e9d6d9f84af38f18f6e8f16931c96ce10b3470894cd7787792fa0ebb24cb",
+    "evidenceUrl": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/full.json",
     "mongolianReviewDate": "2026-12-19",
-    "apiUrl": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.10.0",
+    "apiUrl": "https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.11.0",
     "note": "GitHub 正式发布时间以 UTC 记录。上游资料的截止日期、网页发布日期和项目核对时间各自独立。"
   },
   "updates": {
@@ -422,6 +422,13 @@
       "commit": "3d439c7d9dcc4d13febd36732705a3c43337285e",
       "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.10.0",
       "manifestSha256": "fbb686481d2dff12532a2eeff6b05766d49d7f49ff59ee66088d37dc2dff60ec"
+    },
+    {
+      "tag": "v2.11.0",
+      "publishedAt": "2026-12-19T16:40:23Z",
+      "commit": "7a62046f4d882d3ea2d4c9da54e83dadbc3989e4",
+      "url": "https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.11.0",
+      "manifestSha256": "b0f6e9d6d9f84af38f18f6e8f16931c96ce10b3470894cd7787792fa0ebb24cb"
     }
   ],
   "verification": {
