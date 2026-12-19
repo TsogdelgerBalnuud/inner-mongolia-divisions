@@ -20,3 +20,7 @@ docs/spacing.html linguist-generated=true
 docs/variants.html linguist-generated=true
 docs/address.html linguist-generated=true
 docs/proof.html linguist-generated=true
+docs/offline.html linguist-generated=true
+docs/offline/*.sqlite binary
+docs/offline/* linguist-generated=true
+source/history/*.json.gz binary

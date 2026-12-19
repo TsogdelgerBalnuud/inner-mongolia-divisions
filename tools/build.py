@@ -14,9 +14,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, proof
+    from . import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, offline, proof
 else:
-    import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, proof
+    import villages, village_mn, village_review, batch, toolkit, localdata, history, variants, offline, proof
 
 ROOT = Path(__file__).resolve().parents[1]
 FIELDS = ('code', 'name', 'mn', 'parentCode', 'level', 'type', 'prefecture', 'county', 'status')
@@ -397,6 +397,7 @@ def products():
     files['docs/spacing.html'] = fill_template(read('tools/spacing-viewer.html'), {
         **shared_entries(meta), 'SPACING': read('tools/spacing.js')})
     files['docs/proof.html'] = proof.render(ROOT, meta['version'], doc, json.loads(files['data/villages.json']))
+    files.update(offline.products(ROOT, files))
     files['data/manifest.json'] = encode({
         'villages': village_summary,
         **{k: meta[k] for k in ('schemaVersion', 'version', 'asOf', 'published', 'reviewDate', 'levels', 'credit')},
@@ -416,7 +417,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true', help='只核对导出物，不写文件')
     args = parser.parse_args()
-    for path, body in products().items():
+    files = products()
+    offline.install(ROOT, files, args.check)
+    for path, body in files.items():
         dest = ROOT / path
         if args.check:
             require(dest.exists() and dest.read_bytes() == body, f'{path} 与源数据不一致，请运行 python3 tools/build.py')

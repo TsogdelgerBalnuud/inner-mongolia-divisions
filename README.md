@@ -13,23 +13,24 @@
 | 蒙汉地名别名与异写搜索 | [打开工具](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/variants.html) · [说明](VARIANTS.md) | 按原字优先查村居、地方机构名和蒙古文，另列三组同镇异写及新城区三村归属证据 |
 | 旧地址转现址参考 | [打开工具](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/address.html) · [说明](ADDRESS.md) | 支持九期民政名录、逐村有据建议、待核筛选及保留原始列的 CSV 导出 |
 | 蒙古文地名自动校对 | [打开工具](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/proof.html) · [说明](PROOF.md) | 粘贴公文或新闻，定位原字、格式差异和多地候选，可按出处复核并导出 |
-| 查嘎查村补名依据 | [逐名记录](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#trace) · [仍待补](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#unresolved) · [下载 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/trace-112.csv) | 查看 112 条检索词、原文链接、网页日期和 ONON 核对结果 |
-| 核对蒙古文间隔与隐藏字符 | [逐行检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/spacing.html) · [离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/spacing.html) | 对照竖排字形、空格和控制符，先预览再复制，可导出检查报告 |
+| 按旗县下载数据库与增量更新 | [打开工具](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/offline.html) · [说明](OFFLINE.md) | 覆盖 103 个旗县及 4 个独立历史统计区，提供 SQLite、增量文件、离线升级及校验脚本 |
+| 查嘎查村补名依据 | [逐名记录](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#trace) · [仍待补](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/villages.html#unresolved) · [下载 CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/trace-112.csv) | 查看 112 条检索词、原文链接、网页日期和 ONON 核对结果 |
+| 核对蒙古文间隔与隐藏字符 | [逐行检查](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/spacing.html) · [离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/spacing.html) | 对照竖排字形、空格和控制符，先预览再复制，可导出检查报告 |
 | 对照历年行政区划 | [比较两期](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html) · [变更公告](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/history.html#notices) · [数据和方法](HISTORY.md) | 2018 年底至 2026 年 6 月共九期，可查旧名、原码和公告，下载筛选结果 |
 | 只下载本地区的名录 | [按地区下载 Excel](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html) · [荣丰六村](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#town=150821402) | 选盟市、旗县、苏木乡镇，可只导出缺蒙古文的村。地名、机构和出处分别保留 |
 | 基层一次反馈多处地名 | [下载模板](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#review) · [检查回填](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/local.html#check) · [用法](LOCAL.md) | 浅黄色列填写建议和材料。在本机查错，只导出有改动的行 |
-| 拆分一批地址，保留原表和门牌 | [批量解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses) · [下载离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/workbench.html) | 粘贴或导入 CSV、TSV、TXT，每批最多 5,000 行。重名手选，导出全部行 |
+| 拆分一批地址，保留原表和门牌 | [批量解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#addresses) · [下载离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/workbench.html) | 粘贴或导入 CSV、TSV、TXT，每批最多 5,000 行。重名手选，导出全部行 |
 | 补充或更正蒙古文 | [纠错投稿](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/workbench.html#contribute) | 查地名或代码，竖排比对，附原文和日期。可下载草稿，公开提交需本人确认 |
-| 微信小程序里逐级选地区 | [组件 ZIP](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/diming-picker.zip) · [接入示例](miniprogram/README.md) | 复制组件目录，选择民政或历史统计名录，回传代码、日期、路径和蒙古文 |
+| 微信小程序里逐级选地区 | [组件 ZIP](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/diming-picker.zip) · [接入示例](miniprogram/README.md) | 复制组件目录，选择民政或历史统计名录，回传代码、日期、路径和蒙古文 |
 | 把一行地址拆成地区和详情 | [地址解析](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#address) | 试“图牧吉镇乌雅嘎查12号”。重名时选择上级 |
 | 在表单逐级选地区 | [地区选择器](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#picker) | 2026 民政版到乡镇，2023 统计版到村居。可复制路径和代码 |
-| 用拼音输入中文或传统蒙古文 | [查词](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#ime) · [Rime 包](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/diming-rime.zip) · [CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/ime.csv) | 输入 `wuyagacha` 或 `wygc` 后选词 |
+| 用拼音输入中文或传统蒙古文 | [查词](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/toolkit.html#ime) · [Rime 包](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/diming-rime.zip) · [CSV](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/ime.csv) | 输入 `wuyagacha` 或 `wygc` 后选词 |
 
-[下载三合一离线网页](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/toolkit.html) · [下载独立 JavaScript](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/diming.js) · [安装、接入与限制](TOOLKIT.md)。地址和查询只在本地处理。
+[下载三合一离线网页](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/toolkit.html) · [下载独立 JavaScript](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/diming.js) · [安装、接入与限制](TOOLKIT.md)。地址和查询只在本地处理。
 
 **手里有一张名单？** 打开[批量核对](https://tsogdelgerbalnuud.github.io/inner-mongolia-divisions/batch.html)，粘贴表格或导入 UTF-8 CSV。勾选按盟市、旗县、乡镇、村居顺序排列的列，也可以只选代码列。试试“和平村”和“扎赉特旗图牧吉镇乌雅嘎查”。同名记录列出归属供选择，没依据的蒙古文留空。可复制结果回原表，也可导出带来源的 CSV。
 
-名单只在浏览器本地处理。[下载单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/batch.html)后断网可用，查看外部出处需要联网。每批上限 20,000 行，导出时只包含当前筛选结果。若要逐行贴回原表，先清除筛选并检查空行。唯一匹配仅表示本版数据中只有一项符合输入。
+名单只在浏览器本地处理。[下载单文件离线版](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/batch.html)后断网可用，查看外部出处需要联网。每批上限 20,000 行，导出时只包含当前筛选结果。若要逐行贴回原表，先清除筛选并检查空行。唯一匹配仅表示本版数据中只有一项符合输入。
 
 **乡级以上 1,149 条**，包括自治区、12 个盟市、103 个旗县市区、1,033 个苏木乡镇和街道。区划截至 **2026-06-30**，蒙古文校订于 **2026-12-19**。
 
@@ -66,7 +67,7 @@
 
 ## 上游地址与更新时间
 
-**[v2.11.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.11.0) 于北京时间 2026-12-20 00:40:23 发布**。[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.11.0)提供 UTC 时间。首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
+**[v2.12.0 版本信息与发布时间](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tags/v2.12.0)** 可按 `published_at` 核对。首版 [v1.0.0](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v1.0.0) 于北京时间 2026-12-19 01:46:22 发布。下表采用北京时间。判断区划覆盖到哪一天，请看民政厅名录的截止日期。
 
 | 资料 | 上游地址 | 本版对应时间 |
 | --- | --- | --- |
@@ -87,7 +88,7 @@
 ### 如何跟进更新
 
 - **跟随稳定版**　查看[最新发布](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)，或读取[发布接口](https://api.github.com/repos/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest)的 `tag_name` 和 `published_at`（UTC）。从同一版本下载[校验清单](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/latest/download/manifest.json)与数据，按 SHA-256 验证。
-- **固定版本**　下载 [v2.11.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.11.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.11.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
+- **固定版本**　下载 [v2.12.0 精简 JSON](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/download/v2.12.0/names.json)或[全部附件](https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/releases/tag/v2.12.0)。首页顶部的直接下载和在线查询跟随 `main`，可能先于下一次正式发布更新。
 - **核对上游**　打开[上游地址与时间清单](upstream.json)或[直接读取 JSON](https://raw.githubusercontent.com/TsogdelgerBalnuud/inner-mongolia-divisions/main/upstream.json)。`manifest.json` 中的 `asOf` 是区划截止日，`published` 是民政厅发布日期，`reviewDate` 是蒙古文校订日。
 
 ## 选择数据
@@ -110,7 +111,7 @@
 直接将 `data/names.json` 放入项目即可。需要查询函数时，也可以从 GitHub 安装指定版本，附 TypeScript 类型，无运行时依赖。
 
 ```sh
-npm install https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/archive/refs/tags/v2.11.0.tar.gz
+npm install https://github.com/TsogdelgerBalnuud/inner-mongolia-divisions/archive/refs/tags/v2.12.0.tar.gz
 ```
 
 ```js

@@ -1,6 +1,6 @@
 {
   "name": "inner-mongolia-divisions",
-  "version": "2.11.0",
+  "version": "2.12.0",
   "private": true,
   "description": "Inner Mongolia administrative divisions in Chinese and traditional Mongolian, with codes and provenance",
   "main": "index.js",

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>按旗县下载 SQLite · 内蒙古蒙汉地名</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f5f5ef;color:#173d34;font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;overflow-wrap:anywhere}
+main{max-width:1080px;margin:auto;padding:28px}
+.row,header,nav,.filters,.actions,.quick{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+header,.row{justify-content:space-between}
+header{border-bottom:1px solid #c8d6cc;padding-bottom:18px}
+header strong{font-size:17px}
+a{color:#12634e;text-underline-offset:4px}
+h1,h2,h3,p,dl,dd{margin:0}
+h1{font-size:clamp(26px,4vw,36px);margin:23px 0 3px}
+h2{font-size:22px}h3{font-size:16px}
+label{font-size:14px;font-weight:600;flex:1 1 210px}
+label:first-child{flex:1.4 1 250px}
+input,select,button,.button{border:1px solid #acbdb3;border-radius:8px;background:white;font:inherit;padding:9px 12px;color:inherit;min-width:0;max-width:100%}
+input,select{display:block;width:100%;font-weight:400;font-size:16px;margin-top:5px}
+button,.button{display:inline-block;cursor:pointer;color:#12634e;font-weight:600;text-decoration:none}
+a:hover,button:hover{filter:brightness(.83)}
+:focus-visible{outline:3px solid #bd702a;outline-offset:3px}
+.muted,small,footer,dt,.tip{color:#526b61}
+.filters{margin:24px 0 7px;align-items:end}
+.tip{font-size:14px}
+.quick{font-size:14px;margin-top:10px}
+.quick button{padding:0;background:transparent;border:0;text-decoration:underline;text-underline-offset:4px;font-weight:500}
+article{background:white;border:1px solid #dae4dc;border-radius:14px;padding:22px;margin:17px 0}
+.num{font:14px ui-monospace,monospace;letter-spacing:.06em}
+#area-kind{color:#845209;font-size:14px}
+#stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;background:#f0f5ed;border-radius:9px;padding:15px 17px;margin:18px 0}
+dt{font-size:14px}dd{font-size:23px;font-weight:650;font-variant-numeric:tabular-nums}
+.actions{gap:8px 12px}
+.primary{background:#11634e;border-color:#11634e;color:#fff}
+#changes{margin-top:12px}summary{cursor:pointer;color:#12634e;font-weight:600}
+details{border-top:1px solid #dae4dc;margin-top:16px;padding-top:12px}
+details p,article h3+p{margin-top:6px}
+code{font:14px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff3ef;padding:13px;border-radius:8px;margin:8px 0}
+footer{font-size:13px;padding:5px 0 12px}footer p{margin-top:6px}
+[hidden]{display:none}
+@media(max-width:620px){main{padding:18px 15px}article{padding:16px}h1{margin-top:15px}.filters{gap:8px}.filters label,.filters label:first-child{flex-basis:100%}#stats{padding:12px 8px;gap:5px;text-align:center}dt{font-size:13px}dd{font-size:21px}.actions .button{width:100%;text-align:center}.quick{gap:6px 13px}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>内蒙古蒙汉地名</strong><nav><a id="readme">使用说明</a><a href="offline/index.json" download target="_blank" rel="noopener">下载清单</a><a id="bundle">全部地区 ZIP</a></nav></header>
+<h1>按旗县下载 SQLite</h1>
+<p class="muted" id="coverage"></p>
+<div class="filters">
+<label>筛选地区<input id="search" type="search" autocomplete="off" placeholder="输入地区名称或六位代码"></label>
+<label>盟市<select id="city"><option value="">全部盟市</option></select></label>
+<label>旗县市区或历史单位<select id="area"></select></label>
+</div>
+<div class="quick"><span class="muted" id="remaining"></span><button data-code="150821">五原县</button><button data-code="152223">扎赉特旗</button><button data-code="152524">苏尼特右旗</button><button id="reset">重置</button></div>
+<p id="nothing" role="status" hidden>没有匹配的分包。请更换关键词、选择全部盟市或重置。</p>
+<article id="result" aria-live="polite">
+<div class="row"><div><p id="pref" class="muted"></p><h2 id="title"></h2></div><div><span class="num" id="code"></span> <span id="area-kind"></span></div></div>
+<dl id="stats">
+<div><dt>民政乡级</dt><dd id="towns"></dd></div>
+<div><dt>历史村居</dt><dd id="villages"></dd></div>
+<div><dt>村居蒙文参考</dt><dd id="mn"></dd></div>
+</dl>
+<div class="actions"><a class="button primary" id="db" download></a><a class="button" id="delta" download target="_blank" rel="noopener"></a></div>
+<p class="tip" id="changes"></p>
+<p class="tip" id="local" hidden>解压后可直接使用 offline 文件夹中的文件。只有本页时，可联网取回<a id="remote">本版数据库</a>或<a id="remote-delta">增量</a>。</p>
+<details><summary>增量更新命令和 SHA-256</summary>
+<p id="instruction"></p>
+<pre><code id="command"></code></pre>
+<p>前一版只保存了仓库文件时，可先从它的 data 目录生成旧库。</p>
+<pre><code id="bootstrap"></code></pre>
+<p>原库保持不变。核验通过后再切换到新库。跨版本更新或拿不准旧库来源时，直接下载整库。</p>
+<p>整库文件　<code id="db-hash"></code></p>
+<p>增量文件　<code id="delta-hash"></code></p>
+<p>逻辑内容　<code id="content-hash"></code></p>
+</details>
+</article>
+<article>
+<h3>先选年份，再关联上级</h3>
+<p>民政名录用 <code>admin</code>，历史统计用 <code>history</code>。同一代码在两版中可能指不同地方。只在相同范围内用 <code>parent_code</code> 查上级。</p>
+<pre><code>SELECT t.name AS town, v.name, v.source_name, v.mn, v.mn_form
+FROM places AS v
+JOIN places AS t ON t.scope = v.scope AND t.code = v.parent_code
+WHERE v.scope = 'history' AND v.level = '村级'
+ORDER BY v.code;</code></pre>
+<p class="tip">历史村居保留当年地名与机构原称，缺证据的蒙古文留空。专名参考不能代替完整机构名称。历史统计单位单列，不并入现行旗县。</p>
+</article>
+<footer><p>© OpenStreetMap contributors · Wikidata · ODbL 1.0　<a id="sources">数据来源和日期</a></p>
+<p>筛选在本机完成。首次下载分包、增量和外部文档需要联网。完整 ZIP 解压后可离线使用。</p></footer>
+</main>
+<script id="data" type="application/json">@@INDEX@@</script>
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const data = JSON.parse($('data').textContent)
+const entries = Object.entries(data.packages)
+const tag = 'v' + data.version, old = 'v' + data.previous
+const repo = data.repository, docs = repo + '/blob/' + tag + '/'
+const counties = entries.filter(([, r]) => r.admin).length
+$('readme').href = docs + 'OFFLINE.md'
+$('bundle').href = repo + '/releases/download/' + tag + '/diming-offline.zip'
+$('sources').href = docs + 'VILLAGES.md'
+$('local').hidden = location.protocol !== 'file:'
+$('coverage').textContent = tag + '　' + counties + ' 个旗县市区，另列 ' + (entries.length-counties) +
+  ' 个历史统计单位。民政区划截至 ' + data.adminAsOf + '，村居统计截至 ' + data.historyAsOf + '。'
+for (const name of new Set(entries.map(([,r]) => r.prefecture))) $('city').add(new Option(name, name))
+const show = (id, str) => $(id).textContent = str
+const kb = bytes => (bytes / 1024).toFixed(1) + ' KiB'
+function display() {
+  const code = $('area').value
+  $('nothing').hidden = !!code
+  $('result').hidden = !code
+  if (!code) return
+  const item = data.packages[code], diff = item.changes
+  show('pref', item.prefecture)
+  show('title', item.county)
+  show('code', code)
+  show('area-kind',item.admin ? '' : '仅历史统计')
+  show('towns',item.admin ? item.towns : '—')
+  show('villages',item.villages)
+  show('mn',item.withMn)
+  const db = code+'.sqlite', delta = code+'.delta.json'
+  $('db').href = 'offline/'+db
+  $('delta').href = 'offline/'+delta
+  $('remote').href = repo+'/raw/'+tag+'/docs/offline/'+db
+  $('remote-delta').href = repo+'/raw/'+tag+'/docs/offline/'+delta
+  show('db', '下载 SQLite · '+kb(item.bytes))
+  show('delta','下载增量 · '+kb(item.deltaBytes))
+  show('changes', old+' → '+tag+'　'+(diff.added+diff.removed+diff.modified ?
+    '新增 '+diff.added+' 行，移除 '+diff.removed+' 行，修改 '+diff.modified+' 行。其中补入蒙古文 '+diff.mnFilled+' 行。' :
+    '地名记录未变，增量只更新版本等元数据。'))
+  show('instruction','备好 '+old+' 对应地区的旧库、增量和本版 index.json，放入 offline 文件夹。在完整 ZIP 解压目录或同样的目录结构下运行 Python 3.10 以上版本。')
+  const before='offline/'+code+'-'+old+'.sqlite', after='offline/'+code+'-'+tag+'.sqlite'
+  show('command','python3 tools/offline.py apply '+before+' offline/'+delta+' '+after)
+  show('bootstrap','python3 tools/offline.py bootstrap ../inner-mongolia-divisions-'+data.previous+' '+code+' '+before)
+  show('db-hash',item.sha256)
+  show('delta-hash',item.deltaSha256)
+  show('content-hash',item.contentSha256)
+}
+function filter(preferred) {
+  const q=$('search').value.trim(), city=$('city').value
+  const match=entries.filter(([code, r]) => (!city || r.prefecture===city) &&
+    (code+r.prefecture+r.county).includes(q))
+  $('area').replaceChildren(...match.map(([code,r]) => new Option(r.county+' · '+code,code)))
+  if (match.some(([code])=>code===preferred)) $('area').value=preferred
+  $('area').disabled=!match.length
+  show('remaining','可选 '+match.length+' 个')
+  display()
+}
+function reset(preferred) {
+  $('city').value=$('search').value=''
+  filter(preferred)
+}
+$('search').oninput=()=>filter($('area').value)
+$('city').onchange=()=>filter($('area').value)
+$('area').onchange=display
+$('reset').onclick=()=>reset()
+for(const b of document.querySelectorAll('[data-code]')) b.onclick=()=>reset(b.dataset.code)
+reset(location.hash.slice(1))
+</script>
+</body>
+</html>
